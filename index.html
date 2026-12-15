@@ -36,7 +36,13 @@ button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
 .bar{height:6px;background:var(--line);border-radius:3px;margin:8px 0}
 .bar i{display:block;height:100%;background:var(--acc);border-radius:3px}
 .flip{min-height:200px;display:flex;flex-direction:column;justify-content:center;cursor:pointer}
-.tw{overflow-x:auto}table{border-collapse:collapse;width:100%;margin:8px 0}th,td{border:1px solid var(--line);padding:8px;text-align:left;vertical-align:top;font-size:.95rem}.notes h2,.notes h3{margin:18px 0<script>
+.tw{overflow-x:auto}table{border-collapse:collapse;width:100%;margin:8px 0}th,td{border:1px solid var(--line);padding:8px;text-align:left;vertical-align:top;font-size:.95rem}.notes h2,.notes h3{margin:18px 0 6px}.notes ul{padding-left:20px}.crumb{margin:0 0 8px}
+</style></head>
+<body><main>
+<header><h1>CPALE Reviewer</h1><button id="theme" aria-label="Toggle dark mode">Dark / light</button></header>
+<div id="app"><p class="mute">Loading questions…</p></div>
+</main>
+<script>
 const app=document.getElementById('app');
 let C={subjects:[]},P={},cache={};
 try{P=JSON.parse(localStorage.getItem('cpale-progress')||'{}')}catch(e){}
