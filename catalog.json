@@ -1,0 +1,43 @@
+{
+ "subjects": [
+  {
+   "id": "far",
+   "name": "Financial Accounting and Reporting (FAR)",
+   "topics": [
+    {
+     "id": "ppe",
+     "name": "Property, Plant & Equipment",
+     "quiz": [
+      "far/ppe/ppe-01.json"
+     ],
+     "notes": "far/ppe/notes.md"
+    }
+   ]
+  },
+  {
+   "id": "afar",
+   "name": "Advanced Financial Accounting and Reporting (AFAR)",
+   "topics": []
+  },
+  {
+   "id": "mas",
+   "name": "Management Advisory Services (MAS)",
+   "topics": []
+  },
+  {
+   "id": "at",
+   "name": "Auditing Theory (AT)",
+   "topics": []
+  },
+  {
+   "id": "tax",
+   "name": "Taxation (TAX)",
+   "topics": []
+  },
+  {
+   "id": "rfbt",
+   "name": "Regulatory Framework for Business Transactions (RFBT)",
+   "topics": []
+  }
+ ]
+}
