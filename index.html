@@ -79,9 +79,38 @@ input[type=date]{font:inherit;color:var(--ink);background:var(--bg);border:1px s
 .pad{display:none}.padon .pad{display:block}
 @media(min-width:820px){.padon{grid-template-columns:1fr 1fr}.padon .pad{position:sticky;top:12px;align-self:start}}
 
+
+.ik{pointer-events:none!important}
+.qa,.pw,.padbox{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+.nav{display:flex;gap:8px;margin:4px 0 12px;overflow-x:auto}
+.tb{position:sticky;top:6px;z-index:30;display:flex;flex-wrap:wrap;gap:6px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:6px;margin:8px 0;box-shadow:0 4px 14px rgba(0,0,0,.25)}
+.tbb{min-height:40px;padding:6px 12px;border-radius:10px;font-size:.95rem}
+.tbb.on{background:var(--acc);color:var(--accink);border-color:var(--acc)}
+.dot{display:block;width:20px;height:20px;border-radius:50%;border:2px solid var(--mute)}
+.sep{width:1px;height:26px;background:var(--line)}
+.pop{position:absolute;top:calc(100% + 6px);left:0;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;display:flex;flex-direction:column;gap:12px;z-index:40;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+.pop[hidden]{display:none}
+.swr,.szr{display:flex;gap:10px;flex-wrap:wrap}
+.sw{width:36px;height:36px;min-height:0;padding:0;border-radius:50%;border:3px solid var(--line)}
+.sw.on{border-color:var(--ink)}
+.sz{width:42px;height:42px;min-height:0;padding:0;display:grid;place-items:center}
+.sz i{display:block;background:var(--ink);border-radius:50%}
+.sz.on{border-color:var(--acc);border-width:2px}
+.hero{display:flex;gap:14px;justify-content:space-between;align-items:center;flex-wrap:wrap;margin-bottom:8px}
+.cards2{display:flex;gap:12px;flex-wrap:wrap}.cards2 .card{margin:0;min-width:150px}
+.dgrid{display:grid;gap:16px;grid-template-columns:1fr}
+@media(min-width:900px){.dgrid{grid-template-columns:1.2fr 1fr}}
+.cp{display:flex;gap:12px;align-items:center;width:100%;text-align:left;margin:8px 0}
+.grow{flex:1;display:flex;flex-direction:column;gap:3px}.grow>*{display:block}
+.chip{font:700 .75rem/1 system-ui,sans-serif;padding:6px 9px;border-radius:999px;border:1px solid var(--line);color:var(--mute);white-space:nowrap}
+.chip.g{background:var(--okbg);color:var(--ok)}.chip.a{background:rgba(240,138,36,.18);color:#d9822b}.chip.r{background:var(--badbg);color:var(--bad)}
+.ach{display:flex;gap:10px;align-items:center;padding:8px 0;border-top:1px solid var(--line)}
+.ach .ck{width:24px;height:24px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--line);color:var(--mute);flex:none}
+.ach.ok .ck{background:var(--okbg);color:var(--ok);border-color:var(--ok)}
+.ach:not(.ok){opacity:.6}
 </style></head>
 <body><main>
-<header><h1>CPALE Reviewer</h1><div style="display:flex;gap:8px"><button id="an">Analytics</button><button id="theme" aria-label="Toggle dark mode">Dark / light</button></div></header>
+<header><h1>CPALE Reviewer</h1><button id="theme" aria-label="Toggle dark mode">Dark / light</button></header>
 <div id="app"><p class="mute">Loading questions…</p></div>
 </main>
 <script>
@@ -121,7 +150,11 @@ async function init(){
 }
 
 let cur='ALL',note='',sel=null,filt='';
-let INK={},LOG=[],S=null,padOn=false,inkOn=false,tool='pen',layers=[],lastLayer=null,IDX=null;
+let INK={},LOG=[],S=null,padOn=false,inkOn=false,tool='pen',layers=[],padL=[],lastLayer=null,IDX=null;
+let T={pen:{col:'#e5484d',w:3.5},hl:{col:'#ffd60a',w:16}},finger=false,view='dash',trendSub='all';
+const SW=[['ink','Black'],['#2f6fed','Blue'],['#e5484d','Red'],['#2e9e5b','Green'],['#8e4ec6','Purple'],['#f08a24','Orange'],['#ffd60a','Yellow']];
+const SZ={pen:[2,3.5,6],hl:[10,16,26]};
+try{const o=JSON.parse(localStorage.getItem('cpale-tools')||'null');if(o){T=o.T||T;tool=o.tool||tool;finger=!!o.finger}}catch(e){}
 try{INK=JSON.parse(localStorage.getItem('cpale-ink')||'{}');LOG=JSON.parse(localStorage.getItem('cpale-log')||'[]');S=JSON.parse(localStorage.getItem('cpale-session')||'null');padOn=localStorage.getItem('cpale-padon')==='1'}catch(e){}
 const put=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
 const clearSession=()=>{S=null;try{localStorage.removeItem('cpale-session')}catch(e){}};
@@ -133,18 +166,61 @@ const findT=()=>{if(!sel)return null;const s=C.subjects.find(x=>x.id===sel[0]),t
 const act=(id,t,sub,dis)=>`<button class="act" id="${id}" ${dis?'disabled':''}><b>${t}</b><span class="mute">${sub}</span></button>`;
 const stat=(l,v)=>`<div class="card stat"><div class="mute">${l}</div><b>${v}</b></div>`;
 
+const navHtml=()=>`<nav class="nav">${[['dash','Dashboard'],['study','Study'],['an','Analytics']].map(([k,l])=>btn('nv-'+k,l,'tab'+(view===k?' on':''))).join('')}</nav>`;
+const chip=a=>`<span class="chip ${a==null?'':a>=75?'g':a>=65?'a':'r'}">${a==null?'no data':a+'% accuracy'}</span>`;
+const V=()=>document.getElementById('v');
 function home(){
-  app.className='';
-  const {d,n}=examInfo(),nice=new Date(d+'T00:00:00').toLocaleDateString('en-US',{year:'numeric',month:'long',day:'numeric'});
+  app.className='';app.innerHTML=navHtml()+'<div id="v"></div>';
+  ['dash','study','an'].forEach(k=>on('nv-'+k,()=>{view=k;home()}));
+  ({dash,study,an:analytics}[view])();
+}
+function study(){
   const ids=['ALL',...C.subjects.map(s=>s.id)];
-  app.innerHTML=`<div class="card exam"><div><div class="mute">Target exam date</div><b>${nice}</b><div style="margin-top:6px"><input type="date" id="ed" value="${d}" aria-label="Change exam date"></div></div>
-    <div style="text-align:center"><div class="big">${n}</div><div class="mute">days left</div></div></div>
-    <div class="tabs">${ids.map(id=>btn('tab-'+id,id.toUpperCase(),'tab'+(id===cur?' on':''))).join('')}</div>
+  V().innerHTML=`<div class="tabs">${ids.map(id=>btn('tab-'+id,id.toUpperCase(),'tab'+(id===cur?' on':''))).join('')}</div>
     <div class="wrap"><aside class="side"><input type="search" id="flt" placeholder="Filter topics" value="${filt}" aria-label="Filter topics"><div id="tl"></div></aside><section id="main"></section></div>`;
-  document.getElementById('ed').onchange=e=>{try{if(e.target.value)localStorage.setItem('cpale-exam',e.target.value)}catch(x){}home()};
-  ids.forEach(id=>on('tab-'+id,()=>{cur=id;if(sel&&cur!=='ALL'&&sel[0]!==cur)sel=null;home()}));
+  ids.forEach(id=>on('tab-'+id,()=>{cur=id;if(sel&&cur!=='ALL'&&sel[0]!==cur)sel=null;study()}));
   document.getElementById('flt').oninput=e=>{filt=e.target.value;drawList()};
   drawList();drawMain();
+}
+async function dash(){
+  const {d,n}=examInfo(),nice=new Date(d+'T00:00:00').toLocaleDateString('en-US',{year:'numeric',month:'long',day:'numeric'});
+  const lines=['Small, honest reps beat last-minute cramming.','Review the misses. They are the fastest points.','One topic a day adds up faster than you think.','Accuracy first, speed second.','Show up today. Tomorrow will be easier.'];
+  const w=wrongIds().length;
+  V().innerHTML=`<div class="hero"><div><div class="mute" style="letter-spacing:.08em;font-size:.8rem">CPALE · REVIEW DASHBOARD</div><h2 style="font-size:1.6rem;margin:4px 0">Welcome back</h2><div class="mute">${lines[new Date().getDate()%lines.length]}</div></div>
+    <div class="cards2"><div class="card stat"><div class="mute">Study streak</div><b id="stk">–</b></div>
+    <div class="card stat"><div class="mute">Exam in</div><b>${n} days</b><div class="mute" style="font-size:.85rem">${nice}</div><input type="date" id="ed" value="${d}" aria-label="Change exam date" style="margin-top:6px"></div></div></div>
+    <h2 class="sh">Quick access</h2>
+    <div class="cards">${act('qk-study','Study','Pick a topic')}${act('qk-flash','Flashcards','All topics, shuffled')}${act('qk-wrong','Wrong answers ('+w+')','Retry what you missed',!w)}${act('qk-an','Analytics','Your numbers')}</div>
+    ${resumeCard()}
+    <div class="dgrid"><div><div class="card"><h2>Course progress</h2><div id="cp" class="mute">Loading…</div></div><div class="card"><h2>Score trend</h2><div id="tr"></div></div></div>
+    <div><div class="card"><h2>Study plan</h2><div id="sp2" class="mute">Loading…</div></div><div class="card"><h2>Achievements <span class="mute" id="ac"></span></h2><div id="al"></div></div></div></div>`;
+  document.getElementById('ed').onchange=e=>{try{if(e.target.value)localStorage.setItem('cpale-exam',e.target.value)}catch(x){}home()};
+  on('qk-study',()=>{view='study';home()});on('qk-an',()=>{view='an';home()});
+  on('qk-flash',async()=>flash(shuffle(await allQ()),home));
+  on('qk-wrong',async()=>{const ids=new Set(wrongIds());quiz(shuffle((await allQ()).filter(x=>ids.has(x.id))),home)});
+  on('rsm',async()=>{const by=Object.fromEntries((await allQ()).map(q=>[q.id,q])),l=S.ids.map(id=>by[id]).filter(Boolean);
+    if(!l.length){clearSession();home();return}quiz(l,home,Math.min(S.i,l.length-1),S.score)});
+  on('dsc',()=>{clearSession();home()});
+  const X=await metrics();if(view!=='dash')return;
+  document.getElementById('stk').textContent=X.streak+' day'+(X.streak===1?'':'s');
+  const withData=X.subj.filter(r=>r.acc!=null),avg=withData.length?Math.round(withData.reduce((a,r)=>a+r.acc,0)/withData.length):null;
+  document.getElementById('cp').innerHTML=`<p class="mute" style="margin:0 0 6px">Target: 75% overall, no subject below 65%.${avg!=null?` Your average now: <b>${avg}%</b>.`:''}</p>`+
+    X.subj.map(r=>`<button class="cp" id="cp-${r.s.id}"><span class="badge">${r.s.id.toUpperCase()}</span><span class="grow"><b>${r.s.name}</b><span class="bar"><i style="width:${r.n?r.a/r.n*100:0}%"></i></span><span class="mute">${r.n?r.a+' of '+r.n+' answered':'No questions yet'}</span></span>${chip(r.acc)}</button>`).join('');
+  X.subj.forEach(r=>on('cp-'+r.s.id,()=>{cur=r.s.id;sel=null;view='study';home()}));
+  drawTrend(document.getElementById('tr'),X);
+  const left=X.total-X.all.a,pace=Math.ceil(left/Math.max(n,1)),last7=LOG.filter(x=>x.t>Date.now()-7*864e5).length/7;
+  const eta=left&&last7?new Date(Date.now()+left/last7*864e5):null,late=eta&&eta>new Date(d+'T00:00:00');
+  const focus=X.subj.filter(r=>r.n).sort((a,b)=>(a.acc==null?0:a.acc)-(b.acc==null?0:b.acc)).slice(0,2);
+  document.getElementById('sp2').innerHTML=left?`<div class="cards"><div class="card stat"><div class="mute">Daily pace needed</div><b>${pace}</b><div class="mute">new questions / day</div></div>
+    <div class="card stat"><div class="mute">Est. finish</div><b style="font-size:1.3rem">${eta?eta.toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'}):'–'}</b><div class="mute">${eta?(late?'after your exam date':'before your exam date'):'at your last 7 days pace'}</div></div></div>
+    <div class="mute" style="margin:8px 0 4px">TODAY'S FOCUS</div>${focus.map(r=>btn('fo-'+r.s.id,r.s.id.toUpperCase()+' · '+r.s.name,'cp')).join('')}`:'<p>Every question answered at least once. Keep reviewing your misses.</p>';
+  focus.forEach(r=>on('fo-'+r.s.id,()=>{cur=r.s.id;sel=null;view='study';home()}));
+  const att=Object.values(P).reduce((a,p)=>a+p.right+p.wrong,0);
+  const A=[['Quiz Taker','Answer your first question',att>=1],['On a Roll','3-day study streak',X.maxStreak>=3],['Week Warrior','7-day study streak',X.maxStreak>=7],['Century','Answer 100 questions',att>=100],
+    ['Sharpshooter','10 correct answers in a row',X.bestRun>=10],['Topic Cleared','Answer every question in a topic',X.subj.some(r=>r.s.topics.some(t=>{const l=r.sid.filter(id=>X.m[id].t===t);return l.length&&l.every(id=>P[id])}))],
+    ['Clean Sweep','20+ answered and nothing left to review',X.all.a>=20&&X.all.rev===0],['Exam Ready','75%+ accuracy over 50+ answered',X.all.a>=50&&(X.all.acc||0)>=75]];
+  document.getElementById('ac').textContent=A.filter(x=>x[2]).length+'/'+A.length;
+  document.getElementById('al').innerHTML=A.map(([t,s,ok])=>`<div class="ach${ok?' ok':''}"><span class="ck">${ok?'✓':'·'}</span><span><b>${t}</b><br><span class="mute">${s}</span></span></div>`).join('');
 }
 
 function drawList(){
@@ -211,22 +287,22 @@ function restore(file){
 
 const stmts=q=>q.statements?q.statements.map(s=>`<p class="stm">${s}</p>`).join(''):'';
 
-const toolsHtml=extra=>`<div class="tools">${btn('ann',inkOn?'Annotate: on':'Annotate','tab'+(inkOn?' on':''))}<span id="itools" ${inkOn?'':'hidden'}>${btn('pen','Pen','tab'+(tool==='pen'?' on':''))}${btn('hl','Highlighter','tab'+(tool==='hl'?' on':''))}${btn('und','Undo','tab')}${btn('clr','Clear','tab')}</span>${extra}</div>`;
+const tbHtml=extra=>`<div class="tb" id="tb"><button class="tbb${tool==='pen'?' on':''}" id="tpen">Pen</button><button class="tbb${tool==='hl'?' on':''}" id="thl">Highlighter</button><button class="tbb${tool==='er'?' on':''}" id="ter">Eraser</button><button class="tbb" id="tcol" aria-label="Color and size"><i class="dot" id="tdot"></i></button><span class="sep"></span><button class="tbb" id="tun">Undo</button><button class="tbb" id="tre">Redo</button><button class="tbb" id="tcl">Clear</button><span class="sep"></span><button class="tbb" id="tfg">Finger: off</button>${extra}<div class="pop" id="pop" hidden></div></div>`;
 
 function quiz(list,back,i=0,score=0){
   if(!list.length){back();return}
   if(i>=list.length){clearSession();app.className='narrow';
     app.innerHTML=`<div class="card"><h2>Done</h2><p>You scored ${score} of ${list.length}.</p></div><div class="grid">${btn('h','Back','pri')}</div>`;on('h',back);return}
-  app.className=padOn?'wide':'narrow';layers=[];lastLayer=null;
+  app.className=padOn?'wide':'narrow';layers=[];padL=[];lastLayer=null;
   S={ids:list.map(q=>q.id),i,score,label:list[0].set};put('cpale-session',S);
   const q=list[i],shown=Date.now();let answered=false;
   app.innerHTML=`<div class="row mute"><span>Question ${i+1} of ${list.length}</span><span>${q.topic}</span></div>
     <div class="bar"><i style="width:${i/list.length*100}%"></i></div>
-    ${toolsHtml(btn('pd','Notepad','tab'+(padOn?' on':'')))}
+    ${tbHtml(btn('pd','Notepad','tbb'+(padOn?' on':'')))}
     <div class="qsplit${padOn?' padon':''}" id="sp"><div class="card"><div class="qa" id="qa"><p>${q.q}</p>${stmts(q)}<canvas class="ik"></canvas></div>
       <div id="ch"></div><div id="sol"></div></div>
-      <div class="card pad"><div class="row"><h2 style="margin:0">Notepad</h2><span class="row">${btn('pu','Undo','tab')}${btn('pcl','Clear','tab')}</span></div>
-        <div class="padbox" id="pb"><canvas class="ik on"></canvas></div><div class="mute">Write with your Pencil or finger. Saved for this question.</div></div></div>
+      <div class="card pad"><div class="row"><h2 style="margin:0">Notepad</h2>${btn('pcl','Clear','tab')}</div>
+        <div class="padbox" id="pb"><canvas class="ik"></canvas></div><div class="mute">Write with your Pencil. Saved for this question.</div></div></div>
     <div class="row">${btn('sx','Save &amp; exit')}${btn('dc','Discard')}${btn('nx',i+1===list.length?'Finish':'Next','pri').replace('<button','<button hidden')}</div>`;
   const ch=document.getElementById('ch');
   Object.entries(q.choices).forEach(([k,t])=>{
@@ -248,40 +324,117 @@ function quiz(list,back,i=0,score=0){
   on('pd',function(){padOn=!padOn;try{localStorage.setItem('cpale-padon',padOn?'1':'0')}catch(e){}
     sp.classList.toggle('padon',padOn);this.classList.toggle('on',padOn);app.className=padOn?'wide':'narrow'});
   const pl=inkLayer(document.getElementById('pb'),document.querySelector('#pb canvas'),'p:'+q.id,{pad:true});
-  on('pu',()=>pl.undo());on('pcl',()=>pl.clear());
+  on('pcl',()=>pl.clear());
   inkLayer(document.getElementById('qa'),document.querySelector('#qa canvas'),q.id);
   bindTools(false);
 }
 
+/* ---------- drawing: pen-only, hold to straighten, shapes ---------- */
+const dist=(a,b)=>Math.hypot(a[0]-b[0],a[1]-b[1]);
+const sq=(a,b)=>{const dx=b[0]-a[0],dy=b[1]-a[1];if(Math.abs(dy)<.08*Math.abs(dx))return[b[0],a[1]];if(Math.abs(dx)<.08*Math.abs(dy))return[a[0],b[1]];return b};
+function recog(p){
+  const n=p.length;if(n<5)return null;
+  let len=0;for(let i=1;i<n;i++)len+=dist(p[i-1],p[i]);if(len<.03)return null;
+  const xs=p.map(q=>q[0]),ys=p.map(q=>q[1]),x1=Math.min(...xs),x2=Math.max(...xs),y1=Math.min(...ys),y2=Math.max(...ys),diag=Math.hypot(x2-x1,y2-y1);
+  const a=p[0],b=p[n-1];
+  const dev=(q,u,v)=>{const L=dist(u,v)||1e-9;return Math.abs((v[0]-u[0])*(u[1]-q[1])-(u[0]-q[0])*(v[1]-u[1]))/L};
+  if(dist(a,b)<.2*len&&diag>.04){
+    const cx=(x1+x2)/2,cy=(y1+y2)/2,rx=(x2-x1)/2,ry=(y2-y1)/2;
+    if(rx>.008&&ry>.008){let ee=0,er=0;
+      p.forEach(q=>{ee+=Math.abs(Math.hypot((q[0]-cx)/rx,(q[1]-cy)/ry)-1);er+=Math.min(Math.abs(q[0]-x1)/(2*rx),Math.abs(q[0]-x2)/(2*rx),Math.abs(q[1]-y1)/(2*ry),Math.abs(q[1]-y2)/(2*ry))});
+      ee/=n;er/=n;
+      if(er<.055&&er<ee)return{shape:'rect',p:[[x1,y1],[x2,y2]]};
+      if(ee<.1&&ee<=er)return{shape:'ellipse',p:[[x1,y1],[x2,y2]]};
+    }
+  }
+  let k=0,md=0;p.forEach((q,i)=>{const d=dist(a,q);if(d>md){md=d;k=i}});
+  if(md>.05&&k>2&&k<n-3){
+    const tip=p[k];let tail=0,ok=true,near=true;for(let i=k+1;i<n;i++)tail+=dist(p[i-1],p[i]);
+    for(let i=0;i<=k;i++)if(dev(p[i],a,tip)>.09*md){ok=false;break}
+    for(let i=k;i<n;i++)if(dist(p[i],tip)>.5*md){near=false;break}
+    if(ok&&near&&tail>.2*md&&tail<1.3*md)return{shape:'arrow',p:[a,tip],h:Math.min(.28*md,.07)};
+  }
+  if(dist(a,b)>.04){let mx=0;p.forEach(q=>{mx=Math.max(mx,dev(q,a,b))});if(mx<.1*dist(a,b))return{shape:'line',p:[a,sq(a,b)]}}
+  return null;
+}
+const dens=s=>{const out=[],seg=(u,v)=>{const n=Math.max(1,Math.ceil(dist(u,v)/.01));for(let i=0;i<=n;i++)out.push([u[0]+(v[0]-u[0])*i/n,u[1]+(v[1]-u[1])*i/n])},q=s.p;
+  if(s.shape==='rect'){const[a,b]=q;seg([a[0],a[1]],[b[0],a[1]]);seg([b[0],a[1]],[b[0],b[1]]);seg([b[0],b[1]],[a[0],b[1]]);seg([a[0],b[1]],[a[0],a[1]])}
+  else if(s.shape==='ellipse'){const[a,b]=q,cx=(a[0]+b[0])/2,cy=(a[1]+b[1])/2,rx=Math.abs(b[0]-a[0])/2,ry=Math.abs(b[1]-a[1])/2;for(let i=0;i<48;i++){const t=i/48*Math.PI*2;out.push([cx+rx*Math.cos(t),cy+ry*Math.sin(t)])}}
+  else if(s.shape==='line'||s.shape==='arrow')seg(q[0],q[1]);
+  else q.forEach((pp,i)=>i?seg(q[i-1],pp):out.push(pp));
+  return out};
+const rgba=(c,al)=>{const m=/^#([0-9a-f]{6})$/i.exec(c);if(!m)return c;const v=parseInt(m[1],16);return`rgba(${v>>16},${v>>8&255},${v&255},${al})`};
+
 function inkLayer(box,cv,key,o={}){
-  const ctx=cv.getContext('2d');let strokes=INK[key]||[],cur=null,penSeen=false;
-  const color=s=>o.pad?(getComputedStyle(document.documentElement).getPropertyValue('--ink').trim()||'#000'):(s.c==='hl'?'rgba(255,214,10,.4)':'#e5484d');
-  const draw=()=>{const W=box.clientWidth||1,k=cv.width/W;ctx.clearRect(0,0,cv.width,cv.height);ctx.lineCap='round';ctx.lineJoin='round';
-    strokes.concat(cur?[cur]:[]).forEach(s=>{ctx.strokeStyle=color(s);ctx.lineWidth=(s.c==='hl'?14:o.pad?2:2.5)*k;ctx.beginPath();
-      s.p.forEach(([x,y],j)=>j?ctx.lineTo(x*W*k,y*W*k):ctx.moveTo(x*W*k,y*W*k));if(s.p.length===1)ctx.lineTo(s.p[0][0]*W*k+.1,s.p[0][1]*W*k);ctx.stroke()})};
+  const ctx=cv.getContext('2d');let strokes=INK[key]||[],cur=null,hist=[],fut=[],holdT=0,er=false,erSnap=false;
+  const W=()=>box.clientWidth||1;
+  const colour=s=>{let c=s.col||(s.c==='hl'?'#ffd60a':(o.pad?'ink':'#e5484d'));if(c==='ink')c=getComputedStyle(document.documentElement).getPropertyValue('--ink').trim()||'#000';return s.c==='hl'?rgba(c,.38):c};
+  const trace=(s,w,k)=>{const P=s.p.map(([x,y])=>[x*w*k,y*w*k]);ctx.beginPath();
+    if(s.shape==='rect')ctx.rect(P[0][0],P[0][1],P[1][0]-P[0][0],P[1][1]-P[0][1]);
+    else if(s.shape==='ellipse')ctx.ellipse((P[0][0]+P[1][0])/2,(P[0][1]+P[1][1])/2,Math.abs(P[1][0]-P[0][0])/2,Math.abs(P[1][1]-P[0][1])/2,0,0,Math.PI*2);
+    else if(s.shape==='line'||s.shape==='arrow'){ctx.moveTo(P[0][0],P[0][1]);ctx.lineTo(P[1][0],P[1][1]);
+      if(s.shape==='arrow'){const an=Math.atan2(P[1][1]-P[0][1],P[1][0]-P[0][0]),hh=s.h*w*k;[-.5,.5].forEach(d=>{ctx.moveTo(P[1][0],P[1][1]);ctx.lineTo(P[1][0]-hh*Math.cos(an+d),P[1][1]-hh*Math.sin(an+d))})}}
+    else{P.forEach(([x,y],j)=>j?ctx.lineTo(x,y):ctx.moveTo(x,y));if(P.length===1)ctx.lineTo(P[0][0]+.1,P[0][1])}};
+  const draw=()=>{const w=W(),k=cv.width/w;ctx.clearRect(0,0,cv.width,cv.height);ctx.lineCap='round';ctx.lineJoin='round';
+    strokes.concat(cur?[cur]:[]).forEach(s=>{ctx.strokeStyle=colour(s);ctx.lineWidth=(s.w||(s.c==='hl'?16:3))*k;trace(s,w,k);ctx.stroke()})};
   const size=()=>{const r=box.getBoundingClientRect(),d=window.devicePixelRatio||1;cv.width=Math.round(r.width*d);cv.height=Math.round(r.height*d);cv.style.width=r.width+'px';cv.style.height=r.height+'px';draw()};
-  const pt=e=>{const r=cv.getBoundingClientRect(),W=box.clientWidth||1;return[Math.round((e.clientX-r.left)/W*1e4)/1e4,Math.round((e.clientY-r.top)/W*1e4)/1e4]};
+  const pt=e=>{const r=box.getBoundingClientRect(),w=W();return[Math.round((e.clientX-r.left)/w*1e4)/1e4,Math.round((e.clientY-r.top)/w*1e4)/1e4]};
   const keep=()=>{strokes.length?INK[key]=strokes:delete INK[key];put('cpale-ink',INK)};
-  const L={get n(){return strokes.length},undo(){strokes.pop();keep();draw()},clear(){strokes=[];keep();draw()},on(v){cv.classList.toggle('on',v)}};
-  cv.onpointerdown=e=>{if(e.pointerType==='pen')penSeen=true;else if(penSeen&&e.pointerType==='touch')return;
-    cv.setPointerCapture&&cv.setPointerCapture(e.pointerId);cur={c:o.pad?'pen':tool,p:[pt(e)]};draw();e.preventDefault()};
-  cv.onpointermove=e=>{if(!cur)return;const p=pt(e),l=cur.p[cur.p.length-1];if(Math.hypot(p[0]-l[0],p[1]-l[1])<.0015)return;cur.p.push(p);draw()};
-  const end=()=>{if(!cur)return;strokes.push(cur);cur=null;if(!o.pad)lastLayer=L;keep();draw()};
-  cv.onpointerup=end;cv.onpointercancel=end;
-  if(!o.pad)layers.push(L);
+  const snap=()=>{hist.push(strokes.slice());if(hist.length>60)hist.shift();fut=[]};
+  const hold=()=>{if(!cur||cur.snapped)return;const r=recog(cur.p);if(!r)return;Object.assign(cur,r,{snapped:true});draw()};
+  const erase=p=>{const rest=strokes.filter(s=>!dens(s).some(q=>dist(q,p)<.02+(s.w||3)/W()/2));
+    if(rest.length!==strokes.length){if(!erSnap){hist.push(strokes.slice());fut=[];erSnap=true}strokes=rest;keep();draw()}};
+  const step=p=>{
+    if(er){erase(p);return}if(!cur)return;
+    if(cur.snapped){if(cur.shape==='line'){cur.p[1]=sq(cur.p[0],p);draw()}return}
+    if(dist(p,cur.p[cur.p.length-1])<.002)return;
+    cur.p.push(p);draw();clearTimeout(holdT);holdT=setTimeout(hold,500)};
+  const L={box,get n(){return strokes.length},canUndo:()=>hist.length>0,canRedo:()=>fut.length>0,
+    undo(){if(!hist.length)return;fut.push(strokes);strokes=hist.pop();keep();draw()},
+    redo(){if(!fut.length)return;hist.push(strokes);strokes=fut.pop();keep();draw()},
+    clear(){if(!strokes.length)return;snap();strokes=[];keep();draw()},
+    hit(x,y){const r=box.getBoundingClientRect();return r.width>0&&x>=r.left&&x<=r.right&&y>=r.top&&y<=r.bottom},
+    down(e){const p=pt(e);if(tool==='er'){er=true;erSnap=false;erase(p);lastLayer=L;return}cur={c:tool,col:T[tool].col,w:T[tool].w,p:[p]};draw()},
+    move(e){const evs=e.getCoalescedEvents?e.getCoalescedEvents():[];(evs.length?evs:[e]).forEach(ev=>step(pt(ev)))},
+    up(){clearTimeout(holdT);er=false;if(!cur)return;delete cur.snapped;snap();strokes.push(cur);cur=null;lastLayer=L;keep();draw()}};
+  (o.pad?padL:layers).push(L);
   size();if(window.ResizeObserver)new ResizeObserver(size).observe(box);
   return L;
 }
 
+let gest=null,gid=null;
+const canDraw=e=>e.pointerType==='pen'||(e.pointerType==='mouse'&&e.button===0)||(e.pointerType==='touch'&&finger);
+document.addEventListener('pointerdown',e=>{
+  if(gest||!canDraw(e))return;const tg=e.target;if(tg&&tg.closest&&tg.closest('button,input,textarea,a,select,.pop'))return;
+  const L=layers.concat(padL).find(l=>l.hit(e.clientX,e.clientY));if(!L)return;
+  gest=L;gid=e.pointerId;e.preventDefault();L.down(e)},true);
+document.addEventListener('pointermove',e=>{if(gest&&e.pointerId===gid)gest.move(e)},true);
+const fin=e=>{if(gest&&e.pointerId===gid){gest.up();gest=null}};
+document.addEventListener('pointerup',fin,true);document.addEventListener('pointercancel',fin,true);
+document.addEventListener('touchmove',e=>{if(gest&&e.cancelable)e.preventDefault()},{passive:false});
+
 function bindTools(ask){
-  const setOn=()=>{layers.forEach(l=>l.on(inkOn));const it=document.getElementById('itools'),a=document.getElementById('ann');if(!a)return;
-    it.hidden=!inkOn;a.classList.toggle('on',inkOn);a.textContent=inkOn?'Annotate: on':'Annotate'};
-  const pick=t=>{tool=t;['pen','hl'].forEach(id=>document.getElementById(id).classList.toggle('on',id===t))};
-  on('ann',()=>{inkOn=!inkOn;setOn()});on('pen',()=>pick('pen'));on('hl',()=>pick('hl'));
-  on('und',()=>{const l=lastLayer&&lastLayer.n?lastLayer:layers.find(x=>x.n);if(l)l.undo()});
-  on('clr',function(){if(ask&&!this.dataset.sure){this.dataset.sure=1;this.textContent='Tap again to clear all';return}
+  const pop=document.getElementById('pop'),dot=document.getElementById('tdot');if(!pop)return;
+  const sv=()=>put('cpale-tools',{T,tool,finger});
+  const paint=()=>{['pen','hl','er'].forEach(k=>document.getElementById('t'+k).classList.toggle('on',tool===k));
+    const c=tool==='er'?null:T[tool].col;dot.style.background=c?(c==='ink'?'var(--ink)':c):'transparent';
+    const f=document.getElementById('tfg');f.classList.toggle('on',finger);f.textContent='Finger: '+(finger?'on':'off')};
+  const popup=()=>{if(tool==='er'){pop.hidden=true;return}const t=T[tool];
+    pop.innerHTML='<div class="swr">'+SW.map(([c,n])=>`<button class="sw${t.col===c?' on':''}" data-c="${c}" aria-label="${n}" style="background:${c==='ink'?'var(--ink)':c}"></button>`).join('')+'</div><div class="szr">'+
+      SZ[tool].map(w=>`<button class="sz${t.w===w?' on':''}" data-w="${w}" aria-label="Size ${w}"><i style="width:${Math.min(w,20)}px;height:${Math.min(w,20)}px"></i></button>`).join('')+'</div>';
+    pop.hidden=false;
+    pop.querySelectorAll('.sw').forEach(b=>b.onclick=()=>{t.col=b.dataset.c;sv();paint();popup()});
+    pop.querySelectorAll('.sz').forEach(b=>b.onclick=()=>{t.w=+b.dataset.w;sv();popup()})};
+  const toggle=()=>{if(pop.hidden)popup();else pop.hidden=true};
+  const pick=k=>{if(tool===k&&k!=='er')toggle();else{tool=k;pop.hidden=true}sv();paint()};
+  on('tpen',()=>pick('pen'));on('thl',()=>pick('hl'));on('ter',()=>pick('er'));on('tcol',toggle);
+  const tgt=f=>lastLayer&&lastLayer[f]()?lastLayer:layers.concat(padL).find(x=>x[f]());
+  on('tun',()=>{const l=tgt('canUndo');if(l){l.undo();lastLayer=l}});
+  on('tre',()=>{const l=tgt('canRedo');if(l){l.redo();lastLayer=l}});
+  on('tcl',function(){if(ask&&!this.dataset.sure){this.dataset.sure=1;this.textContent='Tap again to clear';return}
     layers.forEach(l=>l.clear());this.dataset.sure='';this.textContent='Clear'});
-  setOn();
+  on('tfg',()=>{finger=!finger;sv();paint()});
+  paint();
 }
 
 /* ---------- Notes: .md and .pdf, from the repo or uploaded ---------- */
@@ -303,7 +456,7 @@ async function discover(t){
 }
 
 async function notesView(s,t,back,openKey){
-  app.className='wide';layers=[];lastLayer=null;
+  app.className='wide';layers=[];padL=[];lastLayer=null;
   app.innerHTML=`<p class="crumb">${btn('bk','Back')}</p><div class="card"><h2 style="margin:0">${t.name} · Notes</h2><div class="mute">Loading…</div></div>`;on('bk',back);
   const docs=(t.notes?[].concat(t.notes):[]).map(p=>({p,src:'repo',name:p.split('/').pop()})),pre='up:'+s.id+':'+t.id+':';
   try{for(const f of await discover(t))if(!docs.some(d=>d.p===f.p))docs.push(f)}catch(e){}
@@ -312,7 +465,7 @@ async function notesView(s,t,back,openKey){
   const render=()=>{
     app.innerHTML=`<p class="crumb">${btn('bk','Back')}</p><div class="card"><h2 style="margin:0 0 8px">${t.name} · Notes</h2>
       <div class="tools">${docs.map((d,i)=>btn('d'+i,d.name.replace(/\.(md|pdf)$/i,'')+(d.src==='up'?' (mine)':''),'tab'+(d===curDoc?' on':''))).join('')}${btn('upl','Upload PDF','tab')}${curDoc&&curDoc.src==='up'?btn('rmv','Remove this PDF','tab'):''}</div>
-      ${toolsHtml('')}<input type="file" id="pf" accept="application/pdf,.pdf" hidden></div><div id="nc"></div>`;
+      <input type="file" id="pf" accept="application/pdf,.pdf" hidden></div>${tbHtml('')}<div id="nc"></div>`;
     on('bk',back);docs.forEach((d,i)=>on('d'+i,()=>{curDoc=d;render()}));
     on('upl',()=>document.getElementById('pf').click());
     document.getElementById('pf').onchange=async e=>{const f=e.target.files[0];if(!f)return;
@@ -324,7 +477,7 @@ async function notesView(s,t,back,openKey){
   };
   render();
   async function show(d){
-    const nc=document.getElementById('nc');layers=[];lastLayer=null;
+    const nc=document.getElementById('nc');layers=[];padL=[];lastLayer=null;
     if(!d){nc.innerHTML='<div class="card mute">No notes here yet. Add a .md or .pdf to this topic\'s folder on GitHub, or tap Upload PDF.</div>';bindTools(true);return}
     nc.innerHTML='<div class="card mute">Loading…</div>';
     try{
@@ -359,20 +512,46 @@ const SECTIONS=[
  ['By subject and topic',X=>C.subjects.map(s=>{const sid=X.ids.filter(id=>X.m[id].s===s);if(!sid.length)return'';const a=X.st(sid);
    return `<div style="margin-bottom:16px"><div class="row"><b>${s.name}</b><span class="mute">${a.a}/${a.n} answered · ${a.acc==null?'–':a.acc+'%'}</span></div><div class="bar"><i style="width:${a.acc||0}%"></i></div>`+
      s.topics.map(t=>{const b=X.st(sid.filter(id=>X.m[id].t===t));return `<div class="tr"><span>${t.name}</span><span class="mute">${b.a}/${b.n}</span><span>${b.acc==null?'–':b.acc+'%'}</span><span class="mute">${b.rev} to review</span></div>`}).join('')+'</div>'}).join('')||'<p class="mute">No questions loaded yet.</p>'],
+ ['Score trend',X=>'<div id="trend2"></div>'],
  ['Weak spots',X=>{const w=X.ids.filter(id=>P[id]&&P[id].wrong>0).sort((a,b)=>P[b].wrong-P[a].wrong||P[a].right-P[b].right).slice(0,8);
    return w.length?w.map(id=>{const e=X.m[id];return `<div class="tr" style="grid-template-columns:1fr 90px"><span>${e.q.q.slice(0,90)}…<br><span class="mute">${e.s.id.toUpperCase()} · ${e.t.name}</span></span><span class="mute">✗ ${P[id].wrong} · ✓ ${P[id].right}</span></div>`}).join(''):'<p class="mute">Nothing yet. Answer some questions first.</p>'}],
  ['Exam readiness',X=>{const {n}=examInfo(),left=X.total-X.all.a;
    return `<p>${X.total?Math.round(X.all.a/X.total*100):0}% of your question bank answered at least once.</p><p class="mute">${n} days to the exam. ${left?`About ${Math.ceil(left/Math.max(n,1))} new question${Math.ceil(left/Math.max(n,1))===1?'':'s'} a day would cover the remaining ${left}.`:'Every question has been answered at least once.'}</p>`}]
 ];
-async function analytics(){
-  app.className='wide';app.innerHTML=`<p class="crumb">${btn('bk','Back')}</p><div class="card mute">Crunching your numbers…</div>`;on('bk',home);
+async function metrics(){
   const {m,total}=await buildIdx(),ids=Object.keys(m);
   const st=list=>{let a=0,r=0,w=0,rev=0;list.forEach(id=>{const p=P[id];if(p){a++;r+=p.right;w+=p.wrong;if(p.last===false)rev++}});return{a,n:list.length,acc:r+w?Math.round(r/(r+w)*100):null,rev}};
   const days={};LOG.forEach(x=>{const k=dayKey(x.t);days[k]=(days[k]||0)+1});
   const t0=new Date();t0.setHours(0,0,0,0);const today=LOG.filter(x=>x.t>=t0.getTime());
   let streak=0;const d=new Date(t0);if(!days[dayKey(d.getTime())])d.setDate(d.getDate()-1);while(days[dayKey(d.getTime())]){streak++;d.setDate(d.getDate()-1)}
-  const sum=l=>l.reduce((a,x)=>a+(x.ms||0),0),X={m,ids,st,all:st(ids),days,today,streak,total,mins:Math.round(sum(today)/6e4),avg:LOG.length?Math.round(sum(LOG)/LOG.length/1000):null};
-  app.innerHTML=`<p class="crumb">${btn('bk','Back')}</p><h2>Analytics</h2>`+SECTIONS.map(([t,f])=>`<div class="card"><h2>${t}</h2>${f(X)}</div>`).join('');on('bk',home);
+  const ds=[...new Set(LOG.map(x=>{const q=new Date(x.t);q.setHours(0,0,0,0);return q.getTime()}))].sort((a,b)=>a-b);
+  let run=0,maxStreak=0,prev=null;ds.forEach(t=>{run=prev!==null&&Math.round((t-prev)/864e5)===1?run+1:1;maxStreak=Math.max(maxStreak,run);prev=t});
+  let r=0,bestRun=0;LOG.forEach(x=>{r=x.ok?r+1:0;bestRun=Math.max(bestRun,r)});
+  const sum=l=>l.reduce((a,x)=>a+(x.ms||0),0);
+  const subj=C.subjects.map(s=>{const sid=ids.filter(id=>m[id].s===s);return{s,sid,...st(sid)}});
+  return{m,ids,st,all:st(ids),days,today,streak,maxStreak,bestRun,total,subj,mins:Math.round(sum(today)/6e4),avg:LOG.length?Math.round(sum(LOG)/LOG.length/1000):null};
+}
+function drawTrend(el,X){
+  const chips=['all',...C.subjects.filter(s=>s.topics.length).map(s=>s.id)];
+  const byDay={};LOG.forEach(x=>{const e=X.m[x.id];if(!e||(trendSub!=='all'&&e.s.id!==trendSub))return;const d=new Date(x.t);d.setHours(0,0,0,0);(byDay[d.getTime()]=byDay[d.getTime()]||[0,0])[x.ok?0:1]++});
+  const pts=Object.entries(byDay).map(([k,[a,b]])=>[+k,Math.round(a/(a+b)*100),a+b]).sort((p,q)=>p[0]-q[0]).slice(-30);
+  const Wd=600,H=170,pl=34,pb=22,pr=10,pt=10;let svg='';
+  if(pts.length<2)svg='<p class="mute">Answer questions on at least two different days to see your trend.</p>';
+  else{const x0=pts[0][0],x1=pts[pts.length-1][0],sx=t=>pl+(x1===x0?0:(t-x0)/(x1-x0))*(Wd-pl-pr),sy=v=>pt+(100-v)/100*(H-pt-pb),fd=t=>new Date(t).toLocaleDateString('en-US',{month:'short',day:'numeric'});
+    svg=`<svg viewBox="0 0 ${Wd} ${H}" style="width:100%;height:auto" role="img" aria-label="Accuracy trend">`+
+      [0,50,100].map(v=>`<line x1="${pl}" x2="${Wd-pr}" y1="${sy(v)}" y2="${sy(v)}" style="stroke:var(--line)"/><text x="${pl-6}" y="${sy(v)+4}" text-anchor="end" font-size="11" style="fill:var(--mute)">${v}</text>`).join('')+
+      `<line x1="${pl}" x2="${Wd-pr}" y1="${sy(75)}" y2="${sy(75)}" stroke-dasharray="5 4" style="stroke:var(--ok)"/><text x="${Wd-pr}" y="${sy(75)-4}" text-anchor="end" font-size="11" style="fill:var(--ok)">75% target</text>`+
+      `<polyline fill="none" stroke-width="2.5" style="stroke:var(--acc)" points="${pts.map(p=>sx(p[0])+','+sy(p[1])).join(' ')}"/>`+
+      pts.map(p=>`<circle cx="${sx(p[0])}" cy="${sy(p[1])}" r="4" style="fill:var(--acc)"><title>${fd(p[0])}: ${p[1]}% (${p[2]} questions)</title></circle>`).join('')+
+      `<text x="${pl}" y="${H-4}" font-size="11" style="fill:var(--mute)">${fd(x0)}</text><text x="${Wd-pr}" y="${H-4}" text-anchor="end" font-size="11" style="fill:var(--mute)">${fd(x1)}</text></svg>`}
+  el.innerHTML=`<div class="tools">${chips.map(c=>btn('tc-'+c,c.toUpperCase(),'tab'+(c===trendSub?' on':''))).join('')}</div>`+svg;
+  chips.forEach(c=>on('tc-'+c,()=>{trendSub=c;drawTrend(el,X)}));
+}
+async function analytics(){
+  V().innerHTML='<div class="card mute">Crunching your numbers…</div>';
+  const X=await metrics();if(view!=='an')return;
+  V().innerHTML='<h2>Analytics</h2>'+SECTIONS.map(([t,f])=>`<div class="card"><h2>${t}</h2>${f(X)}</div>`).join('');
+  const e=document.getElementById('trend2');if(e)drawTrend(e,X);
 }
 
 function flash(list,back,i=0,flip=false){
@@ -390,7 +569,6 @@ function flash(list,back,i=0,flip=false){
   on('pv',()=>flash(list,back,i-1));on('nx',()=>flash(list,back,i+1));on('hm',back);
 }
 
-document.getElementById('an').onclick=analytics;
 if('serviceWorker' in navigator)navigator.serviceWorker.register('service-worker.js').catch(()=>{});
 init();
 </script></body></html>
