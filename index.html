@@ -58,6 +58,19 @@ input[type=date]{font:inherit;color:var(--ink);background:var(--bg);border:1px s
 .act{display:flex;flex-direction:column;gap:4px;align-items:flex-start;text-align:left;padding:16px}
 .act:disabled{opacity:.5;cursor:default}
 .stat b{font-size:1.9rem;line-height:1.2}
+
+#app.wide{max-width:1180px;margin:0 auto}
+.tools{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:8px 0}
+.tools .tab{min-height:40px;padding:6px 14px}
+#itools{display:inline-flex;gap:8px;flex-wrap:wrap}
+#itools[hidden]{display:none}
+.qa{position:relative}
+#ink{position:absolute;left:0;top:0;pointer-events:none;touch-action:none;z-index:2}
+#ink.on{pointer-events:auto;cursor:crosshair}
+.qsplit{display:grid;gap:16px;grid-template-columns:1fr}
+.pad{display:none}.padon .pad{display:block}
+@media(min-width:820px){.padon{grid-template-columns:1fr 1fr}.padon .pad{position:sticky;top:12px;align-self:start}}
+.pad textarea{width:100%;min-height:260px;font:inherit;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:10px;resize:vertical}
 </style></head>
 <body><main>
 <header><h1>CPALE Reviewer</h1><button id="theme" aria-label="Toggle dark mode">Dark / light</button></header>
@@ -100,6 +113,12 @@ async function init(){
 }
 
 let cur='ALL',note='',sel=null,filt='';
+let INK={},PAD={},S=null,padOn=false,inkOn=false,tool='pen';
+try{INK=JSON.parse(localStorage.getItem('cpale-ink')||'{}');PAD=JSON.parse(localStorage.getItem('cpale-pad')||'{}');S=JSON.parse(localStorage.getItem('cpale-session')||'null');padOn=localStorage.getItem('cpale-padon')==='1'}catch(e){}
+const put=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
+const clearSession=()=>{S=null;try{localStorage.removeItem('cpale-session')}catch(e){}};
+const allQ=async()=>{const q=[];for(const s of C.subjects)for(const t of s.topics)q.push(...await loadQ(t));return q};
+const resumeCard=()=>S&&S.ids&&S.ids.length?`<div class="card row"><div><b>Quiz in progress</b><div class="mute">${S.label} · question ${S.i+1} of ${S.ids.length}</div></div><div class="row">${btn('rsm','Resume','pri')}${btn('dsc','Discard')}</div></div>`:'';
 function examInfo(){let d='2027-10-30';try{d=localStorage.getItem('cpale-exam')||d}catch(e){}
   const t=new Date();t.setHours(0,0,0,0);return{d,n:Math.max(0,Math.ceil((new Date(d+'T00:00:00')-t)/864e5))}}
 const findT=()=>{if(!sel)return null;const s=C.subjects.find(x=>x.id===sel[0]),t=s&&s.topics.find(x=>x.id===sel[1]);return t?[s,t]:null};
@@ -144,22 +163,26 @@ async function drawMain(){
       <div class="bar"><i style="width:${Q.length?good/Q.length*100:0}%"></i></div><div class="mute">${Q.length} questions · ${a.length} answered · ${good} correct on last try</div></div>
       <div class="cards">${act('q1','Quiz','In order, with solutions')}${act('q2','Shuffled quiz','Random order')}${act('fc','Flashcards','Tap to reveal')}${t.notes?act('nt','Notes','Rules and quick reference'):''}${act('wr','Wrong answers ('+wr.length+')','Retry what you missed',!wr.length)}</div>`;
   }
+  html=resumeCard()+html;
   html+=`<div class="card"><h2>Your data</h2>${note?`<p><b>${note}</b></p>`:''}<div class="cards">${act('wb','Wrong-answer bank ('+w+')','Across all subjects',!w)}${act('bk','Back up progress','Download a file')}${act('rt','Restore from backup','Load a saved file')}${act('rs','Reset progress','Erase all answers')}</div>
     <input type="file" id="fi" accept=".json,application/json" hidden></div>`;
   m.innerHTML=html;note='';
   if(st){const t=st[1];
     on('q1',()=>quiz(Q,home));on('q2',()=>quiz(shuffle(Q),home));on('fc',()=>flash(Q,home));on('wr',()=>quiz(shuffle(wr),home));
     on('nt',async()=>{try{const x=await get(t.notes);app.className='narrow';app.innerHTML=`<p class="crumb">${btn('bk','Back')}</p><div class="card notes">${md(x)}</div>`;on('bk',home)}catch(e){m.insertAdjacentHTML('afterbegin','<div class="card">Could not load the notes file.</div>')}});}
+  on('rsm',async()=>{const by=Object.fromEntries((await allQ()).map(q=>[q.id,q])),l=S.ids.map(id=>by[id]).filter(Boolean);
+    if(!l.length){clearSession();home();return}quiz(l,home,Math.min(S.i,l.length-1),S.score)});
+  on('dsc',()=>{clearSession();home()});
   on('wb',async()=>{const q=[];for(const s of C.subjects)for(const t of s.topics)q.push(...await loadQ(t));
     const ids=new Set(wrongIds());quiz(shuffle(q.filter(x=>ids.has(x.id))),home)});
   on('bk',backup);on('rt',()=>document.getElementById('fi').click());
   document.getElementById('fi').onchange=e=>{const f=e.target.files[0];if(f)restore(f)};
-  on('rs',function(){if(this.dataset.sure){P={};save();home()}else{this.dataset.sure=1;this.querySelector('b').textContent='Tap again to erase'}});
+  on('rs',function(){if(this.dataset.sure){P={};save();clearSession();home()}else{this.dataset.sure=1;this.querySelector('b').textContent='Tap again to erase'}});
 }
 
 function backup(){
   let ex='';try{ex=localStorage.getItem('cpale-exam')||''}catch(e){}
-  const blob=new Blob([JSON.stringify({app:'cpale-reviewer',saved:new Date().toISOString(),exam:ex,progress:P})],{type:'application/json'});
+  const blob=new Blob([JSON.stringify({app:'cpale-reviewer',saved:new Date().toISOString(),exam:ex,progress:P,ink:INK,pad:PAD})],{type:'application/json'});
   const a=document.createElement('a');a.href=URL.createObjectURL(blob);
   a.download='cpale-progress-'+new Date().toISOString().slice(0,10)+'.json';
   document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),5000);
@@ -171,6 +194,7 @@ function restore(file){
     const d=JSON.parse(r.result);if(d.app!=='cpale-reviewer'||!d.progress||typeof d.progress!=='object')throw 0;
     let n=0;for(const[k,v]of Object.entries(d.progress)){const o=P[k];if(!o||(v.right+v.wrong)>(o.right+o.wrong)){P[k]=v;n++}}
     save();
+    for(const[k,v]of Object.entries(d.ink||{}))if(!INK[k])INK[k]=v;for(const[k,v]of Object.entries(d.pad||{}))if(!PAD[k])PAD[k]=v;put('cpale-ink',INK);put('cpale-pad',PAD);
     try{if(d.exam&&!localStorage.getItem('cpale-exam'))localStorage.setItem('cpale-exam',d.exam)}catch(e){}
     note='Restored '+n+' question record'+(n===1?'':'s')+'.';
   }catch(e){note='That file is not a valid CPALE backup.'}home()};
@@ -180,16 +204,21 @@ function restore(file){
 const stmts=q=>q.statements?q.statements.map(s=>`<p class="stm">${s}</p>`).join(''):'';
 
 function quiz(list,back,i=0,score=0){
-  app.className='narrow';
   if(!list.length){back();return}
-  if(i>=list.length){
-    app.innerHTML=`<div class="card"><h2>Done</h2><p>You scored ${score} of ${list.length}.</p></div><div class="grid">${btn('h','Back','pri')}</div>`;
-    on('h',back);return}
+  if(i>=list.length){clearSession();app.className='narrow';
+    app.innerHTML=`<div class="card"><h2>Done</h2><p>You scored ${score} of ${list.length}.</p></div><div class="grid">${btn('h','Back','pri')}</div>`;on('h',back);return}
+  app.className=padOn?'wide':'narrow';
+  S={ids:list.map(q=>q.id),i,score,label:list[0].set};put('cpale-session',S);
   const q=list[i];let answered=false;
   app.innerHTML=`<div class="row mute"><span>Question ${i+1} of ${list.length}</span><span>${q.topic}</span></div>
     <div class="bar"><i style="width:${i/list.length*100}%"></i></div>
-    <div class="card"><p>${q.q}</p>${stmts(q)}<div id="ch"></div><div id="sol"></div></div>
-    <div class="row">${btn('quit','Quit')}${btn('nx',i+1===list.length?'Finish':'Next','pri').replace('<button','<button hidden')}</div>`;
+    <div class="tools">${btn('ann',inkOn?'Annotate: on':'Annotate','tab'+(inkOn?' on':''))}
+      <span id="itools" ${inkOn?'':'hidden'}>${btn('pen','Pen','tab'+(tool==='pen'?' on':''))}${btn('hl','Highlighter','tab'+(tool==='hl'?' on':''))}${btn('und','Undo','tab')}${btn('clr','Clear','tab')}</span>
+      ${btn('pd','Notepad','tab'+(padOn?' on':''))}</div>
+    <div class="qsplit${padOn?' padon':''}" id="sp"><div class="card"><div class="qa" id="qa"><p>${q.q}</p>${stmts(q)}<canvas id="ink" class="${inkOn?'on':''}"></canvas></div>
+      <div id="ch"></div><div id="sol"></div></div>
+      <div class="card pad"><h2>Notepad</h2><div class="mute" style="margin-bottom:6px">Saved for this question</div><textarea id="pad" placeholder="Work out the answer here…"></textarea></div></div>
+    <div class="row">${btn('sx','Save &amp; exit')}${btn('dc','Discard')}${btn('nx',i+1===list.length?'Finish':'Next','pri').replace('<button','<button hidden')}</div>`;
   const ch=document.getElementById('ch');
   Object.entries(q.choices).forEach(([k,t])=>{
     const b=document.createElement('button');b.className='ch';b.innerHTML=`<b>${k}</b><span>${t}</span>`;
@@ -204,7 +233,33 @@ function quiz(list,back,i=0,score=0){
     };
     ch.appendChild(b);
   });
-  on('quit',back);
+  on('sx',back);on('dc',()=>{clearSession();back()});
+  const pad=document.getElementById('pad'),sp=document.getElementById('sp');pad.value=PAD[q.id]||'';
+  pad.oninput=()=>{pad.value?PAD[q.id]=pad.value:delete PAD[q.id];put('cpale-pad',PAD)};
+  on('pd',function(){padOn=!padOn;try{localStorage.setItem('cpale-padon',padOn?'1':'0')}catch(e){}
+    sp.classList.toggle('padon',padOn);this.classList.toggle('on',padOn);app.className=padOn?'wide':'narrow'});
+  setupInk(q);
+}
+
+function setupInk(q){
+  const box=document.getElementById('qa'),cv=document.getElementById('ink'),ctx=cv.getContext('2d');
+  let strokes=INK[q.id]||[],cur=null,penSeen=false;
+  const draw=()=>{const W=box.clientWidth||1,k=cv.width/W;ctx.clearRect(0,0,cv.width,cv.height);ctx.lineCap='round';ctx.lineJoin='round';
+    strokes.concat(cur?[cur]:[]).forEach(s=>{ctx.strokeStyle=s.c==='hl'?'rgba(255,214,10,.4)':'#e5484d';ctx.lineWidth=(s.c==='hl'?14:2.5)*k;ctx.beginPath();
+      s.p.forEach(([x,y],j)=>j?ctx.lineTo(x*W*k,y*W*k):ctx.moveTo(x*W*k,y*W*k));if(s.p.length===1)ctx.lineTo(s.p[0][0]*W*k+.1,s.p[0][1]*W*k);ctx.stroke()})};
+  const size=()=>{const r=box.getBoundingClientRect(),d=window.devicePixelRatio||1;cv.width=Math.round(r.width*d);cv.height=Math.round(r.height*d);cv.style.width=r.width+'px';cv.style.height=r.height+'px';draw()};
+  const pt=e=>{const r=cv.getBoundingClientRect(),W=box.clientWidth||1;return[(e.clientX-r.left)/W,(e.clientY-r.top)/W]};
+  const keep=()=>{strokes.length?INK[q.id]=strokes:delete INK[q.id];put('cpale-ink',INK)};
+  cv.onpointerdown=e=>{if(e.pointerType==='pen')penSeen=true;else if(penSeen&&e.pointerType==='touch')return;
+    cv.setPointerCapture&&cv.setPointerCapture(e.pointerId);cur={c:tool,p:[pt(e)]};draw();e.preventDefault()};
+  cv.onpointermove=e=>{if(!cur)return;cur.p.push(pt(e));draw()};
+  const end=()=>{if(!cur)return;strokes.push(cur);cur=null;keep();draw()};
+  cv.onpointerup=end;cv.onpointercancel=end;
+  on('ann',function(){inkOn=!inkOn;cv.classList.toggle('on',inkOn);this.classList.toggle('on',inkOn);this.textContent=inkOn?'Annotate: on':'Annotate';document.getElementById('itools').hidden=!inkOn});
+  on('pen',()=>{tool='pen';document.getElementById('pen').classList.add('on');document.getElementById('hl').classList.remove('on')});
+  on('hl',()=>{tool='hl';document.getElementById('hl').classList.add('on');document.getElementById('pen').classList.remove('on')});
+  on('und',()=>{strokes.pop();keep();draw()});on('clr',()=>{strokes=[];keep();draw()});
+  size();if(window.ResizeObserver)new ResizeObserver(size).observe(box);else window.onresize=size;
 }
 
 function flash(list,back,i=0,flip=false){
