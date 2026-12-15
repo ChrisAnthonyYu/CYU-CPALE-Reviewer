@@ -15,9 +15,10 @@
 *{box-sizing:border-box}
 html,body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Georgia,"Times New Roman",serif}
 :root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-main{max-width:1180px;margin:0 auto;padding:16px}
-#app.narrow{max-width:680px;margin:0 auto}
-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
+main{max-width:1360px;margin:0 auto;padding:16px}
+#app.narrow{max-width:960px;margin:0 auto}
+#app.wide{max-width:1360px;margin:0 auto}
+header{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;gap:10px}
 h1{font-size:1.5rem;margin:0}
 h2{font-size:1.1rem;margin:0 0 8px}
 button{font:inherit;cursor:pointer;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:10px;padding:12px 14px;min-height:46px}
@@ -25,7 +26,7 @@ button.pri{background:var(--acc);color:var(--accink);border-color:var(--acc)}
 button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:12px 0}
 .grid{display:grid;gap:10px}
-.row{display:flex;gap:10px;align-items:center;justify-content:space-between}
+.row{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap}
 .mute{color:var(--mute);font-size:.9rem}
 .stm{margin:0 0 10px;padding:8px 10px;border-left:3px solid var(--line)}
 .ch{display:flex;gap:10px;text-align:left;width:100%;margin:8px 0;align-items:flex-start}
@@ -34,9 +35,9 @@ button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
 .ch.bad{background:var(--badbg);border-color:var(--bad)}
 .sol{border-top:1px solid var(--line);margin-top:12px;padding-top:12px}
 .sol ul{padding-left:20px;margin:6px 0}
-.bar{height:6px;background:var(--line);border-radius:3px;margin:8px 0}
-.bar i{display:block;height:100%;background:var(--acc);border-radius:3px}
-.flip{min-height:200px;display:flex;flex-direction:column;justify-content:center;cursor:pointer}
+.bar{height:8px;background:var(--line);border-radius:4px;margin:8px 0;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--acc);border-radius:4px}
+.flip{min-height:220px;display:flex;flex-direction:column;justify-content:center;cursor:pointer}
 .tw{overflow-x:auto}table{border-collapse:collapse;width:100%;margin:8px 0}th,td{border:1px solid var(--line);padding:8px;text-align:left;vertical-align:top;font-size:.95rem}.notes h2,.notes h3{margin:18px 0 6px}.notes ul{padding-left:20px}.crumb{margin:0 0 8px}
 .tabs{display:flex;gap:8px;overflow-x:auto;padding:4px 0 10px;position:sticky;top:0;background:var(--bg);z-index:5}
 .tab{flex:none;min-height:42px;padding:8px 16px;border-radius:20px}
@@ -59,21 +60,46 @@ input[type=date]{font:inherit;color:var(--ink);background:var(--bg);border:1px s
 .act:disabled{opacity:.5;cursor:default}
 .stat b{font-size:1.9rem;line-height:1.2}
 
-#app.wide{max-width:1180px;margin:0 auto}
 .tools{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:8px 0}
 .tools .tab{min-height:40px;padding:6px 14px}
-#itools{display:inline-flex;gap:8px;flex-wrap:wrap}
-#itools[hidden]{display:none}
+.itools{display:inline-flex;gap:6px;flex-wrap:wrap;align-items:center}
+.itools[hidden]{display:none}
 .qa{position:relative}
-#ink{position:absolute;left:0;top:0;pointer-events:none;touch-action:none;z-index:2}
-#ink.on{pointer-events:auto;cursor:crosshair}
+.ink-cv{position:absolute;left:0;top:0;pointer-events:none;touch-action:none;z-index:2}
+.ink-cv.on{pointer-events:auto;cursor:crosshair}
+
+/* Wide split-screen & freehand scratchpad */
 .qsplit{display:grid;gap:16px;grid-template-columns:1fr}
 .pad{display:none}.padon .pad{display:block}
-@media(min-width:820px){.padon{grid-template-columns:1fr 1fr}.padon .pad{position:sticky;top:12px;align-self:start}}
-.pad textarea{width:100%;min-height:260px;font:inherit;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:10px;resize:vertical}
+@media(min-width:860px){.padon{grid-template-columns:1.1fr 1fr}.padon .pad{position:sticky;top:12px;align-self:start}}
+.pad-box{position:relative;width:100%;height:420px;background:var(--bg);border:1px solid var(--line);border-radius:8px;overflow:hidden;touch-action:none;background-image:radial-gradient(var(--line) 1px,transparent 1px);background-size:18px 18px}
+.pad-box canvas{display:block;width:100%;height:100%;cursor:crosshair;touch-action:none}
+.pad-type{width:100%;min-height:120px;margin-top:8px;font:inherit;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:10px;resize:vertical}
+
+/* Notes & PDF viewer with annotation overlay */
+.note-shell{position:relative;overflow-x:auto}
+.pdf-pages{display:flex;flex-direction:column;gap:16px;align-items:center}
+.pdf-page{position:relative;box-shadow:0 2px 8px rgba(0,0,0,.12);background:#fff;max-width:100%}
+.pdf-page canvas{display:block;max-width:100%;height:auto}
+.pdf-err{padding:14px;border:1px dashed var(--line);border-radius:8px}
+
+/* Analytics */
+.pill{display:inline-block;padding:3px 9px;border-radius:999px;font-size:.8rem;font-weight:bold}
+.pill.ok{background:var(--okbg);color:var(--ok)}
+.pill.bad{background:var(--badbg);color:var(--bad)}
+.pill.mid{background:var(--bg);color:var(--mute);border:1px solid var(--line)}
+.an-row{padding:10px 0;border-bottom:1px solid var(--line)}
+.an-row:last-child{border-bottom:none}
 </style></head>
 <body><main>
-<header><h1>CPALE Reviewer</h1><button id="theme" aria-label="Toggle dark mode">Dark / light</button></header>
+<header>
+  <h1>CPALE Reviewer</h1>
+  <div class="row">
+    <button id="nav-home" class="tab on" aria-label="Study Home">Study</button>
+    <button id="nav-an" class="tab" aria-label="Analytics">Analytics</button>
+    <button id="theme" aria-label="Toggle dark mode">Dark / light</button>
+  </div>
+</header>
 <div id="app"><p class="mute">Loading questions…</p></div>
 </main>
 <script>
@@ -84,9 +110,10 @@ const save=()=>{try{localStorage.setItem('cpale-progress',JSON.stringify(P))}cat
 const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 const wrongIds=()=>Object.keys(P).filter(k=>P[k].last===false);
 const get=async(p,json)=>{if(cache[p])return cache[p];const r=await fetch('data/'+p);if(!r.ok)throw new Error(p);return cache[p]=json?await r.json():await r.text()};
-const loadQ=async t=>{const o=[];for(const f of t.quiz||[]){const d=await get(f,true);d.questions.forEach(q=>o.push({...q,set:d.title}))}return o};
+const loadQ=async t=>{const o=[];for(const f of t.quiz||[]){const d=await get(f,true);d.questions.forEach(q=>o.push({...q,set:d.title,subjId:t._subj||''}))}return o};
 const btn=(id,txt,cls)=>`<button ${cls?`class="${cls}"`:''} id="${id}">${txt}</button>`;
 const on=(id,f)=>{const e=document.getElementById(id);if(e)e.onclick=f};
+const esc=s=>String(s??'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
 
 document.getElementById('theme').onclick=()=>{
   const r=document.documentElement,dark=matchMedia('(prefers-color-scheme:dark)').matches;
@@ -95,7 +122,7 @@ document.getElementById('theme').onclick=()=>{
 };
 try{const t=localStorage.getItem('cpale-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}
 
-const inl=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/\*\*(.+?)\*\*/g,'<b>$1</b>');
+const inl=s=>esc(s).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>');
 function md(t){const o=[],L=t.split('\n');let i=0,m;
   while(i<L.length){const l=L[i];
     if(l.startsWith('|')){const r=[];while(i<L.length&&L[i].startsWith('|'))r.push(L[i++]);
@@ -108,31 +135,50 @@ function md(t){const o=[],L=t.split('\n');let i=0,m;
   return o.join('')}
 
 async function init(){
-  try{C=await get('catalog.json',true);home()}
-  catch(e){app.innerHTML='<div class="card">Could not load the catalog. Open this page from your GitHub Pages link, and check that data/catalog.json exists.</div>'}
+  try{
+    C=await get('catalog.json',true);
+    C.subjects.forEach(s=>s.topics.forEach(t=>t._subj=s.id));
+    home();
+  }catch(e){
+    app.innerHTML='<div class="card">Could not load the catalog. Open this page from your GitHub Pages link, and check that data/catalog.json exists.</div>';
+  }
 }
 
 let cur='ALL',note='',sel=null,filt='';
-let INK={},PAD={},S=null,padOn=false,inkOn=false,tool='pen';
-try{INK=JSON.parse(localStorage.getItem('cpale-ink')||'{}');PAD=JSON.parse(localStorage.getItem('cpale-pad')||'{}');S=JSON.parse(localStorage.getItem('cpale-session')||'null');padOn=localStorage.getItem('cpale-padon')==='1'}catch(e){}
+let INK={},PAD={},NOTE_INK={},S=null,padOn=false,inkOn=false,tool='pen',padTool='pen',padTypeOpen=false;
+try{
+  INK=JSON.parse(localStorage.getItem('cpale-ink')||'{}');
+  PAD=JSON.parse(localStorage.getItem('cpale-pad')||'{}');
+  NOTE_INK=JSON.parse(localStorage.getItem('cpale-note-ink')||'{}');
+  S=JSON.parse(localStorage.getItem('cpale-session')||'null');
+  padOn=localStorage.getItem('cpale-padon')==='1';
+}catch(e){}
 const put=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
 const clearSession=()=>{S=null;try{localStorage.removeItem('cpale-session')}catch(e){}};
 const allQ=async()=>{const q=[];for(const s of C.subjects)for(const t of s.topics)q.push(...await loadQ(t));return q};
-const resumeCard=()=>S&&S.ids&&S.ids.length?`<div class="card row"><div><b>Quiz in progress</b><div class="mute">${S.label} · question ${S.i+1} of ${S.ids.length}</div></div><div class="row">${btn('rsm','Resume','pri')}${btn('dsc','Discard')}</div></div>`:'';
+const resumeCard=()=>S&&S.ids&&S.ids.length?`<div class="card row"><div><b>Quiz in progress</b><div class="mute">${esc(S.label)} · question ${S.i+1} of ${S.ids.length}</div></div><div class="row">${btn('rsm','Resume','pri')}${btn('dsc','Discard')}</div></div>`:'';
 function examInfo(){let d='2027-10-30';try{d=localStorage.getItem('cpale-exam')||d}catch(e){}
   const t=new Date();t.setHours(0,0,0,0);return{d,n:Math.max(0,Math.ceil((new Date(d+'T00:00:00')-t)/864e5))}}
 const findT=()=>{if(!sel)return null;const s=C.subjects.find(x=>x.id===sel[0]),t=s&&s.topics.find(x=>x.id===sel[1]);return t?[s,t]:null};
 const act=(id,t,sub,dis)=>`<button class="act" id="${id}" ${dis?'disabled':''}><b>${t}</b><span class="mute">${sub}</span></button>`;
 const stat=(l,v)=>`<div class="card stat"><div class="mute">${l}</div><b>${v}</b></div>`;
 
+function setNav(tab){
+  document.getElementById('nav-home').classList.toggle('on',tab==='home');
+  document.getElementById('nav-an').classList.toggle('on',tab==='an');
+}
+on('nav-home',()=>home());
+on('nav-an',()=>analyticsView());
+
 function home(){
+  setNav('home');
   app.className='';
   const {d,n}=examInfo(),nice=new Date(d+'T00:00:00').toLocaleDateString('en-US',{year:'numeric',month:'long',day:'numeric'});
   const ids=['ALL',...C.subjects.map(s=>s.id)];
   app.innerHTML=`<div class="card exam"><div><div class="mute">Target exam date</div><b>${nice}</b><div style="margin-top:6px"><input type="date" id="ed" value="${d}" aria-label="Change exam date"></div></div>
     <div style="text-align:center"><div class="big">${n}</div><div class="mute">days left</div></div></div>
     <div class="tabs">${ids.map(id=>btn('tab-'+id,id.toUpperCase(),'tab'+(id===cur?' on':''))).join('')}</div>
-    <div class="wrap"><aside class="side"><input type="search" id="flt" placeholder="Filter topics" value="${filt}" aria-label="Filter topics"><div id="tl"></div></aside><section id="main"></section></div>`;
+    <div class="wrap"><aside class="side"><input type="search" id="flt" placeholder="Filter topics" value="${esc(filt)}" aria-label="Filter topics"><div id="tl"></div></aside><section id="main"></section></div>`;
   document.getElementById('ed').onchange=e=>{try{if(e.target.value)localStorage.setItem('cpale-exam',e.target.value)}catch(x){}home()};
   ids.forEach(id=>on('tab-'+id,()=>{cur=id;if(sel&&cur!=='ALL'&&sel[0]!==cur)sel=null;home()}));
   document.getElementById('flt').oninput=e=>{filt=e.target.value;drawList()};
@@ -143,7 +189,7 @@ function drawList(){
   const subs=cur==='ALL'?C.subjects:C.subjects.filter(s=>s.id===cur),f=filt.toLowerCase(),ref=[];let h='';
   subs.forEach(s=>s.topics.filter(t=>!f||t.name.toLowerCase().includes(f)).forEach(t=>{
     ref.push([s,t]);const o=sel&&sel[0]===s.id&&sel[1]===t.id;
-    h+=`<button class="tp${o?' on':''}" id="tp${ref.length-1}"><span class="badge">${s.id.toUpperCase()}</span><span>${t.name}</span></button>`}));
+    h+=`<button class="tp${o?' on':''}" id="tp${ref.length-1}"><span class="badge">${s.id.toUpperCase()}</span><span>${esc(t.name)}</span></button>`}));
   document.getElementById('tl').innerHTML=h||`<div class="mute" style="padding:8px">No topics yet${f?' matching your filter':' in this subject'}.</div>`;
   ref.forEach(([s,t],i)=>on('tp'+i,()=>{sel=[s.id,t.id];drawList();drawMain()}));
 }
@@ -153,36 +199,281 @@ async function drawMain(){
   let html,Q=[],wr=[];
   if(!st){
     html=`<div class="cards">${stat('Questions answered',ans)}${stat('Correct on last try',ans?Math.round(ok/ans*100)+'%':'–')}${stat('To review',w)}</div>
-      <div class="card"><h2>Pick a topic</h2><p class="mute" style="margin:0">Choose a topic from the list to start a quiz, flip flashcards, or read notes. New topics appear here once they are added to catalog.json.</p></div>`;
+      <div class="card"><h2>Pick a topic</h2><p class="mute" style="margin:0">Choose a topic from the list to start a quiz, flip flashcards, or read &amp; annotate notes (Markdown or PDF). New topics appear here once they are added to catalog.json.</p></div>`;
   }else{
     m.innerHTML='<div class="card mute">Loading…</div>';
     try{Q=await loadQ(st[1])}catch(e){m.innerHTML='<div class="card">Could not load this topic\'s files. Check the paths in catalog.json.</div>';return}
     if(findT()?.[1]!==st[1])return;
     const [s,t]=st,a=Q.filter(q=>P[q.id]),good=a.filter(q=>P[q.id].last).length;wr=Q.filter(q=>P[q.id]&&P[q.id].last===false);
-    html=`<div class="card"><span class="badge">${s.id.toUpperCase()}</span><h2 style="margin:8px 0">${t.name}</h2>
+    const hasNotes=Boolean(t.notes||t.pdf);
+    html=`<div class="card"><span class="badge">${s.id.toUpperCase()}</span><h2 style="margin:8px 0">${esc(t.name)}</h2>
       <div class="bar"><i style="width:${Q.length?good/Q.length*100:0}%"></i></div><div class="mute">${Q.length} questions · ${a.length} answered · ${good} correct on last try</div></div>
-      <div class="cards">${act('q1','Quiz','In order, with solutions')}${act('q2','Shuffled quiz','Random order')}${act('fc','Flashcards','Tap to reveal')}${t.notes?act('nt','Notes','Rules and quick reference'):''}${act('wr','Wrong answers ('+wr.length+')','Retry what you missed',!wr.length)}</div>`;
+      <div class="cards">${act('q1','Quiz','In order, with solutions')}${act('q2','Shuffled quiz','Random order')}${act('fc','Flashcards','Tap to reveal')}${hasNotes?act('nt','Notes & PDF','Read, highlight & annotate'):''}${act('wr','Wrong answers ('+wr.length+')','Retry what you missed',!wr.length)}</div>`;
   }
   html=resumeCard()+html;
-  html+=`<div class="card"><h2>Your data</h2>${note?`<p><b>${note}</b></p>`:''}<div class="cards">${act('wb','Wrong-answer bank ('+w+')','Across all subjects',!w)}${act('bk','Back up progress','Download a file')}${act('rt','Restore from backup','Load a saved file')}${act('rs','Reset progress','Erase all answers')}</div>
+  html+=`<div class="card"><h2>Your data</h2>${note?`<p><b>${esc(note)}</b></p>`:''}<div class="cards">${act('wb','Wrong-answer bank ('+w+')','Across all subjects',!w)}${act('an-card','Study Analytics','Accuracy & weak areas')}${act('bk','Back up progress','Download a file')}${act('rt','Restore from backup','Load a saved file')}${act('rs','Reset progress','Erase all answers')}</div>
     <input type="file" id="fi" accept=".json,application/json" hidden></div>`;
   m.innerHTML=html;note='';
-  if(st){const t=st[1];
-    on('q1',()=>quiz(Q,home));on('q2',()=>quiz(shuffle(Q),home));on('fc',()=>flash(Q,home));on('wr',()=>quiz(shuffle(wr),home));
-    on('nt',async()=>{try{const x=await get(t.notes);app.className='narrow';app.innerHTML=`<p class="crumb">${btn('bk','Back')}</p><div class="card notes">${md(x)}</div>`;on('bk',home)}catch(e){m.insertAdjacentHTML('afterbegin','<div class="card">Could not load the notes file.</div>')}});}
+  if(st){
+    const [s,t]=st;
+    on('q1',()=>quiz(Q,home));
+    on('q2',()=>quiz(shuffle(Q),home));
+    on('fc',()=>flash(Q,home));
+    on('wr',()=>quiz(shuffle(wr),home));
+    on('nt',()=>openNotes(s,t));
+  }
+  on('an-card',()=>analyticsView());
   on('rsm',async()=>{const by=Object.fromEntries((await allQ()).map(q=>[q.id,q])),l=S.ids.map(id=>by[id]).filter(Boolean);
     if(!l.length){clearSession();home();return}quiz(l,home,Math.min(S.i,l.length-1),S.score)});
   on('dsc',()=>{clearSession();home()});
-  on('wb',async()=>{const q=[];for(const s of C.subjects)for(const t of s.topics)q.push(...await loadQ(t));
-    const ids=new Set(wrongIds());quiz(shuffle(q.filter(x=>ids.has(x.id))),home)});
+  on('wb',async()=>{const q=await allQ();const ids=new Set(wrongIds());quiz(shuffle(q.filter(x=>ids.has(x.id))),home)});
   on('bk',backup);on('rt',()=>document.getElementById('fi').click());
   document.getElementById('fi').onchange=e=>{const f=e.target.files[0];if(f)restore(f)};
   on('rs',function(){if(this.dataset.sure){P={};save();clearSession();home()}else{this.dataset.sure=1;this.querySelector('b').textContent='Tap again to erase'}});
 }
 
+/* Reusable Freehand Canvas Controller (supports Pen, Highlighter, Eraser, Undo, Clear) */
+function bindFreehand(box,cv,storeObj,storeKey,storageName,opts={}){
+  const ctx=cv.getContext('2d');
+  let strokes=Array.isArray(storeObj[storeKey])?storeObj[storeKey]:[],cur=null,penSeen=false;
+  const getTool=opts.getTool||(()=>'pen');
+  const isEnabled=opts.isEnabled||(()=>true);
+
+  const draw=()=>{
+    const W=box.clientWidth||1,H=box.clientHeight||1,k=cv.width/W;
+    ctx.clearRect(0,0,cv.width,cv.height);
+    ctx.lineCap='round';ctx.lineJoin='round';
+    strokes.concat(cur?[cur]:[]).forEach(s=>{
+      ctx.save();
+      if(s.c==='er'){
+        ctx.globalCompositeOperation='destination-out';
+        ctx.strokeStyle='rgba(0,0,0,1)';
+        ctx.lineWidth=18*k;
+      }else{
+        ctx.globalCompositeOperation='source-over';
+        ctx.strokeStyle=s.c==='hl'?'rgba(255,214,10,.42)':'#e5484d';
+        ctx.lineWidth=(s.c==='hl'?16:2.4)*k;
+      }
+      ctx.beginPath();
+      s.p.forEach(([x,y],j)=>{
+        const px=x*W*k,py=(opts.normY?y*H*k:y*W*k);
+        j?ctx.lineTo(px,py):ctx.moveTo(px,py);
+      });
+      if(s.p.length===1){
+        const px=s.p[0][0]*W*k,py=(opts.normY?s.p[0][1]*H*k:s.p[0][1]*W*k);
+        ctx.lineTo(px+.1,py);
+      }
+      ctx.stroke();
+      ctx.restore();
+    });
+  };
+
+  const size=()=>{
+    const r=box.getBoundingClientRect(),d=window.devicePixelRatio||1;
+    cv.width=Math.max(1,Math.round(r.width*d));
+    cv.height=Math.max(1,Math.round(r.height*d));
+    cv.style.width=r.width+'px';
+    cv.style.height=r.height+'px';
+    draw();
+  };
+
+  const pt=e=>{
+    const r=cv.getBoundingClientRect(),W=box.clientWidth||1,H=box.clientHeight||1;
+    return[(e.clientX-r.left)/W, opts.normY?(e.clientY-r.top)/H:(e.clientY-r.top)/W];
+  };
+
+  const keep=()=>{
+    if(strokes.length)storeObj[storeKey]=strokes;else delete storeObj[storeKey];
+    put(storageName,storeObj);
+  };
+
+  cv.onpointerdown=e=>{
+    if(!isEnabled())return;
+    if(e.pointerType==='pen')penSeen=true;
+    else if(penSeen&&e.pointerType==='touch')return;
+    cv.setPointerCapture&&cv.setPointerCapture(e.pointerId);
+    cur={c:getTool(),p:[pt(e)]};
+    draw();
+    e.preventDefault();
+  };
+  cv.onpointermove=e=>{if(!cur)return;cur.p.push(pt(e));draw()};
+  const end=()=>{if(!cur)return;strokes.push(cur);cur=null;keep();draw()};
+  cv.onpointerup=end;cv.onpointercancel=end;
+
+  size();
+  if(window.ResizeObserver)new ResizeObserver(size).observe(box);else window.addEventListener('resize',size);
+
+  return{
+    redraw:size,
+    undo:()=>{strokes.pop();keep();draw()},
+    clear:()=>{strokes=[];keep();draw()}
+  };
+}
+
+/* Notes & Flexible PDF Viewer (Markdown default + Repo PDF + Local PDF Upload + Highlight/Annotate) */
+let pdfJsReady=null;
+function ensurePdfJs(){
+  if(window.pdfjsLib)return Promise.resolve(window.pdfjsLib);
+  if(pdfJsReady)return pdfJsReady;
+  pdfJsReady=new Promise((res,rej)=>{
+    const sc=document.createElement('script');
+    sc.src='https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js';
+    sc.onload=()=>{
+      window.pdfjsLib.GlobalWorkerOptions.workerSrc='https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
+      res(window.pdfjsLib);
+    };
+    sc.onerror=()=>rej(new Error('Could not load PDF renderer (check internet connection).'));
+    document.head.appendChild(sc);
+  });
+  return pdfJsReady;
+}
+
+async function openNotes(subj,topic){
+  setNav('home');
+  app.className='wide';
+  const noteKey=`${subj.id}:${topic.id}`;
+  let mode=topic.notes?'md':(topic.pdf?'pdf':'md');
+  let noteInkOn=false,noteTool='hl',uploadedUrl=null,uploadedName='';
+
+  app.innerHTML=`
+    <div class="row crumb">
+      <div class="row">
+        ${btn('nt-back','Back')}
+        <span class="badge">${esc(subj.id.toUpperCase())}</span>
+        <b>${esc(topic.name)}</b>
+      </div>
+      <div class="row">
+        ${topic.notes?btn('nt-md','Markdown (.md)','tab on'):''}
+        ${topic.pdf?btn('nt-rpdf','Topic PDF','tab'+(!topic.notes?' on':'')):''}
+        ${btn('nt-updf','Open Local PDF','tab')}
+        <input type="file" id="nt-pdf-file" accept="application/pdf,.pdf" hidden>
+      </div>
+    </div>
+    <div class="tools">
+      ${btn('nt-ann','Highlight / Annotate','tab')}
+      <span class="itools" id="nt-itools" hidden>
+        ${btn('nt-hl','Highlighter','tab on')}
+        ${btn('nt-pen','Pen','tab')}
+        ${btn('nt-er','Eraser','tab')}
+        ${btn('nt-und','Undo','tab')}
+        ${btn('nt-clr','Clear','tab')}
+      </span>
+      <span class="mute" id="nt-status"></span>
+    </div>
+    <div class="card note-shell" id="nt-shell">
+      <div id="nt-body" class="notes"><p class="mute">Loading notes…</p></div>
+      <canvas id="nt-ink" class="ink-cv"></canvas>
+    </div>`;
+
+  const shell=document.getElementById('nt-shell');
+  const body=document.getElementById('nt-body');
+  const cv=document.getElementById('nt-ink');
+  const status=document.getElementById('nt-status');
+  let activeKey=noteKey+':md';
+
+  let inkCtrl=bindFreehand(shell,cv,NOTE_INK,activeKey,'cpale-note-ink',{
+    getTool:()=>noteTool,
+    isEnabled:()=>noteInkOn
+  });
+
+  const rebindInk=subKey=>{
+    activeKey=`${noteKey}:${subKey}`;
+    inkCtrl=bindFreehand(shell,cv,NOTE_INK,activeKey,'cpale-note-ink',{
+      getTool:()=>noteTool,
+      isEnabled:()=>noteInkOn
+    });
+  };
+
+  const setActiveTab=id=>{
+    ['nt-md','nt-rpdf','nt-updf'].forEach(x=>{const el=document.getElementById(x);if(el)el.classList.toggle('on',x===id)});
+  };
+
+  async function renderMd(){
+    setActiveTab('nt-md');
+    status.textContent='Markdown notes';
+    try{
+      const txt=await get(topic.notes);
+      body.innerHTML=md(txt);
+      rebindInk('md');
+    }catch(e){
+      body.innerHTML='<p class="pdf-err">Could not load the Markdown notes file.</p>';
+    }
+  }
+
+  async function renderPdfSource(srcUrl,subKey,label){
+    status.textContent='Rendering PDF…';
+    body.innerHTML='<p class="mute">Rendering PDF pages…</p>';
+    try{
+      const pdfjs=await ensurePdfJs();
+      const doc=await pdfjs.getDocument(srcUrl).promise;
+      const wrap=document.createElement('div');
+      wrap.className='pdf-pages';
+      const targetW=Math.min(1040,Math.max(320,shell.clientWidth-36));
+      for(let p=1;p<=doc.numPages;p++){
+        const page=await doc.getPage(p);
+        const baseVp=page.getViewport({scale:1});
+        const scale=(targetW/baseVp.width)*(window.devicePixelRatio||1);
+        const vp=page.getViewport({scale});
+        const holder=document.createElement('div');
+        holder.className='pdf-page';
+        const c=document.createElement('canvas');
+        c.width=vp.width;c.height=vp.height;
+        c.style.width=Math.round(vp.width/(window.devicePixelRatio||1))+'px';
+        c.style.height=Math.round(vp.height/(window.devicePixelRatio||1))+'px';
+        holder.appendChild(c);
+        wrap.appendChild(holder);
+        await page.render({canvasContext:c.getContext('2d'),viewport:vp}).promise;
+      }
+      body.innerHTML='';
+      body.appendChild(wrap);
+      status.textContent=`${label} (${doc.numPages} page${doc.numPages===1?'':'s'})`;
+      rebindInk(subKey);
+    }catch(err){
+      status.textContent='';
+      body.innerHTML=`<div class="pdf-err"><b>Could not display PDF</b><p class="mute">${esc(err.message||'Make sure the PDF file exists in your GitHub data/ folder or try uploading a local PDF.')}</p></div>`;
+    }
+  }
+
+  on('nt-back',()=>{if(uploadedUrl)URL.revokeObjectURL(uploadedUrl);home()});
+  if(topic.notes)on('nt-md',()=>renderMd());
+  if(topic.pdf)on('nt-rpdf',()=>{setActiveTab('nt-rpdf');renderPdfSource('data/'+topic.pdf,'pdf','GitHub PDF')});
+  on('nt-updf',()=>document.getElementById('nt-pdf-file').click());
+  document.getElementById('nt-pdf-file').onchange=e=>{
+    const f=e.target.files[0];
+    if(!f)return;
+    if(uploadedUrl)URL.revokeObjectURL(uploadedUrl);
+    uploadedUrl=URL.createObjectURL(f);
+    uploadedName=f.name;
+    setActiveTab('nt-updf');
+    renderPdfSource(uploadedUrl,'upload:'+f.name,uploadedName);
+  };
+
+  on('nt-ann',function(){
+    noteInkOn=!noteInkOn;
+    cv.classList.toggle('on',noteInkOn);
+    this.classList.toggle('on',noteInkOn);
+    this.textContent=noteInkOn?'Highlight / Annotate: on':'Highlight / Annotate';
+    document.getElementById('nt-itools').hidden=!noteInkOn;
+  });
+  const setNoteTool=t=>{
+    noteTool=t;
+    ['nt-hl','nt-pen','nt-er'].forEach(id=>document.getElementById(id).classList.remove('on'));
+    document.getElementById('nt-'+t).classList.add('on');
+  };
+  on('nt-hl',()=>setNoteTool('hl'));
+  on('nt-pen',()=>setNoteTool('pen'));
+  on('nt-er',()=>setNoteTool('er'));
+  on('nt-und',()=>inkCtrl.undo());
+  on('nt-clr',()=>inkCtrl.clear());
+
+  if(mode==='md'&&topic.notes)await renderMd();
+  else if(topic.pdf){setActiveTab('nt-rpdf');await renderPdfSource('data/'+topic.pdf,'pdf','GitHub PDF')}
+  else body.innerHTML='<p class="mute">No default notes attached yet. Click <b>Open Local PDF</b> above to load and annotate any PDF reviewer.</p>';
+}
+
 function backup(){
   let ex='';try{ex=localStorage.getItem('cpale-exam')||''}catch(e){}
-  const blob=new Blob([JSON.stringify({app:'cpale-reviewer',saved:new Date().toISOString(),exam:ex,progress:P,ink:INK,pad:PAD})],{type:'application/json'});
+  const blob=new Blob([JSON.stringify({app:'cpale-reviewer',saved:new Date().toISOString(),exam:ex,progress:P,ink:INK,pad:PAD,noteInk:NOTE_INK})],{type:'application/json'});
   const a=document.createElement('a');a.href=URL.createObjectURL(blob);
   a.download='cpale-progress-'+new Date().toISOString().slice(0,10)+'.json';
   document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),5000);
@@ -194,82 +485,198 @@ function restore(file){
     const d=JSON.parse(r.result);if(d.app!=='cpale-reviewer'||!d.progress||typeof d.progress!=='object')throw 0;
     let n=0;for(const[k,v]of Object.entries(d.progress)){const o=P[k];if(!o||(v.right+v.wrong)>(o.right+o.wrong)){P[k]=v;n++}}
     save();
-    for(const[k,v]of Object.entries(d.ink||{}))if(!INK[k])INK[k]=v;for(const[k,v]of Object.entries(d.pad||{}))if(!PAD[k])PAD[k]=v;put('cpale-ink',INK);put('cpale-pad',PAD);
+    for(const[k,v]of Object.entries(d.ink||{}))if(!INK[k])INK[k]=v;
+    for(const[k,v]of Object.entries(d.pad||{}))if(!PAD[k])PAD[k]=v;
+    for(const[k,v]of Object.entries(d.noteInk||{}))if(!NOTE_INK[k])NOTE_INK[k]=v;
+    put('cpale-ink',INK);put('cpale-pad',PAD);put('cpale-note-ink',NOTE_INK);
     try{if(d.exam&&!localStorage.getItem('cpale-exam'))localStorage.setItem('cpale-exam',d.exam)}catch(e){}
     note='Restored '+n+' question record'+(n===1?'':'s')+'.';
   }catch(e){note='That file is not a valid CPALE backup.'}home()};
   r.readAsText(file);
 }
 
-const stmts=q=>q.statements?q.statements.map(s=>`<p class="stm">${s}</p>`).join(''):'';
+const stmts=q=>q.statements?q.statements.map(s=>`<p class="stm">${esc(s)}</p>`).join(''):'';
 
 function quiz(list,back,i=0,score=0){
+  setNav('home');
   if(!list.length){back();return}
   if(i>=list.length){clearSession();app.className='narrow';
     app.innerHTML=`<div class="card"><h2>Done</h2><p>You scored ${score} of ${list.length}.</p></div><div class="grid">${btn('h','Back','pri')}</div>`;on('h',back);return}
   app.className=padOn?'wide':'narrow';
   S={ids:list.map(q=>q.id),i,score,label:list[0].set};put('cpale-session',S);
   const q=list[i];let answered=false;
-  app.innerHTML=`<div class="row mute"><span>Question ${i+1} of ${list.length}</span><span>${q.topic}</span></div>
+  if(typeof PAD[q.id]==='string')PAD[q.id]={strokes:[],text:PAD[q.id]};
+  if(!PAD[q.id])PAD[q.id]={strokes:[],text:''};
+
+  app.innerHTML=`<div class="row mute"><span>Question ${i+1} of ${list.length}</span><span>${esc(q.topic)}</span></div>
     <div class="bar"><i style="width:${i/list.length*100}%"></i></div>
     <div class="tools">${btn('ann',inkOn?'Annotate: on':'Annotate','tab'+(inkOn?' on':''))}
-      <span id="itools" ${inkOn?'':'hidden'}>${btn('pen','Pen','tab'+(tool==='pen'?' on':''))}${btn('hl','Highlighter','tab'+(tool==='hl'?' on':''))}${btn('und','Undo','tab')}${btn('clr','Clear','tab')}</span>
-      ${btn('pd','Notepad','tab'+(padOn?' on':''))}</div>
-    <div class="qsplit${padOn?' padon':''}" id="sp"><div class="card"><div class="qa" id="qa"><p>${q.q}</p>${stmts(q)}<canvas id="ink" class="${inkOn?'on':''}"></canvas></div>
-      <div id="ch"></div><div id="sol"></div></div>
-      <div class="card pad"><h2>Notepad</h2><div class="mute" style="margin-bottom:6px">Saved for this question</div><textarea id="pad" placeholder="Work out the answer here…"></textarea></div></div>
+      <span class="itools" id="itools" ${inkOn?'':'hidden'}>${btn('pen','Pen','tab'+(tool==='pen'?' on':''))}${btn('hl','Highlighter','tab'+(tool==='hl'?' on':''))}${btn('er','Eraser','tab'+(tool==='er'?' on':''))}${btn('und','Undo','tab')}${btn('clr','Clear','tab')}</span>
+      ${btn('pd','Scratchpad','tab'+(padOn?' on':''))}</div>
+    <div class="qsplit${padOn?' padon':''}" id="sp">
+      <div class="card">
+        <div class="qa" id="qa"><p>${esc(q.q)}</p>${stmts(q)}<canvas id="ink" class="ink-cv ${inkOn?'on':''}"></canvas></div>
+        <div id="ch"></div><div id="sol"></div>
+      </div>
+      <div class="card pad">
+        <div class="row" style="margin-bottom:8px">
+          <div><h2 style="margin:0">Scratchpad</h2><div class="mute">Freehand T-accounts &amp; solutions</div></div>
+          <div class="itools">
+            ${btn('p-pen','Pen','tab'+(padTool==='pen'?' on':''))}
+            ${btn('p-hl','Highlight','tab'+(padTool==='hl'?' on':''))}
+            ${btn('p-er','Eraser','tab'+(padTool==='er'?' on':''))}
+            ${btn('p-und','Undo','tab')}
+            ${btn('p-clr','Clear','tab')}
+            ${btn('p-txt','Text','tab'+(padTypeOpen?' on':''))}
+          </div>
+        </div>
+        <div class="pad-box" id="pad-box"><canvas id="pad-cv"></canvas></div>
+        <textarea id="pad-text" class="pad-type" ${padTypeOpen?'':'hidden'} placeholder="Optional typed notes…"></textarea>
+      </div>
+    </div>
     <div class="row">${btn('sx','Save &amp; exit')}${btn('dc','Discard')}${btn('nx',i+1===list.length?'Finish':'Next','pri').replace('<button','<button hidden')}</div>`;
+
   const ch=document.getElementById('ch');
   Object.entries(q.choices).forEach(([k,t])=>{
-    const b=document.createElement('button');b.className='ch';b.innerHTML=`<b>${k}</b><span>${t}</span>`;
+    const b=document.createElement('button');b.className='ch';b.innerHTML=`<b>${esc(k)}</b><span>${esc(t)}</span>`;
     b.onclick=()=>{
       if(answered)return;answered=true;
       const ok=k===q.answer;b.classList.add(ok?'ok':'bad');
       if(!ok)[...ch.children].find(c=>c.firstChild.textContent===q.answer).classList.add('ok');
-      const p=P[q.id]||{right:0,wrong:0};ok?p.right++:p.wrong++;p.last=ok;P[q.id]=p;save();
-      document.getElementById('sol').innerHTML=`<div class="sol"><b>${ok?'Correct.':'Not quite. The answer is '+q.answer+'.'}</b>
-        <ul>${q.steps.map(s=>`<li>${s}</li>`).join('')}</ul><p class="mute"><b>In simple terms:</b> ${q.layman}</p></div>`;
+      const p=P[q.id]||{right:0,wrong:0};ok?p.right++:p.wrong++;p.last=ok;p.ts=Date.now();P[q.id]=p;save();
+      document.getElementById('sol').innerHTML=`<div class="sol"><b>${ok?'Correct.':'Not quite. The answer is '+esc(q.answer)+'.'}</b>
+        <ul>${q.steps.map(s=>`<li>${esc(s)}</li>`).join('')}</ul><p class="mute"><b>In simple terms:</b> ${esc(q.layman)}</p></div>`;
       const nx=document.getElementById('nx');nx.hidden=false;nx.onclick=()=>quiz(list,back,i+1,score+(ok?1:0));
     };
     ch.appendChild(b);
   });
   on('sx',back);on('dc',()=>{clearSession();back()});
-  const pad=document.getElementById('pad'),sp=document.getElementById('sp');pad.value=PAD[q.id]||'';
-  pad.oninput=()=>{pad.value?PAD[q.id]=pad.value:delete PAD[q.id];put('cpale-pad',PAD)};
-  on('pd',function(){padOn=!padOn;try{localStorage.setItem('cpale-padon',padOn?'1':'0')}catch(e){}
-    sp.classList.toggle('padon',padOn);this.classList.toggle('on',padOn);app.className=padOn?'wide':'narrow'});
-  setupInk(q);
+
+  const qBox=document.getElementById('qa'),qCv=document.getElementById('ink');
+  const qInkCtrl=bindFreehand(qBox,qCv,INK,q.id,'cpale-ink',{getTool:()=>tool,isEnabled:()=>inkOn});
+  on('ann',function(){inkOn=!inkOn;qCv.classList.toggle('on',inkOn);this.classList.toggle('on',inkOn);this.textContent=inkOn?'Annotate: on':'Annotate';document.getElementById('itools').hidden=!inkOn});
+  const setQTool=t=>{tool=t;['pen','hl','er'].forEach(id=>document.getElementById(id).classList.remove('on'));document.getElementById(t).classList.add('on')};
+  on('pen',()=>setQTool('pen'));on('hl',()=>setQTool('hl'));on('er',()=>setQTool('er'));
+  on('und',()=>qInkCtrl.undo());on('clr',()=>qInkCtrl.clear());
+
+  const padBox=document.getElementById('pad-box'),padCv=document.getElementById('pad-cv'),sp=document.getElementById('sp');
+  const padInkCtrl=bindFreehand(padBox,padCv,PAD[q.id],'strokes','cpale-pad',{getTool:()=>padTool,isEnabled:()=>true,normY:true});
+  const syncPad=()=>{if(!PAD[q.id].strokes.length&&!PAD[q.id].text)delete PAD[q.id];put('cpale-pad',PAD)};
+  padCv.addEventListener('pointerup',syncPad);
+  const setPadTool=t=>{padTool=t;['p-pen','p-hl','p-er'].forEach(id=>document.getElementById(id).classList.remove('on'));document.getElementById('p-'+t).classList.add('on')};
+  on('p-pen',()=>setPadTool('pen'));on('p-hl',()=>setPadTool('hl'));on('p-er',()=>setPadTool('er'));
+  on('p-und',()=>{padInkCtrl.undo();syncPad()});
+  on('p-clr',()=>{padInkCtrl.clear();syncPad()});
+
+  const padTxt=document.getElementById('pad-text');
+  padTxt.value=PAD[q.id].text||'';
+  padTxt.oninput=()=>{if(!PAD[q.id])PAD[q.id]={strokes:[],text:''};PAD[q.id].text=padTxt.value;syncPad()};
+  on('p-txt',function(){padTypeOpen=!padTypeOpen;padTxt.hidden=!padTypeOpen;this.classList.toggle('on',padTypeOpen)});
+
+  on('pd',function(){
+    padOn=!padOn;
+    try{localStorage.setItem('cpale-padon',padOn?'1':'0')}catch(e){}
+    sp.classList.toggle('padon',padOn);
+    this.classList.toggle('on',padOn);
+    app.className=padOn?'wide':'narrow';
+    setTimeout(()=>{padInkCtrl.redraw();qInkCtrl.redraw()},20);
+  });
 }
 
-function setupInk(q){
-  const box=document.getElementById('qa'),cv=document.getElementById('ink'),ctx=cv.getContext('2d');
-  let strokes=INK[q.id]||[],cur=null,penSeen=false;
-  const draw=()=>{const W=box.clientWidth||1,k=cv.width/W;ctx.clearRect(0,0,cv.width,cv.height);ctx.lineCap='round';ctx.lineJoin='round';
-    strokes.concat(cur?[cur]:[]).forEach(s=>{ctx.strokeStyle=s.c==='hl'?'rgba(255,214,10,.4)':'#e5484d';ctx.lineWidth=(s.c==='hl'?14:2.5)*k;ctx.beginPath();
-      s.p.forEach(([x,y],j)=>j?ctx.lineTo(x*W*k,y*W*k):ctx.moveTo(x*W*k,y*W*k));if(s.p.length===1)ctx.lineTo(s.p[0][0]*W*k+.1,s.p[0][1]*W*k);ctx.stroke()})};
-  const size=()=>{const r=box.getBoundingClientRect(),d=window.devicePixelRatio||1;cv.width=Math.round(r.width*d);cv.height=Math.round(r.height*d);cv.style.width=r.width+'px';cv.style.height=r.height+'px';draw()};
-  const pt=e=>{const r=cv.getBoundingClientRect(),W=box.clientWidth||1;return[(e.clientX-r.left)/W,(e.clientY-r.top)/W]};
-  const keep=()=>{strokes.length?INK[q.id]=strokes:delete INK[q.id];put('cpale-ink',INK)};
-  cv.onpointerdown=e=>{if(e.pointerType==='pen')penSeen=true;else if(penSeen&&e.pointerType==='touch')return;
-    cv.setPointerCapture&&cv.setPointerCapture(e.pointerId);cur={c:tool,p:[pt(e)]};draw();e.preventDefault()};
-  cv.onpointermove=e=>{if(!cur)return;cur.p.push(pt(e));draw()};
-  const end=()=>{if(!cur)return;strokes.push(cur);cur=null;keep();draw()};
-  cv.onpointerup=end;cv.onpointercancel=end;
-  on('ann',function(){inkOn=!inkOn;cv.classList.toggle('on',inkOn);this.classList.toggle('on',inkOn);this.textContent=inkOn?'Annotate: on':'Annotate';document.getElementById('itools').hidden=!inkOn});
-  on('pen',()=>{tool='pen';document.getElementById('pen').classList.add('on');document.getElementById('hl').classList.remove('on')});
-  on('hl',()=>{tool='hl';document.getElementById('hl').classList.add('on');document.getElementById('pen').classList.remove('on')});
-  on('und',()=>{strokes.pop();keep();draw()});on('clr',()=>{strokes=[];keep();draw()});
-  size();if(window.ResizeObserver)new ResizeObserver(size).observe(box);else window.onresize=size;
+/* Study Analytics View */
+async function analyticsView(){
+  setNav('an');
+  app.className='wide';
+  app.innerHTML='<div class="card mute">Computing study analytics…</div>';
+  const qs=await allQ();
+  const totalBank=qs.length;
+  const attemptedQs=qs.filter(q=>P[q.id]);
+  const masteredQs=attemptedQs.filter(q=>P[q.id].last===true);
+  const weakQs=attemptedQs.filter(q=>P[q.id].last===false);
+  const totalTries=attemptedQs.reduce((s,q)=>s+(P[q.id].right||0)+(P[q.id].wrong||0),0);
+  const totalRight=attemptedQs.reduce((s,q)=>s+(P[q.id].right||0),0);
+  const overallAcc=totalTries?Math.round(totalRight/totalTries*100):0;
+  const {n:daysLeft}=examInfo();
+  const remaining=Math.max(0,totalBank-masteredQs.length);
+  const pace=daysLeft>0?(remaining/daysLeft).toFixed(1):remaining;
+
+  const subjRows=C.subjects.map(s=>{
+    const sq=qs.filter(q=>q.subjId===s.id);
+    const att=sq.filter(q=>P[q.id]);
+    const ok=att.filter(q=>P[q.id].last===true).length;
+    const pct=sq.length?Math.round(ok/sq.length*100):0;
+    return`<div class="an-row">
+      <div class="row"><b>${esc(s.id.toUpperCase())} — ${esc(s.name)}</b><span class="mute">${ok}/${sq.length} mastered (${pct}%)</span></div>
+      <div class="bar"><i style="width:${pct}%"></i></div>
+    </div>`;
+  }).join('');
+
+  const topicMap={};
+  qs.forEach(q=>{
+    const key=`${q.subjId.toUpperCase()} · ${q.topic}`;
+    if(!topicMap[key])topicMap[key]={key,total:0,att:0,ok:0,wrong:0,qs:[]};
+    topicMap[key].total++;
+    topicMap[key].qs.push(q);
+    if(P[q.id]){
+      topicMap[key].att++;
+      if(P[q.id].last)topicMap[key].ok++;else topicMap[key].wrong++;
+    }
+  });
+  const topics=Object.values(topicMap).sort((a,b)=>{
+    const ra=a.att?a.ok/a.att:2,rb=b.att?b.ok/b.att:2;
+    return ra-rb;
+  });
+
+  const topicRows=topics.map((t,idx)=>{
+    const acc=t.att?Math.round(t.ok/t.att*100):null;
+    const badge=acc===null?'<span class="pill mid">Not started</span>'
+      :acc>=75?`<span class="pill ok">${acc}% Ready</span>`
+      :`<span class="pill bad">${acc}% Needs drill</span>`;
+    return`<div class="an-row row">
+      <div><b>${esc(t.key)}</b><div class="mute">${t.att} of ${t.total} attempted · ${t.ok} correct · ${t.wrong} missed</div></div>
+      <div class="row">${badge}${t.wrong?btn('an-dr-'+idx,'Drill missed','tab'):''}</div>
+    </div>`;
+  }).join('');
+
+  app.innerHTML=`
+    <div class="row crumb">
+      <h2 style="margin:0">Study Analytics &amp; Readiness</h2>
+      ${btn('an-back','Back to Study')}
+    </div>
+    <div class="cards">
+      ${stat('Bank Coverage',`${attemptedQs.length} / ${totalBank}`)}
+      ${stat('Mastered (Last Try)',`${masteredQs.length} (${totalBank?Math.round(masteredQs.length/totalBank*100):0}%)`)}
+      ${stat('Cumulative Accuracy',totalTries?overallAcc+'%':'–')}
+      ${stat('Target Pace',`${pace} q/day`)}
+    </div>
+    <div class="qsplit padon">
+      <div class="card">
+        <h2>Subject Mastery (CPALE 6 Subjects)</h2>
+        ${subjRows}
+      </div>
+      <div class="card">
+        <div class="row"><h2>Sub-topic Diagnostics</h2>${weakQs.length?btn('an-all-weak','Drill all missed ('+weakQs.length+')','pri'):''}</div>
+        <p class="mute">Sorted by lowest accuracy first so you can target weak areas immediately.</p>
+        ${topicRows||'<p class="mute">No topics loaded yet.</p>'}
+      </div>
+    </div>`;
+
+  on('an-back',home);
+  if(weakQs.length)on('an-all-weak',()=>quiz(shuffle(weakQs),analyticsView));
+  topics.forEach((t,idx)=>{
+    if(t.wrong)on('an-dr-'+idx,()=>quiz(shuffle(t.qs.filter(q=>P[q.id]&&P[q.id].last===false)),analyticsView));
+  });
 }
 
 function flash(list,back,i=0,flip=false){
+  setNav('home');
   app.className='narrow';
   if(!list.length){back();return}
   const q=list[i];
-  app.innerHTML=`<div class="row mute"><span>Card ${i+1} of ${list.length}</span><span>${q.topic}</span></div>
+  app.innerHTML=`<div class="row mute"><span>Card ${i+1} of ${list.length}</span><span>${esc(q.topic)}</span></div>
     <div class="card flip" id="c" role="button" tabindex="0">${flip
-      ?`<b>Answer: ${q.answer}. ${q.choices[q.answer]}</b><ul>${q.steps.map(s=>`<li>${s}</li>`).join('')}</ul><p class="mute">${q.layman}</p>`
-      :`<p>${q.q}</p>${stmts(q)}<p class="mute">Tap to reveal the answer</p>`}</div>
+      ?`<b>Answer: ${esc(q.answer)}. ${esc(q.choices[q.answer])}</b><ul>${q.steps.map(s=>`<li>${esc(s)}</li>`).join('')}</ul><p class="mute">${esc(q.layman)}</p>`
+      :`<p>${esc(q.q)}</p>${stmts(q)}<p class="mute">Tap to reveal the answer</p>`}</div>
     <div class="row">${btn('pv','Previous').replace('<button','<button '+(i?'':'disabled'))}${btn('hm','Back')}${btn('nx','Next','pri').replace('<button','<button '+(i<list.length-1?'':'disabled'))}</div>`;
   const c=document.getElementById('c');
   c.onclick=()=>flash(list,back,i,!flip);
