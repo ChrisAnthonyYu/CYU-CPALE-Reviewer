@@ -15,7 +15,8 @@
 *{box-sizing:border-box}
 html,body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Georgia,"Times New Roman",serif}
 :root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-main{max-width:680px;margin:0 auto;padding:16px}
+main{max-width:1180px;margin:0 auto;padding:16px}
+#app.narrow{max-width:680px;margin:0 auto}
 header{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
 h1{font-size:1.5rem;margin:0}
 h2{font-size:1.1rem;margin:0 0 8px}
@@ -43,6 +44,20 @@ button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
 .big{font-size:2.4rem;line-height:1;font-weight:bold}
 .sh{margin:18px 0 8px}
 input[type=date]{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:8px}
+
+.exam{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:0}
+.wrap{display:grid;gap:16px;grid-template-columns:1fr}
+@media(min-width:820px){.wrap{grid-template-columns:320px 1fr;align-items:start}.side{position:sticky;top:60px}#tl{max-height:calc(100vh - 200px)!important}}
+.side input[type=search]{width:100%;font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px;margin-bottom:8px}
+#tl{display:grid;gap:8px;overflow:auto;max-height:36vh;align-content:start}
+.tp{display:flex;gap:10px;align-items:center;text-align:left;width:100%}
+.tp.on{border-color:var(--acc);box-shadow:inset 4px 0 0 var(--acc)}
+.badge{font:700 .7rem/1 system-ui,sans-serif;letter-spacing:.05em;padding:4px 7px;border:1px solid var(--line);border-radius:6px;color:var(--mute);flex:none}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:12px;margin:12px 0}
+.cards .card{margin:0}
+.act{display:flex;flex-direction:column;gap:4px;align-items:flex-start;text-align:left;padding:16px}
+.act:disabled{opacity:.5;cursor:default}
+.stat b{font-size:1.9rem;line-height:1.2}
 </style></head>
 <body><main>
 <header><h1>CPALE Reviewer</h1><button id="theme" aria-label="Toggle dark mode">Dark / light</button></header>
@@ -84,33 +99,64 @@ async function init(){
   catch(e){app.innerHTML='<div class="card">Could not load the catalog. Open this page from your GitHub Pages link, and check that data/catalog.json exists.</div>'}
 }
 
-let cur='ALL',note='';
+let cur='ALL',note='',sel=null,filt='';
 function examInfo(){let d='2027-10-30';try{d=localStorage.getItem('cpale-exam')||d}catch(e){}
   const t=new Date();t.setHours(0,0,0,0);return{d,n:Math.max(0,Math.ceil((new Date(d+'T00:00:00')-t)/864e5))}}
+const findT=()=>{if(!sel)return null;const s=C.subjects.find(x=>x.id===sel[0]),t=s&&s.topics.find(x=>x.id===sel[1]);return t?[s,t]:null};
+const act=(id,t,sub,dis)=>`<button class="act" id="${id}" ${dis?'disabled':''}><b>${t}</b><span class="mute">${sub}</span></button>`;
+const stat=(l,v)=>`<div class="card stat"><div class="mute">${l}</div><b>${v}</b></div>`;
+
 function home(){
-  const np=Object.keys(P).length,w=wrongIds().length,{d,n}=examInfo();
-  const nice=new Date(d+'T00:00:00').toLocaleDateString('en-US',{year:'numeric',month:'long',day:'numeric'});
-  const subs=cur==='ALL'?C.subjects:C.subjects.filter(s=>s.id===cur),ref=[];
-  let list='';
-  subs.forEach(s=>{list+=`<h2 class="sh">${s.name}</h2>`;
-    if(!s.topics.length)list+='<div class="card mute">No topics yet.</div>';
-    else list+='<div class="grid">'+s.topics.map(t=>{ref.push([s,t]);return btn('t'+(ref.length-1),t.name+(t.notes?' <span class="mute">· notes</span>':''))}).join('')+'</div>'});
-  app.innerHTML=`<div class="card row"><div><div class="mute">Target exam date</div><b>${nice}</b><div style="margin-top:8px"><input type="date" id="ed" value="${d}" aria-label="Change exam date"></div></div>
-      <div style="text-align:center"><div class="big">${n}</div><div class="mute">days left</div></div></div>
-    <div class="tabs">${['ALL',...C.subjects.map(s=>s.id)].map(id=>btn('tab-'+id,id.toUpperCase(),'tab'+(id===cur||id.toUpperCase()===cur?' on':''))).join('')}</div>
-    ${list}
-    <div class="card mute" style="margin-top:16px">${np} questions answered · ${w} to review${note?'<br><b>'+note+'</b>':''}</div>
-    <div class="grid">${btn('wb',`Wrong-answer bank (${w})`,'pri').replace('<button','<button '+(w?'':'disabled'))}${btn('bk','Back up progress')}${btn('rt','Restore from backup')}${btn('rs','Reset progress')}</div><input type="file" id="fi" accept=".json,application/json" hidden>`;
+  app.className='';
+  const {d,n}=examInfo(),nice=new Date(d+'T00:00:00').toLocaleDateString('en-US',{year:'numeric',month:'long',day:'numeric'});
+  const ids=['ALL',...C.subjects.map(s=>s.id)];
+  app.innerHTML=`<div class="card exam"><div><div class="mute">Target exam date</div><b>${nice}</b><div style="margin-top:6px"><input type="date" id="ed" value="${d}" aria-label="Change exam date"></div></div>
+    <div style="text-align:center"><div class="big">${n}</div><div class="mute">days left</div></div></div>
+    <div class="tabs">${ids.map(id=>btn('tab-'+id,id.toUpperCase(),'tab'+(id===cur?' on':''))).join('')}</div>
+    <div class="wrap"><aside class="side"><input type="search" id="flt" placeholder="Filter topics" value="${filt}" aria-label="Filter topics"><div id="tl"></div></aside><section id="main"></section></div>`;
   document.getElementById('ed').onchange=e=>{try{if(e.target.value)localStorage.setItem('cpale-exam',e.target.value)}catch(x){}home()};
-  ['ALL',...C.subjects.map(s=>s.id)].forEach(id=>on('tab-'+id,()=>{cur=id==='ALL'?'ALL':id;home()}));
-  ref.forEach(([s,t],i)=>on('t'+i,()=>topic(s,t)));
-  on('wb',async()=>{
-    const all=[];for(const s of C.subjects)for(const t of s.topics)all.push(...await loadQ(t));
-    const ids=new Set(wrongIds());quiz(shuffle(all.filter(q=>ids.has(q.id))),home)});
+  ids.forEach(id=>on('tab-'+id,()=>{cur=id;if(sel&&cur!=='ALL'&&sel[0]!==cur)sel=null;home()}));
+  document.getElementById('flt').oninput=e=>{filt=e.target.value;drawList()};
+  drawList();drawMain();
+}
+
+function drawList(){
+  const subs=cur==='ALL'?C.subjects:C.subjects.filter(s=>s.id===cur),f=filt.toLowerCase(),ref=[];let h='';
+  subs.forEach(s=>s.topics.filter(t=>!f||t.name.toLowerCase().includes(f)).forEach(t=>{
+    ref.push([s,t]);const o=sel&&sel[0]===s.id&&sel[1]===t.id;
+    h+=`<button class="tp${o?' on':''}" id="tp${ref.length-1}"><span class="badge">${s.id.toUpperCase()}</span><span>${t.name}</span></button>`}));
+  document.getElementById('tl').innerHTML=h||`<div class="mute" style="padding:8px">No topics yet${f?' matching your filter':' in this subject'}.</div>`;
+  ref.forEach(([s,t],i)=>on('tp'+i,()=>{sel=[s.id,t.id];drawList();drawMain()}));
+}
+
+async function drawMain(){
+  const m=document.getElementById('main'),st=findT(),all=Object.values(P),ans=all.length,ok=all.filter(p=>p.last).length,w=wrongIds().length;
+  let html,Q=[],wr=[];
+  if(!st){
+    html=`<div class="cards">${stat('Questions answered',ans)}${stat('Correct on last try',ans?Math.round(ok/ans*100)+'%':'–')}${stat('To review',w)}</div>
+      <div class="card"><h2>Pick a topic</h2><p class="mute" style="margin:0">Choose a topic from the list to start a quiz, flip flashcards, or read notes. New topics appear here once they are added to catalog.json.</p></div>`;
+  }else{
+    m.innerHTML='<div class="card mute">Loading…</div>';
+    try{Q=await loadQ(st[1])}catch(e){m.innerHTML='<div class="card">Could not load this topic\'s files. Check the paths in catalog.json.</div>';return}
+    if(findT()?.[1]!==st[1])return;
+    const [s,t]=st,a=Q.filter(q=>P[q.id]),good=a.filter(q=>P[q.id].last).length;wr=Q.filter(q=>P[q.id]&&P[q.id].last===false);
+    html=`<div class="card"><span class="badge">${s.id.toUpperCase()}</span><h2 style="margin:8px 0">${t.name}</h2>
+      <div class="bar"><i style="width:${Q.length?good/Q.length*100:0}%"></i></div><div class="mute">${Q.length} questions · ${a.length} answered · ${good} correct on last try</div></div>
+      <div class="cards">${act('q1','Quiz','In order, with solutions')}${act('q2','Shuffled quiz','Random order')}${act('fc','Flashcards','Tap to reveal')}${t.notes?act('nt','Notes','Rules and quick reference'):''}${act('wr','Wrong answers ('+wr.length+')','Retry what you missed',!wr.length)}</div>`;
+  }
+  html+=`<div class="card"><h2>Your data</h2>${note?`<p><b>${note}</b></p>`:''}<div class="cards">${act('wb','Wrong-answer bank ('+w+')','Across all subjects',!w)}${act('bk','Back up progress','Download a file')}${act('rt','Restore from backup','Load a saved file')}${act('rs','Reset progress','Erase all answers')}</div>
+    <input type="file" id="fi" accept=".json,application/json" hidden></div>`;
+  m.innerHTML=html;note='';
+  if(st){const t=st[1];
+    on('q1',()=>quiz(Q,home));on('q2',()=>quiz(shuffle(Q),home));on('fc',()=>flash(Q,home));on('wr',()=>quiz(shuffle(wr),home));
+    on('nt',async()=>{try{const x=await get(t.notes);app.className='narrow';app.innerHTML=`<p class="crumb">${btn('bk','Back')}</p><div class="card notes">${md(x)}</div>`;on('bk',home)}catch(e){m.insertAdjacentHTML('afterbegin','<div class="card">Could not load the notes file.</div>')}});}
+  on('wb',async()=>{const q=[];for(const s of C.subjects)for(const t of s.topics)q.push(...await loadQ(t));
+    const ids=new Set(wrongIds());quiz(shuffle(q.filter(x=>ids.has(x.id))),home)});
   on('bk',backup);on('rt',()=>document.getElementById('fi').click());
   document.getElementById('fi').onchange=e=>{const f=e.target.files[0];if(f)restore(f)};
-  on('rs',function(){if(this.dataset.sure){P={};save();home()}else{this.dataset.sure=1;this.textContent='Tap again to erase all progress'}});
+  on('rs',function(){if(this.dataset.sure){P={};save();home()}else{this.dataset.sure=1;this.querySelector('b').textContent='Tap again to erase'}});
 }
+
 function backup(){
   let ex='';try{ex=localStorage.getItem('cpale-exam')||''}catch(e){}
   const blob=new Blob([JSON.stringify({app:'cpale-reviewer',saved:new Date().toISOString(),exam:ex,progress:P})],{type:'application/json'});
@@ -130,26 +176,11 @@ function restore(file){
   }catch(e){note='That file is not a valid CPALE backup.'}home()};
   r.readAsText(file);
 }
-function subject(s){cur=s.id;home()}
-
-async function topic(s,t){
-  let Q=[];
-  try{Q=await loadQ(t)}catch(e){app.innerHTML=`<div class="card">Could not load this topic's files. Check the paths in catalog.json.</div>`;return}
-  const wr=Q.filter(q=>P[q.id]&&P[q.id].last===false);
-  const back=()=>topic(s,t);
-  app.innerHTML=`<p class="crumb">${btn('bk','Back to '+s.id.toUpperCase())}</p><h2>${t.name}</h2><div class="mute">${Q.length} questions</div>
-    <div class="grid" style="margin-top:10px">${btn('q1','Quiz in order','pri')}${btn('q2','Quiz shuffled')}${btn('fc','Flashcards')}
-    ${t.notes?btn('nt','Notes'):''}${btn('wr',`Wrong answers (${wr.length})`).replace('<button','<button '+(wr.length?'':'disabled'))}</div>`;
-  on('bk',()=>subject(s));on('q1',()=>quiz(Q,back));on('q2',()=>quiz(shuffle(Q),back));
-  on('fc',()=>flash(Q,back));on('wr',()=>quiz(shuffle(wr),back));
-  on('nt',async()=>{
-    try{const x=await get(t.notes);app.innerHTML=`<p class="crumb">${btn('bk','Back')}</p><div class="card notes">${md(x)}</div>`;on('bk',back)}
-    catch(e){app.innerHTML='<div class="card">Could not load the notes file.</div>'}});
-}
 
 const stmts=q=>q.statements?q.statements.map(s=>`<p class="stm">${s}</p>`).join(''):'';
 
 function quiz(list,back,i=0,score=0){
+  app.className='narrow';
   if(!list.length){back();return}
   if(i>=list.length){
     app.innerHTML=`<div class="card"><h2>Done</h2><p>You scored ${score} of ${list.length}.</p></div><div class="grid">${btn('h','Back','pri')}</div>`;
@@ -177,6 +208,7 @@ function quiz(list,back,i=0,score=0){
 }
 
 function flash(list,back,i=0,flip=false){
+  app.className='narrow';
   if(!list.length){back();return}
   const q=list[i];
   app.innerHTML=`<div class="row mute"><span>Card ${i+1} of ${list.length}</span><span>${q.topic}</span></div>
