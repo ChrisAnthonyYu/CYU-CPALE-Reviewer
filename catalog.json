@@ -11,6 +11,13 @@
       "far/ppe/ppe-01.json"
      ],
      "notes": "far/ppe/notes.md"
+    },
+    {
+     "id": "inventories",
+     "name": "Inventories",
+     "quiz": [
+      "far/inventories/inv-05.json"
+     ]
     }
    ]
   },
