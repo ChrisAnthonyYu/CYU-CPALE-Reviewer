@@ -201,7 +201,6 @@ const wrongIds=()=>Object.keys(P).filter(k=>P[k].last===false);
 const get=async(p,json)=>{if(cache[p])return cache[p];const r=await fetch('data/'+p);if(!r.ok)throw new Error(p);return cache[p]=json?await r.json():await r.text()};
 
 function adapt(x){
-  // Preserve parent linkage keys across both legacy and new schemas
   const pid=x.parent_id||x.parentId||x.parent||x.group_id||null;
   const ctx=x.context||x.shared_context||x.scenario||null;
   if(!Array.isArray(x.options)){
@@ -231,11 +230,53 @@ const treePaths=()=>treeP||(treeP=(async()=>{
   try{const c=JSON.parse(localStorage.getItem('cpale-tree')||'null');if(c)return c.p}catch(e){}
   return[];
 })());
+
+const slugify=s=>String(s||'').toLowerCase().trim().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+const ACRONYMS={ppe:'PPE',hoba:'HOBA',pfrs:'PFRS',pas:'PAS',ifrs:'IFRS',ias:'IAS',vat:'VAT',cgt:'CGT',fwt:'FWT',dst:'DST',opt:'OPT',bir:'BIR',sec:'SEC',bsp:'BSP',aml:'AML',amla:'AMLA',pdic:'PDIC',ip:'IP',frcp:'FRCP',obl:'Obligations',far:'FAR',afar:'AFAR',mas:'MAS',at:'AT',tax:'TAX',rfbt:'RFBT',sme:'SME',smes:'SMEs',oci:'OCI',eps:'EPS',nrv:'NRV',lcm:'LCM',cogs:'COGS',ar:'AR',ap:'AP',nr:'NR',np:'NP',jv:'JV',bo:'BO',ho:'HO'};
+const prettyTopicName=slug=>slug.split(/[-_\s]+/).filter(Boolean).map(w=>{const lw=w.toLowerCase();return ACRONYMS[lw]||(w.charAt(0).toUpperCase()+w.slice(1))}).join(' ');
+const prettyG=s=>s.split('/').map(x=>prettyTopicName(x)).join(' › ');
+
+/* Auto-discover all Level-2 topic folders (data/<subject>/<topic>/) directly from GitHub repository tree and merge into catalog */
+async function syncCatalogFolders(){
+  const paths=await treePaths();
+  if(!paths.length)return C;
+  if(!C||!Array.isArray(C.subjects))C={subjects:[]};
+  const bySub=Object.fromEntries(C.subjects.map(s=>[s.id.toLowerCase(),s]));
+  const topicMap={};
+  paths.forEach(p=>{
+    if(!/\.(json|md|pdf)$/i.test(p))return;
+    const parts=p.split('/');
+    // Expect data/<subject>/<topic>/<file...> (so parts.length >= 3 inside data/)
+    if(parts.length<3)return;
+    const subId=parts[0].toLowerCase();
+    const folderName=parts[1];
+    if(!bySub[subId])return;
+    const dir=`${parts[0]}/${folderName}`;
+    const key=`${subId}::${dir.toLowerCase()}`;
+    if(!topicMap[key])topicMap[key]={sub:bySub[subId],subId,folderName,dir};
+  });
+  Object.values(topicMap).forEach(({sub,folderName,dir})=>{
+    if(!Array.isArray(sub.topics))sub.topics=[];
+    const folderSlug=slugify(folderName);
+    const exists=sub.topics.some(t=>{
+      const tDir=topicDir(t);
+      return(tDir&&tDir.toLowerCase()===dir.toLowerCase())||slugify(t.id)===folderSlug||slugify(t.name)===folderSlug;
+    });
+    if(!exists){
+      sub.topics.push({
+        id:folderSlug||folderName.toLowerCase(),
+        name:prettyTopicName(folderName),
+        dir:dir
+      });
+    }
+  });
+  return C;
+}
+
 const topicDir=t=>t.dir||((t.quiz&&t.quiz[0])||(t.notes&&[].concat(t.notes)[0])||'').split('/').slice(0,-1).join('/');
 const quizFiles=async t=>{const l=[...(t.quiz||[])],dir=topicDir(t);
   if(dir)(await treePaths()).filter(p=>p.startsWith(dir+'/')&&/\.json$/i.test(p)&&!l.includes(p)).sort((x,y)=>x.localeCompare(y,undefined,{numeric:true})).forEach(p=>l.push(p));
   return l};
-const prettyG=s=>s.split('/').map(x=>x.replace(/[-_]+/g,' ').replace(/\b\w/g,c=>c.toUpperCase())).join(' › ');
 
 /* Resolve parent-child questions even when shuffled, jumped to, or when JSON omits parent_id on "Using the same [Entity] data" follow-ups */
 function resolveParents(rawArr){
@@ -279,7 +320,7 @@ function resolveParents(rawArr){
 
 const loadQ=async(t,subId='')=>{const o=[];o.bad=[];o.sets=[];const dir=topicDir(t);
   for(const f of await quizFiles(t)){
-    try{const d=await get(f,true),raw=Array.isArray(d)?d:d.questions,title=d.title||f.split('/').pop().replace(/\.json$/,'');
+    try{const d=await get(f,true),raw=Array.isArray(d)?d:d.questions,title=d.title||prettyTopicName(f.split('/').pop().replace(/\.json$/,''));
       if(!Array.isArray(raw))throw 0;
       const arr=resolveParents(raw.map(adapt));
       const rel=dir&&f.startsWith(dir+'/')?f.slice(dir.length+1):f.split('/').pop(),group=rel.split('/').slice(0,-1).join('/'),set={file:f,title,group,sub:subId,topicName:t.name,qs:[]};
@@ -399,6 +440,7 @@ async function syncRepoProgress(force=false){
 async function init(){
   try{
     C=await get('catalog.json',true);
+    await syncCatalogFolders();
     await syncRepoProgress(false);
     home();
   }catch(e){
@@ -428,7 +470,7 @@ function yourDataCard(){
       ${act('wb','Wrong-answer bank ('+w+')','Retry missed across all subjects',!w)}
       ${act('bk','Backup Progress (.json)','Save all quizzes, notes &amp; ink')}
       ${act('rt','Restore from Backup','Load a saved .json progress file')}
-      ${act('rscan','Rescan GitHub Files','Sync data/progress.json &amp; new files')}
+      ${act('rscan','Rescan GitHub Files','Auto-load new folders, quizzes &amp; progress')}
       ${act('rs','Reset Progress','Erase local answers &amp; logs')}
     </div>
     <input type="file" id="fi" accept=".json,application/json" hidden>
@@ -444,8 +486,12 @@ function bindYourData(){
   on('rscan',async()=>{
     try{localStorage.removeItem('cpale-tree');localStorage.removeItem('cpale-gh-prog-stamp')}catch(e){}
     treeP=null;IDX=null;cache={};
+    C=await get('catalog.json',true);
+    await syncCatalogFolders();
     const res=await syncRepoProgress(true);
-    note=res.found?`Synced ${res.file} (${res.merged} record${res.merged===1?'':'s'} updated).`:'Rescanned repository files. (No data/progress.json found on GitHub yet.)';
+    note=res.found
+      ?`Rescanned all folders & synced ${res.file} (${res.merged} record${res.merged===1?'':'s'} updated).`
+      :'Rescanned all GitHub folders & files. Any new topic folders and subfolders are now loaded.';
     home();
   });
   on('rs',function(){if(this.dataset.sure){P={};save();clearSession();LOG=[];put('cpale-log',LOG);FLAGS={};put('cpale-flags',FLAGS);note='Local progress reset.';home()}else{this.dataset.sure=1;this.querySelector('b').textContent='Tap again to erase'}});
@@ -570,7 +616,7 @@ function backup(){
   try{ex=localStorage.getItem('cpale-exam')||'';th=localStorage.getItem('cpale-theme')||''}catch(e){}
   const payload={
     app:'cpale-reviewer',
-    version:'1.2',
+    version:'1.3',
     saved:new Date().toISOString(),
     exam:ex,
     theme:th,
@@ -640,7 +686,7 @@ const tbHtml=extra=>`<div class="tb" id="tb">
   <div class="pop" id="pop" hidden></div>
 </div>`;
 
-/* ---------- Quiz Module (With Submit Answer Button & Fresh-Start Ink Wipe on Next/Finish) ---------- */
+/* ---------- Quiz Module ---------- */
 function quiz(list,back,i=0,score=0,ansMap={}){
   if(!list.length){back();return}
   if(i>=list.length){
@@ -772,11 +818,9 @@ function quiz(list,back,i=0,score=0,ansMap={}){
   });
   on('pv',()=>{if(i>0)quiz(list,back,i-1,Object.values(ansMap).filter(x=>x.ok).length,ansMap)});
   on('nx',()=>{
-    // Clear question annotations and notepad ink for the finished question
     clearQuizInk(q.id);
     const curScore=Object.values(ansMap).filter(x=>x.ok).length;
     if(i+1>=list.length){
-      // Wipe all ink across the entire quiz set for a completely clean retake
       clearQuizInk(list.map(x=>x.id));
       clearSession();app.className='narrow';
       app.innerHTML=`<div class="card"><h2>Quiz Complete</h2><p>You scored <b>${curScore}</b> of <b>${list.length}</b>.</p></div><div class="grid">${btn('h','Back to Study','pri')}</div>`;
@@ -957,7 +1001,7 @@ async function notesView(s,t,back,openKey){
         </div>
         ${docs.length
           ? groups.map(g=>`<h2 class="sh">${fx(g.name)}</h2><div class="note-grid">${g.items.map(d=>{
-              const idx=docs.indexOf(d),isPdf=/\.pdf$/i.test(d.name),cleanTitle=prettyG(d.name.replace(/\.(md|pdf)$/i,''));
+              const idx=docs.indexOf(d),isPdf=/\.pdf$/i.test(d.name),cleanTitle=prettyTopicName(d.name.replace(/\.(md|pdf)$/i,''));
               const inkKeys=Object.keys(INK).filter(k=>k===('n:'+d.p)||k.startsWith('n:'+d.p+'#'));
               return`<div class="note-card">
                 <div>
@@ -979,7 +1023,7 @@ async function notesView(s,t,back,openKey){
       return;
     }
 
-    const cleanTitle=prettyG(curDoc.name.replace(/\.(md|pdf)$/i,''));
+    const cleanTitle=prettyTopicName(curDoc.name.replace(/\.(md|pdf)$/i,''));
     app.innerHTML=`<div class="row" style="margin-bottom:8px;flex-wrap:wrap">
         <div class="row">${btn('alln','All Notes')}${btn('bk','Back to Topic')}</div>
         <span class="mute">${fx(cleanTitle)}</span>

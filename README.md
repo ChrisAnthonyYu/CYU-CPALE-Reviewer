@@ -2,14 +2,15 @@
 
 A personal, installable study app for the CPALE (Philippines). It runs in Safari on iPad and iPhone, works offline for quizzes and Markdown notes, and needs no server: it is a static site hosted on GitHub Pages, with all content stored as simple JSON, Markdown and PDF files in this repository.
 
-Last updated: December 17, 2026 (version 1.2).
+Last updated: December 17, 2026 (version 1.3).
 
 ---
 
 ## 1. What it does
 
+- **Zero-Config Folder & File Auto-Discovery:** `data/catalog.json` only needs to define the 6 CPALE subjects (`far`, `afar`, `mas`, `at`, `tax`, `rfbt`). Whenever you create any topic folder (e.g., `data/afar/partnership/`, `data/afar/hoba/`) or deeper subfolder (e.g., `preboard/`, `monthly-assessment/`) and upload `.json`, `.md`, or `.pdf` files on GitHub, the app automatically detects them, formats their titles (preserving CPA acronyms like PPE, HOBA, PFRS, PAS, VAT), and loads all quizzes and notes without editing `catalog.json`.
 - **Dashboard:** clean, distraction-free welcome view highlighting your Study Streak, Target Exam Date, active quiz resume card, and global **Your Data & Progress Sync** controls.
-- **Study:** pick a subject (FAR, AFAR, MAS, AT, TAX, RFBT), then a topic. Displays organized quiz set cards (grouped by subfolder) and a dedicated Study Notes card view.
+- **Study:** pick a subject (`ALL`, `FAR`, `AFAR`, `MAS`, `AT`, `TAX`, `RFBT`), then a topic. Displays organized quiz set cards (grouped by subfolder) and a dedicated Study Notes card view.
 - **Quiz with Submit & Full Solutions:** select an option and tap **Submit Answer** before revealing the answer and full breakdown (rationale, statement-format step-by-step solution, simple explanation, why each wrong choice fails, board traps, tips and tricks, and AX-120ST calculator keystrokes). Includes a numbered question jump grid, question flagging, and a toggleable side-by-side unlined Notepad (`Show Notepad` / `Hide Notepad`).
 - **Parent-Child Case Inheritance:** multi-part questions (linked via `parent_id` or shared entity reference) automatically display the parent question's scenario/case details above the follow-up question.
 - **Clean Retake Reset:** advancing via `Next →`, finishing a quiz, discarding, or starting a quiz automatically wipes question annotations and scratchpad ink so every retake starts fresh.
@@ -34,31 +35,38 @@ Last updated: December 17, 2026 (version 1.2).
 CYU-CPALE-Reviewer/
 ├── index.html            the whole app (HTML, CSS, JavaScript)
 ├── manifest.json         makes it installable
-├── service-worker.js     offline support (cache cpale-v4)
+├── service-worker.js     offline support (cache cpale-v5)
 ├── icon-180.png / icon-192.png / icon-512.png
 ├── README.md             this file
 └── data/
-    ├── catalog.json      table of contents: subjects, topics, files
+    ├── catalog.json      defines the 6 subjects (topics & subfolders auto-discover)
     ├── progress.json     optional global backup file for cross-device sync
-    └── far/
-        ├── ppe/
-        │   ├── ppe-01.json      quiz file
-        │   └── notes.md         notes (Markdown)
-        └── inventories/
-            ├── inv-05.json      quiz set (shown under "Quiz Sets")
-            ├── inv-06.json      another quiz set
-            ├── preboard/        subfolder = a group on the same topic page
-            │   ├── pre-01.json
-            │   └── notes.md     notes for this group (shown in Study Notes)
-            └── monthly-assessment/
-                └── ma-01.json
+    ├── far/
+    │   ├── ppe/
+    │   │   ├── ppe-01.json
+    │   │   └── notes.md
+    │   └── inventories/
+    │       ├── inv-05.json
+    │       └── preboard/
+    │           └── pre-01.json
+    └── afar/
+        ├── partnership/         auto-discovered topic folder
+        │   └── part-01.json
+        ├── monthly assessment/  auto-discovered topic folder
+        │   └── afar-1st-ma_01.json
+        └── hoba/                any future topic folder auto-discovers too
+            └── hoba-01.json
 ```
 
-Use lowercase names with hyphens and no spaces. GitHub has no "new folder" button: use **Add file, Create new file** and type the full path (for example `data/far/inventories/inv-06.json`).
+GitHub has no "new folder" button: use **Add file, Create new file** (or **Upload files**) and include the folder path (for example `data/afar/hoba/hoba-01.json`). No edits to `catalog.json` are required.
 
 ---
 
 ## 4. Changelog
+
+**1.3 (December 17, 2026)**
+- **Full Topic & Subfolder Auto-Discovery (`syncCatalogFolders()`):** Eliminated the need to manually register new topic folders in `data/catalog.json`. Any folder created under `data/<subject>/<topic>/` (such as `afar/partnership`, `afar/monthly assessment`, or future topics like `afar/hoba`) and any nested subfolders/files are automatically discovered, formatted with CPA-aware acronym casing, and added to the Study sidebar on load and on **Rescan GitHub Files**.
+- **Service Worker Cache:** Bumped cache version to `cpale-v5`.
 
 **1.2 (December 17, 2026)**
 - **Quiz Submit Flow:** Selecting an option now highlights your choice without revealing the answer immediately; added a **Submit Answer** button to confirm and reveal the solution.
