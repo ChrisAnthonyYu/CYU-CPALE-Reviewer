@@ -108,6 +108,27 @@ input[type=date]{font:inherit;color:var(--ink);background:var(--bg);border:1px s
 .ach .ck{width:24px;height:24px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--line);color:var(--mute);flex:none}
 .ach.ok .ck{background:var(--okbg);color:var(--ok);border-color:var(--ok)}
 .ach:not(.ok){opacity:.6}
+
+.sx{border:1px solid var(--line);border-radius:10px;margin:10px 0;background:var(--bg)}
+.sx>summary{cursor:pointer;padding:12px 14px;font-weight:bold;list-style:none;display:flex;justify-content:space-between;align-items:center}
+.sx>summary::-webkit-details-marker{display:none}
+.sx>summary::after{content:'+';color:var(--mute);font-size:1.3rem}
+.sx[open]>summary::after{content:'\2212'}
+.sx .sb{padding:0 14px 12px}.sb p{margin:6px 0}.sb ul{padding-left:20px;margin:6px 0}.sb li{margin:5px 0}
+table.stm,table.ex{width:100%}
+.stm caption,.ex caption{text-align:left;font-weight:bold;padding:6px 0}
+.stm .num,.ex .num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.stm .how{color:var(--mute);font-size:.88rem}
+.k-head td{font-weight:700;background:var(--card)}
+.k-sub td{font-weight:700;border-top:1px solid var(--ink)}
+.k-total td{font-weight:700;border-top:1px solid var(--ink);border-bottom:3px double var(--ink)}
+.stp{padding-left:22px}.stp li{margin:10px 0}
+.led{margin:6px 0;border-left:3px solid var(--line);padding-left:10px}
+.lr{display:grid;grid-template-columns:22px 1fr auto;gap:6px;font-size:.92rem}
+.lr.res{font-weight:700;border-top:1px solid var(--line);margin-top:3px;padding-top:3px}
+.why{padding:8px 0;border-top:1px solid var(--line)}.why:first-child{border-top:0}
+code{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:1px 6px;font-family:ui-monospace,Menlo,monospace;font-size:.88em;white-space:nowrap}
+.flag{margin:10px 0;padding:10px 12px;border:1px solid #d9822b;border-radius:8px;background:rgba(240,138,36,.14)}
 </style></head>
 <body><main>
 <header><h1>CPALE Reviewer</h1><button id="theme" aria-label="Toggle dark mode">Dark / light</button></header>
@@ -121,7 +142,20 @@ const save=()=>{try{localStorage.setItem('cpale-progress',JSON.stringify(P))}cat
 const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 const wrongIds=()=>Object.keys(P).filter(k=>P[k].last===false);
 const get=async(p,json)=>{if(cache[p])return cache[p];const r=await fetch('data/'+p);if(!r.ok)throw new Error(p);return cache[p]=json?await r.json():await r.text()};
-const loadQ=async t=>{const o=[];for(const f of t.quiz||[]){const d=await get(f,true);d.questions.forEach(q=>o.push({...q,set:d.title}))}return o};
+function adapt(x){
+  if(!Array.isArray(x.options))return x;
+  const L='ABCDEFGH',e={};
+  String(x.explanation||'').replace(/\*\*(.+?)\*\*:\s*([\s\S]*?)(?=\n\n\*\*|$)/g,(m,k,v)=>{e[k.trim().toLowerCase()]=v.trim();return m});
+  const s=x.solution||{},v=s.visual||{},tb=s.tables||[],bl=v.blocks||[],why={};
+  tb.forEach(t=>{if(/wrong choice/i.test(t.title))t.rows.forEach(r=>why[r[0]]=r[2])});
+  const steps=bl.length?bl.map((b,i)=>({title:b.title,lines:(b.lines||[]).map(l=>({label:l.label,value:l.value,op:l.op})),result:b.result,text:v.steps&&v.steps.length===bl.length?v.steps[i].text:undefined})):(v.steps||[]);
+  const tech=tb.find(t=>/technique/i.test(t.title));
+  return{id:x.id,topic:x.subtopic||x.subject,q:x.scenario_text||'',exhibit:x.financial_statement||null,adjustments:x.adjustments||null,ask:x.question,
+    choices:Object.fromEntries(x.options.map((o,i)=>[L[i],o])),answer:L[x.correctIndex],
+    solution:{rationale:[e['concept'],e['why this answer']].filter(Boolean),steps,why,technique:tech?{title:tech.title,headers:tech.headers,rows:tech.rows}:null,
+      traps:e['exam trap']?[e['exam trap']]:[],tips:String(x.tips||'').split('\n').filter(l=>l.startsWith('- ')).map(l=>l.slice(2)).concat(x.reminder?[x.reminder]:[])}};
+}
+const loadQ=async t=>{const o=[];for(const f of t.quiz||[]){const d=await get(f,true),arr=Array.isArray(d)?d:d.questions,title=d.title||f.split('/').pop().replace(/\.json$/,'');arr.forEach(q=>o.push({...adapt(q),set:title}))}return o};
 const btn=(id,txt,cls)=>`<button ${cls?`class="${cls}"`:''} id="${id}">${txt}</button>`;
 const on=(id,f)=>{const e=document.getElementById(id);if(e)e.onclick=f};
 
@@ -287,6 +321,25 @@ function restore(file){
 
 const stmts=q=>q.statements?q.statements.map(s=>`<p class="stm">${s}</p>`).join(''):'';
 
+const fx=s=>inl(String(s==null?'':s)).replace(/`([^`]+)`/g,'<code>$1</code>');
+const paras=x=>[].concat(x||[]).filter(Boolean).map(t=>`<p>${fx(t)}</p>`).join('');
+const ul=a=>{a=[].concat(a||[]).filter(Boolean);return a.length?'<ul>'+a.map(t=>`<li>${fx(t)}</li>`).join('')+'</ul>':''};
+const exTable=(e,plain)=>e&&e.rows?`<div class="tw"><table class="ex">${e.title?`<caption>${fx(e.title)}</caption>`:''}${e.headers?`<tr>${e.headers.map((c,i)=>`<th${i&&!plain?' class="num"':''}>${fx(c)}</th>`).join('')}</tr>`:''}${e.rows.map(r=>`<tr>${r.map((c,i)=>`<td${i&&!plain?' class="num"':''}>${fx(c)}</td>`).join('')}</tr>`).join('')}</table></div>`:'';
+const stTable=s=>{if(!s||!s.rows)return'';const c=s.cols||['Item','Amount','How we got it'];
+  return`<div class="tw"><table class="stm">${s.title?`<caption>${fx(s.title)}</caption>`:''}<tr><th>${c[0]}</th><th class="num">${c[1]}</th><th>${c[2]}</th></tr>${s.rows.map(r=>r.kind==='head'?`<tr class="k-head"><td colspan="3">${fx(r.label)}</td></tr>`:`<tr class="k-${r.kind||'line'}"><td>${fx(r.label)}</td><td class="num">${r.amt==null?'':fx(r.amt)}</td><td class="how">${fx(r.how||'')}</td></tr>`).join('')}</table></div>`};
+const stepsHtml=st=>st&&st.length?'<ol class="stp">'+st.map(s=>typeof s==='string'?`<li>${fx(s)}</li>`:`<li><b>${fx(s.title||'')}</b>${s.text?`<div>${fx(s.text)}</div>`:''}${s.lines?`<div class="led">${s.lines.map(l=>`<div class="lr"><span class="op">${l.op||''}</span><span>${fx(l.label)}</span><span class="num">${fx(l.value)}</span></div>`).join('')}${s.result?`<div class="lr res"><span>=</span><span>${fx(s.result.label)}</span><span class="num">${fx(s.result.value)}</span></div>`:''}</div>`:''}</li>`).join('')+'</ol>':'';
+const sec=(t,b,open)=>b?`<details class="sx"${open?' open':''}><summary>${t}</summary><div class="sb">${b}</div></details>`:'';
+const whyHtml=q=>{const w=(q.solution&&q.solution.why)||{};return Object.keys(q.choices).filter(k=>k!==q.answer&&w[k]).map(k=>`<div class="why"><b>${k}</b> <span class="mute">${fx(q.choices[k])}</span><div>${fx(w[k])}</div></div>`).join('')};
+const qHtml=q=>(q.q?`<p>${q.q}</p>`:'')+exTable(q.exhibit)+(q.adjustments&&q.adjustments.length?ul(q.adjustments):'')+stmts(q)+(q.ask?`<p><b>${fx(q.ask)}</b></p>`:'');
+function solHtml(q,ok){
+  const s=q.solution||{steps:q.steps,layman:q.layman};
+  return`<div class="sol"><b>${ok?'Correct.':'Not quite. The answer is '+q.answer+'.'}</b>${q.flag?`<div class="flag">${fx(q.flag)}</div>`:''}`+
+    sec('Rationale and concepts',paras(s.rationale),true)+sec('Step-by-step solution',stTable(s.statement)+stepsHtml(s.steps),true)+sec('In simple terms',paras(s.layman),true)+
+    sec('Why the other choices fail',whyHtml(q))+sec('Board traps',ul(s.traps))+sec('Tips and tricks',ul(s.tips)+exTable(s.technique,true))+
+    sec('Calculator (AX-120ST)',(s.calc&&s.calc.length)?ul(s.calc)+'<p class="mute">Keystrokes are for Casio-style desktop calculators. Check the keys on your unit.</p>':'')+'</div>';
+}
+function flashBack(q){const s=q.solution||{layman:q.layman,steps:q.steps};
+  return`<b>Answer: ${q.answer}. ${fx(q.choices[q.answer])}</b>${paras(s.rationale)}${s.statement?stTable(s.statement):stepsHtml(s.steps)}${s.layman?`<p class="mute">${fx(s.layman)}</p>`:''}${ul(s.traps)}`}
 const tbHtml=extra=>`<div class="tb" id="tb"><button class="tbb${tool==='pen'?' on':''}" id="tpen">Pen</button><button class="tbb${tool==='hl'?' on':''}" id="thl">Highlighter</button><button class="tbb${tool==='er'?' on':''}" id="ter">Eraser</button><button class="tbb" id="tcol" aria-label="Color and size"><i class="dot" id="tdot"></i></button><span class="sep"></span><button class="tbb" id="tun">Undo</button><button class="tbb" id="tre">Redo</button><button class="tbb" id="tcl">Clear</button><span class="sep"></span><button class="tbb" id="tfg">Finger: off</button>${extra}<div class="pop" id="pop" hidden></div></div>`;
 
 function quiz(list,back,i=0,score=0){
@@ -299,7 +352,7 @@ function quiz(list,back,i=0,score=0){
   app.innerHTML=`<div class="row mute"><span>Question ${i+1} of ${list.length}</span><span>${q.topic}</span></div>
     <div class="bar"><i style="width:${i/list.length*100}%"></i></div>
     ${tbHtml(btn('pd','Notepad','tbb'+(padOn?' on':'')))}
-    <div class="qsplit${padOn?' padon':''}" id="sp"><div class="card"><div class="qa" id="qa"><p>${q.q}</p>${stmts(q)}<canvas class="ik"></canvas></div>
+    <div class="qsplit${padOn?' padon':''}" id="sp"><div class="card"><div class="qa" id="qa">${qHtml(q)}<canvas class="ik"></canvas></div>
       <div id="ch"></div><div id="sol"></div></div>
       <div class="card pad"><div class="row"><h2 style="margin:0">Notepad</h2>${btn('pcl','Clear','tab')}</div>
         <div class="padbox" id="pb"><canvas class="ik"></canvas></div><div class="mute">Write with your Pencil. Saved for this question.</div></div></div>
@@ -313,8 +366,7 @@ function quiz(list,back,i=0,score=0){
       if(!ok)[...ch.children].find(c=>c.firstChild.textContent===q.answer).classList.add('ok');
       const p=P[q.id]||{right:0,wrong:0};ok?p.right++:p.wrong++;p.last=ok;P[q.id]=p;save();
       LOG.push({t:Date.now(),id:q.id,ok,ms:Math.min(Date.now()-shown,6e5)});if(LOG.length>5000)LOG.splice(0,LOG.length-5000);put('cpale-log',LOG);
-      document.getElementById('sol').innerHTML=`<div class="sol"><b>${ok?'Correct.':'Not quite. The answer is '+q.answer+'.'}</b>
-        <ul>${q.steps.map(s=>`<li>${s}</li>`).join('')}</ul><p class="mute"><b>In simple terms:</b> ${q.layman}</p></div>`;
+      document.getElementById('sol').innerHTML=solHtml(q,ok);
       const nx=document.getElementById('nx');nx.hidden=false;nx.onclick=()=>quiz(list,back,i+1,score+(ok?1:0));
     };
     ch.appendChild(b);
@@ -514,7 +566,7 @@ const SECTIONS=[
      s.topics.map(t=>{const b=X.st(sid.filter(id=>X.m[id].t===t));return `<div class="tr"><span>${t.name}</span><span class="mute">${b.a}/${b.n}</span><span>${b.acc==null?'–':b.acc+'%'}</span><span class="mute">${b.rev} to review</span></div>`}).join('')+'</div>'}).join('')||'<p class="mute">No questions loaded yet.</p>'],
  ['Score trend',X=>'<div id="trend2"></div>'],
  ['Weak spots',X=>{const w=X.ids.filter(id=>P[id]&&P[id].wrong>0).sort((a,b)=>P[b].wrong-P[a].wrong||P[a].right-P[b].right).slice(0,8);
-   return w.length?w.map(id=>{const e=X.m[id];return `<div class="tr" style="grid-template-columns:1fr 90px"><span>${e.q.q.slice(0,90)}…<br><span class="mute">${e.s.id.toUpperCase()} · ${e.t.name}</span></span><span class="mute">✗ ${P[id].wrong} · ✓ ${P[id].right}</span></div>`}).join(''):'<p class="mute">Nothing yet. Answer some questions first.</p>'}],
+   return w.length?w.map(id=>{const e=X.m[id];return `<div class="tr" style="grid-template-columns:1fr 90px"><span>${(e.q.q||e.q.ask||'').slice(0,90)}…<br><span class="mute">${e.s.id.toUpperCase()} · ${e.t.name}</span></span><span class="mute">✗ ${P[id].wrong} · ✓ ${P[id].right}</span></div>`}).join(''):'<p class="mute">Nothing yet. Answer some questions first.</p>'}],
  ['Exam readiness',X=>{const {n}=examInfo(),left=X.total-X.all.a;
    return `<p>${X.total?Math.round(X.all.a/X.total*100):0}% of your question bank answered at least once.</p><p class="mute">${n} days to the exam. ${left?`About ${Math.ceil(left/Math.max(n,1))} new question${Math.ceil(left/Math.max(n,1))===1?'':'s'} a day would cover the remaining ${left}.`:'Every question has been answered at least once.'}</p>`}]
 ];
@@ -560,8 +612,8 @@ function flash(list,back,i=0,flip=false){
   const q=list[i];
   app.innerHTML=`<div class="row mute"><span>Card ${i+1} of ${list.length}</span><span>${q.topic}</span></div>
     <div class="card flip" id="c" role="button" tabindex="0">${flip
-      ?`<b>Answer: ${q.answer}. ${q.choices[q.answer]}</b><ul>${q.steps.map(s=>`<li>${s}</li>`).join('')}</ul><p class="mute">${q.layman}</p>`
-      :`<p>${q.q}</p>${stmts(q)}<p class="mute">Tap to reveal the answer</p>`}</div>
+      ?flashBack(q)
+      :qHtml(q)+'<p class="mute">Tap to reveal the answer</p>'}</div>
     <div class="row">${btn('pv','Previous').replace('<button','<button '+(i?'':'disabled'))}${btn('hm','Back')}${btn('nx','Next','pri').replace('<button','<button '+(i<list.length-1?'':'disabled'))}</div>`;
   const c=document.getElementById('c');
   c.onclick=()=>flash(list,back,i,!flip);
