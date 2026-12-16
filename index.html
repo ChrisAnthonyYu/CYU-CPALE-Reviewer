@@ -155,7 +155,29 @@ function adapt(x){
     solution:{rationale:[e['concept'],e['why this answer']].filter(Boolean),steps,why,technique:tech?{title:tech.title,headers:tech.headers,rows:tech.rows}:null,
       traps:e['exam trap']?[e['exam trap']]:[],tips:String(x.tips||'').split('\n').filter(l=>l.startsWith('- ')).map(l=>l.slice(2)).concat(x.reminder?[x.reminder]:[])}};
 }
-const loadQ=async t=>{const o=[];for(const f of t.quiz||[]){const d=await get(f,true),arr=Array.isArray(d)?d:d.questions,title=d.title||f.split('/').pop().replace(/\.json$/,'');arr.forEach(q=>o.push({...adapt(q),set:title}))}return o};
+const gh=()=>{const m=location.hostname.match(/^(.+)\.github\.io$/),r=location.pathname.split('/')[1];return m&&r?{o:m[1],r}:null};
+let treeP;
+const treePaths=()=>treeP||(treeP=(async()=>{
+  const g=gh();if(!g)return[];
+  try{const c=JSON.parse(localStorage.getItem('cpale-tree')||'null');if(c&&Date.now()-c.t<12e4)return c.p}catch(e){}
+  for(const ref of['main','HEAD']){
+    try{const r=await fetch(`https://api.github.com/repos/${g.o}/${g.r}/git/trees/${ref}?recursive=1`);if(!r.ok)continue;
+      const j=await r.json(),p=(j.tree||[]).filter(x=>x.type==='blob'&&x.path.startsWith('data/')).map(x=>x.path.slice(5));
+      try{localStorage.setItem('cpale-tree',JSON.stringify({t:Date.now(),p}))}catch(e){}return p}catch(e){}}
+  try{const c=JSON.parse(localStorage.getItem('cpale-tree')||'null');if(c)return c.p}catch(e){}
+  return[];
+})());
+const topicDir=t=>t.dir||((t.quiz&&t.quiz[0])||(t.notes&&[].concat(t.notes)[0])||'').split('/').slice(0,-1).join('/');
+const inDir=(p,dir)=>p.startsWith(dir+'/')&&!p.slice(dir.length+1).includes('/');
+const quizFiles=async t=>{const l=[...(t.quiz||[])],dir=topicDir(t);
+  if(dir)(await treePaths()).filter(p=>inDir(p,dir)&&/\.json$/i.test(p)&&!l.includes(p)).sort((x,y)=>x.localeCompare(y,undefined,{numeric:true})).forEach(p=>l.push(p));
+  return l};
+const loadQ=async t=>{const o=[];o.bad=[];
+  for(const f of await quizFiles(t)){
+    try{const d=await get(f,true),arr=Array.isArray(d)?d:d.questions,title=d.title||f.split('/').pop().replace(/\.json$/,'');
+      if(!Array.isArray(arr))throw 0;arr.forEach(q=>o.push({...adapt(q),set:title}))}
+    catch(e){o.bad.push(f.split('/').pop())}}
+  return o};
 const btn=(id,txt,cls)=>`<button ${cls?`class="${cls}"`:''} id="${id}">${txt}</button>`;
 const on=(id,f)=>{const e=document.getElementById(id);if(e)e.onclick=f};
 
@@ -281,8 +303,9 @@ async function drawMain(){
       <div class="bar"><i style="width:${Q.length?good/Q.length*100:0}%"></i></div><div class="mute">${Q.length} questions · ${a.length} answered · ${good} correct on last try</div></div>
       <div class="cards">${act('q1','Quiz','In order, with solutions')}${act('q2','Shuffled quiz','Random order')}${act('fc','Flashcards','Tap to reveal')}${act('nt','Notes','Read, annotate, upload PDFs')}${act('wr','Wrong answers ('+wr.length+')','Retry what you missed',!wr.length)}</div>`;
   }
+  if(Q.bad&&Q.bad.length)html=`<div class="card flag"><b>Could not read:</b> ${Q.bad.join(', ')}. Check for a missing comma, quote or bracket, or wait a minute if you just added it.</div>`+html;
   html=resumeCard()+html;
-  html+=`<div class="card"><h2>Your data</h2>${note?`<p><b>${note}</b></p>`:''}<div class="cards">${act('wb','Wrong-answer bank ('+w+')','Across all subjects',!w)}${act('bk','Back up progress','Download a file')}${act('rt','Restore from backup','Load a saved file')}${act('rs','Reset progress','Erase all answers')}</div>
+  html+=`<div class="card"><h2>Your data</h2>${note?`<p><b>${note}</b></p>`:''}<div class="cards">${act('wb','Wrong-answer bank ('+w+')','Across all subjects',!w)}${act('rscan','Rescan files','Find files you just added')}${act('bk','Back up progress','Download a file')}${act('rt','Restore from backup','Load a saved file')}${act('rs','Reset progress','Erase all answers')}</div>
     <input type="file" id="fi" accept=".json,application/json" hidden></div>`;
   m.innerHTML=html;note='';
   if(st){const [s0,t]=st;
@@ -293,7 +316,7 @@ async function drawMain(){
   on('dsc',()=>{clearSession();home()});
   on('wb',async()=>{const q=[];for(const s of C.subjects)for(const t of s.topics)q.push(...await loadQ(t));
     const ids=new Set(wrongIds());quiz(shuffle(q.filter(x=>ids.has(x.id))),home)});
-  on('bk',backup);on('rt',()=>document.getElementById('fi').click());
+  on('rscan',()=>{try{localStorage.removeItem('cpale-tree')}catch(e){}treeP=null;IDX=null;cache={};home()});on('bk',backup);on('rt',()=>document.getElementById('fi').click());
   document.getElementById('fi').onchange=e=>{const f=e.target.files[0];if(f)restore(f)};
   on('rs',function(){if(this.dataset.sure){P={};save();clearSession();LOG=[];put('cpale-log',LOG);home()}else{this.dataset.sure=1;this.querySelector('b').textContent='Tap again to erase'}});
 }
@@ -499,13 +522,7 @@ const loadPdfJs=()=>pdfP||(pdfP=new Promise((res,rej)=>{const s=document.createE
 const idbDo=(mode,f)=>new Promise((res,rej)=>{const r=indexedDB.open('cpale',1);r.onupgradeneeded=()=>r.result.createObjectStore('files');
   r.onerror=()=>rej(r.error);r.onsuccess=()=>{const tx=r.result.transaction('files',mode),rq=f(tx.objectStore('files'));tx.oncomplete=()=>res(rq&&rq.result);tx.onerror=()=>rej(tx.error)}});
 
-async function discover(t){
-  const first=(t.quiz&&t.quiz[0])||(t.notes&&[].concat(t.notes)[0])||'',dir=first.split('/').slice(0,-1).join('/');
-  const m=location.hostname.match(/^(.+)\.github\.io$/),repo=location.pathname.split('/')[1];
-  if(!dir||!m||!repo)return[];
-  const r=await fetch(`https://api.github.com/repos/${m[1]}/${repo}/contents/data/${dir}`);if(!r.ok)return[];
-  return(await r.json()).map(x=>x.name).filter(n=>/\.(md|pdf)$/i.test(n)).map(n=>({p:dir+'/'+n,src:'repo',name:n}));
-}
+async function discover(t){const dir=topicDir(t);if(!dir)return[];return(await treePaths()).filter(p=>inDir(p,dir)&&/\.(md|pdf)$/i.test(p)).map(p=>({p,src:'repo',name:p.split('/').pop()}))}
 
 async function notesView(s,t,back,openKey){
   app.className='wide';layers=[];padL=[];lastLayer=null;

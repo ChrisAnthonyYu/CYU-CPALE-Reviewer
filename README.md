@@ -2,7 +2,7 @@
 
 A personal, installable study app for the CPALE (Philippines). It runs in Safari on iPad and iPhone, works offline for quizzes and Markdown notes, and needs no server: it is a static site hosted on GitHub Pages, with all content stored as simple JSON, Markdown and PDF files in this repository.
 
-Last updated: December 16, 2026 (version 0.7).
+Last updated: December 16, 2026 (version 0.7.1).
 
 ---
 
@@ -61,7 +61,10 @@ Use lowercase names with hyphens and no spaces. GitHub has no "new folder" butto
 ```
 
 - Paths are relative to the `data/` folder.
-- `quiz` can list several files. They are combined into one topic.
+- **New quiz files are found automatically.** Every `.json` file in the same folder as the topic's first quiz file is loaded as part of the topic, so you only need to upload the file. Alternatively, give the topic a folder with `"dir": "far/inventories"` and leave `quiz` out.
+- `quiz` can still list files by hand (they load first, in that order). Automatically found files follow in name order (`inv-02` before `inv-10`).
+- After adding a file, wait a minute or two for GitHub Pages to publish it, then open Study and tap **Rescan files** at the bottom of the topic page.
+- A file that cannot be read (for example a missing comma) is skipped, and the topic page shows "Could not read: file name".
 - `notes` is optional. Any `.md` or `.pdf` file placed in the same folder as the topic's quiz file is also found automatically through the GitHub API (it can take a minute after you commit).
 - The six subjects are already defined in the file. Add topics under the matching subject.
 
@@ -191,6 +194,7 @@ Clearing Safari website data erases all of this, so back up first.
 - PDF viewing needs internet. Uploaded PDFs are device-only.
 - A new quiz saved over an unfinished one replaces the saved session.
 - Some "why the other choices fail" lines say "likely". They are inferred from the arithmetic of the wrong choice, not from the source.
+- Finding new files uses GitHub's public API, which allows about 60 requests per hour per network. The app asks once per two minutes at most. If it is rate-limited, files listed in `catalog.json` still load.
 - The repository is public, so anyone with the link can read the questions. Keep the link private.
 - Question `FAR_INV_043` is flagged: the PAS 2 working gives ₱817,000, which is not among the choices, while the key says C (₱835,000). Check it against your source.
 
@@ -201,6 +205,8 @@ Clearing Safari website data erases all of this, so back up first.
 | Problem | Fix |
 |---|---|
 | Blank page or "Could not load the catalog" | Open the full link (with `/CYU-CPALE-Reviewer/`). Check that `data/catalog.json` exists and is valid JSON. |
+| A new quiz file does not appear | Wait a minute for GitHub Pages, then Study, **Rescan files**. Make sure it is in the same folder as the topic's other quiz files and ends in `.json`. |
+| A topic page says "Could not read: ..." | That file has a JSON typo (missing comma, quote or bracket). Open it on GitHub, fix it and commit. |
 | A topic says it could not load its files | A path in `catalog.json` does not match the file's real path. Names are case-sensitive. |
 | Old version still showing | Close the tab, open a Private tab, or clear Safari website data (back up first). |
 | New PDF or note not appearing | Wait a minute or two for GitHub Pages to publish, then reopen Notes. |
@@ -209,6 +215,10 @@ Clearing Safari website data erases all of this, so back up first.
 ---
 
 ## 9. Changelog
+
+**0.7.1 (December 16, 2026)**
+- New quiz, notes and PDF files in a topic's folder are found automatically, with no `catalog.json` edit. Added **Rescan files**.
+- Files with typos are skipped with a visible warning instead of failing silently.
 
 **0.7 (December 16, 2026)**
 - New quiz format with full solutions: rationale, statement-format step-by-step solution, simple explanation, why the other choices fail, board traps, tips and tricks, AX-120ST calculator tips.
