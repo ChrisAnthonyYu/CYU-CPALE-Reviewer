@@ -28,16 +28,19 @@ h1{font-size:1.5rem;margin:0}
 h2{font-size:1.1rem;margin:0 0 8px}
 button{font:inherit;cursor:pointer;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:10px;padding:10px 14px;min-height:44px}
 button.pri{background:var(--acc);color:var(--accink);border-color:var(--acc)}
+button:disabled{opacity:.5;cursor:default}
 button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin:12px 0}
 .grid{display:grid;gap:10px}
 .row{display:flex;gap:10px;align-items:center;justify-content:space-between}
 .mute{color:var(--mute);font-size:.9rem}
 .stm{margin:0 0 10px;padding:8px 10px;border-left:3px solid var(--line)}
-.ch{display:flex;gap:10px;text-align:left;width:100%;margin:8px 0;align-items:flex-start}
+.ch{display:flex;gap:10px;text-align:left;width:100%;margin:8px 0;align-items:flex-start;transition:border-color .15s,background .15s}
 .ch b{min-width:1.4em}
-.ch.ok{background:var(--okbg);border-color:var(--ok)}
-.ch.bad{background:var(--badbg);border-color:var(--bad)}
+.ch.sel{border-color:var(--acc);box-shadow:inset 4px 0 0 var(--acc);background:var(--bg)}
+.ch.ok{background:var(--okbg);border-color:var(--ok);box-shadow:none}
+.ch.bad{background:var(--badbg);border-color:var(--bad);box-shadow:none}
+.sub-row{display:flex;justify-content:flex-end;margin-top:12px}
 .sol{border-top:1px solid var(--line);margin-top:12px;padding-top:12px}
 .sol ul{padding-left:20px;margin:6px 0}
 .bar{height:6px;background:var(--line);border-radius:3px;margin:8px 0}
@@ -72,7 +75,7 @@ input[type=date]{font:inherit;color:var(--ink);background:var(--bg);border:1px s
 .pw{position:relative;margin:10px auto;padding:0 var(--g);max-width:1100px}
 .pc{display:block;width:100%;height:auto;background:#fff;box-shadow:0 1px 6px rgba(0,0,0,.35)}
 
-/* Larger, blank, unlined Notepad */
+/* Larger, blank, unlined Notepad (Quiz only) */
 .padbox{position:relative;height:560px;min-height:460px;margin:10px 0;border:1px solid var(--line);border-radius:10px;background:var(--bg);overflow:hidden}
 @media(min-width:820px){.padbox{height:calc(100vh - 260px);min-height:520px}}
 
@@ -103,6 +106,10 @@ input[type=date]{font:inherit;color:var(--ink);background:var(--bg);border:1px s
 .sz{width:40px;height:40px;min-height:0;padding:0;display:grid;place-items:center}
 .sz i{display:block;background:var(--ink);border-radius:50%}
 .sz.on{border-color:var(--acc);border-width:2px;background:var(--bg)}
+
+/* Shared Context Banner for Child Questions */
+.parent-ctx{margin:0 0 12px;padding:10px 12px;border-left:3.5px solid var(--acc);background:var(--bg);border-radius:0 8px 8px 0}
+.parent-lbl{font:700 .72rem/1 system-ui,sans-serif;text-transform:uppercase;letter-spacing:.06em;color:var(--mute);margin-bottom:6px}
 
 /* Question Number Jump Grid */
 .qhdr{padding:14px 16px;margin-bottom:10px}
@@ -192,19 +199,26 @@ const save=()=>{try{localStorage.setItem('cpale-progress',JSON.stringify(P))}cat
 const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 const wrongIds=()=>Object.keys(P).filter(k=>P[k].last===false);
 const get=async(p,json)=>{if(cache[p])return cache[p];const r=await fetch('data/'+p);if(!r.ok)throw new Error(p);return cache[p]=json?await r.json():await r.text()};
+
 function adapt(x){
-  if(!Array.isArray(x.options))return x;
+  // Preserve parent linkage keys across both legacy and new schemas
+  const pid=x.parent_id||x.parentId||x.parent||x.group_id||null;
+  const ctx=x.context||x.shared_context||x.scenario||null;
+  if(!Array.isArray(x.options)){
+    return{...x,parent_id:pid,parent_ctx:ctx};
+  }
   const L='ABCDEFGH',e={};
   String(x.explanation||'').replace(/\*\*(.+?)\*\*:\s*([\s\S]*?)(?=\n\n\*\*|$)/g,(m,k,v)=>{e[k.trim().toLowerCase()]=v.trim();return m});
   const s=x.solution||{},v=s.visual||{},tb=s.tables||[],bl=v.blocks||[],why={};
   tb.forEach(t=>{if(/wrong choice/i.test(t.title))t.rows.forEach(r=>why[r[0]]=r[2])});
   const steps=bl.length?bl.map((b,i)=>({title:b.title,lines:(b.lines||[]).map(l=>({label:l.label,value:l.value,op:l.op})),result:b.result,text:v.steps&&v.steps.length===bl.length?v.steps[i].text:undefined})):(v.steps||[]);
   const tech=tb.find(t=>/technique/i.test(t.title));
-  return{id:x.id,topic:x.subtopic||x.subject,q:x.scenario_text||'',exhibit:x.financial_statement||null,adjustments:x.adjustments||null,ask:x.question,
+  return{id:x.id,parent_id:pid,parent_ctx:ctx,topic:x.subtopic||x.subject,q:x.scenario_text||'',exhibit:x.financial_statement||null,adjustments:x.adjustments||null,ask:x.question,
     choices:Object.fromEntries(x.options.map((o,i)=>[L[i],o])),answer:L[x.correctIndex],
     solution:{rationale:[e['concept'],e['why this answer']].filter(Boolean),steps,why,technique:tech?{title:tech.title,headers:tech.headers,rows:tech.rows}:null,
       traps:e['exam trap']?[e['exam trap']]:[],tips:String(x.tips||'').split('\n').filter(l=>l.startsWith('- ')).map(l=>l.slice(2)).concat(x.reminder?[x.reminder]:[])}};
 }
+
 const gh=()=>{const m=location.hostname.match(/^(.+)\.github\.io$/),r=location.pathname.split('/')[1];return m&&r?{o:m[1],r}:null};
 let treeP;
 const treePaths=()=>treeP||(treeP=(async()=>{
@@ -223,17 +237,41 @@ const quizFiles=async t=>{const l=[...(t.quiz||[])],dir=topicDir(t);
   return l};
 const prettyG=s=>s.split('/').map(x=>x.replace(/[-_]+/g,' ').replace(/\b\w/g,c=>c.toUpperCase())).join(' › ');
 
+/* Resolve parent-child questions even when shuffled, jumped to, or when JSON omits parent_id on "Using the same [Entity] data" follow-ups */
 function resolveParents(rawArr){
   const byId=Object.fromEntries(rawArr.map(q=>[q.id,q]));
-  return rawArr.map(q=>{
+  const norm=s=>String(s||'').replace(/\s+/g,' ').trim();
+  const extractEntity=txt=>{
+    const m=String(txt||'').match(/Using the same\s+([A-Z0-9][A-Za-z0-9&.,'’\-\s]{1,45}?)\s+(?:data|information|facts|scenario|figures)/i);
+    return m?m[1].trim().toLowerCase():null;
+  };
+  return rawArr.map((q,idx)=>{
     const x={...q};
+    let p=null;
     if(x.parent_id&&byId[x.parent_id]){
-      const p=byId[x.parent_id];
+      p=byId[x.parent_id];
+    }else if(!x.parent_id){
+      const ent=extractEntity(x.q)||extractEntity(x.ask);
+      if(ent){
+        for(let j=idx-1;j>=0;j--){
+          const cand=rawArr[j];
+          const candText=(cand.q||'')+' '+(cand.parent_ctx||'');
+          if(candText.toLowerCase().includes(ent)&&cand.q&&cand.q.length>40){
+            p=cand;
+            break;
+          }
+        }
+      }
+    }
+    if(p){
+      const pBody=norm(p.q);
+      const cBody=norm(x.q);
+      if(pBody&&(!cBody||!cBody.includes(pBody.slice(0,40)))){
+        x.parent_q=p.q;
+      }
       if(!x.exhibit&&p.exhibit)x.exhibit=p.exhibit;
       if(!x.adjustments&&p.adjustments)x.adjustments=p.adjustments;
-      if(p.q&&(!x.q||!x.q.includes(p.q.slice(0,30)))){
-        x.q=p.q+(x.q?'\n\n'+x.q:'');
-      }
+      if(!x.statements&&p.statements)x.statements=p.statements;
     }
     return x;
   });
@@ -258,7 +296,7 @@ document.getElementById('theme').onclick=()=>{
 };
 try{const t=localStorage.getItem('cpale-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}
 
-/* Global Top Brand Click -> Auto-saves active quiz (via put('cpale-session', S)) and goes to Dashboard */
+/* Global Top Brand Click -> Auto-saves active quiz and goes to Dashboard */
 document.getElementById('brand').onclick=()=>{
   if(S&&S.ids&&S.ids.length){
     put('cpale-session',S);
@@ -298,6 +336,16 @@ function examInfo(){let d='2027-10-30';try{d=localStorage.getItem('cpale-exam')|
 const findT=()=>{if(!sel)return null;const s=C.subjects.find(x=>x.id===sel[0]),t=s&&s.topics.find(x=>x.id===sel[1]);return t?[s,t]:null};
 const act=(id,t,sub,dis)=>`<button class="act" id="${id}" ${dis?'disabled':''}><b>${t}</b><span class="mute">${sub}</span></button>`;
 const stat=(l,v)=>`<div class="card stat"><div class="mute">${l}</div><b>${v}</b></div>`;
+
+/* Clear question annotations & notepad ink for a question (or list of questions) */
+function clearQuizInk(ids){
+  [].concat(ids||[]).forEach(id=>{
+    if(!id)return;
+    delete INK[id];
+    delete INK['p:'+id];
+  });
+  put('cpale-ink',INK);
+}
 
 /* Merge a progress object (used by both manual Restore and auto-loading data/progress.json from GitHub) */
 function mergeProgressPayload(d, sourceLabel=''){
@@ -366,7 +414,7 @@ function home(){
   ({dash,study,an:analytics}[view])();
 }
 
-/* ---------- Global Your Data Section (Moved to Dashboard) ---------- */
+/* ---------- Global Your Data Section (Dashboard) ---------- */
 function yourDataCard(){
   const w=wrongIds().length,inkCount=Object.keys(INK).length,ansCount=Object.keys(P).length;
   return`<div class="card" style="margin-top:16px">
@@ -374,7 +422,7 @@ function yourDataCard(){
       <h2 style="margin:0">Your Data &amp; Progress Sync</h2>
       <span class="mute">${ansCount} answered · ${inkCount} annotated page${inkCount===1?'':'s'} · ${LOG.length} log entries</span>
     </div>
-    <p class="mute" style="margin:0 0 10px">Back up everything (all quiz answers, mistakes, notes &amp; PDF annotations, flags, and study logs) into one global JSON file. Upload it to GitHub as <code>data/progress.json</code> to auto-sync across devices and app updates.</p>
+    <p class="mute" style="margin:0 0 10px">Back up everything (all quiz answers, mistakes, study notes annotations, flags, and study logs) into one global JSON file. Upload it to GitHub as <code>data/progress.json</code> to auto-sync across devices and app updates.</p>
     ${note?`<p><b>${note}</b></p>`:''}
     <div class="cards">
       ${act('wb','Wrong-answer bank ('+w+')','Retry missed across all subjects',!w)}
@@ -388,7 +436,7 @@ function yourDataCard(){
 }
 
 function bindYourData(){
-  on('wb',async()=>{const q=await allQ();const ids=new Set(wrongIds());quiz(shuffle(q.filter(x=>ids.has(x.id))),home)});
+  on('wb',async()=>{const q=await allQ();const ids=new Set(wrongIds());const list=shuffle(q.filter(x=>ids.has(x.id)));clearQuizInk(list.map(x=>x.id));quiz(list,home)});
   on('bk',backup);
   on('rt',()=>document.getElementById('fi').click());
   const fi=document.getElementById('fi');
@@ -403,7 +451,7 @@ function bindYourData(){
   on('rs',function(){if(this.dataset.sure){P={};save();clearSession();LOG=[];put('cpale-log',LOG);FLAGS={};put('cpale-flags',FLAGS);note='Local progress reset.';home()}else{this.dataset.sure=1;this.querySelector('b').textContent='Tap again to erase'}});
 }
 
-/* ---------- Clean Dashboard with Global Your Data ---------- */
+/* ---------- Clean Dashboard ---------- */
 async function dash(){
   const {d,n}=examInfo(),nice=new Date(d+'T00:00:00').toLocaleDateString('en-US',{year:'numeric',month:'long',day:'numeric'});
   const lines=['Small, honest reps beat last-minute cramming.','Review the misses. They are the fastest points.','One topic a day adds up faster than you think.','Accuracy first, speed second.','Show up today. Tomorrow will be easier.'];
@@ -444,14 +492,14 @@ async function dash(){
   on('go-study',()=>{view='study';home()});
   on('rsm',async()=>{const by=Object.fromEntries((await allQ()).map(q=>[q.id,q])),l=S.ids.map(id=>by[id]).filter(Boolean);
     if(!l.length){clearSession();home();return}quiz(l,home,Math.min(S.i,l.length-1),S.score,S.ans||{})});
-  on('dsc',()=>{clearSession();home()});
+  on('dsc',()=>{if(S&&S.ids)clearQuizInk(S.ids);clearSession();home()});
   bindYourData();
   const X=await metrics();if(view!=='dash')return;
   document.getElementById('stk').textContent=X.streak+' day'+(X.streak===1?'':'s');
   if(X.maxStreak>0)document.getElementById('stk-sub').textContent='Best streak: '+X.maxStreak+' day'+(X.maxStreak===1?'':'s');
 }
 
-/* ---------- Study View (Clean, without Your Data block) ---------- */
+/* ---------- Study View ---------- */
 function study(){
   const ids=['ALL',...C.subjects.map(s=>s.id)];
   V().innerHTML=`<div class="tabs">${ids.map(id=>btn('tab-'+id,id.toUpperCase(),'tab'+(id===cur?' on':''))).join('')}</div>
@@ -504,13 +552,16 @@ async function drawMain(){
   html=resumeCard()+html;
   m.innerHTML=html;
   if(st){const [s0,t]=st;
-    on('wr',()=>quiz(shuffle(wr),home));
+    on('wr',()=>{const list=shuffle(wr);clearQuizInk(list.map(x=>x.id));quiz(list,home)});
     on('nt',()=>notesView(s0,t,home));
-    flat.forEach((x,i)=>{on('sq-'+i,()=>quiz(x.qs,home));on('sr-'+i,()=>quiz(shuffle(x.qs),home))});
+    flat.forEach((x,i)=>{
+      on('sq-'+i,()=>{clearQuizInk(x.qs.map(q=>q.id));quiz(x.qs,home)});
+      on('sr-'+i,()=>{const list=shuffle(x.qs);clearQuizInk(list.map(q=>q.id));quiz(list,home)});
+    });
   }
   on('rsm',async()=>{const by=Object.fromEntries((await allQ()).map(q=>[q.id,q])),l=S.ids.map(id=>by[id]).filter(Boolean);
     if(!l.length){clearSession();home();return}quiz(l,home,Math.min(S.i,l.length-1),S.score,S.ans||{})});
-  on('dsc',()=>{clearSession();home()});
+  on('dsc',()=>{if(S&&S.ids)clearQuizInk(S.ids);clearSession();home()});
 }
 
 /* ---------- Complete Global Progress Backup & Restore ---------- */
@@ -519,7 +570,7 @@ function backup(){
   try{ex=localStorage.getItem('cpale-exam')||'';th=localStorage.getItem('cpale-theme')||''}catch(e){}
   const payload={
     app:'cpale-reviewer',
-    version:'1.1',
+    version:'1.2',
     saved:new Date().toISOString(),
     exam:ex,
     theme:th,
@@ -534,7 +585,7 @@ function backup(){
   const a=document.createElement('a');a.href=URL.createObjectURL(blob);
   a.download='progress.json';
   document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),5000);
-  note='Global backup saved as progress.json (includes all quiz history, mistakes, notes/PDF annotations, flags, and logs).';home();
+  note='Global backup saved as progress.json (includes all quiz history, mistakes, study notes annotations, flags, and logs).';home();
 }
 function restore(file){
   const r=new FileReader();
@@ -557,7 +608,11 @@ const stTable=s=>{if(!s||!s.rows)return'';const c=s.cols||['Item','Amount','How 
 const stepsHtml=st=>st&&st.length?'<ol class="stp">'+st.map(s=>typeof s==='string'?`<li>${fx(s)}</li>`:`<li><b>${fx(s.title||'')}</b>${s.text?`<div>${fx(s.text)}</div>`:''}${s.lines?`<div class="led">${s.lines.map(l=>`<div class="lr"><span class="op">${l.op||''}</span><span>${fx(l.label)}</span><span class="num">${fx(l.value)}</span></div>`).join('')}${s.result?`<div class="lr res"><span>=</span><span>${fx(s.result.label)}</span><span class="num">${fx(s.result.value)}</span></div>`:''}</div>`:''}</li>`).join('')+'</ol>':'';
 const sec=(t,b,open)=>b?`<details class="sx"${open?' open':''}><summary>${t}</summary><div class="sb">${b}</div></details>`:'';
 const whyHtml=q=>{const w=(q.solution&&q.solution.why)||{};return Object.keys(q.choices).filter(k=>k!==q.answer&&w[k]).map(k=>`<div class="why"><b>${k}</b> <span class="mute">${fx(q.choices[k])}</span><div>${fx(w[k])}</div></div>`).join('')};
-const qHtml=q=>(q.q?q.q.split('\n\n').map(p=>`<p>${p}</p>`).join(''):'')+exTable(q.exhibit)+(q.adjustments&&q.adjustments.length?ul(q.adjustments):'')+stmts(q)+(q.ask?`<p><b>${fx(q.ask)}</b></p>`:'');
+const qHtml=q=>{
+  const parentBlock=q.parent_q?`<div class="parent-ctx"><div class="parent-lbl">Shared Case / Reference Data</div>${q.parent_q.split('\n\n').map(p=>`<p style="margin:4px 0">${p}</p>`).join('')}</div>`:'';
+  const mainBody=q.q?q.q.split('\n\n').map(p=>`<p>${p}</p>`).join(''):'';
+  return parentBlock+mainBody+exTable(q.exhibit)+(q.adjustments&&q.adjustments.length?ul(q.adjustments):'')+stmts(q)+(q.ask?`<p><b>${fx(q.ask)}</b></p>`:'');
+};
 function solHtml(q,ok){
   const s=q.solution||{steps:q.steps,layman:q.layman};
   return`<div class="sol"><b>${ok?'Correct.':'Not quite. The answer is '+q.answer+'.'}</b>${q.flag?`<div class="flag">${fx(q.flag)}</div>`:''}`+
@@ -581,20 +636,23 @@ const tbHtml=extra=>`<div class="tb" id="tb">
   <button class="tbb" id="tcl">Clear</button>
   <span class="sep"></span>
   <button class="tbb" id="tfg">Touch draw: off</button>
-  ${extra}
+  ${extra||''}
   <div class="pop" id="pop" hidden></div>
 </div>`;
 
-/* ---------- Quiz Module (Without Your Data footer) ---------- */
+/* ---------- Quiz Module (With Submit Answer Button & Fresh-Start Ink Wipe on Next/Finish) ---------- */
 function quiz(list,back,i=0,score=0,ansMap={}){
   if(!list.length){back();return}
-  if(i>=list.length){clearSession();app.className='narrow';
+  if(i>=list.length){
+    clearQuizInk(list.map(x=>x.id));
+    clearSession();app.className='narrow';
     app.innerHTML=`<div class="card"><h2>Done</h2><p>You scored ${score} of ${list.length}.</p></div><div class="grid">${btn('h','Back','pri')}</div>`;on('h',back);return}
   app.className=padOn?'wide':'narrow';layers=[];padL=[];lastLayer=null;
   S={ids:list.map(q=>q.id),i,score,label:list[0].set,ans:ansMap};put('cpale-session',S);
   const q=list[i],shown=Date.now();
   const prevAns=ansMap[q.id];
   let answered=!!prevAns;
+  let selectedKey=prevAns?prevAns.picked:null;
   const pRec=P[q.id]||{right:0,wrong:0};
   const solvedCount=pRec.right+pRec.wrong;
   const subLabel=(q.sub||'FAR').toUpperCase();
@@ -637,12 +695,15 @@ function quiz(list,back,i=0,score=0,ansMap={}){
       <div class="card">
         <div class="qa" id="qa">${qHtml(q)}<canvas class="ik"></canvas></div>
         <div id="ch"></div>
+        <div class="sub-row" id="sub-wrap" ${answered?'hidden':''}>
+          <button class="pri" id="sub-ans" disabled>Submit Answer</button>
+        </div>
         <div id="sol">${prevAns?solHtml(q,prevAns.ok):''}</div>
       </div>
       <div class="card pad">
         <div class="row"><h2 style="margin:0;display:inline-flex;align-items:center;gap:6px">${padIcon}<span>Notepad</span></h2>${btn('pcl','Clear','tab')}</div>
         <div class="padbox" id="pb"><canvas class="ik"></canvas></div>
-        <div class="mute">Scratchpad saved automatically for this question.</div>
+        <div class="mute">Scratchpad for solving this question (clears on Next / Finish).</div>
       </div>
     </div>
 
@@ -657,16 +718,36 @@ function quiz(list,back,i=0,score=0,ansMap={}){
   if(i===0)document.getElementById('pv').disabled=true;
 
   const ch=document.getElementById('ch');
+  const subBtn=document.getElementById('sub-ans');
+  const subWrap=document.getElementById('sub-wrap');
+
   Object.entries(q.choices).forEach(([k,t])=>{
-    const b=document.createElement('button');b.className='ch';b.innerHTML=`<b>${k}.</b><span>${t}</span>`;
+    const b=document.createElement('button');b.className='ch';b.dataset.key=k;b.innerHTML=`<b>${k}.</b><span>${t}</span>`;
     if(prevAns){
       if(k===prevAns.picked)b.classList.add(prevAns.ok?'ok':'bad');
       if(!prevAns.ok&&k===q.answer)b.classList.add('ok');
     }
     b.onclick=()=>{
-      if(answered)return;answered=true;
-      const ok=k===q.answer;b.classList.add(ok?'ok':'bad');
-      if(!ok)[...ch.children].find(c=>c.firstChild.textContent.startsWith(q.answer)).classList.add('ok');
+      if(answered)return;
+      selectedKey=k;
+      [...ch.children].forEach(c=>c.classList.toggle('sel',c.dataset.key===k));
+      if(subBtn)subBtn.disabled=false;
+    };
+    ch.appendChild(b);
+  });
+
+  if(subBtn){
+    subBtn.onclick=()=>{
+      if(answered||!selectedKey)return;
+      answered=true;
+      const k=selectedKey;
+      const ok=k===q.answer;
+      [...ch.children].forEach(c=>{
+        c.classList.remove('sel');
+        if(c.dataset.key===k)c.classList.add(ok?'ok':'bad');
+        if(!ok&&c.dataset.key===q.answer)c.classList.add('ok');
+      });
+      if(subWrap)subWrap.hidden=true;
       const p=P[q.id]||{right:0,wrong:0};ok?p.right++:p.wrong++;p.last=ok;P[q.id]=p;save();
       ansMap[q.id]={picked:k,ok};
       const newScore=Object.values(ansMap).filter(x=>x.ok).length;
@@ -675,8 +756,7 @@ function quiz(list,back,i=0,score=0,ansMap={}){
       document.getElementById('sol').innerHTML=solHtml(q,ok);
       const qnBtn=document.getElementById('qn-'+i);if(qnBtn)qnBtn.classList.add(ok?'ok':'bad');
     };
-    ch.appendChild(b);
-  });
+  }
 
   list.forEach((_,idx)=>on('qn-'+idx,()=>{
     const curScore=Object.values(ansMap).filter(x=>x.ok).length;
@@ -692,8 +772,12 @@ function quiz(list,back,i=0,score=0,ansMap={}){
   });
   on('pv',()=>{if(i>0)quiz(list,back,i-1,Object.values(ansMap).filter(x=>x.ok).length,ansMap)});
   on('nx',()=>{
+    // Clear question annotations and notepad ink for the finished question
+    clearQuizInk(q.id);
     const curScore=Object.values(ansMap).filter(x=>x.ok).length;
     if(i+1>=list.length){
+      // Wipe all ink across the entire quiz set for a completely clean retake
+      clearQuizInk(list.map(x=>x.id));
       clearSession();app.className='narrow';
       app.innerHTML=`<div class="card"><h2>Quiz Complete</h2><p>You scored <b>${curScore}</b> of <b>${list.length}</b>.</p></div><div class="grid">${btn('h','Back to Study','pri')}</div>`;
       on('h',back);
@@ -702,7 +786,7 @@ function quiz(list,back,i=0,score=0,ansMap={}){
     }
   });
   on('sx',back);
-  on('dc',()=>{clearSession();back()});
+  on('dc',()=>{clearQuizInk(list.map(x=>x.id));clearSession();back()});
 
   const sp=document.getElementById('sp');
   on('pd',function(){padOn=!padOn;try{localStorage.setItem('cpale-padon',padOn?'1':'0')}catch(e){}
@@ -834,12 +918,12 @@ function bindTools(ask){
   on('tun',()=>{const l=tgt('canUndo');if(l){l.undo();lastLayer=l}});
   on('tre',()=>{const l=tgt('canRedo');if(l){l.redo();lastLayer=l}});
   on('tcl',function(){if(ask&&!this.dataset.sure){this.dataset.sure=1;this.textContent='Tap again to clear';return}
-    layers.forEach(l=>l.clear());this.dataset.sure='';this.textContent='Clear'});
+    layers.concat(padL).forEach(l=>l.clear());this.dataset.sure='';this.textContent='Clear'});
   on('tfg',()=>{touchDraw=!touchDraw;sv();paint()});
   paint();
 }
 
-/* ---------- Notes: Clean Topic Header + Markdown/PDF Only Cards + Side-by-Side Unlined Notepad ---------- */
+/* ---------- Notes: Clean Topic Header + Markdown/PDF Only Cards (No Notepad in Notes) ---------- */
 const getBuf=async p=>{const r=await fetch('data/'+p);if(!r.ok)throw new Error(p);return r.arrayBuffer()};
 let pdfP;
 const loadPdfJs=()=>pdfP||(pdfP=new Promise((res,rej)=>{const s=document.createElement('script');
@@ -874,7 +958,7 @@ async function notesView(s,t,back,openKey){
         ${docs.length
           ? groups.map(g=>`<h2 class="sh">${fx(g.name)}</h2><div class="note-grid">${g.items.map(d=>{
               const idx=docs.indexOf(d),isPdf=/\.pdf$/i.test(d.name),cleanTitle=prettyG(d.name.replace(/\.(md|pdf)$/i,''));
-              const inkKeys=Object.keys(INK).filter(k=>k===('n:'+d.p)||k.startsWith('n:'+d.p+'#')||k===('npad:'+d.p));
+              const inkKeys=Object.keys(INK).filter(k=>k===('n:'+d.p)||k.startsWith('n:'+d.p+'#'));
               return`<div class="note-card">
                 <div>
                   <div class="note-card-top">
@@ -900,24 +984,10 @@ async function notesView(s,t,back,openKey){
         <div class="row">${btn('alln','All Notes')}${btn('bk','Back to Topic')}</div>
         <span class="mute">${fx(cleanTitle)}</span>
       </div>
-      ${tbHtml(`<button class="tbb${padOn?' on':''}" id="npd" aria-label="Toggle Notepad">${padIcon}<span>${padOn?'Hide Notepad':'Show Notepad'}</span></button>`)}
-      <div class="qsplit${padOn?' padon':''}" id="nsp">
-        <div id="nc"></div>
-        <div class="card pad">
-          <div class="row"><h2 style="margin:0;display:inline-flex;align-items:center;gap:6px">${padIcon}<span>Notepad</span></h2>${btn('npcl','Clear','tab')}</div>
-          <div class="padbox" id="npb"><canvas class="ik"></canvas></div>
-          <div class="mute">Scratchpad saved automatically for this note.</div>
-        </div>
-      </div>`;
+      ${tbHtml('')}
+      <div id="nc"></div>`;
     on('alln',()=>{curDoc=null;render()});
     on('bk',back);
-
-    const nsp=document.getElementById('nsp');
-    on('npd',function(){padOn=!padOn;try{localStorage.setItem('cpale-padon',padOn?'1':'0')}catch(e){}
-      nsp.classList.toggle('padon',padOn);this.classList.toggle('on',padOn);
-      this.querySelector('span').textContent=padOn?'Hide Notepad':'Show Notepad'});
-    const npl=inkLayer(document.getElementById('npb'),document.querySelector('#npb canvas'),'npad:'+curDoc.p,{pad:true});
-    on('npcl',()=>npl.clear());
 
     show(curDoc);
   };

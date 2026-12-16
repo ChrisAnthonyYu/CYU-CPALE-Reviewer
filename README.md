@@ -1,20 +1,22 @@
 # CYU CPALE Reviewer
 
-A personal, installable study app for the CPALE (Philippines). It runs in Safari on iPad and iPhone, works offline for quizzes and Markdown notes, and needs no server: it is a static site hosted on GitHub Pages, with all content stored as simple JSON, Markdown, and PDF files in this repository.
+A personal, installable study app for the CPALE (Philippines). It runs in Safari on iPad and iPhone, works offline for quizzes and Markdown notes, and needs no server: it is a static site hosted on GitHub Pages, with all content stored as simple JSON, Markdown and PDF files in this repository.
 
-Last updated: December 16, 2026 (version 1.1).
+Last updated: December 17, 2026 (version 1.2).
 
 ---
 
 ## 1. What it does
 
-- **Frozen Global App Bar:** Sticky top header featuring the clickable **CYU CPALE Reviewer** home button (which automatically saves active quiz progress and annotations before returning to the Dashboard) and a **Dark / light** theme toggle.
-- **Dashboard & Global Data Sync:** Distraction-free welcome view highlighting your Study Streak, Target Exam Date, any quiz currently in progress, and a global **Your Data & Progress Sync** hub (Wrong-Answer Bank, `.json` backup/restore, GitHub file rescan, and automatic `data/progress.json` sync).
-- **Study:** Pick a subject (FAR, AFAR, MAS, AT, TAX, RFBT), then a topic. Displays organized quiz set cards (grouped by subfolder) and a dedicated Study Notes card view.
-- **Quiz with Full Solutions & Question Navigator:** Full-width quiz view with a numbered question jump grid, per-question solve history (`Solved X×`), question flagging (`Flag / Flagged`), `← Previous` / `Next →` navigation, and a toggleable side-by-side unlined Notepad (`Show Notepad` / `Hide Notepad`). Supports multi-part parent/child questions. After each answer you get the rationale, a step-by-step statement-format solution, a simple explanation, why each wrong choice fails, board traps, tips and tricks, and AX-120ST calculator keystrokes.
-- **Stylus & Annotation Tools:** Write and highlight over questions, notes, PDF pages, and scratchpads. Includes a **Straight** ruler lock for straight lines/highlights, hold-to-snap shape recognition, customizable colors/thicknesses, eraser sizing, and a `Touch draw` toggle.
-- **Study Notes:** Clean topic note cards for repository Markdown notes and PDFs with saved-annotation indicators and a toggleable side-by-side unlined Notepad.
-- **Analytics:** Coverage, accuracy, 14-day activity chart, subject/topic breakdown, weak spots, accuracy score trend, and exam readiness.
+- **Dashboard:** clean, distraction-free welcome view highlighting your Study Streak, Target Exam Date, active quiz resume card, and global **Your Data & Progress Sync** controls.
+- **Study:** pick a subject (FAR, AFAR, MAS, AT, TAX, RFBT), then a topic. Displays organized quiz set cards (grouped by subfolder) and a dedicated Study Notes card view.
+- **Quiz with Submit & Full Solutions:** select an option and tap **Submit Answer** before revealing the answer and full breakdown (rationale, statement-format step-by-step solution, simple explanation, why each wrong choice fails, board traps, tips and tricks, and AX-120ST calculator keystrokes). Includes a numbered question jump grid, question flagging, and a toggleable side-by-side unlined Notepad (`Show Notepad` / `Hide Notepad`).
+- **Parent-Child Case Inheritance:** multi-part questions (linked via `parent_id` or shared entity reference) automatically display the parent question's scenario/case details above the follow-up question.
+- **Clean Retake Reset:** advancing via `Next →`, finishing a quiz, discarding, or starting a quiz automatically wipes question annotations and scratchpad ink so every retake starts fresh.
+- **Stylus & annotation tools:** write and highlight directly over questions, Markdown notes, and PDF pages with a GoodNotes-inspired floating toolbar (`Pen`, `Highlighter`, `Eraser` with size picker, `Style`, `Straight` line lock, `Undo`, `Redo`, `Clear`, and `Touch draw` toggle). Hold still 0.35s to snap lines, arrows, boxes, and circles.
+- **Study Notes:** organized note cards for repository Markdown notes and PDFs with direct on-page stylus annotation (without the quiz scratchpad).
+- **Analytics:** coverage, accuracy, 14-day activity, weak spots, score trend, and exam readiness.
+- **Global Backup & Auto-Sync:** export all quiz progress, study notes ink, flags, and logs into `progress.json`, or upload it to `data/progress.json` on GitHub for automatic syncing across devices.
 
 ---
 
@@ -32,12 +34,12 @@ Last updated: December 16, 2026 (version 1.1).
 CYU-CPALE-Reviewer/
 ├── index.html            the whole app (HTML, CSS, JavaScript)
 ├── manifest.json         makes it installable
-├── service-worker.js     offline support
+├── service-worker.js     offline support (cache cpale-v4)
 ├── icon-180.png / icon-192.png / icon-512.png
 ├── README.md             this file
 └── data/
     ├── catalog.json      table of contents: subjects, topics, files
-    ├── progress.json     optional global backup file for cross-device auto-sync
+    ├── progress.json     optional global backup file for cross-device sync
     └── far/
         ├── ppe/
         │   ├── ppe-01.json      quiz file
@@ -58,15 +60,18 @@ Use lowercase names with hyphens and no spaces. GitHub has no "new folder" butto
 
 ## 4. Changelog
 
-**1.1 (December 16, 2026)**
-- **Frozen Top App Bar:** Renamed header to **CYU CPALE Reviewer**, locked it across all screens alongside the **Dark / light** toggle, and made the title clickable to auto-save active quizzes/annotations and return to the Dashboard.
-- **Global Data & GitHub Progress Sync:** Moved **Your Data & Progress Sync** out of individual quizzes onto the Dashboard. Standardized backups into a single global `progress.json` file (containing all quiz answers, mistakes, note/PDF annotations, scratchpads, flags, and logs) and added automatic reading/merging of `data/progress.json` on app startup and **Rescan GitHub Files**.
-- **Study Notes Streamlining:** Simplified the Notes header to show only the topic title and note count, removed the local device PDF uploader and `GITHUB SYNCED` card badges (leaving clean **Markdown** and **PDF** type tags), and added a side-by-side toggleable Notepad (`Show Notepad` / `Hide Notepad`) inside the note viewer.
-- **Expanded Unlined Scratchpad:** Removed horizontal ruled lines and increased the Notepad height across both Quiz and Notes views.
+**1.2 (December 17, 2026)**
+- **Quiz Submit Flow:** Selecting an option now highlights your choice without revealing the answer immediately; added a **Submit Answer** button to confirm and reveal the solution.
+- **Auto-Clear Quiz Ink on Next / Finish:** Question annotations and Notepad scratchpad ink are automatically cleared when tapping `Next →`, finishing a quiz, discarding, or starting a quiz so retakes always start clean (while Study Notes annotations remain saved).
+- **Study Notes Cleanup:** Removed the side-by-side Notepad from Study Notes so the scratchpad appears exclusively in the Quiz module.
+- **Parent-Child Case Inheritance Fix:** Enhanced `resolveParents()` to match both explicit `parent_id` fields and shared-data follow-up references (such as *"Using the same LONDON CORP. data..."* in `far-ppe 01` Q2 → Q3), rendering a **Shared Case / Reference Data** box directly above the follow-up question.
+- **Service Worker Cache:** Bumped cache version to `cpale-v4`.
 
-**1.0 (December 16, 2026)**
-- **Quiz Navigator & Question Flagging:** Added a numbered question jump grid (highlighting current, correct, wrong, and flagged items), per-question solve counters, a `Flag / Flagged` button, and `← Previous` / `Next →` / `Save & Close` controls.
-- **Drawing & Multi-Part Enhancements:** Added a **Straight** ruler-lock toggle and Eraser size selector to the floating annotation toolbar, plus `resolveParents()` support so sub-questions inherit shared parent scenarios and exhibits.
+**1.1 (December 16, 2026)**
+- **Global Top App Bar & Navigation:** Added frozen top bar with `CYU CPALE Reviewer` brand button (auto-saves active quiz state and returns to Dashboard) and Dark/Light toggle.
+- **Dashboard Your Data & Auto-Sync:** Moved Wrong-Answer Bank, Backup (`progress.json`), Restore, Rescan GitHub Files, and Reset Progress to the Dashboard, with automatic loading of `data/progress.json` from GitHub.
+- **Quiz Jump Grid & Flagging:** Added numbered question navigator pills, solve history counters, question flagging (`Flag / Flagged`), `← Previous` / `Next →` buttons, and `Save & Close`.
+- **Toolbar & Notes Enhancements:** Added `Straight` line-lock toggle and Eraser size options; removed Device PDF uploader from Study Notes.
 
 **0.9 (December 16, 2026)**
 - **Dashboard:** Cleaned up layout to reduce visual clutter, keeping the top header, "Welcome back" message, Study Streak card, and Target Exam Date card.
