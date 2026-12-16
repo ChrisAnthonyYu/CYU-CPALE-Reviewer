@@ -1,0 +1,2820 @@
+{
+ "title": "RFBT – Obligations: General Provisions",
+ "source": "PhilCPA",
+ "questions": [
+  {
+   "id": "RFBT_001",
+   "topic": "General Provisions - Essential Requisites of an Obligation",
+   "q": "1. The following are the requisites of an obligation, except:",
+   "choices": {
+    "A": "passive subject, debtor or obligor.",
+    "B": "active subject, creditor, or obligee.",
+    "C": "sufficient cause.",
+    "D": "subject matter."
+   },
+   "answer": "C",
+   "solution": {
+    "rationale": [
+     "Under Article 1156 of the Civil Code of the Philippines, an obligation is a juridical necessity to give, to do or not to do. The four essential requisites of an obligation are: (1) Active Subject (Creditor/Obligee) — the person entitled to demand performance; (2) Passive Subject (Debtor/Obligor) — the person bound to perform the prestation; (3) Prestation/Object/Subject Matter — the conduct required (to give, to do, or not to do); and (4) Efficient Cause/Juridical Tie (Vinculum Juris) — the legal relation created by law, contract, quasi-contract, delict, or quasi-delict.",
+     "Sufficient cause is an element required for the validity of contracts under Art. 1318 (Consent, Object, Cause). It is not an essential element of an obligation in general, as obligations arising from law, quasi-contracts, delicts, and quasi-delicts do not rely on contract causa."
+    ],
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Options",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "passive subject, debtor or obligor.",
+       "amt": "Incorrect",
+       "how": "Essential passive element who has the duty to perform the prestation."
+      },
+      {
+       "kind": "line",
+       "label": "active subject, creditor, or obligee.",
+       "amt": "Incorrect",
+       "how": "Essential active element who has the right to demand performance."
+      },
+      {
+       "kind": "line",
+       "label": "sufficient cause.",
+       "amt": "Correct",
+       "how": "Sufficient cause (or causa) is an essential requisite of a CONTRACT (Art. 1318), not a general requisite of an obligation."
+      },
+      {
+       "kind": "line",
+       "label": "subject matter.",
+       "amt": "Incorrect",
+       "how": "The prestation or object (to give, to do, or not to do) is an essential requisite."
+      }
+     ]
+    },
+    "steps": [
+     "Identify the four essential requisites of an obligation under Civil Code Art. 1156: Active Subject, Passive Subject, Prestation/Subject Matter, and Efficient Cause (Vinculum Juris).",
+     "Distinguish 'sufficient cause' (causa), which is an essential requisite of a contract under Art. 1318 rather than an obligation in general."
+    ],
+    "layman": "Sufficient cause is an essential element of a contract, not an obligation in general.",
+    "why": {
+     "A": "Passive subject, debtor or obligor is a mandatory essential element of any civil obligation.",
+     "B": "Active subject, creditor, or obligee is a mandatory essential element of any civil obligation.",
+     "D": "Subject matter (the prestation) is a mandatory essential element of any civil obligation."
+    },
+    "traps": [
+     "Candidates often confuse the requisites of a contract (Consent, Object, Cause) with the requisites of an obligation (Active subject, Passive subject, Prestation, Vinculum juris)."
+    ],
+    "tips": [
+     "Memorize the 4 elements of an obligation: Active, Passive, Prestation, Vinculum Juris.",
+     "Contrast with the 3 elements of a contract: Consent, Object, Cause."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_002",
+   "topic": "Sources of Obligations",
+   "q": "2. Obligations may arise from any of the following, except:",
+   "choices": {
+    "A": "contracts.",
+    "B": "quasi-contracts.",
+    "C": "law.",
+    "D": "prestation."
+   },
+   "answer": "D",
+   "solution": {
+    "rationale": [
+     "Article 1157 of the Civil Code explicitly establishes the exclusive sources of obligations: (1) Law, (2) Contracts, (3) Quasi-contracts, (4) Acts or omissions punished by law (Delicts/Crimes), and (5) Quasi-delicts (Torts).",
+     "Prestation is the object or subject matter of an obligation (what the debtor must give, do, or not to do). It is an essential element of an obligation, not a source of obligation."
+    ],
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Options",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "contracts.",
+       "amt": "Incorrect",
+       "how": "Valid source of obligation under Art. 1157."
+      },
+      {
+       "kind": "line",
+       "label": "quasi-contracts.",
+       "amt": "Incorrect",
+       "how": "Valid source of obligation under Art. 1157."
+      },
+      {
+       "kind": "line",
+       "label": "law.",
+       "amt": "Incorrect",
+       "how": "Valid source of obligation under Art. 1157."
+      },
+      {
+       "kind": "line",
+       "label": "prestation.",
+       "amt": "Correct",
+       "how": "Prestation is the OBJECT or conduct of the obligation itself, not a source from which an obligation arises."
+      }
+     ]
+    },
+    "steps": [
+     "Review the five exclusive sources of obligations under Civil Code Art. 1157: Law, Contracts, Quasi-contracts, Delicts, and Quasi-delicts.",
+     "Eliminate contracts, quasi-contracts, and law as valid sources, leaving prestation (an element/object of an obligation)."
+    ],
+    "layman": "Prestation is an element of an obligation, not a source of obligation.",
+    "why": {
+     "A": "Contracts are expressly listed as a source of obligations under Art. 1157.",
+     "B": "Quasi-contracts are expressly listed as a source of obligations under Art. 1157.",
+     "C": "Law is expressly listed as a source of obligations under Art. 1157."
+    },
+    "traps": [
+     "Do not confuse the sources of obligations (Art. 1157) with the elements/requisites of an obligation (Art. 1156)."
+    ],
+    "tips": [
+     "Remember the acronym LCQQD for sources of obligation: Law, Contracts, Quasi-contracts, Quasi-delicts, Delicts."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_003",
+   "topic": "Legal Obligations and Support",
+   "q": "3. These statements are presented to you for evaluation:\nStatement I - Obligations arising from law are not presumed. Hence, they must be clearly set forth in the law itself as mandatory obligations.\nStatement II - The obligation of the husband and wife to support each other is one imposed under the contract of marriage between the spouses.",
+   "choices": {
+    "A": "Both statements are true.",
+    "B": "Both statements are false.",
+    "C": "Only Statement I is true.",
+    "D": "Only Statement II is true."
+   },
+   "answer": "C",
+   "solution": {
+    "rationale": [
+     "Under Article 1158 of the Civil Code, obligations derived from law are not presumed. Only those expressly determined in the Code or in special laws are demandable, and shall be regulated by the precepts of the law which establishes them.",
+     "Statement I is true because legal obligations must be explicitly stated in statutes. Statement II is false because the duty of mutual support between spouses is an obligation imposed directly by law (Art. 195, Family Code), not by private agreement or contractual stipulation."
+    ],
+    "statement": {
+     "cols": [
+      "Statement",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Statements",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "Statement I",
+       "amt": "True",
+       "how": "Art. 1158 provides that legal obligations are never presumed; they must be expressly set forth in the Civil Code or special laws."
+      },
+      {
+       "kind": "line",
+       "label": "Statement II",
+       "amt": "False",
+       "how": "The obligation of spousal support is directly imposed by LAW (Family Code), not by the contract of marriage itself."
+      }
+     ]
+    },
+    "steps": [
+     "Evaluate Statement I under Civil Code Art. 1158: Obligations derived from law are not presumed and must be expressly determined by law (True).",
+     "Evaluate Statement II under Family Code Art. 195: Mutual support between spouses is imposed directly by law, not by contract (False)."
+    ],
+    "layman": "Spousal support is an obligation arising from law, not contract.",
+    "why": {
+     "A": "Statement II is incorrect because spousal support arises directly from law rather than contract.",
+     "B": "Statement I is true under Article 1158 of the Civil Code.",
+     "D": "Statement II is false while Statement I is true."
+    },
+    "traps": [
+     "Although marriage is a special contract, the legal duties flowing from it (support, fidelity, cohabitation) arise directly ex lege."
+    ],
+    "tips": [
+     "Legal obligations must be explicitly stated in the law; they are never implied or presumed."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_004",
+   "topic": "Contractual Obligations - Lex Contractus",
+   "q": "4. These statements are presented to you for evaluation:\nStatement I - An obligation arising from a contract shall have the force and effect of law between the parties and should be complied with in good faith.\nStatement II - Once a contract is entered into, none of the parties may withdraw from it even for a valid cause.",
+   "choices": {
+    "A": "Both statements are true.",
+    "B": "Both statements are false.",
+    "C": "Only Statement I is true.",
+    "D": "Only Statement II is true."
+   },
+   "answer": "C",
+   "solution": {
+    "rationale": [
+     "Article 1159 provides that obligations arising from contracts have the force of law between the contracting parties and should be complied with in good faith (lex contractus).",
+     "Statement I is a literal quote of Art. 1159. Statement II is false because the law permits a party to withdraw from, rescind, cancel, or annul a contract for valid causes such as breach by the other party (Art. 1191), fraud, mistake, duress, or mutual agreement."
+    ],
+    "statement": {
+     "cols": [
+      "Statement",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Statements",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "Statement I",
+       "amt": "True",
+       "how": "Expressly provided under Art. 1159 of the Civil Code (Lex Contractus)."
+      },
+      {
+       "kind": "line",
+       "label": "Statement II",
+       "amt": "False",
+       "how": "Parties may withdraw or rescind a contract for valid legal causes (e.g., breach under Art. 1191, vices of consent, mutual desistance)."
+      }
+     ]
+    },
+    "steps": [
+     "Evaluate Statement I under Civil Code Art. 1159 (Lex Contractus): Contractual obligations have the force of law between parties and must be complied with in good faith (True).",
+     "Evaluate Statement II: Parties may lawfully withdraw from or rescind a contract when valid legal causes exist (False)."
+    ],
+    "layman": "Contractual obligations can be dissolved or withdrawn from if supported by valid legal cause.",
+    "why": {
+     "A": "Statement II incorrectly asserts an absolute prohibition against contract termination even when valid legal grounds exist.",
+     "B": "Statement I is true under Article 1159 of the Civil Code.",
+     "D": "Statement II is false while Statement I is true."
+    },
+    "traps": [
+     "While contracts bind parties like law, they are not absolute; statutory remedies like resolution, rescission, and annulment allow lawful withdrawal."
+    ],
+    "tips": [
+     "Lex contractus means contract stipulations are law between parties, but subject to legal remedies for breach or invalidity."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_005",
+   "topic": "Quasi-Contracts - Definition",
+   "q": "5. A juridical relation arising from certain lawful, voluntary and unilateral acts, and which has for its purpose the payment of indemnity to the end that no one shall be unjustly enriched or benefited at the expense of another.",
+   "choices": {
+    "A": "Quasi-delict.",
+    "B": "Quasi-contract.",
+    "C": "Quasi-tradition.",
+    "D": "Quasi-obligations."
+   },
+   "answer": "B",
+   "solution": {
+    "rationale": [
+     "Under Article 2142 of the Civil Code, a quasi-contract is defined as a juridical relation arising from certain lawful, voluntary and unilateral acts to the end that no one shall be unjustly enriched or benefited at the expense of another.",
+     "The prompt provides the verbatim definition of a quasi-contract under Art. 2142."
+    ],
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Options",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "Quasi-delict.",
+       "amt": "Incorrect",
+       "how": "Arises from fault or negligence without pre-existing contractual relation (Art. 2176)."
+      },
+      {
+       "kind": "line",
+       "label": "Quasi-contract.",
+       "amt": "Correct",
+       "how": "Exact statutory definition under Art. 2142 preventing unjust enrichment."
+      },
+      {
+       "kind": "line",
+       "label": "Quasi-tradition.",
+       "amt": "Incorrect",
+       "how": "Refers to constructive delivery of incorporeal rights."
+      },
+      {
+       "kind": "line",
+       "label": "Quasi-obligations.",
+       "amt": "Incorrect",
+       "how": "Not a recognized legal category of obligations source under Art. 1157."
+      }
+     ]
+    },
+    "steps": [
+     "Match the three key elements—lawful, voluntary, and unilateral acts aimed at preventing unjust enrichment—to Civil Code Art. 2142 (Quasi-contract)."
+    ],
+    "layman": "Quasi-contracts prevent unjust enrichment resulting from lawful, voluntary, and unilateral acts.",
+    "why": {
+     "A": "Quasi-delict involves unlawful fault or negligence resulting in damage.",
+     "C": "Quasi-tradition relates to constructive delivery of incorporeal rights.",
+     "D": "Quasi-obligations is not a recognized legal source of obligations under Art. 1157."
+    },
+    "traps": [
+     "Notice the three key elements of quasi-contract: LAWFUL, VOLUNTARY, and UNILATERAL. If the act is unlawful, it is a crime or quasi-delict."
+    ],
+    "tips": [
+     "Keywords for Quasi-contract: Lawful, Voluntary, Unilateral, Prevent Unjust Enrichment."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_006",
+   "topic": "Quasi-Contracts - Negotiorum Gestio",
+   "q": "6. It is the voluntary administration of the property of another without his consent.",
+   "choices": {
+    "A": "Negotiorum gestio.",
+    "B": "Solutio indebiti.",
+    "C": "Quasi-delict.",
+    "D": "Contract."
+   },
+   "answer": "A",
+   "solution": {
+    "rationale": [
+     "Article 2144 defines negotiorum gestio as the voluntary management of the property or business of another without the knowledge or consent of the owner (gestor acts officiously).",
+     "The unauthorized, voluntary administration of neglected property without consent defines negotiorum gestio."
+    ],
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Options",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "Negotiorum gestio.",
+       "amt": "Correct",
+       "how": "Statutory definition under Art. 2144."
+      },
+      {
+       "kind": "line",
+       "label": "Solutio indebiti.",
+       "amt": "Incorrect",
+       "how": "Refers to payment by mistake when something is received without right to demand it (Art. 2154)."
+      },
+      {
+       "kind": "line",
+       "label": "Quasi-delict.",
+       "amt": "Incorrect",
+       "how": "Refers to tortious liability arising from negligence (Art. 2176)."
+      },
+      {
+       "kind": "line",
+       "label": "Contract.",
+       "amt": "Incorrect",
+       "how": "Requires bilateral meeting of minds and express/implied consent."
+      }
+     ]
+    },
+    "steps": [
+     "Identify the two principal nominate quasi-contracts: Negotiorum gestio (unauthorized management of another's property/business, Art. 2144) and Solutio indebiti (payment by mistake, Art. 2154)."
+    ],
+    "layman": "Negotiorum gestio applies only when management is undertaken without the owner's authorization.",
+    "why": {
+     "B": "Solutio indebiti is payment made by mistake.",
+     "C": "Quasi-delicts require fault or negligence.",
+     "D": "Contracts require mutual consent."
+    },
+    "traps": [
+     "If the owner gives consent (express or tacit), it ceases to be negotiorum gestio and becomes an express or implied contract of agency."
+    ],
+    "tips": [
+     "Negotiorum gestio = Officious management without consent.",
+     "Solutio indebiti = Undue payment received by mistake."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_007",
+   "topic": "Quasi-Contracts - Rules on Gestio and Government Solutio Indebiti",
+   "q": "7. These statements are presented to you for evaluation:\nStatement I - Negotiorum gestio does not apply if the officious manager has been tacitly authorized by the owner to manage or administer his business or property.\nStatement II - The Government is exempt from the application of the quasi-contract of solutio indebiti as regards overpayment of taxes made by taxpayers.",
+   "choices": {
+    "A": "Both statements are true.",
+    "B": "Both statements are false.",
+    "C": "Only Statement I is true.",
+    "D": "Only Statement II is true."
+   },
+   "answer": "C",
+   "solution": {
+    "rationale": [
+     "Negotiorum gestio requires absence of authorization. Tacit authorization creates an implied contract of agency (Art. 2144). Statement I is therefore true.",
+     "Solutio indebiti applies to all persons, including the Government. Settled jurisprudence holds that the State cannot unjustly enrich itself at the expense of taxpayers and must refund overpaid or erroneously collected taxes. Statement II is therefore false."
+    ],
+    "statement": {
+     "cols": [
+      "Statement",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Statements",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "Statement I",
+       "amt": "True",
+       "how": "Tacit authorization converts the relation into an implied agency, excluding negotiorum gestio (Art. 2144)."
+      },
+      {
+       "kind": "line",
+       "label": "Statement II",
+       "amt": "False",
+       "how": "The Government is NOT exempt from solutio indebiti; taxes paid by mistake must be refunded (Supreme Court doctrine)."
+      }
+     ]
+    },
+    "steps": [
+     "Evaluate Statement I under Art. 2144: Tacit authorization creates an implied agency, excluding negotiorum gestio (True).",
+     "Evaluate Statement II under Art. 2154 and tax jurisprudence: The Government is bound by solutio indebiti to refund erroneously paid taxes (False)."
+    ],
+    "layman": "The government is bound to return taxes paid by mistake under solutio indebiti.",
+    "why": {
+     "A": "Statement II is wrong because the government is bound by solutio indebiti principles.",
+     "B": "Statement I is true under Article 2144.",
+     "D": "Statement II is false while Statement I is true."
+    },
+    "traps": [
+     "Do not confuse government immunity from suit with government exemption from quasi-contracts. Solutio indebiti applies to government tax collection errors."
+    ],
+    "tips": [
+     "Consent converts negotiorum gestio into agency.",
+     "Solutio indebiti applies against the government in tax refunds."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_008",
+   "topic": "Quasi-Delicts - Definition",
+   "q": "8. It is a wrong committed without any pre-existing relations between the parties.",
+   "choices": {
+    "A": "Natural obligation.",
+    "B": "Quasi-delict.",
+    "C": "Quasi-contract.",
+    "D": "Crime."
+   },
+   "answer": "B",
+   "solution": {
+    "rationale": [
+     "Under Article 2176 of the Civil Code, a quasi-delict (tort) occurs when an act or omission causes damage to another, there being fault or negligence, and there is no pre-existing contractual relation between the parties.",
+     "The absence of pre-existing contractual obligations coupled with fault/negligence causing damage defines a quasi-delict."
+    ],
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Options",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "Natural obligation.",
+       "amt": "Incorrect",
+       "how": "Based on equity and natural law, not enforceable by court action."
+      },
+      {
+       "kind": "line",
+       "label": "Quasi-delict.",
+       "amt": "Correct",
+       "how": "Statutory element under Art. 2176: damage caused by fault/negligence where there is no pre-existing contractual relation."
+      },
+      {
+       "kind": "line",
+       "label": "Quasi-contract.",
+       "amt": "Incorrect",
+       "how": "Arises from lawful, voluntary, and unilateral acts."
+      },
+      {
+       "kind": "line",
+       "label": "Crime.",
+       "amt": "Incorrect",
+       "how": "An act or omission punishable by penal law (delict)."
+      }
+     ]
+    },
+    "steps": [
+     "Recall the four requisites of a quasi-delict under Civil Code Art. 2176: fault/negligence, damage, causal connection, and no pre-existing contractual relation."
+    ],
+    "layman": "Quasi-delicts require fault/negligence without pre-existing contract.",
+    "why": {
+     "A": "Natural obligations are moral duties based on equity and natural law.",
+     "C": "Quasi-contracts arise from lawful, voluntary, and unilateral acts.",
+     "D": "Crimes require penal law violations."
+    },
+    "traps": [
+     "If there is a pre-existing contract between parties, a breach generally results in culpa contractual (contractual breach), not quasi-delict (culpa aquiliana), unless the act causing damage is also an independent tortious act."
+    ],
+    "tips": [
+     "Quasi-delict requisites: 1. Fault/negligence, 2. Damage caused, 3. Causal connection, 4. NO pre-existing contractual relation."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_009",
+   "topic": "Nature and Effect of Obligations - Standard of Care",
+   "q": "9. Unless the law or the stipulations of the parties require another standard of care, every person obliged to give something is also obliged to take care of it with:",
+   "choices": {
+    "A": "extra-ordinary diligence.",
+    "B": "diligence of a father of a good family.",
+    "C": "diligence of a good father of a family.",
+    "D": "good diligence of a father of a family."
+   },
+   "answer": "C",
+   "solution": {
+    "rationale": [
+     "Article 1163 of the Civil Code states: 'Every person obliged to give something is also obliged to take care of it with the proper diligence of a good father of a family, unless the law or the stipulation of the parties requires another standard of care.'",
+     "The standard default degree of care required in preserving a determinate thing to be delivered is ordinary diligence, legally phrased as the 'diligence of a good father of a family' (bonus paterfamilias)."
+    ],
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Options",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "extra-ordinary diligence.",
+       "amt": "Incorrect",
+       "how": "Required only in specific legal cases (e.g., common carriers under Art. 1733)."
+      },
+      {
+       "kind": "line",
+       "label": "diligence of a father of a good family.",
+       "amt": "Incorrect",
+       "how": "Inaccurate wording."
+      },
+      {
+       "kind": "line",
+       "label": "diligence of a good father of a family.",
+       "amt": "Correct",
+       "how": "Exact statutory phrase under Art. 1163 (Bonus paterfamilias / ordinary diligence)."
+      },
+      {
+       "kind": "line",
+       "label": "good diligence of a father of a family.",
+       "amt": "Incorrect",
+       "how": "Inaccurate wording."
+      }
+     ]
+    },
+    "steps": [
+     "Recall the exact statutory wording of Civil Code Art. 1163: 'diligence of a good father of a family'."
+    ],
+    "layman": "Unless law or contract provides otherwise, ordinary diligence is the default standard.",
+    "why": {
+     "A": "Extraordinary diligence is required only when stipulated or expressly mandated by law (e.g., common carriers, banks).",
+     "B": "Alters the exact statutory wording ('father of a good family').",
+     "D": "Alters the exact statutory wording ('good diligence of a father of a family')."
+    },
+    "traps": [
+     "Watch out for word play in options ('father of a good family' vs 'good father of a family'). The exact law uses 'diligence of a good father of a family'."
+    ],
+    "tips": [
+     "Default standard of care = Diligence of a good father of a family (Ordinary diligence)."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_010",
+   "topic": "Personal Right vs Real Right",
+   "q": "10. The creditor has a right that is enforceable against a definite passive subject. This right is known as:",
+   "choices": {
+    "A": "personal right.",
+    "B": "real right.",
+    "C": "natural right.",
+    "D": "civil right."
+   },
+   "answer": "A",
+   "solution": {
+    "rationale": [
+     "Personal Right (Jus in personam) is the power belonging to a person to demand from another, as a definite passive subject, the fulfillment of a prestation to give, to do, or not to do.",
+     "Real Right (Jus in re) is the power belonging to a person over a specific thing, enforceable against the whole world (indefinite passive subjects)."
+    ],
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Options",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "personal right.",
+       "amt": "Correct",
+       "how": "A right enforceable only against a specific, definite passive subject (Jus in personam)."
+      },
+      {
+       "kind": "line",
+       "label": "real right.",
+       "amt": "Incorrect",
+       "how": "A right enforceable against the whole world over a specific thing (Jus in re)."
+      },
+      {
+       "kind": "line",
+       "label": "natural right.",
+       "amt": "Incorrect",
+       "how": "Rights based on natural law and equity."
+      },
+      {
+       "kind": "line",
+       "label": "civil right.",
+       "amt": "Incorrect",
+       "how": "General class of rights belonging to citizens under civil law."
+      }
+     ]
+    },
+    "steps": [
+     "Contrast personal right (enforceable against a definite passive subject/debtor) with real right (enforceable against the whole world)."
+    ],
+    "layman": "Personal rights bind a specific obligor; real rights bind the entire world.",
+    "why": {
+     "B": "Real rights bind the whole world over a specific thing.",
+     "C": "Natural rights relate to natural law and equity.",
+     "D": "Civil rights are general rights belonging to citizens under civil or constitutional law."
+    },
+    "traps": [
+     "Remember: Before delivery of a specific thing, the creditor has only a personal right against the debtor. Once delivered, the creditor acquires a real right over the thing."
+    ],
+    "tips": [
+     "Personal right = Enforceable against a DEFINITE person.",
+     "Real right = Enforceable against the WHOLE WORLD."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_011",
+   "topic": "Determinate vs Generic Things",
+   "q": "11. It is a thing that is particularly designated or physically segregated from all others of the same class.",
+   "choices": {
+    "A": "Generic thing.",
+    "B": "Indeterminate thing.",
+    "C": "Determinate thing.",
+    "D": "Real thing."
+   },
+   "answer": "C",
+   "solution": {
+    "rationale": [
+     "A determinate (or specific) thing is one that is individualized, particularly designated, or physically segregated from all others of the same class or species.",
+     "An indeterminate (or generic) thing is indicated only by its genus or species without individual specification."
+    ],
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Options",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "Generic thing.",
+       "amt": "Incorrect",
+       "how": "Refers to an object indicated only by its class/genus."
+      },
+      {
+       "kind": "line",
+       "label": "Indeterminate thing.",
+       "amt": "Incorrect",
+       "how": "Synonym for generic thing."
+      },
+      {
+       "kind": "line",
+       "label": "Determinate thing.",
+       "amt": "Correct",
+       "how": "Exact legal definition of a specific/determinate thing."
+      },
+      {
+       "kind": "line",
+       "label": "Real thing.",
+       "amt": "Incorrect",
+       "how": "Refers to immovable property."
+      }
+     ]
+    },
+    "steps": [
+     "Match the definition 'particularly designated or physically segregated from all others of the same class' to a determinate (specific) thing."
+    ],
+    "layman": "A determinate thing is specifically identified and physically segregated from its class.",
+    "why": {
+     "A": "Generic thing refers to an item defined only by its class or genus.",
+     "B": "Indeterminate thing is a synonym for generic thing.",
+     "D": "Real thing refers to immovable property."
+    },
+    "traps": [
+     "Loss of a determinate thing by fortuitous event extinguishes the obligation, but generic things never perish (genus nunquam perit)."
+    ],
+    "tips": [
+     "Determinate = Specific, unique, physically segregated.",
+     "Generic = Indeterminate, replaceable by another of the same class."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_012",
+   "topic": "Determinate Thing Example",
+   "q": "12. One of the following is a determinate thing. Which is it?",
+   "choices": {
+    "A": "a cow.",
+    "B": "a horse.",
+    "C": "a Toyota car with engine no. 12345, body no. 34890 and plate no. ABC 123.",
+    "D": "a ring with diamond embellishment."
+   },
+   "answer": "C",
+   "solution": {
+    "rationale": [
+     "A thing is determinate when it is segregated and individually specified so that it cannot be substituted by another without the consent of the creditor.",
+     "The Toyota car is specified with engine number, body number, and license plate number, making it uniquely identifiable and incapable of substitution."
+    ],
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Options",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "a cow.",
+       "amt": "Incorrect",
+       "how": "Generic; identified only by genus."
+      },
+      {
+       "kind": "line",
+       "label": "a horse.",
+       "amt": "Incorrect",
+       "how": "Generic; identified only by genus."
+      },
+      {
+       "kind": "line",
+       "label": "a Toyota car with engine no. 12345, body no. 34890 and plate no. ABC 123.",
+       "amt": "Correct",
+       "how": "Determinate; particularly identified and individualized by unique serial numbers and plate."
+      },
+      {
+       "kind": "line",
+       "label": "a ring with diamond embellishment.",
+       "amt": "Incorrect",
+       "how": "Generic; class description without specific serial/individual identification."
+      }
+     ]
+    },
+    "steps": [
+     "Inspect each option for unique identifying details (serial numbers, engine/body numbers, plate numbers) that segregate one unit from all others in its class."
+    ],
+    "layman": "Individual identification numbers make a generic object a determinate thing.",
+    "why": {
+     "A": "'A cow' is generic because any cow satisfies the description.",
+     "B": "'A horse' is generic because any horse satisfies the description.",
+     "D": "'A ring with diamond embellishment' is a class description without individual physical segregation."
+    },
+    "traps": [
+     "Even if a description sounds detailed, if it does not single out a unique physical unit (e.g., by serial number or location), it remains generic."
+    ],
+    "tips": [
+     "Look for unique identification traits (serial numbers, VIN, plate numbers, titles) to spot a determinate thing."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_013",
+   "topic": "Mora / Delay - When Demand is Necessary",
+   "q": "13. Demand must be made on the due date of the obligation in order for delay to exist in one of the following cases. Which is it?",
+   "choices": {
+    "A": "When it was stipulated by the parties that demand need not be made.",
+    "B": "When the law provides that demand need not be made.",
+    "C": "When the obligation does not indicate whether demand must be made or not on due date.",
+    "D": "When time is of the essence of the contract."
+   },
+   "answer": "C",
+   "solution": {
+    "rationale": [
+     "Under Article 1169, the general rule is: 'No demand, no delay' (Mora solvendi). Those obliged to deliver or to do something incur in delay from the time the obligee judicially or extrajudicially demands performance. Demand is NOT necessary only in four exceptional cases: (1) Express stipulation by parties, (2) Express provision of law, (3) Time is of the essence of the contract, and (4) Demand would be useless.",
+     "When the obligation is silent regarding demand, the general rule applies: extrajudicial or judicial demand MUST be made to constitute the debtor in legal delay."
+    ],
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Options",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "When it was stipulated by the parties that demand need not be made.",
+       "amt": "Incorrect",
+       "how": "Exception to demand requirement under Art. 1169(1)."
+      },
+      {
+       "kind": "line",
+       "label": "When the law provides that demand need not be made.",
+       "amt": "Incorrect",
+       "how": "Exception to demand requirement under Art. 1169(1)."
+      },
+      {
+       "kind": "line",
+       "label": "When the obligation does not indicate whether demand must be made or not on due date.",
+       "amt": "Correct",
+       "how": "General rule applies: 'No demand, no delay' (Mora solvendi requires judicial or extrajudicial demand)."
+      },
+      {
+       "kind": "line",
+       "label": "When time is of the essence of the contract.",
+       "amt": "Incorrect",
+       "how": "Exception to demand requirement under Art. 1169(2)."
+      }
+     ]
+    },
+    "steps": [
+     "Apply the general rule of Civil Code Art. 1169 ('No demand, no delay'): when an obligation is silent on demand, judicial or extrajudicial demand is required on or after due date."
+    ],
+    "layman": "If a contract is silent on demand, demand is necessary to put the debtor in delay.",
+    "why": {
+     "A": "Express stipulation dispensing with demand is a statutory exception under Art. 1169(1).",
+     "B": "Express provision of law dispensing with demand is a statutory exception under Art. 1169(1).",
+     "D": "Time being of the essence is a statutory exception under Art. 1169(2)."
+    },
+    "traps": [
+     "The mere arrival of the due date does not automatically create legal delay unless an exception under Art. 1169 applies."
+    ],
+    "tips": [
+     "General Rule: Demand is REQUIRED for legal delay.",
+     "Exceptions: Law, Stipulation, Time of essence, Useless demand."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_014",
+   "topic": "Kinds of Delay - Mora Accipiendi",
+   "q": "14. This refers to delay on the part of the creditor.",
+   "choices": {
+    "A": "mora solvendi ex re.",
+    "B": "compensatio morae.",
+    "C": "mora solvendi ex personae.",
+    "D": "mora accipiendi."
+   },
+   "answer": "D",
+   "solution": {
+    "rationale": [
+     "The three kinds of legal delay (Mora) are: (1) Mora Solvendi — delay of the debtor to perform (ex re = to give; ex persona = to do); (2) Mora Accipiendi — delay of the creditor to accept performance without just cause; and (3) Compensatio Morae — mutual delay of both parties in reciprocal obligations.",
+     "Mora accipiendi is the specific legal term for default or delay on the part of the creditor in accepting the debtor's valid tender of performance."
+    ],
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Options",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "mora solvendi ex re.",
+       "amt": "Incorrect",
+       "how": "Delay of debtor in real obligations (obligations to give)."
+      },
+      {
+       "kind": "line",
+       "label": "compensatio morae.",
+       "amt": "Incorrect",
+       "how": "Default of both parties in reciprocal obligations."
+      },
+      {
+       "kind": "line",
+       "label": "mora solvendi ex personae.",
+       "amt": "Incorrect",
+       "how": "Delay of debtor in personal obligations (obligations to do)."
+      },
+      {
+       "kind": "line",
+       "label": "mora accipiendi.",
+       "amt": "Correct",
+       "how": "Delay or default on the part of the creditor to accept performance."
+      }
+     ]
+    },
+    "steps": [
+     "Distinguish mora solvendi (debtor's delay), mora accipiendi (creditor's delay), and compensatio morae (mutual delay)."
+    ],
+    "layman": "Mora accipiendi occurs when the creditor unjustifiably refuses performance.",
+    "why": {
+     "A": "Mora solvendi ex re is delay of the debtor in obligations to give.",
+     "B": "Compensatio morae is mutual delay of both parties in reciprocal obligations.",
+     "C": "Mora solvendi ex personae is delay of the debtor in obligations to do."
+    },
+    "traps": [
+     "When the creditor incurs mora accipiendi, the debtor's risk of loss is reduced, interest stops running, and the debtor may resort to consignation."
+    ],
+    "tips": [
+     "Mora Solvendi = Debtor's delay.",
+     "Mora Accipiendi = Creditor's delay.",
+     "Compensatio Morae = Both parties' delay."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_015",
+   "topic": "Fortuitous Events - Exceptions to Exemption",
+   "q": "15. There shall be no liability for loss due to fortuitous events in one of the following cases. Which is it?",
+   "choices": {
+    "A": "When the debtor delays.",
+    "B": "When the parties so stipulated that there shall be liability even in case of loss due to fortuitous events.",
+    "C": "When the nature of the obligation requires the assumption of risks.",
+    "D": "When the obligation is to deliver a determinate thing and there was no stipulation as to the liability of the debtor in case of loss due to fortuitous events."
+   },
+   "answer": "D",
+   "solution": {
+    "rationale": [
+     "Under Article 1174, no person shall be responsible for events which could not be foreseen, or which, though foreseen, were inevitable (General Rule: Fortuitous event extinguishes obligation), except when: (1) expressly declared by law (e.g., debtor in delay), (2) expressly stipulated by parties, or (3) the nature of the obligation requires assumption of risk.",
+     "In a standard obligation to deliver a determinate thing without delay, bad faith, or special stipulation, loss by fortuitous event completely relieves the debtor of liability."
+    ],
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Options",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "When the debtor delays.",
+       "amt": "Incorrect",
+       "how": "Debtor remains liable even for fortuitous event (Art. 1165)."
+      },
+      {
+       "kind": "line",
+       "label": "When the parties so stipulated that there shall be liability even in case of loss due to fortuitous events.",
+       "amt": "Incorrect",
+       "how": "Debtor remains liable by express stipulation (Art. 1174)."
+      },
+      {
+       "kind": "line",
+       "label": "When the nature of the obligation requires the assumption of risks.",
+       "amt": "Incorrect",
+       "how": "Debtor remains liable due to risk assumption (Art. 1174)."
+      },
+      {
+       "kind": "line",
+       "label": "When the obligation is to deliver a determinate thing and there was no stipulation as to the liability of the debtor in case of loss due to fortuitous events.",
+       "amt": "Correct",
+       "how": "General Rule of Art. 1174 applies: Loss of specific thing by fortuitous event extinguishes liability."
+      }
+     ]
+    },
+    "steps": [
+     "Apply Civil Code Art. 1174: Loss of a determinate thing by fortuitous event extinguishes the obligation when none of the statutory exceptions (delay, stipulation, assumption of risk) apply."
+    ],
+    "layman": "Fortuitous events extinguish obligations to deliver specific things absent delay or contrary agreement.",
+    "why": {
+     "A": "Debtor delay makes the debtor liable even for fortuitous events under Art. 1165.",
+     "B": "Express stipulation of liability overrides the fortuitous event exemption under Art. 1174.",
+     "C": "Assumption of risk by the nature of the obligation overrides the fortuitous event exemption under Art. 1174."
+    },
+    "traps": [
+     "Always check if the object is determinate or generic. Fortuitous event never excuses generic obligations."
+    ],
+    "tips": [
+     "Fortuitous event exempts debtor EXCEPT: Law says so, Stipulation, Assumption of risk, Debtor in delay/bad faith."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_016",
+   "topic": "Remedies of Creditor against Debtor",
+   "q": "16. The following are the remedies of the creditor to pursue his claims against the debtor, except to:",
+   "choices": {
+    "A": "pursue the property owned and in possession of the debtor.",
+    "B": "exercise all the rights and bring all the actions of the debtor (accion subrogatoria).",
+    "C": "impugn the acts which the debtor may have done to defraud his creditors (accion pauliana).",
+    "D": "compel the debtor to perform the service in obligations to do."
+   },
+   "answer": "D",
+   "solution": {
+    "rationale": [
+     "Under Article 1177, creditor remedies include exact fulfillment (or substitute performance at debtor's expense), pursuing/attaching property in debtor's possession, accion subrogatoria (exercising debtor's rights/actions), and accion pauliana (impugning fraudulent acts).",
+     "In an obligation to do, the debtor cannot be physically compelled to perform the personal act, because forcing human labor constitutes involuntary servitude (Art. III, Sec. 18[2], 1987 Constitution). The remedy is substitute performance at the debtor's expense (Art. 1167) or damages."
+    ],
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Options",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "pursue the property owned and in possession of the debtor.",
+       "amt": "Incorrect",
+       "how": "Valid primary remedy under Art. 1177 (Levy/attachment)."
+      },
+      {
+       "kind": "line",
+       "label": "exercise all the rights and bring all the actions of the debtor (accion subrogatoria).",
+       "amt": "Incorrect",
+       "how": "Valid subsidiary remedy under Art. 1177."
+      },
+      {
+       "kind": "line",
+       "label": "impugn the acts which the debtor may have done to defraud his creditors (accion pauliana).",
+       "amt": "Incorrect",
+       "how": "Valid subsidiary remedy under Art. 1177."
+      },
+      {
+       "kind": "line",
+       "label": "compel the debtor to perform the service in obligations to do.",
+       "amt": "Correct",
+       "how": "PROHIBITED REMEDY: In obligations to do, personal force cannot be used to compel performance, as it violates the constitutional prohibition against involuntary servitude."
+      }
+     ]
+    },
+    "steps": [
+     "Review creditor remedies under Art. 1177 (attachment/levy, accion subrogatoria, accion pauliana) and Art. 1167 (obligations to do).",
+     "Recognize that compelling personal performance in an obligation to do violates the constitutional prohibition against involuntary servitude."
+    ],
+    "layman": "Specific performance cannot be ordered to compel personal service obligations.",
+    "why": {
+     "A": "Pursuing/attaching debtor's non-exempt property is a valid statutory remedy under Art. 1177.",
+     "B": "Accion subrogatoria is a valid subsidiary remedy under Art. 1177.",
+     "C": "Accion pauliana is a valid subsidiary remedy under Art. 1177."
+    },
+    "traps": [
+     "Specific performance is available in obligations to give, but NOT in obligations to do (personal services)."
+    ],
+    "tips": [
+     "You CANNOT compel personal performance in an obligation to DO (Involuntary servitude prohibition)."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_017",
+   "topic": "Transmissibility of Rights",
+   "q": "17. D borrowed P50,000.00 from C. C dies before he has collected the debt leaving S, his son, as heir.\nWhich of the following statements is correct?",
+   "choices": {
+    "A": "S can collect from D although D and C did not agree that the credit right will pass on to the heirs of C.",
+    "B": "S cannot collect because the credit right is personal to C.",
+    "C": "S can collect only if D and C agreed that the credit right will pass on to the heirs of C.",
+    "D": "S cannot collect because the law prohibits the transmission of the credit right."
+   },
+   "answer": "A",
+   "solution": {
+    "rationale": [
+     "Under Article 1178 of the Civil Code, subject to the laws, all rights acquired in virtue of an obligation are transmissible, if there has been no stipulation to the contrary.",
+     "Monetary credit rights from loan contracts pass automatically to the legal heirs of the creditor upon death (Art. 774, 1178). An express stipulation is not required for the heir to enforce collection."
+    ],
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Options",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "S can collect from D although D and C did not agree that the credit right will pass on to the heirs of C.",
+       "amt": "Correct",
+       "how": "Rights acquired by virtue of an obligation are transmissible by law even without stipulation (Art. 1178)."
+      },
+      {
+       "kind": "line",
+       "label": "S cannot collect because the credit right is personal to C.",
+       "amt": "Incorrect",
+       "how": "Simple monetary loan rights are not purely personal."
+      },
+      {
+       "kind": "line",
+       "label": "S can collect only if D and C agreed that the credit right will pass on to the heirs of C.",
+       "amt": "Incorrect",
+       "how": "Transmission occurs by operation of law; express agreement is unnecessary."
+      },
+      {
+       "kind": "line",
+       "label": "S cannot collect because the law prohibits the transmission of the credit right.",
+       "amt": "Incorrect",
+       "how": "The law explicitly permits transmission of credit rights under Art. 1178."
+      }
+     ]
+    },
+    "steps": [
+     "Apply Civil Code Art. 1178: Rights acquired in virtue of an obligation are transmissible to heirs by operation of law unless barred by nature, law, or stipulation."
+    ],
+    "layman": "Credit rights pass to heirs automatically without needing explicit contract clauses.",
+    "why": {
+     "B": "Monetary debt rights are property rights, not purely personal contracts (intuitu personae).",
+     "C": "Transmission occurs by operation of law without requiring an express agreement.",
+     "D": "The law explicitly favors transmissibility under Art. 1178."
+    },
+    "traps": [
+     "Rights are naturally transmissible by law. Only purely personal rights (like holding a scholarship or partnership role) die with the person."
+    ],
+    "tips": [
+     "General Rule: Rights are fully transmissible to heirs.",
+     "Exceptions: Intuitu personae nature, Stipulation, Law prohibition."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_018",
+   "topic": "Kinds of Obligations - Suspensive Condition",
+   "q": "18. D is obliged to give C a specific car if C passes the CPA Licensure Examination.\nD's obligation is an example of:",
+   "choices": {
+    "A": "a pure obligation.",
+    "B": "an obligation with a suspensive condition.",
+    "C": "an obligation with a resolutory condition.",
+    "D": "an obligation with a period."
+   },
+   "answer": "B",
+   "solution": {
+    "rationale": [
+     "A Suspensive Condition (Condition Precedent) is a future and uncertain event upon the fulfillment of which the acquisition of rights giving rise to the obligation depends (Art. 1181).",
+     "Passing the CPA exam is a future and uncertain event. The obligation to give the car remains suspended until C actually passes the exam."
+    ],
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Options",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "a pure obligation.",
+       "amt": "Incorrect",
+       "how": "Pure obligations have no condition or period and are immediately demandable."
+      },
+      {
+       "kind": "line",
+       "label": "an obligation with a suspensive condition.",
+       "amt": "Correct",
+       "how": "Passing the CPA board exam is a future and uncertain event that suspends the acquisition of rights."
+      },
+      {
+       "kind": "line",
+       "label": "an obligation with a resolutory condition.",
+       "amt": "Incorrect",
+       "how": "Resolutory conditions extinguish an existing obligation upon happening."
+      },
+      {
+       "kind": "line",
+       "label": "an obligation with a period.",
+       "amt": "Incorrect",
+       "how": "A period is a future and CERTAIN event."
+      }
+     ]
+    },
+    "steps": [
+     "Classify the event 'if C passes the CPA Licensure Examination': it is future and uncertain (condition), and its fulfillment creates/activates the obligation (suspensive)."
+    ],
+    "layman": "Passing a board exam is a future and uncertain event constituting a suspensive condition.",
+    "why": {
+     "A": "Not pure because performance depends on an uncertain future event.",
+     "C": "Not resolutory because passing the exam creates the right rather than extinguishing an existing one.",
+     "D": "Not a period because passing the exam is uncertain to happen."
+    },
+    "traps": [
+     "Condition = Future + UNCERTAIN.",
+     "Period = Future + CERTAIN to happen."
+    ],
+    "tips": [
+     "Suspensive condition = Rights are acquired ONLY WHEN event happens."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_019",
+   "topic": "Demandability of Obligations - Ex Die Period",
+   "q": "19. Which of the following obligations is not immediately demandable?",
+   "choices": {
+    "A": "Pure obligation.",
+    "B": "Obligation with a resolutory condition.",
+    "C": "Obligation with an in diem period.",
+    "D": "Obligation with an ex die period."
+   },
+   "answer": "D",
+   "solution": {
+    "rationale": [
+     "Immediately demandable obligations under Art. 1179 and 1193 include pure obligations, obligations with a resolutory condition, and obligations with a resolutory period (in diem).",
+     "An obligation with an ex die period (suspensive period) begins or takes effect only upon the arrival of a specified day or period; hence, it is NOT immediately demandable."
+    ],
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Options",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "Pure obligation.",
+       "amt": "Incorrect",
+       "how": "Immediately demandable under Art. 1179."
+      },
+      {
+       "kind": "line",
+       "label": "Obligation with a resolutory condition.",
+       "amt": "Incorrect",
+       "how": "Immediately demandable under Art. 1179."
+      },
+      {
+       "kind": "line",
+       "label": "Obligation with an in diem period.",
+       "amt": "Incorrect",
+       "how": "Demandable at once, but lapses upon arrival of the day."
+      },
+      {
+       "kind": "line",
+       "label": "Obligation with an ex die period.",
+       "amt": "Correct",
+       "how": "Suspensive term; obligation takes effect ONLY upon arrival of the day designated."
+      }
+     ]
+    },
+    "steps": [
+     "Identify which obligation has its demandability suspended until a future certain date: Obligation with an ex die (suspensive) period."
+    ],
+    "layman": "Obligations with an ex die period are suspended until the arrival of the designated date.",
+    "why": {
+     "A": "Pure obligations are immediately demandable under Art. 1179.",
+     "B": "Obligations with a resolutory condition are immediately demandable under Art. 1179.",
+     "C": "Obligations with an in diem (resolutory) period are immediately demandable until the period expires."
+    },
+    "traps": [
+     "Ex die = From a day certain (Suspensive / NOT demandable now).",
+     "In diem = Until a day certain (Resolutory / Demandable NOW)."
+    ],
+    "tips": [
+     "Ex die = Suspensive period (Wait for date).",
+     "In diem = Resolutory period (Effective now, ends on date)."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_020",
+   "topic": "Potestative Conditions - Void Obligations",
+   "q": "20. One of the following is a void obligation. Which is it?",
+   "choices": {
+    "A": "D is obliged to give C P5,000.00 if C does not go to the moon.",
+    "B": "D is obliged to give C P5,000.00 if D goes to Baguio.",
+    "C": "D is obliged to give C P5,000.00 if C goes to Baguio.",
+    "D": "D is obliged to give C P5,000.00 if D wins first prize in the sweepstakes on a ticket that he had already purchased."
+   },
+   "answer": "B",
+   "solution": {
+    "rationale": [
+     "Under Article 1182 of the Civil Code, when the fulfillment of the suspensive condition depends upon the exclusive will of the debtor, the conditional obligation shall be VOID.",
+     "'If D goes to Baguio' is a suspensive condition dependent solely on the arbitrary choice/will of the debtor (D), invalidating the entire obligation."
+    ],
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Options",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "D is obliged to give C P5,000.00 if C does not go to the moon.",
+       "amt": "Incorrect",
+       "how": "Valid obligation with a negative impossible condition; treated as pure."
+      },
+      {
+       "kind": "line",
+       "label": "D is obliged to give C P5,000.00 if D goes to Baguio.",
+       "amt": "Correct",
+       "how": "VOID under Art. 1182: Suspensive condition depending solely on the exclusive will of the DEBTOR."
+      },
+      {
+       "kind": "line",
+       "label": "D is obliged to give C P5,000.00 if C goes to Baguio.",
+       "amt": "Incorrect",
+       "how": "Valid; suspensive condition depending on the will of the CREDITOR."
+      },
+      {
+       "kind": "line",
+       "label": "D is obliged to give C P5,000.00 if D wins first prize in the sweepstakes on a ticket that he had already purchased.",
+       "amt": "Incorrect",
+       "how": "Valid; casual condition depending on CHANCE."
+      }
+     ]
+    },
+    "steps": [
+     "Apply Civil Code Art. 1182: A conditional obligation is void if its suspensive condition depends solely upon the exclusive will of the debtor (D)."
+    ],
+    "layman": "A suspensive condition dependent solely on the debtor's will voids the obligation.",
+    "why": {
+     "A": "A negative impossible condition is simply considered not written, rendering the obligation valid and pure (Art. 1183).",
+     "C": "A condition dependent on the creditor's will is valid.",
+     "D": "Winning the sweepstakes depends on chance (a casual condition), which is valid."
+    },
+    "traps": [
+     "Only suspensive conditions dependent solely on the debtor's will are void. If dependent on the creditor's will or a 3rd party/chance, it is valid."
+    ],
+    "tips": [
+     "Potestative Suspensive Debtor = VOID.",
+     "Potestative Suspensive Creditor = VALID.",
+     "Casual (Chance) = VALID."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_021",
+   "topic": "Period vs Condition - Death of a Person",
+   "q": "21. D is obliged to give C P10,000.00 if X dies.\nThis is an example of:",
+   "choices": {
+    "A": "an obligation with a suspensive condition.",
+    "B": "an obligation with a resolutory condition.",
+    "C": "an obligation with a period.",
+    "D": "a pure obligation."
+   },
+   "answer": "C",
+   "solution": {
+    "rationale": [
+     "Under Article 1193, a day certain is understood to be that which must necessarily come, although it may not be known when. Death is a certain event; every human will die.",
+     "Since X's death is inevitable, 'if X dies' represents an obligation with a period (ex die), not a condition."
+    ],
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Options",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "an obligation with a suspensive condition.",
+       "amt": "Incorrect",
+       "how": "Conditions are uncertain; death is inevitable."
+      },
+      {
+       "kind": "line",
+       "label": "an obligation with a resolutory condition.",
+       "amt": "Incorrect",
+       "how": "Death is certain, not a condition."
+      },
+      {
+       "kind": "line",
+       "label": "an obligation with a period.",
+       "amt": "Correct",
+       "how": "Death is a day certain (inevitable to happen, though time is unknown) under Art. 1193."
+      },
+      {
+       "kind": "line",
+       "label": "a pure obligation.",
+       "amt": "Incorrect",
+       "how": "Performance is deferred until death occurs."
+      }
+     ]
+    },
+    "steps": [
+     "Apply Civil Code Art. 1193: An event that must necessarily come, even if the exact date is unknown (such as death), is a 'day certain' (a period)."
+    ],
+    "layman": "Death is a certain future event and constitutes a legal period, not a condition.",
+    "why": {
+     "A": "A condition requires uncertainty as to whether the event will occur.",
+     "B": "Death is certain and does not extinguish a pre-existing obligation here.",
+     "D": "Not pure because payment is deferred until X's death."
+    },
+    "traps": [
+     "Contrast 'when X dies' (Period - death is certain) with 'if X dies of COVID-19 within 2 years' (Condition - cause and timeline make it uncertain)."
+    ],
+    "tips": [
+     "Death of a person = Period (Certain to happen).",
+     "Death from a specific cause or within a specific timeframe = Condition (Uncertain)."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_022",
+   "topic": "Period vs Condition - Physical Uncertainty",
+   "q": "22. D is obliged to give C P50,000.00 as financial assistance when the current storm leaves the Philippine Area of Responsibility.\nThis is an example of:",
+   "choices": {
+    "A": "an obligation with a suspensive condition.",
+    "B": "an obligation with a resolutory condition.",
+    "C": "an obligation with a period.",
+    "D": "a pure obligation."
+   },
+   "answer": "C",
+   "solution": {
+    "rationale": [
+     "A period is a space of time which, determining the effectivity or extinguishment of an obligation, has an arrival that is certain. A natural event in progress (like a current weather storm leaving a geographical boundary) is bound to happen inevitably.",
+     "The exit of an existing active storm from PAR is an inevitable natural event (a day certain), constituting an obligation with a period."
+    ],
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Options",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "an obligation with a suspensive condition.",
+       "amt": "Incorrect",
+       "how": "A current storm will inevitably end/leave PAR."
+      },
+      {
+       "kind": "line",
+       "label": "an obligation with a resolutory condition.",
+       "amt": "Incorrect",
+       "how": "Does not terminate an existing right."
+      },
+      {
+       "kind": "line",
+       "label": "an obligation with a period.",
+       "amt": "Correct",
+       "how": "A typhoon currently existing will inevitably dissipate or leave PAR; its occurrence/exit is a day certain."
+      },
+      {
+       "kind": "line",
+       "label": "a pure obligation.",
+       "amt": "Incorrect",
+       "how": "Demandability is suspended until the storm leaves."
+      }
+     ]
+    },
+    "steps": [
+     "Evaluate whether the exit of an already existing storm from PAR is certain to happen: yes, it is an inevitable natural event (a day certain -> period under Art. 1193)."
+    ],
+    "layman": "Events that are bound to happen naturally constitute a legal period.",
+    "why": {
+     "A": "Because the departure of the current storm is bound to happen, it lacks the uncertainty required of a condition.",
+     "B": "Does not extinguish an already demandable right.",
+     "D": "Demandability is postponed until the storm leaves PAR."
+    },
+    "traps": [
+     "Check if the event is already ongoing and guaranteed to conclude (Period) versus a speculative future event (Condition)."
+    ],
+    "tips": [
+     "Infallible natural events in progress = Period."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_023",
+   "topic": "Obligation with a Period - Means Permit",
+   "q": "23. When the debtor binds himself to pay when his means permit him to do so, the obligation is:",
+   "choices": {
+    "A": "an obligation with a resolutory condition.",
+    "B": "a pure obligation.",
+    "C": "an obligation with a suspensive condition.",
+    "D": "an obligation with a suspensive period."
+   },
+   "answer": "D",
+   "solution": {
+    "rationale": [
+     "Under Article 1180 of the Civil Code: 'When the debtor binds himself to pay when his means permit him to do so, the obligation shall be deemed to be one with a period, subject to the provisions of Article 1197 (court fixing the period).'",
+     "The law explicitly classifies 'when means permit' as an obligation with a suspensive period so that the creditor can ask the court to fix the payment duration under Art. 1197, preventing the debt from being void or indefinitely uncollectible."
+    ],
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Options",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "an obligation with a resolutory condition.",
+       "amt": "Incorrect",
+       "how": "Does not terminate obligation upon happening."
+      },
+      {
+       "kind": "line",
+       "label": "a pure obligation.",
+       "amt": "Incorrect",
+       "how": "Not immediately demandable."
+      },
+      {
+       "kind": "line",
+       "label": "an obligation with a suspensive condition.",
+       "amt": "Incorrect",
+       "how": "If it were a condition, it would be void under Art. 1182. Law explicitly reclassifies it as a period."
+      },
+      {
+       "kind": "line",
+       "label": "an obligation with a suspensive period.",
+       "amt": "Correct",
+       "how": "Article 1180 explicitly deems this as an obligation with a period (court fixes period under Art. 1197)."
+      }
+     ]
+    },
+    "steps": [
+     "Apply Civil Code Art. 1180: An undertaking to pay 'when means permit' is expressly deemed an obligation with a suspensive period, subject to court fixing under Art. 1197."
+    ],
+    "layman": "Article 1180 reclassifies 'when means permit' as an obligation with a period.",
+    "why": {
+     "A": "Does not extinguish an existing obligation.",
+     "B": "Not immediately demandable without first asking the court to fix the period.",
+     "C": "Treating it as a suspensive condition would void it under Art. 1182; Art. 1180 saves it as a period."
+    },
+    "traps": [
+     "Do not select 'suspensive condition'. Remember Art. 1180 explicitly converts 'when means permit' into an obligation with a period."
+    ],
+    "tips": [
+     "'When means permit' = Obligation with a PERIOD (Court fixes time under Art. 1197)."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_024",
+   "topic": "Benefit of the Period - Presumption",
+   "q": "24. Whenever a period is designated in an obligation, the said period shall be presumed to have been established for the benefit of:",
+   "choices": {
+    "A": "the debtor.",
+    "B": "the creditor.",
+    "C": "both the debtor and the creditor.",
+    "D": "neither of the parties."
+   },
+   "answer": "C",
+   "solution": {
+    "rationale": [
+     "Article 1196 of the Civil Code states: 'Whenever in an obligation a period is designated, it shall be presumed to have been established for the benefit of both the creditor and the debtor, unless from the tenor of the same or other circumstances it should appear that the period has been established in favor of one or of the other.'",
+     "The legal presumption is mutual benefit: the debtor cannot be forced to pay before the due date, and the creditor cannot be compelled to accept payment before the due date."
+    ],
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Options",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "the debtor.",
+       "amt": "Incorrect",
+       "how": "Common misconception; law presumes mutual benefit."
+      },
+      {
+       "kind": "line",
+       "label": "the creditor.",
+       "amt": "Incorrect",
+       "how": "Rebuttable if stipulated."
+      },
+      {
+       "kind": "line",
+       "label": "both the debtor and the creditor.",
+       "amt": "Correct",
+       "how": "Express presumption under Article 1196."
+      },
+      {
+       "kind": "line",
+       "label": "neither of the parties.",
+       "amt": "Incorrect",
+       "how": "Contradicts Art. 1196."
+      }
+     ]
+    },
+    "steps": [
+     "Apply the statutory presumption under Civil Code Art. 1196: A designated period is presumed established for the benefit of both the debtor and the creditor."
+    ],
+    "layman": "Under Article 1196, the period is presumed for the mutual benefit of both debtor and creditor.",
+    "why": {
+     "A": "Presuming benefit solely for the debtor contradicts Art. 1196.",
+     "B": "Presuming benefit solely for the creditor contradicts Art. 1196.",
+     "D": "Contradicts the express wording of Art. 1196."
+    },
+    "traps": [
+     "Unless stated otherwise, a debtor cannot compel a creditor to accept early payment because the term is presumed established for both parties' benefit."
+    ],
+    "tips": [
+     "Default rule: Period is for the benefit of BOTH debtor and creditor."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_025",
+   "topic": "Loss of the Right to Make Use of the Period",
+   "q": "25. The debtor shall lose the right to make use of the period in the following cases, except when he:",
+   "choices": {
+    "A": "becomes insolvent.",
+    "B": "violates any undertaking in consideration of which the creditor agreed to the period.",
+    "C": "attempts to abscond.",
+    "D": "does not furnish any guaranty or security to the creditor."
+   },
+   "answer": "D",
+   "solution": {
+    "rationale": [
+     "Under Article 1198, the debtor loses the right to make use of the period (obligation becomes immediately demandable) when: (1) he becomes insolvent after contracting the debt, (2) he fails to furnish the guaranties or securities which he promised, (3) securities are impaired by his own acts or lost by fortuitous event, (4) he violates any undertaking in consideration of which the period was agreed, or (5) he attempts to abscond.",
+     "Simply failing to give a guaranty does not cause forfeiture of the period unless the debtor expressly promised to provide one. Unpromised securities cannot be demanded prematurely."
+    ],
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Options",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "becomes insolvent.",
+       "amt": "Incorrect",
+       "how": "Debtor loses period under Art. 1198(1)."
+      },
+      {
+       "kind": "line",
+       "label": "violates any undertaking in consideration of which the creditor agreed to the period.",
+       "amt": "Incorrect",
+       "how": "Debtor loses period under Art. 1198(4)."
+      },
+      {
+       "kind": "line",
+       "label": "attempts to abscond.",
+       "amt": "Incorrect",
+       "how": "Debtor loses period under Art. 1198(5)."
+      },
+      {
+       "kind": "line",
+       "label": "does not furnish any guaranty or security to the creditor.",
+       "amt": "Correct",
+       "how": "Option is incomplete/false: Debtor loses period only if he PROMISED to furnish a guaranty/security and FAILED to do so (Art. 1198[2]). Merely not giving security when none was promised does not forfeit the period."
+      }
+     ]
+    },
+    "steps": [
+     "Check the five grounds for losing the benefit of the period under Civil Code Art. 1198.",
+     "Note that Art. 1198(2) requires failure to furnish guaranties or securities 'which he promised'—not merely failing to give an unpromised security."
+    ],
+    "layman": "Loss of period requires failure to furnish a security that was expressly promised.",
+    "why": {
+     "A": "Insolvency (unless security is given) forfeits the period under Art. 1198(1).",
+     "B": "Violating an undertaking in consideration of the period forfeits the period under Art. 1198(4).",
+     "C": "Attempting to abscond forfeits the period under Art. 1198(5)."
+    },
+    "traps": [
+     "Read Art. 1198(2) carefully: It requires that the debtor promised to furnish security and failed to deliver it."
+    ],
+    "tips": [
+     "Debtor loses period if he fails to furnish promised security, NOT if no security was ever required/promised."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_026",
+   "topic": "Alternative Obligations - Conversion to Simple Obligation",
+   "q": "26. An obligation ceases to be alternative and becomes a simple obligation in the following cases, except when:",
+   "choices": {
+    "A": "the debtor has communicated his choice to the creditor.",
+    "B": "the right of choice has been expressly granted to the creditor and his choice has been communicated to the debtor.",
+    "C": "among the several prestations that are due only one is practicable.",
+    "D": "three prestations are due but one of them is unlawful or impossible."
+   },
+   "answer": "D",
+   "solution": {
+    "rationale": [
+     "An alternative obligation becomes a simple obligation when: (1) the choice is communicated by the debtor (Art. 1201) or creditor (Art. 1205), or (2) only ONE prestation is practicable (Art. 1202).",
+     "If 3 prestations are due and 1 is impossible, 2 valid prestations remain. The debtor still has a choice between those 2, so the obligation remains alternative."
+    ],
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Options",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "the debtor has communicated his choice to the creditor.",
+       "amt": "Incorrect",
+       "how": "Converts alternative to simple obligation (Art. 1201)."
+      },
+      {
+       "kind": "line",
+       "label": "the right of choice has been expressly granted to the creditor and his choice has been communicated to the debtor.",
+       "amt": "Incorrect",
+       "how": "Converts alternative to simple obligation (Art. 1205)."
+      },
+      {
+       "kind": "line",
+       "label": "among the several prestations that are due only one is practicable.",
+       "amt": "Incorrect",
+       "how": "Converts alternative to simple obligation (Art. 1202)."
+      },
+      {
+       "kind": "line",
+       "label": "three prestations are due but one of them is unlawful or impossible.",
+       "amt": "Correct",
+       "how": "If 1 of 3 prestations is impossible, TWO remain available; hence it REMAINS an alternative obligation."
+      }
+     ]
+    },
+    "steps": [
+     "Check how many practicable prestations remain: 3 total minus 1 unlawful/impossible = 2 remaining prestations.",
+     "Because 2 prestations remain available for selection, the obligation stays alternative rather than becoming simple."
+    ],
+    "layman": "If multiple practicable choices remain, the obligation stays alternative.",
+    "why": {
+     "A": "Communication of choice by the debtor converts an alternative obligation into a simple one (Art. 1201).",
+     "B": "Communication of choice by the creditor converts an alternative obligation into a simple one (Art. 1205).",
+     "C": "When only one prestation is practicable, the obligation becomes simple (Art. 1202)."
+    },
+    "traps": [
+     "An obligation only becomes simple if the choices are narrowed down to EXACTLY ONE remaining prestation."
+    ],
+    "tips": [
+     "Alternative -> Simple ONLY when choices are reduced to exactly 1."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_027",
+   "topic": "Alternative Obligations - Loss when Creditor Choice",
+   "q": "27. D is obliged to give C a specific watch, a specific ring, or a specific bracelet. The parties agreed that C will have the right to choose the thing which will be given to him. Before C could make his choice, the watch and the ring are lost through D's fault, successively.\nWhat is the right of C?",
+   "choices": {
+    "A": "C may choose the delivery to him of the bracelet, or the price of the watch or the price of the ring plus damages.",
+    "B": "C cannot choose the price of the watch or the price of the ring because the said objects have already been lost.",
+    "C": "C can only choose to have the bracelet because anyway, D can still perform his obligation.",
+    "D": "C can only choose to have the delivery of the bracelet or the price of the ring which was the last item that was lost plus damages."
+   },
+   "answer": "A",
+   "solution": {
+    "rationale": [
+     "Under Article 1205(2), when choice has been expressly given to the creditor, and some items are lost through the debtor's fault before selection, the creditor may claim any of those subsisting, OR the price of ANY of the items lost through the debtor's fault, with a right to damages.",
+     "Since choice belongs to C and D destroyed 2 items by fault, C can pick the remaining bracelet, OR the price of the watch + damages, OR the price of the ring + damages."
+    ],
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Options",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "C may choose the delivery to him of the bracelet, or the price of the watch or the price of the ring plus damages.",
+       "amt": "Correct",
+       "how": "Article 1205(2) grants creditor right to select remaining item OR value of any lost items + damages."
+      },
+      {
+       "kind": "line",
+       "label": "C cannot choose the price of the watch or the price of the ring because the said objects have already been lost.",
+       "amt": "Incorrect",
+       "how": "Violates Art. 1205(2)."
+      },
+      {
+       "kind": "line",
+       "label": "C can only choose to have the bracelet because anyway, D can still perform his obligation.",
+       "amt": "Incorrect",
+       "how": "Applies only when choice belongs to debtor under Art. 1204."
+      },
+      {
+       "kind": "line",
+       "label": "C can only choose to have the delivery of the bracelet or the price of the ring which was the last item that was lost plus damages.",
+       "amt": "Incorrect",
+       "how": "Last item price restriction applies when ALL items are lost or when choice belongs to debtor."
+      }
+     ]
+    },
+    "steps": [
+     "Identify who holds the right of choice: Creditor (C).",
+     "Apply Civil Code Art. 1205(2) for loss through debtor's fault: Creditor may choose any remaining item (bracelet) or the price of ANY lost item (watch or ring) plus damages."
+    ],
+    "layman": "When choice is with the creditor, debtor's fault allows creditor to claim the value of any destroyed item.",
+    "why": {
+     "B": "Article 1205(2) expressly entitles the creditor to claim the price of lost items destroyed through the debtor's fault.",
+     "C": "Limiting recovery to the remaining item applies when the debtor holds the right of choice (Art. 1204).",
+     "D": "Restricting recovery to the last item lost applies when all objects are lost under debtor's choice (Art. 1204), not creditor's choice."
+    },
+    "traps": [
+     "Always check WHO has the right of choice! Rules under Art. 1204 (Debtor choice) differ significantly from Art. 1205 (Creditor choice)."
+    ],
+    "tips": [
+     "Creditor has choice + Debtor at fault for loss = Creditor can pick remaining item OR price of ANY lost item + damages."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_028",
+   "topic": "Facultative Obligations - Loss of Principal vs Substitute",
+   "q": "28. D is obliged to give C a specific ring. The parties agreed that D may give a specific bracelet as substitute.\nWhich of the following statements is true?",
+   "choices": {
+    "A": "If the ring is lost through a fortuitous event before substitution, the obligation is extinguished.",
+    "B": "If the bracelet is lost through a fortuitous event before substitution, the obligation is extinguished.",
+    "C": "If the ring is lost through a fortuitous event after substitution, the obligation is extinguished.",
+    "D": "If the ring is lost through the debtor's fault after substitution, the debtor shall pay damages."
+   },
+   "answer": "A",
+   "solution": {
+    "rationale": [
+     "In a facultative obligation (Art. 1206), only ONE thing (the principal) is due, while the substitute may be rendered in substitution. Before substitution, loss of the principal by fortuitous event extinguishes the obligation, whereas loss of the substitute produces no legal effect.",
+     "Before substitution occurs, the ring is the only principal item due. Its loss by fortuitous event extinguishes the obligation."
+    ],
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Statements",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "If the ring is lost through a fortuitous event before substitution, the obligation is extinguished.",
+       "amt": "Correct",
+       "how": "Before substitution, only the principal (ring) is due; loss of principal via fortuitous event extinguishes obligation (Art. 1206)."
+      },
+      {
+       "kind": "line",
+       "label": "If the bracelet is lost through a fortuitous event before substitution, the obligation is extinguished.",
+       "amt": "Incorrect",
+       "how": "Loss of substitute before substitution has NO effect on principal obligation."
+      },
+      {
+       "kind": "line",
+       "label": "If the ring is lost through a fortuitous event after substitution, the obligation is extinguished.",
+       "amt": "Incorrect",
+       "how": "After substitution, ring is no longer due; loss of ring has no effect."
+      },
+      {
+       "kind": "line",
+       "label": "If the ring is lost through the debtor's fault after substitution, the debtor shall pay damages.",
+       "amt": "Incorrect",
+       "how": "After substitution, loss of former principal causes no liability."
+      }
+     ]
+    },
+    "steps": [
+     "Identify principal (specific ring) and substitute (specific bracelet) under Civil Code Art. 1206.",
+     "Apply pre-substitution rule: loss of the principal (ring) by fortuitous event before substitution extinguishes the obligation."
+    ],
+    "layman": "Before substitution in a facultative obligation, only the loss of the principal thing matters.",
+    "why": {
+     "B": "Loss of the substitute before substitution has no effect on the principal obligation.",
+     "C": "After substitution, the bracelet becomes the sole object due, so loss of the ring has no effect.",
+     "D": "After substitution, the ring is no longer due, so its loss by D's fault incurs no liability."
+    },
+    "traps": [
+     "In facultative obligations, ALWAYS identify whether the loss occurred BEFORE or AFTER substitution."
+    ],
+    "tips": [
+     "Facultative before substitution: Principal loss counts, Substitute loss ignored."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_029",
+   "topic": "Joint Obligations - Presumption of Jointness",
+   "q": "29. A, B, C and D are obliged to give V, W, X, Y and Z P20,000.00.\nV may collect from A:",
+   "choices": {
+    "A": "P20,000.00.",
+    "B": "P5,000.00.",
+    "C": "P1,000.00.",
+    "D": "P4,000.00."
+   },
+   "answer": "C",
+   "solution": {
+    "rationale": [
+     "Under Articles 1207 and 1208, obligations are presumed JOINT when there is a concurrence of two or more debtors and/or creditors. The credit or debt is divided into as many equal shares as there are creditors or debtors (4 debtors x 5 creditors = 20 distinct debts).",
+     "Each joint creditor can collect only his proportionate share of the credit from each joint debtor's proportionate share of the debt: P20,000 / 4 debtors = P5,000 per debtor; P5,000 / 5 creditors = P1,000 collectable by V from A."
+    ],
+    "statement": {
+     "cols": [
+      "Element",
+      "Details",
+      "Amount"
+     ],
+     "title": "Computation of Joint Share",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "Total Debt",
+       "amt": "P20,000 total",
+       "how": "P20,000"
+      },
+      {
+       "kind": "line",
+       "label": "Number of Debtors",
+       "amt": "4 debtors (A, B, C, D)",
+       "how": "4"
+      },
+      {
+       "kind": "line",
+       "label": "Number of Creditors",
+       "amt": "5 creditors (V, W, X, Y, Z)",
+       "how": "5"
+      },
+      {
+       "kind": "line",
+       "label": "Total Distinct Debts",
+       "amt": "4 debtors x 5 creditors",
+       "how": "20 distinct debts"
+      },
+      {
+       "kind": "total",
+       "label": "Share of 1 Creditor (V) from 1 Debtor (A)",
+       "amt": "P20,000 / 20",
+       "how": "P1,000"
+      }
+     ]
+    },
+    "steps": [
+     {
+      "title": "Compute individual joint share per debtor-creditor pair",
+      "lines": [
+       {
+        "label": "Total debt",
+        "value": "P20,000"
+       },
+       {
+        "label": "Divide by 4 joint debtors (A, B, C, D)",
+        "value": "4",
+        "op": "÷"
+       },
+       {
+        "label": "Share per debtor",
+        "value": "P5,000"
+       },
+       {
+        "label": "Divide by 5 joint creditors (V, W, X, Y, Z)",
+        "value": "5",
+        "op": "÷"
+       }
+      ],
+      "result": {
+       "label": "Amount V may collect from A",
+       "value": "P1,000"
+      }
+     }
+    ],
+    "layman": "In pure joint obligations, divide total debt by (Number of Debtors x Number of Creditors).",
+    "why": {
+     "A": "Assumes full solidarity for all debtors and creditors.",
+     "B": "Divides total obligation by 4 debtors only (ignoring 5 joint creditors).",
+     "D": "Divides total obligation by 5 creditors only (ignoring 4 joint debtors)."
+    },
+    "traps": [
+     "Multiply the number of debtors by the number of creditors to find the total distinct joint obligations (4 x 5 = 20). Divide total debt by 20."
+    ],
+    "tips": [
+     "Joint debtors & Joint creditors formula: Share = Total Debt / (Debtors x Creditors)."
+    ],
+    "calc": [
+     "`20000 ÷ (4 × 5) =` gives 1,000."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_030",
+   "topic": "Joint Debtors and Solidary Creditors",
+   "q": "30. A, B, C and D, joint debtors, are obliged to give V, W, X, Y and Z, solidary creditors, P20,000.00.\nV may collect from B:",
+   "choices": {
+    "A": "P20,000.00.",
+    "B": "P4,000.00.",
+    "C": "P5,000.00.",
+    "D": "P1,000.00."
+   },
+   "answer": "C",
+   "solution": {
+    "rationale": [
+     "Because debtors are joint, B is liable ONLY for his personal 1/4 share of the debt (P20,000 / 4 debtors = P5,000) and cannot be held liable for the shares of A, C, or D.",
+     "Because creditors are solidary, V can collect 100% of whatever B owes (P5,000) on behalf of all creditors."
+    ],
+    "statement": {
+     "cols": [
+      "Element",
+      "Details",
+      "Amount"
+     ],
+     "title": "Computation of Mixed Share",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "Total Debt",
+       "amt": "P20,000 total",
+       "how": "P20,000"
+      },
+      {
+       "kind": "line",
+       "label": "Debtors (Joint)",
+       "amt": "4 joint debtors (A, B, C, D)",
+       "how": "Each debtor liable for 1/4"
+      },
+      {
+       "kind": "line",
+       "label": "Creditors (Solidary)",
+       "amt": "5 solidary creditors (V, W, X, Y, Z)",
+       "how": "Any 1 creditor can collect 100% of any debt"
+      },
+      {
+       "kind": "total",
+       "label": "Share collectable by V from B",
+       "amt": "P20,000 / 4 joint debtors",
+       "how": "P5,000"
+      }
+     ]
+    },
+    "steps": [
+     {
+      "title": "Compute B's joint debtor liability collectable by solidary creditor V",
+      "lines": [
+       {
+        "label": "Total debt",
+        "value": "P20,000"
+       },
+       {
+        "label": "Divide by 4 joint debtors",
+        "value": "4",
+        "op": "÷"
+       }
+      ],
+      "result": {
+       "label": "Amount V may collect from B",
+       "value": "P5,000"
+      }
+     }
+    ],
+    "layman": "Solidary creditors can collect the full joint share of any individual joint debtor.",
+    "why": {
+     "A": "Treats debtors as solidary instead of joint.",
+     "B": "Divides by 5 creditors instead of 4 debtors.",
+     "D": "Treats creditors as joint instead of solidary."
+    },
+    "traps": [
+     "Focus on the DEBTOR'S status to see how much can be demanded from him, then check the CREDITOR'S status to see how much that creditor can receive."
+    ],
+    "tips": [
+     "Joint Debtors + Solidary Creditor: Any creditor can collect 100% of ONE debtor's joint share."
+    ],
+    "calc": [
+     "`20000 ÷ 4 =` gives 5,000."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_031",
+   "topic": "Solidary Debtors and Joint Creditors",
+   "q": "31. A, B, C and D, solidary debtors, are obliged to give V, W, X, Y and Z, joint creditors, P20,000.00.\nV may collect from C:",
+   "choices": {
+    "A": "P20,000.00.",
+    "B": "P4,000.00.",
+    "C": "P5,000.00.",
+    "D": "P1,000.00."
+   },
+   "answer": "B",
+   "solution": {
+    "rationale": [
+     "Because creditors are joint, V can collect ONLY his own 1/5 share of the credit (P20,000 / 5 creditors = P4,000) and has no authority to collect for W, X, Y, or Z.",
+     "Because debtors are solidary, C can be compelled to pay 100% of V's credit share (P4,000)."
+    ],
+    "statement": {
+     "cols": [
+      "Element",
+      "Details",
+      "Amount"
+     ],
+     "title": "Computation of Mixed Share",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "Total Debt",
+       "amt": "P20,000 total",
+       "how": "P20,000"
+      },
+      {
+       "kind": "line",
+       "label": "Creditors (Joint)",
+       "amt": "5 joint creditors (V, W, X, Y, Z)",
+       "how": "Each creditor entitled to 1/5 share"
+      },
+      {
+       "kind": "line",
+       "label": "Debtors (Solidary)",
+       "amt": "4 solidary debtors (A, B, C, D)",
+       "how": "Any debtor can be compelled to pay 100% of any creditor's claim"
+      },
+      {
+       "kind": "total",
+       "label": "Share collectable by V from C",
+       "amt": "P20,000 / 5 joint creditors",
+       "how": "P4,000"
+      }
+     ]
+    },
+    "steps": [
+     {
+      "title": "Compute V's joint credit share collectable from solidary debtor C",
+      "lines": [
+       {
+        "label": "Total debt",
+        "value": "P20,000"
+       },
+       {
+        "label": "Divide by 5 joint creditors",
+        "value": "5",
+        "op": "÷"
+       }
+      ],
+      "result": {
+       "label": "Amount V may collect from C",
+       "value": "P4,000"
+      }
+     }
+    ],
+    "layman": "A joint creditor can only collect his own proportionate share from a solidary debtor.",
+    "why": {
+     "A": "Treats creditors as solidary instead of joint.",
+     "C": "Divides total obligation by 4 debtors instead of 5 creditors.",
+     "D": "Treats debtors as joint instead of solidary."
+    },
+    "traps": [
+     "Always calculate the CREDITOR'S joint share first to determine the maximum amount that specific creditor can collect."
+    ],
+    "tips": [
+     "Solidary Debtors + Joint Creditors: One joint creditor can collect ONLY his joint share from ANY solidary debtor."
+    ],
+    "calc": [
+     "`20000 ÷ 5 =` gives 4,000."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_032",
+   "topic": "Passive and Active Solidarity",
+   "q": "32. A, B, C and D, solidary debtors, are obliged to give V, W, X, Y and Z, solidary creditors, P20,000.00.\nV may collect from D:",
+   "choices": {
+    "A": "P20,000.00.",
+    "B": "P4,000.00.",
+    "C": "P5,000.00.",
+    "D": "P1,000.00."
+   },
+   "answer": "A",
+   "solution": {
+    "rationale": [
+     "In full solidarity (both active and passive solidarity under Art. 1207), ANY solidary creditor has the legal right to collect the ENTIRE obligation (P20,000) and ANY solidary debtor can be compelled to pay the ENTIRE obligation (P20,000).",
+     "V can collect the full P20,000 from D, and V then accounts to co-creditors W, X, Y, and Z for their respective shares."
+    ],
+    "statement": {
+     "cols": [
+      "Element",
+      "Details",
+      "Amount"
+     ],
+     "title": "Computation of Full Solidarity Share",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "Total Debt",
+       "amt": "P20,000 total",
+       "how": "P20,000"
+      },
+      {
+       "kind": "line",
+       "label": "Debtors (Solidary)",
+       "amt": "4 solidary debtors",
+       "how": "Each debtor liable for 100%"
+      },
+      {
+       "kind": "line",
+       "label": "Creditors (Solidary)",
+       "amt": "5 solidary creditors",
+       "how": "Each creditor entitled to 100%"
+      },
+      {
+       "kind": "total",
+       "label": "Collectable by V from D",
+       "amt": "Full total debt",
+       "how": "P20,000"
+      }
+     ]
+    },
+    "steps": [
+     "Confirm both active solidarity (creditors) and passive solidarity (debtors) under Civil Code Art. 1207, allowing 100% collection (P20,000) by V from D."
+    ],
+    "layman": "Full solidarity allows any single creditor to collect the entire debt from any single debtor.",
+    "why": {
+     "B": "Treats creditors as joint (P20,000 / 5 = P4,000).",
+     "C": "Treats debtors as joint (P20,000 / 4 = P5,000).",
+     "D": "Treats both debtors and creditors as joint (P20,000 / 20 = P1,000)."
+    },
+    "traps": [
+     "When both sides are solidary, the full balance (100%) can be collected by one creditor from one debtor."
+    ],
+    "tips": [
+     "Solidary Debtors + Solidary Creditors = 100% collectable by 1 creditor from 1 debtor."
+    ],
+    "calc": [
+     "`20000 × 100% =` gives 20,000."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_033",
+   "topic": "Solidary Obligations - Minority Defenses",
+   "q": "33. A, 25 years old; B, 35; and C, 17; are solidary debtors of X in the amount of P9,000.00.\nHow much may X collect from A?",
+   "choices": {
+    "A": "X may collect from A P9,000.00.",
+    "B": "X may collect from A P6,000.00.",
+    "C": "X may collect from A P1,000.00.",
+    "D": "X may collect nothing because the obligation is voidable, C being a minor."
+   },
+   "answer": "B",
+   "solution": {
+    "rationale": [
+     "Under Article 1222, a solidary debtor may set up defenses derived from the nature of the obligation and those personal to him, as well as defenses personally belonging to co-debtors (such as minority/incapacity of C), but ONLY as regards that part of the debt for which the co-debtor is responsible.",
+     "C's share of P3,000 (P9,000 / 3 debtors) is deducted due to C's minority defense, leaving A liable for the remaining balance of P6,000 (P9,000 - P3,000)."
+    ],
+    "statement": {
+     "cols": [
+      "Element",
+      "Details",
+      "Amount"
+     ],
+     "title": "Computation of Collectable Amount with Minor Defense",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "Total Debt",
+       "amt": "P9,000 total among A, B, C",
+       "how": "P9,000"
+      },
+      {
+       "kind": "line",
+       "label": "Share of Minor (C)",
+       "amt": "P9,000 / 3 debtors",
+       "how": "P3,000 (Protected share)"
+      },
+      {
+       "kind": "total",
+       "label": "Net Collectable from A",
+       "amt": "P9,000 - P3,000 minor share",
+       "how": "P6,000"
+      }
+     ]
+    },
+    "steps": [
+     {
+      "title": "Deduct minor C's proportionate share from the solidary debt",
+      "lines": [
+       {
+        "label": "Total solidary debt (A, B, C)",
+        "value": "P9,000"
+       },
+       {
+        "label": "Less: Minor C's 1/3 share (P9,000 ÷ 3)",
+        "value": "(P3,000)",
+        "op": "−"
+       }
+      ],
+      "result": {
+       "label": "Amount X may collect from A",
+       "value": "P6,000"
+      }
+     }
+    ],
+    "layman": "Solidary debtors can invoke a co-debtor's minority defense up to the minor's share.",
+    "why": {
+     "A": "Ignores the minor's personal defense available to co-debtor A under Art. 1222.",
+     "C": "Incorrect calculation.",
+     "D": "Falsely assumes minority of one co-debtor voids the entire obligation for adult co-debtors."
+    },
+    "traps": [
+     "Minority of one co-debtor DOES NOT void the contract for adult solidary co-debtors. It only reduces the total claim by the minor's share."
+    ],
+    "tips": [
+     "Formula for solidary debt with 1 minor co-debtor: Collectable = Total Debt - Minor's Share."
+    ],
+    "calc": [
+     "`9000 − (9000 ÷ 3) =` gives 6,000."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_034",
+   "topic": "Divisible vs Indivisible Obligations",
+   "q": "34. The following obligations are divisible, except an obligation:",
+   "choices": {
+    "A": "to give definite things.",
+    "B": "which has for its object the execution of a certain number of days of work.",
+    "C": "which has for its object the accomplishment of work by metrical units.",
+    "D": "which by its nature is susceptible of partial performance."
+   },
+   "answer": "A",
+   "solution": {
+    "rationale": [
+     "Under Article 1225 of the Civil Code, obligations to give definite things and those not susceptible of partial performance are deemed indivisible, whereas obligations having for their object the execution of a certain number of days of work, the accomplishment of work by metrical units, or analogous things susceptible of partial performance are divisible.",
+     "An obligation to give a definite (specific) thing is legally deemed INDIVISIBLE because a specific physical object cannot be delivered in partial pieces without destroying its essence."
+    ],
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Options",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "to give definite things.",
+       "amt": "Correct",
+       "how": "INDIVISIBLE under Art. 1225(1): Obligations to give definite things are deemed indivisible by law."
+      },
+      {
+       "kind": "line",
+       "label": "which has for its object the execution of a certain number of days of work.",
+       "amt": "Incorrect",
+       "how": "Deemed divisible under Art. 1225(2)."
+      },
+      {
+       "kind": "line",
+       "label": "which has for its object the accomplishment of work by metrical units.",
+       "amt": "Incorrect",
+       "how": "Deemed divisible under Art. 1225(2)."
+      },
+      {
+       "kind": "line",
+       "label": "which by its nature is susceptible of partial performance.",
+       "amt": "Incorrect",
+       "how": "General test of divisibility under Art. 1225."
+      }
+     ]
+    },
+    "steps": [
+     "Apply Civil Code Art. 1225: Obligations to give definite things are expressly classified as indivisible."
+    ],
+    "layman": "Obligations to give definite things are deemed indivisible under Article 1225.",
+    "why": {
+     "B": "Execution of a certain number of days of work is deemed divisible under Art. 1225(2).",
+     "C": "Accomplishment of work by metrical units is deemed divisible under Art. 1225(2).",
+     "D": "Susceptibility of partial performance is the statutory test for divisibility under Art. 1225(2)."
+    },
+    "traps": [
+     "Do not confuse physical divisibility of an object with legal divisibility of an obligation. Obligations to give specific/definite things are legally indivisible."
+    ],
+    "tips": [
+     "Obligation to give a DEFINITE thing = INDIVISIBLE (Art. 1225)."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_035",
+   "topic": "Obligations with a Penal Clause - Recovery Rule",
+   "q": "35. In obligations with a penal clause, the creditor as a rule may recover from the debtor in case of breach which of the following?",
+   "choices": {
+    "A": "The penalty as agreed upon, plus damages and interest.",
+    "B": "The penalty and damages.",
+    "C": "The penalty and interest.",
+    "D": "Only the penalty."
+   },
+   "answer": "D",
+   "solution": {
+    "rationale": [
+     "Under Article 1226 of the Civil Code, in obligations with a penal clause, the penalty shall substitute the indemnity for damages and the payment of interests in case of noncompliance, unless there is a stipulation to the contrary, the debtor refuses to pay the penalty, or the debtor is guilty of fraud in the fulfillment of the obligation.",
+     "As a general rule, the agreed penalty replaces damages and interest, so the creditor recovers ONLY the penalty without needing to prove actual damages."
+    ],
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Options",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "The penalty as agreed upon, plus damages and interest.",
+       "amt": "Incorrect",
+       "how": "Requires express stipulation or fraud."
+      },
+      {
+       "kind": "line",
+       "label": "The penalty and damages.",
+       "amt": "Incorrect",
+       "how": "Penalty replaces damages as general rule."
+      },
+      {
+       "kind": "line",
+       "label": "The penalty and interest.",
+       "amt": "Incorrect",
+       "how": "Penalty replaces interest as general rule."
+      },
+      {
+       "kind": "line",
+       "label": "Only the penalty.",
+       "amt": "Correct",
+       "how": "General Rule under Art. 1226: The penalty substitutes the indemnity for damages and payment of interests."
+      }
+     ]
+    },
+    "steps": [
+     "Apply the general rule of Civil Code Art. 1226: In obligations with a penal clause, the penalty substitutes for indemnity for damages and payment of interests (creditor recovers only the penalty)."
+    ],
+    "layman": "The penalty substitutes damages and interest unless fraud or contrary stipulation exists.",
+    "why": {
+     "A": "Recovering damages and interest in addition to the penalty requires express stipulation, refusal to pay penalty, or fraud.",
+     "B": "Penalty substitutes for damages as a general rule.",
+     "C": "Penalty substitutes for interest as a general rule."
+    },
+    "traps": [
+     "Remember: The penalty is presumed to cover all damages and interest unless there is stipulation, refusal to pay penalty, or fraud."
+    ],
+    "tips": [
+     "General Rule for Penal Clause: Penalty SUBSTITUTES damages and interest (Creditor gets ONLY the penalty)."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_036",
+   "topic": "Penal Clause - Nullity Effect",
+   "q": "36. These statements are presented to you for evaluation:\nStatement I - The nullity of the principal obligation carries with it the nullity of the penal clause.\nStatement II - The nullity of the penal clause does not carry with it the nullity of the principal obligation.",
+   "choices": {
+    "A": "Both statements are true.",
+    "B": "Both statements are false.",
+    "C": "Only Statement I is true.",
+    "D": "Only Statement II is true."
+   },
+   "answer": "A",
+   "solution": {
+    "rationale": [
+     "Article 1230 of the Civil Code establishes that the nullity of the principal obligation carries with it that of the penal clause, whereas the nullity of the penal clause does not carry with it that of the principal obligation.",
+     "Both statements are exact literal expressions of Article 1230, embodying the maxim accessorium sequitur naturam sui principalis (the accessory follows the principal)."
+    ],
+    "statement": {
+     "cols": [
+      "Statement",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Statements",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "Statement I",
+       "amt": "True",
+       "how": "Expressly provided under Art. 1230: Accessory follows the principal."
+      },
+      {
+       "kind": "line",
+       "label": "Statement II",
+       "amt": "True",
+       "how": "Expressly provided under Art. 1230: Nullity of accessory does not destroy the principal."
+      }
+     ]
+    },
+    "steps": [
+     "Verify Statement I under Civil Code Art. 1230: Nullity of principal obligation carries with it nullity of the penal clause (True).",
+     "Verify Statement II under Civil Code Art. 1230: Nullity of penal clause does not carry with it nullity of the principal obligation (True)."
+    ],
+    "layman": "The nullity of the principal obligation voids the penal clause, but not vice versa.",
+    "why": {
+     "B": "Both statements are verbatim rules under Article 1230.",
+     "C": "Statement II is also true under Article 1230.",
+     "D": "Statement I is also true under Article 1230."
+    },
+    "traps": [
+     "Principal void -> Accessory void. Accessory void -> Principal VALID."
+    ],
+    "tips": [
+     "Principal void = Penal clause void.",
+     "Penal clause void = Principal stays VALID."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_037",
+   "topic": "Payment by Third Person without Debtor's Knowledge",
+   "q": "37. D borrowed from C P50,000.00. The obligation is secured by a chattel mortgage on D's Toyota car. Subsequently, D paid C P20,000.00. Unknown to D, T, a third person, pays C P50,000.00 believing that D still owed C such amount.\nWhich of the following statements is correct?",
+   "choices": {
+    "A": "T can recover P50,000.00 from D. If D cannot pay, T can foreclose the mortgage on D's Toyota car.",
+    "B": "T can recover nothing from D because he paid C without the knowledge and consent of D.",
+    "C": "T can recover P30,000.00 from D. If D cannot pay, T can foreclose the mortgage on D's Toyota car.",
+    "D": "T can recover P30,000.00 from D. If D cannot pay, T cannot foreclose the mortgage on D's Toyota car."
+   },
+   "answer": "D",
+   "solution": {
+    "rationale": [
+     "Under Article 1236, whoever pays on behalf of a debtor without the debtor's knowledge or against his will can recover ONLY insofar as the payment has been beneficial to the debtor (P50,000 original debt minus P20,000 already paid by D = P30,000 actual remaining balance).",
+     "Under Article 1237, third-party payment without the debtor's knowledge does NOT produce subrogation, so T does NOT acquire accessory rights like the chattel mortgage and cannot foreclose on D's car."
+    ],
+    "statement": {
+     "cols": [
+      "Element",
+      "Details",
+      "Amount"
+     ],
+     "title": "Computation of Beneficial Reimbursement",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "Original Debt",
+       "amt": "Loan from C",
+       "how": "P50,000"
+      },
+      {
+       "kind": "line",
+       "label": "Prior Payment by Debtor (D)",
+       "amt": "D paid C directly",
+       "how": "P20,000"
+      },
+      {
+       "kind": "sub",
+       "label": "Actual Remaining Debt",
+       "amt": "P50,000 - P20,000",
+       "how": "P30,000"
+      },
+      {
+       "kind": "line",
+       "label": "Third Person Payment by T",
+       "amt": "T paid C without D's knowledge",
+       "how": "P50,000"
+      },
+      {
+       "kind": "total",
+       "label": "Beneficial Reimbursement (Art. 1236)",
+       "amt": "Extent D was benefited (Remaining debt)",
+       "how": "P30,000 (No mortgage foreclosure)"
+      }
+     ]
+    },
+    "steps": [
+     {
+      "title": "Compute beneficial reimbursement (Art. 1236) and check subrogation (Art. 1237)",
+      "lines": [
+       {
+        "label": "Original debt",
+        "value": "P50,000"
+       },
+       {
+        "label": "Less: Prior payment made by D",
+        "value": "(P20,000)",
+        "op": "−"
+       },
+       {
+        "label": "Beneficial reimbursement recoverable by T from D (Art. 1236)",
+        "value": "P30,000"
+       },
+       {
+        "label": "Subrogation to chattel mortgage without D's knowledge (Art. 1237)",
+        "value": "No subrogation"
+       }
+      ],
+      "result": {
+       "label": "T's legal rights",
+       "value": "Recover P30,000 from D; cannot foreclose mortgage"
+      }
+     }
+    ],
+    "layman": "Third-party payment without debtor knowledge denies subrogation to mortgage securities.",
+    "why": {
+     "A": "Assumes full P50,000 reimbursement and subrogation despite lack of debtor knowledge.",
+     "B": "Ignores the beneficial reimbursement rule under Art. 1236.",
+     "C": "Correct reimbursement amount (P30,000) but erroneously grants subrogation to foreclose the mortgage."
+    },
+    "traps": [
+     "Payment WITHOUT debtor consent = Beneficial reimbursement ONLY (No subrogation, no mortgage foreclosure). Payment WITH debtor consent = Full reimbursement AND subrogation."
+    ],
+    "tips": [
+     "Payment without debtor knowledge: Recover ONLY extent benefited; NO subrogation to mortgage/guaranty."
+    ],
+    "calc": [
+     "`50000 − 20000 =` gives 30,000 beneficial reimbursement."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_038",
+   "topic": "Payment by Cession - Characteristics",
+   "q": "38. The following statements concerning payment by cession are true, except one. Which is it?",
+   "choices": {
+    "A": "The creditors become the owners of the properties of the debtor that were ceded to them.",
+    "B": "Payment by cession extinguishes the obligations only to the extent covered by the proceeds of the sale of the debtor's properties.",
+    "C": "The debtor must be insolvent.",
+    "D": "Cession affects all the properties of the debtor except those exempt from execution."
+   },
+   "answer": "A",
+   "solution": {
+    "rationale": [
+     "Under Article 1255, Payment by Cession involves an insolvent debtor assigning all non-exempt property to multiple creditors so they may sell the goods and apply the net proceeds toward their credits.",
+     "In cession, creditors do NOT become owners of the ceded properties; they merely acquire authorization to sell the properties and apply the proceeds to their credits (transfer of ownership occurs in dacion en pago, not cession)."
+    ],
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Options",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "The creditors become the owners of the properties of the debtor that were ceded to them.",
+       "amt": "Correct (EXCEPTION)",
+       "how": "FALSE statement: In cession, creditors do NOT acquire ownership; they receive only the authorization to SELL the properties and apply proceeds to debts."
+      },
+      {
+       "kind": "line",
+       "label": "Payment by cession extinguishes the obligations only to the extent covered by the proceeds of the sale of the debtor's properties.",
+       "amt": "Incorrect",
+       "how": "True characteristic under Art. 1255."
+      },
+      {
+       "kind": "line",
+       "label": "The debtor must be insolvent.",
+       "amt": "Incorrect",
+       "how": "True requisite of payment by cession."
+      },
+      {
+       "kind": "line",
+       "label": "Cession affects all the properties of the debtor except those exempt from execution.",
+       "amt": "Incorrect",
+       "how": "True characteristic under Art. 1255."
+      }
+     ]
+    },
+    "steps": [
+     "Contrast dacion en pago (transfers ownership of specific property to creditor) with payment by cession under Art. 1255 (grants creditors authority to sell insolvent debtor's non-exempt assets without transferring ownership)."
+    ],
+    "layman": "Payment by cession grants authority to sell property without transferring ownership.",
+    "why": {
+     "B": "True statement under Art. 1255 — cession extinguishes obligations only up to the net proceeds of sale unless stipulated otherwise.",
+     "C": "True requisite — payment by cession presupposes insolvency of the debtor.",
+     "D": "True statement — cession covers all non-exempt properties of the debtor."
+    },
+    "traps": [
+     "Dacion en pago = Ownership IS transferred. Payment by Cession = Ownership is NOT transferred (Creditors get authority to sell only)."
+    ],
+    "tips": [
+     "Dacion en Pago = Ownership transferred to 1 creditor.",
+     "Payment by Cession = Power to sell given to multiple creditors (NO ownership transfer)."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_039",
+   "topic": "Extraordinary Inflation - Adjusted Computation",
+   "q": "39. D obtained from ABC Bank a loan of P12,000,000.00 payable at the end of 10 years. Before maturity, an extraordinary inflation supervened causing the value of the debt to fall to P4,000,000.00 on the date of maturity.\nOn due date, D must pay ABC Bank:",
+   "choices": {
+    "A": "P12,000,000.00.",
+    "B": "P4,000,000.00.",
+    "C": "P36,000,000.00.",
+    "D": "P3,000,000.00."
+   },
+   "answer": "C",
+   "solution": {
+    "rationale": [
+     "Under Article 1250 of the Civil Code, in case an extraordinary inflation or deflation of the currency stipulated should supervene, the value of the currency at the time of the establishment of the obligation shall be the basis of payment, unless there is an agreement to the contrary.",
+     "Because the value of P12,000,000 fell to P4,000,000 (a 3x inflation factor = P12,000,000 / P4,000,000), D must pay P12,000,000 × 3 = P36,000,000 on due date to preserve the original purchasing power."
+    ],
+    "statement": {
+     "cols": [
+      "Item",
+      "Given / Basis",
+      "Correct Amount"
+     ],
+     "title": "Extraordinary Inflation Computation",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "Principal Loan",
+       "amt": "P12,000,000 given",
+       "how": "P12,000,000"
+      },
+      {
+       "kind": "line",
+       "label": "Purchasing Power Ratio",
+       "amt": "P12,000,000 / P4,000,000",
+       "how": "3.0x Inflation Factor"
+      },
+      {
+       "kind": "total",
+       "label": "Adjusted Payment (Art. 1250)",
+       "amt": "P12,000,000 × 3",
+       "how": "P36,000,000"
+      }
+     ]
+    },
+    "steps": [
+     {
+      "title": "Compute adjusted payment under Civil Code Art. 1250",
+      "lines": [
+       {
+        "label": "Original debt established",
+        "value": "P12,000,000"
+       },
+       {
+        "label": "Inflation factor (P12,000,000 ÷ P4,000,000)",
+        "value": "3",
+        "op": "×"
+       }
+      ],
+      "result": {
+       "label": "Amount D must pay ABC Bank on due date",
+       "value": "P36,000,000"
+      }
+     }
+    ],
+    "layman": "Article 1250 adjusts nominal payments in extraordinary inflation to reflect original purchasing power.",
+    "why": {
+     "A": "Ignores the extraordinary inflation adjustment under Art. 1250.",
+     "B": "Pays the depreciated purchasing power value instead of restoring original purchasing power.",
+     "D": "Divides P12,000,000 by 4 instead of multiplying by 3."
+    },
+    "traps": [
+     "In extraordinary inflation, the nominal payment INCREASES to compensate for lost purchasing power."
+    ],
+    "tips": [
+     "Extraordinary Inflation Formula: Payment = Principal x (Original Value / New Value)."
+    ],
+    "calc": [
+     "`12000000 × (12000000 ÷ 4000000) =` gives 36,000,000."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_040",
+   "topic": "Extraordinary Deflation - Adjusted Computation",
+   "q": "40. B borrowed from XYZ Bank P2,000,000.00 payable at the end of 5 years. Before maturity, an extraordinary deflation supervened causing the value of the debt to rise to P5,000,000.00 on the date of maturity.\nOn due date, B must pay XYZ Bank:",
+   "choices": {
+    "A": "P2,000,000.00.",
+    "B": "P5,000,000.00.",
+    "C": "P800,000.00.",
+    "D": "P20,000,000.00."
+   },
+   "answer": "C",
+   "solution": {
+    "rationale": [
+     "Under Article 1250, in extraordinary deflation, currency purchasing power increases significantly, so the debtor pays a smaller nominal amount to deliver the same purchasing power as when the obligation was established.",
+     "Because the value of P2,000,000 rose to P5,000,000 (a deflation factor of P2,000,000 / P5,000,000 = 0.40), B must pay P2,000,000 × 0.40 = P800,000 on due date."
+    ],
+    "statement": {
+     "cols": [
+      "Item",
+      "Given / Basis",
+      "Correct Amount"
+     ],
+     "title": "Extraordinary Deflation Computation",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "Principal Loan",
+       "amt": "P2,000,000 given",
+       "how": "P2,000,000"
+      },
+      {
+       "kind": "line",
+       "label": "Purchasing Power Ratio",
+       "amt": "P2,000,000 / P5,000,000",
+       "how": "0.40 Deflation Factor"
+      },
+      {
+       "kind": "total",
+       "label": "Adjusted Payment (Art. 1250)",
+       "amt": "P2,000,000 × 0.40",
+       "how": "P800,000"
+      }
+     ]
+    },
+    "steps": [
+     {
+      "title": "Compute adjusted payment under Civil Code Art. 1250",
+      "lines": [
+       {
+        "label": "Original debt established",
+        "value": "P2,000,000"
+       },
+       {
+        "label": "Deflation factor (P2,000,000 ÷ P5,000,000)",
+        "value": "0.40",
+        "op": "×"
+       }
+      ],
+      "result": {
+       "label": "Amount B must pay XYZ Bank on due date",
+       "value": "P800,000"
+      }
+     }
+    ],
+    "layman": "Nominal money payment decreases during extraordinary deflation under Article 1250.",
+    "why": {
+     "A": "Ignores the extraordinary deflation rule of Art. 1250.",
+     "B": "Overpays the bank by giving the inflated purchasing power value directly.",
+     "D": "Multiplies P2,000,000 by 10."
+    },
+    "traps": [
+     "In extraordinary deflation, nominal payment DECREASES so that purchasing power delivered matches contract creation date."
+    ],
+    "tips": [
+     "Extraordinary Deflation Formula: Payment = Principal x (Original Value / Deflated Value)."
+    ],
+    "calc": [
+     "`2000000 × (2000000 ÷ 5000000) =` gives 800,000."
+    ]
+   }
+  }
+ ]
+}
