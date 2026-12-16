@@ -129,6 +129,8 @@ table.stm,table.ex{width:100%}
 .why{padding:8px 0;border-top:1px solid var(--line)}.why:first-child{border-top:0}
 code{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:1px 6px;font-family:ui-monospace,Menlo,monospace;font-size:.88em;white-space:nowrap}
 .flag{margin:10px 0;padding:10px 12px;border:1px solid #d9822b;border-radius:8px;background:rgba(240,138,36,.14)}
+.sets{grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
+.setc b{display:block}.setc .row{gap:8px;margin-top:10px}.setc .row button{flex:1}
 </style></head>
 <body><main>
 <header><h1>CPALE Reviewer</h1><button id="theme" aria-label="Toggle dark mode">Dark / light</button></header>
@@ -170,13 +172,16 @@ const treePaths=()=>treeP||(treeP=(async()=>{
 const topicDir=t=>t.dir||((t.quiz&&t.quiz[0])||(t.notes&&[].concat(t.notes)[0])||'').split('/').slice(0,-1).join('/');
 const inDir=(p,dir)=>p.startsWith(dir+'/')&&!p.slice(dir.length+1).includes('/');
 const quizFiles=async t=>{const l=[...(t.quiz||[])],dir=topicDir(t);
-  if(dir)(await treePaths()).filter(p=>inDir(p,dir)&&/\.json$/i.test(p)&&!l.includes(p)).sort((x,y)=>x.localeCompare(y,undefined,{numeric:true})).forEach(p=>l.push(p));
+  if(dir)(await treePaths()).filter(p=>p.startsWith(dir+'/')&&/\.json$/i.test(p)&&!l.includes(p)).sort((x,y)=>x.localeCompare(y,undefined,{numeric:true})).forEach(p=>l.push(p));
   return l};
-const loadQ=async t=>{const o=[];o.bad=[];
+const prettyG=s=>s.split('/').map(x=>x.replace(/[-_]+/g,' ').replace(/\b\w/g,c=>c.toUpperCase())).join(' › ');
+const loadQ=async t=>{const o=[];o.bad=[];o.sets=[];const dir=topicDir(t);
   for(const f of await quizFiles(t)){
     try{const d=await get(f,true),arr=Array.isArray(d)?d:d.questions,title=d.title||f.split('/').pop().replace(/\.json$/,'');
-      if(!Array.isArray(arr))throw 0;arr.forEach(q=>o.push({...adapt(q),set:title}))}
-    catch(e){o.bad.push(f.split('/').pop())}}
+      if(!Array.isArray(arr))throw 0;
+      const rel=dir&&f.startsWith(dir+'/')?f.slice(dir.length+1):f.split('/').pop(),group=rel.split('/').slice(0,-1).join('/'),set={file:f,title,group,qs:[]};
+      arr.forEach(q=>{const x={...adapt(q),set:title,file:f,group};o.push(x);set.qs.push(x)});o.sets.push(set)}
+    catch(e){o.bad.push(f.split('/').slice(-2).join('/'))}}
   return o};
 const btn=(id,txt,cls)=>`<button ${cls?`class="${cls}"`:''} id="${id}">${txt}</button>`;
 const on=(id,f)=>{const e=document.getElementById(id);if(e)e.onclick=f};
@@ -207,6 +212,7 @@ async function init(){
 
 let cur='ALL',note='',sel=null,filt='';
 let INK={},LOG=[],S=null,padOn=false,inkOn=false,tool='pen',layers=[],padL=[],lastLayer=null,IDX=null;
+let qcount=0;try{qcount=+localStorage.getItem('cpale-count')||0}catch(e){}
 let T={pen:{col:'#e5484d',w:3.5},hl:{col:'#ffd60a',w:16}},finger=false,view='dash',trendSub='all';
 const SW=[['ink','Black'],['#2f6fed','Blue'],['#e5484d','Red'],['#2e9e5b','Green'],['#8e4ec6','Purple'],['#f08a24','Orange'],['#ffd60a','Yellow']];
 const SZ={pen:[2,3.5,6],hl:[10,16,26]};
@@ -290,7 +296,7 @@ function drawList(){
 
 async function drawMain(){
   const m=document.getElementById('main'),st=findT(),all=Object.values(P),ans=all.length,ok=all.filter(p=>p.last).length,w=wrongIds().length;
-  let html,Q=[],wr=[];
+  let html,Q=[],wr=[],flat=[];
   if(!st){
     html=`<div class="cards">${stat('Questions answered',ans)}${stat('Correct on last try',ans?Math.round(ok/ans*100)+'%':'–')}${stat('To review',w)}</div>
       <div class="card"><h2>Pick a topic</h2><p class="mute" style="margin:0">Choose a topic from the list to start a quiz, flip flashcards, or read notes. New topics appear here once they are added to catalog.json.</p></div>`;
@@ -299,9 +305,18 @@ async function drawMain(){
     try{Q=await loadQ(st[1])}catch(e){m.innerHTML='<div class="card">Could not load this topic\'s files. Check the paths in catalog.json.</div>';return}
     if(findT()?.[1]!==st[1])return;
     const [s,t]=st,a=Q.filter(q=>P[q.id]),good=a.filter(q=>P[q.id].last).length;wr=Q.filter(q=>P[q.id]&&P[q.id].last===false);
+    const lab=n=>qcount&&qcount<n?qcount+' random':'all '+n,cnt=n=>`<span class="cnt" data-n="${n}">${lab(n)}</span>`;
+    const groups=[];Q.sets.forEach(x=>{let g=groups.find(y=>y.k===x.group);if(!g)groups.push(g={k:x.group,sets:[]});g.sets.push(x)});
+    groups.sort((p,q)=>(p.k?1:0)-(q.k?1:0));
+    const setCard=x=>{const i=flat.push(x)-1,a2=x.qs.filter(q=>P[q.id]).length,g2=x.qs.filter(q=>P[q.id]&&P[q.id].last).length;
+      return`<div class="card setc"><b>${fx(x.title)}</b><div class="mute">${x.qs.length} questions · ${a2} answered · ${g2} correct on last try</div><div class="bar"><i style="width:${x.qs.length?g2/x.qs.length*100:0}%"></i></div>
+        <div class="row"><button class="pri" id="sq-${i}">Quiz · ${cnt(x.qs.length)}</button><button id="sf-${i}">Flashcards</button></div></div>`};
     html=`<div class="card"><span class="badge">${s.id.toUpperCase()}</span><h2 style="margin:8px 0">${t.name}</h2>
-      <div class="bar"><i style="width:${Q.length?good/Q.length*100:0}%"></i></div><div class="mute">${Q.length} questions · ${a.length} answered · ${good} correct on last try</div></div>
-      <div class="cards">${act('q1','Quiz','In order, with solutions')}${act('q2','Shuffled quiz','Random order')}${act('fc','Flashcards','Tap to reveal')}${act('nt','Notes','Read, annotate, upload PDFs')}${act('wr','Wrong answers ('+wr.length+')','Retry what you missed',!wr.length)}</div>`;
+      <div class="bar"><i style="width:${Q.length?good/Q.length*100:0}%"></i></div><div class="mute">${Q.length} questions in ${Q.sets.length} set${Q.sets.length===1?'':'s'} · ${a.length} answered · ${good} correct on last try</div></div>
+      <div class="card"><div class="mute" style="margin-bottom:8px">Questions per quiz</div><div class="tools">${[5,10,15,20,25,0].map(n=>btn('cn-'+n,n?String(n):'All','tab'+(qcount===n?' on':''))).join('')}</div>
+        <div class="mute">A smaller number picks that many questions at random. All runs the whole set in order.</div></div>
+      <div class="cards">${act('q2','Mixed quiz','All sets together · '+cnt(Q.length))}${act('fc','Flashcards','All sets · '+cnt(Q.length))}${act('nt','Notes','Read, annotate, upload PDFs')}${act('wr','Wrong answers ('+wr.length+')','Retry what you missed · '+cnt(wr.length),!wr.length)}</div>
+      ${groups.map(g=>`<h2 class="sh">${g.k?fx(prettyG(g.k)):'Quiz sets'}</h2><div class="cards sets">${g.sets.map(setCard).join('')}</div>`).join('')}`;
   }
   if(Q.bad&&Q.bad.length)html=`<div class="card flag"><b>Could not read:</b> ${Q.bad.join(', ')}. Check for a missing comma, quote or bracket, or wait a minute if you just added it.</div>`+html;
   html=resumeCard()+html;
@@ -309,8 +324,12 @@ async function drawMain(){
     <input type="file" id="fi" accept=".json,application/json" hidden></div>`;
   m.innerHTML=html;note='';
   if(st){const [s0,t]=st;
-    on('q1',()=>quiz(Q,home));on('q2',()=>quiz(shuffle(Q),home));on('fc',()=>flash(Q,home));on('wr',()=>quiz(shuffle(wr),home));
-    on('nt',()=>notesView(s0,t,home));}
+    const take=l=>qcount&&l.length>qcount?shuffle(l).slice(0,qcount):l;
+    on('q2',()=>quiz(take(shuffle(Q)),home));on('fc',()=>flash(take(shuffle(Q)),home));on('wr',()=>quiz(take(shuffle(wr)),home));on('nt',()=>notesView(s0,t,home));
+    flat.forEach((x,i)=>{on('sq-'+i,()=>quiz(take(x.qs),home));on('sf-'+i,()=>flash(take(x.qs),home))});
+    [5,10,15,20,25,0].forEach(n=>on('cn-'+n,()=>{qcount=n;try{localStorage.setItem('cpale-count',String(n))}catch(e){}
+      [5,10,15,20,25,0].forEach(k=>document.getElementById('cn-'+k).classList.toggle('on',k===n));
+      m.querySelectorAll('.cnt').forEach(el=>{const z=+el.dataset.n;el.textContent=qcount&&qcount<z?qcount+' random':'all '+z})}))}
   on('rsm',async()=>{const by=Object.fromEntries((await allQ()).map(q=>[q.id,q])),l=S.ids.map(id=>by[id]).filter(Boolean);
     if(!l.length){clearSession();home();return}quiz(l,home,Math.min(S.i,l.length-1),S.score)});
   on('dsc',()=>{clearSession();home()});
@@ -522,7 +541,7 @@ const loadPdfJs=()=>pdfP||(pdfP=new Promise((res,rej)=>{const s=document.createE
 const idbDo=(mode,f)=>new Promise((res,rej)=>{const r=indexedDB.open('cpale',1);r.onupgradeneeded=()=>r.result.createObjectStore('files');
   r.onerror=()=>rej(r.error);r.onsuccess=()=>{const tx=r.result.transaction('files',mode),rq=f(tx.objectStore('files'));tx.oncomplete=()=>res(rq&&rq.result);tx.onerror=()=>rej(tx.error)}});
 
-async function discover(t){const dir=topicDir(t);if(!dir)return[];return(await treePaths()).filter(p=>inDir(p,dir)&&/\.(md|pdf)$/i.test(p)).map(p=>({p,src:'repo',name:p.split('/').pop()}))}
+async function discover(t){const dir=topicDir(t);if(!dir)return[];return(await treePaths()).filter(p=>p.startsWith(dir+'/')&&/\.(md|pdf)$/i.test(p)).map(p=>({p,src:'repo',name:p.slice(dir.length+1).split('/').map((x,i,a)=>i<a.length-1?prettyG(x):x).join(' › ')}))}
 
 async function notesView(s,t,back,openKey){
   app.className='wide';layers=[];padL=[];lastLayer=null;

@@ -2,14 +2,14 @@
 
 A personal, installable study app for the CPALE (Philippines). It runs in Safari on iPad and iPhone, works offline for quizzes and Markdown notes, and needs no server: it is a static site hosted on GitHub Pages, with all content stored as simple JSON, Markdown and PDF files in this repository.
 
-Last updated: December 16, 2026 (version 0.7.1).
+Last updated: December 16, 2026 (version 0.8).
 
 ---
 
 ## 1. What it does
 
 - **Dashboard:** study streak, days to your exam, quick access, course progress with accuracy per subject, score trend, study plan, achievements.
-- **Study:** pick a subject (FAR, AFAR, MAS, AT, TAX, RFBT), then a topic. Each topic offers Quiz, Shuffled quiz, Flashcards, Notes and Wrong answers.
+- **Study:** pick a subject (FAR, AFAR, MAS, AT, TAX, RFBT), then a topic. A topic shows every quiz set in it as its own card (grouped by subfolder), plus a Mixed quiz, Flashcards, Notes and Wrong answers. A "Questions per quiz" selector (5, 10, 15, 20, 25 or All) keeps long topics manageable.
 - **Quiz with full solutions:** after each answer you get the rationale, a step-by-step statement-format solution, a simple explanation, why each wrong choice fails, board traps, tips and tricks, and AX-120ST calculator keystrokes.
 - **Pencil tools:** write and highlight over questions, notes and PDF pages. Hold still to straighten lines and snap shapes.
 - **Notepad:** a free-writing area beside each question.
@@ -43,7 +43,13 @@ CYU-CPALE-Reviewer/
         │   ├── ppe-01.json      quiz file
         │   └── notes.md         notes (Markdown)
         └── inventories/
-            └── inv-05.json      quiz file
+            ├── inv-05.json      quiz set (shown under "Quiz sets")
+            ├── inv-06.json      another quiz set
+            ├── preboard/        subfolder = a group on the same topic page
+            │   ├── pre-01.json
+            │   └── notes.md     notes for this group (shown in Notes)
+            └── monthly-assessment/
+                └── ma-01.json
 ```
 
 Use lowercase names with hyphens and no spaces. GitHub has no "new folder" button: use **Add file, Create new file** and type the full path (for example `data/far/inventories/inv-06.json`).
@@ -61,7 +67,9 @@ Use lowercase names with hyphens and no spaces. GitHub has no "new folder" butto
 ```
 
 - Paths are relative to the `data/` folder.
-- **New quiz files are found automatically.** Every `.json` file in the same folder as the topic's first quiz file is loaded as part of the topic, so you only need to upload the file. Alternatively, give the topic a folder with `"dir": "far/inventories"` and leave `quiz` out.
+- **New quiz files are found automatically.** Every `.json` file in the same folder as the topic's first quiz file, **and in any subfolder of it**, is loaded as part of the topic, so you only need to upload the file. Alternatively, give the topic a folder with `"dir": "far/inventories"` and leave `quiz` out.
+- **Subfolders become groups.** A file in `data/far/inventories/preboard/` appears under the Inventories topic in a group called "Preboard". Folder names are prettified (`monthly-assessment` becomes "Monthly Assessment"). Files directly in the topic folder appear under "Quiz sets". Notes and PDFs in subfolders appear in Notes too, labelled with the group name. Do not also list a subfolder as its own topic in `catalog.json`, or its questions will be counted twice.
+- **Question ids must be unique across all files.** Progress is saved by id, so two questions sharing an id share their results.
 - `quiz` can still list files by hand (they load first, in that order). Automatically found files follow in name order (`inv-02` before `inv-10`).
 - After adding a file, wait a minute or two for GitHub Pages to publish it, then open Study and tap **Rescan files** at the bottom of the topic page.
 - A file that cannot be read (for example a missing comma) is skipped, and the topic page shows "Could not read: file name".
@@ -146,6 +154,14 @@ Files that are a bare array of items with `scenario_text`, `options`, `correctIn
 
 ## 5. Using the app
 
+### Choosing what to quiz on
+
+Open a topic in Study. Under **Questions per quiz**, pick 5, 10, 15, 20, 25 or All (the choice is remembered).
+
+- Each **quiz set card** has its own **Quiz** and **Flashcards** buttons. With All, the set runs in file order. With a number, you get that many questions picked at random from the set.
+- **Mixed quiz** and **Flashcards** at the top combine every set in the topic, shuffled, limited to your number.
+- **Wrong answers** retries your missed questions in that topic, also limited to your number.
+
 ### Quiz and solutions
 
 Tap a choice. The solution opens in collapsible sections: Rationale and concepts, Step-by-step solution, and In simple terms are open. Why the other choices fail, Board traps, Tips and tricks, and Calculator (AX-120ST) are closed until you tap them.
@@ -215,6 +231,11 @@ Clearing Safari website data erases all of this, so back up first.
 ---
 
 ## 9. Changelog
+
+**0.8 (December 16, 2026)**
+- Topic page now lists each quiz file as its own set card with progress, Quiz and Flashcards buttons.
+- Added the Questions per quiz selector (5, 10, 15, 20, 25, All) for sets, mixed quizzes, flashcards and wrong answers.
+- Subfolders inside a topic's folder are read and shown as groups (for example Preboard, Monthly Assessment). Notes and PDFs in subfolders are found too.
 
 **0.7.1 (December 16, 2026)**
 - New quiz, notes and PDF files in a topic's folder are found automatically, with no `catalog.json` edit. Added **Rescan files**.
