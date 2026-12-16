@@ -1,12 +1,12 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8">
-<title>CPALE Reviewer</title>
+<title>CYU CPALE Reviewer</title>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <link rel="manifest" href="manifest.json">
 <link rel="apple-touch-icon" href="icon-180.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="CPALE">
+<meta name="apple-mobile-web-app-title" content="CYU CPALE">
 <meta name="theme-color" content="#12372a">
 <style>
 :root{--bg:#f6f1e3;--card:#fffdf6;--ink:#1c2a24;--mute:#667068;--line:#d9d1b9;--acc:#12372a;--accink:#f6f1e3;--ok:#1f7a4a;--okbg:#dff0e3;--bad:#b3362b;--badbg:#f6dcd7;--flg:#d9822b;--flgbg:rgba(240,138,36,.16);color-scheme:light}
@@ -14,10 +14,16 @@
 :root[data-theme=dark]{--bg:#0f1a15;--card:#17251e;--ink:#ece6d2;--mute:#9aa699;--line:#2b3d33;--acc:#d9c98b;--accink:#13201a;--ok:#7fd1a0;--okbg:#1b3a2a;--bad:#f09a90;--badbg:#44211d;--flg:#f09a36;--flgbg:rgba(240,154,54,.18);color-scheme:dark}
 *{box-sizing:border-box}
 html,body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Georgia,"Times New Roman",serif}
-:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-main{max-width:1180px;margin:0 auto;padding:16px}
+body{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+
+/* Frozen Top App Bar across entire webapp */
+.topbar{position:sticky;top:0;z-index:60;background:var(--bg);border-bottom:1px solid var(--line)}
+.topbar-in{max-width:1180px;margin:0 auto;padding:10px 16px;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.brand{background:none;border:0;padding:4px 0;min-height:0;font-size:1.45rem;font-weight:700;color:var(--ink);text-align:left;letter-spacing:-.01em}
+.brand:hover{opacity:.85}
+
+main{max-width:1180px;margin:0 auto;padding:14px 16px 24px}
 #app.narrow{max-width:780px;margin:0 auto}
-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
 h1{font-size:1.5rem;margin:0}
 h2{font-size:1.1rem;margin:0 0 8px}
 button{font:inherit;cursor:pointer;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:10px;padding:10px 14px;min-height:44px}
@@ -37,7 +43,7 @@ button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
 .bar{height:6px;background:var(--line);border-radius:3px;margin:8px 0}
 .bar i{display:block;height:100%;background:var(--acc);border-radius:3px;transition:width .2s}
 .tw{overflow-x:auto}table{border-collapse:collapse;width:100%;margin:8px 0}th,td{border:1px solid var(--line);padding:8px;text-align:left;vertical-align:top;font-size:.95rem}.notes h2,.notes h3{margin:18px 0 6px}.notes ul{padding-left:20px}.crumb{margin:0 0 8px}
-.tabs{display:flex;gap:8px;overflow-x:auto;padding:4px 0 10px;position:sticky;top:0;background:var(--bg);z-index:5}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding:4px 0 10px;background:var(--bg);z-index:5}
 .tab{flex:none;min-height:40px;padding:7px 14px;border-radius:20px}
 .tab.on{background:var(--acc);color:var(--accink);border-color:var(--acc)}
 .big{font-size:2.4rem;line-height:1;font-weight:bold}
@@ -45,7 +51,7 @@ button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
 input[type=date]{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:8px}
 
 .wrap{display:grid;gap:16px;grid-template-columns:1fr}
-@media(min-width:820px){.wrap{grid-template-columns:320px 1fr;align-items:start}.side{position:sticky;top:60px}#tl{max-height:calc(100vh - 200px)!important}}
+@media(min-width:820px){.wrap{grid-template-columns:320px 1fr;align-items:start}.side{position:sticky;top:76px}#tl{max-height:calc(100vh - 210px)!important}}
 .side input[type=search]{width:100%;font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px;margin-bottom:8px}
 #tl{display:grid;gap:8px;overflow:auto;max-height:36vh;align-content:start}
 .tp{display:flex;gap:10px;align-items:center;text-align:left;width:100%}
@@ -65,21 +71,25 @@ input[type=date]{font:inherit;color:var(--ink);background:var(--bg);border:1px s
 .ik{position:absolute;left:0;top:0;pointer-events:none;touch-action:none;z-index:2}
 .pw{position:relative;margin:10px auto;padding:0 var(--g);max-width:1100px}
 .pc{display:block;width:100%;height:auto;background:#fff;box-shadow:0 1px 6px rgba(0,0,0,.35)}
-.padbox{position:relative;height:360px;margin:10px 0;border:1px solid var(--line);border-radius:8px;background-image:linear-gradient(var(--line) 1px,transparent 1px);background-size:100% 34px;overflow:hidden}
+
+/* Larger, blank, unlined Notepad */
+.padbox{position:relative;height:560px;min-height:460px;margin:10px 0;border:1px solid var(--line);border-radius:10px;background:var(--bg);overflow:hidden}
+@media(min-width:820px){.padbox{height:calc(100vh - 260px);min-height:520px}}
+
 .bars{display:flex;align-items:flex-end;gap:6px;height:110px}
 .bars div{flex:1;background:var(--acc);border-radius:4px 4px 0 0;min-height:2px}
 .bars.lab{height:auto;margin-top:4px}.bars.lab span{flex:1;text-align:center;font-size:.75rem;color:var(--mute)}
 .tr{display:grid;grid-template-columns:1fr 70px 60px 80px;gap:8px;padding:8px 0;border-top:1px solid var(--line);align-items:center}
 .qsplit{display:grid;gap:16px;grid-template-columns:1fr}
 .pad{display:none}.padon .pad{display:block}
-@media(min-width:820px){.padon{grid-template-columns:1fr 1fr}.padon .pad{position:sticky;top:12px;align-self:start}}
+@media(min-width:820px){.padon{grid-template-columns:1fr 1fr}.padon .pad{position:sticky;top:74px;align-self:start}}
 
 .ik{pointer-events:none!important}
 .qa,.pw,.padbox{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
 .nav{display:flex;gap:8px;margin:4px 0 12px;overflow-x:auto}
 
-/* GoodNotes-inspired Floating Toolbar */
-.tb{position:sticky;top:6px;z-index:30;display:flex;flex-wrap:wrap;gap:6px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:7px 10px;margin:8px 0;box-shadow:0 4px 16px rgba(0,0,0,.22)}
+/* GoodNotes-inspired Floating Toolbar (sits cleanly below frozen topbar) */
+.tb{position:sticky;top:66px;z-index:30;display:flex;flex-wrap:wrap;gap:6px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:7px 10px;margin:8px 0;box-shadow:0 4px 16px rgba(0,0,0,.22)}
 .tbb{min-height:38px;padding:6px 11px;border-radius:10px;font-size:.9rem;display:inline-flex;align-items:center;gap:6px;font-family:system-ui,-apple-system,sans-serif}
 .tbb.on{background:var(--acc);color:var(--accink);border-color:var(--acc);font-weight:600}
 .dot{display:block;width:18px;height:18px;border-radius:50%;border:2px solid var(--mute)}
@@ -94,7 +104,7 @@ input[type=date]{font:inherit;color:var(--ink);background:var(--bg);border:1px s
 .sz i{display:block;background:var(--ink);border-radius:50%}
 .sz.on{border-color:var(--acc);border-width:2px;background:var(--bg)}
 
-/* Question Number Jump Grid (Image 2 Style) */
+/* Question Number Jump Grid */
 .qhdr{padding:14px 16px;margin-bottom:10px}
 .qhdr-top{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap}
 .qhdr-badges{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin-bottom:6px}
@@ -133,10 +143,8 @@ input[type=date]{font:inherit;color:var(--ink);background:var(--bg);border:1px s
 .note-tag{font:700 .7rem/1 system-ui,sans-serif;letter-spacing:.05em;padding:4px 8px;border-radius:6px;background:var(--bg);border:1px solid var(--line);color:var(--mute);text-transform:uppercase}
 .note-tag.pdf{border-color:var(--bad);color:var(--bad)}
 .note-tag.md{border-color:var(--ok);color:var(--ok)}
-.note-tag.up{border-color:var(--acc);color:var(--acc)}
 .note-card-actions{display:flex;gap:8px;margin-top:4px}
 .note-card-actions button{flex:1;min-height:40px;padding:8px 12px;font-size:.92rem}
-.note-card-actions button.del{flex:0 0 auto;color:var(--bad);border-color:var(--line)}
 
 /* Topic Sets */
 .sets{grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
@@ -166,8 +174,14 @@ table.stm,table.ex{width:100%}
 code{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:1px 6px;font-family:ui-monospace,Menlo,monospace;font-size:.88em;white-space:nowrap}
 .flag{margin:10px 0;padding:10px 12px;border:1px solid #d9822b;border-radius:8px;background:rgba(240,138,36,.14)}
 </style></head>
-<body><main>
-<header><h1>CPALE Reviewer</h1><button id="theme" aria-label="Toggle dark mode">Dark / light</button></header>
+<body>
+<header class="topbar">
+  <div class="topbar-in">
+    <button class="brand" id="brand" aria-label="Go to Dashboard">CYU CPALE Reviewer</button>
+    <button id="theme" aria-label="Toggle dark mode">Dark / light</button>
+  </div>
+</header>
+<main>
 <div id="app"><p class="mute">Loading questions…</p></div>
 </main>
 <script>
@@ -209,7 +223,6 @@ const quizFiles=async t=>{const l=[...(t.quiz||[])],dir=topicDir(t);
   return l};
 const prettyG=s=>s.split('/').map(x=>x.replace(/[-_]+/g,' ').replace(/\b\w/g,c=>c.toUpperCase())).join(' › ');
 
-/* Self-contained parent-child resolution: if a question references parent_id or inherits exhibit/q, copy parent data into child */
 function resolveParents(rawArr){
   const byId=Object.fromEntries(rawArr.map(q=>[q.id,q]));
   return rawArr.map(q=>{
@@ -245,6 +258,17 @@ document.getElementById('theme').onclick=()=>{
 };
 try{const t=localStorage.getItem('cpale-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}
 
+/* Global Top Brand Click -> Auto-saves active quiz (via put('cpale-session', S)) and goes to Dashboard */
+document.getElementById('brand').onclick=()=>{
+  if(S&&S.ids&&S.ids.length){
+    put('cpale-session',S);
+    put('cpale-ink',INK);
+    put('cpale-flags',FLAGS);
+  }
+  view='dash';
+  home();
+};
+
 const inl=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/\*\*(.+?)\*\*/g,'<b>$1</b>');
 function md(t){const o=[],L=t.split('\n');let i=0,m;
   while(i<L.length){const l=L[i];
@@ -256,11 +280,6 @@ function md(t){const o=[],L=t.split('\n');let i=0,m;
     else if(l.trim())o.push('<p>'+inl(l)+'</p>');
     i++}
   return o.join('')}
-
-async function init(){
-  try{C=await get('catalog.json',true);home()}
-  catch(e){app.innerHTML='<div class="card">Could not load the catalog. Open this page from your GitHub Pages link, and check that data/catalog.json exists.</div>'}
-}
 
 let cur='ALL',note='',sel=null,filt='';
 let INK={},LOG=[],S=null,padOn=false,tool='pen',layers=[],padL=[],lastLayer=null,IDX=null,FLAGS={};
@@ -280,6 +299,65 @@ const findT=()=>{if(!sel)return null;const s=C.subjects.find(x=>x.id===sel[0]),t
 const act=(id,t,sub,dis)=>`<button class="act" id="${id}" ${dis?'disabled':''}><b>${t}</b><span class="mute">${sub}</span></button>`;
 const stat=(l,v)=>`<div class="card stat"><div class="mute">${l}</div><b>${v}</b></div>`;
 
+/* Merge a progress object (used by both manual Restore and auto-loading data/progress.json from GitHub) */
+function mergeProgressPayload(d, sourceLabel=''){
+  if(!d||d.app!=='cpale-reviewer'||!d.progress||typeof d.progress!=='object')return 0;
+  let n=0;
+  for(const[k,v]of Object.entries(d.progress)){
+    const o=P[k];
+    if(!o||(v.right+v.wrong)>(o.right+o.wrong)){P[k]=v;n++}
+  }
+  save();
+  for(const[k,v]of Object.entries(d.ink||{})){
+    if(!INK[k]||v.length>INK[k].length)INK[k]=v;
+  }
+  if(d.flags)Object.assign(FLAGS,d.flags);
+  const have=new Set(LOG.map(x=>x.t+x.id));
+  (d.log||[]).forEach(x=>{if(!have.has(x.t+x.id))LOG.push(x)});
+  LOG.sort((a,b)=>a.t-b.t);
+  if(d.session&&!S&&d.session.ids&&d.session.ids.length){S=d.session;put('cpale-session',S)}
+  if(d.tools){
+    T=Object.assign(T,d.tools.T||{});
+    if(d.tools.tool)tool=d.tools.tool;
+    if(typeof d.tools.touchDraw==='boolean')touchDraw=d.tools.touchDraw;
+    if(typeof d.tools.straightLock==='boolean')straightLock=d.tools.straightLock;
+    put('cpale-tools',{T,tool,touchDraw,straightLock});
+  }
+  put('cpale-ink',INK);put('cpale-log',LOG);put('cpale-flags',FLAGS);
+  try{if(d.exam&&(!localStorage.getItem('cpale-exam')||sourceLabel==='github'))localStorage.setItem('cpale-exam',d.exam)}catch(e){}
+  return n;
+}
+
+/* Auto-sync progress file from GitHub (data/progress.json or data/cpale-progress.json) on startup / Rescan */
+async function syncRepoProgress(force=false){
+  for(const fname of ['progress.json','cpale-progress.json']){
+    try{
+      const r=await fetch('data/'+fname+(force?'?t='+Date.now():''));
+      if(!r.ok)continue;
+      const d=await r.json();
+      const stamp=d.saved||JSON.stringify(d).length;
+      const prevStamp=localStorage.getItem('cpale-gh-prog-stamp');
+      if(force||String(stamp)!==prevStamp){
+        const n=mergeProgressPayload(d,'github');
+        localStorage.setItem('cpale-gh-prog-stamp',String(stamp));
+        return{found:true,file:'data/'+fname,merged:n};
+      }
+      return{found:true,file:'data/'+fname,merged:0};
+    }catch(e){}
+  }
+  return{found:false,merged:0};
+}
+
+async function init(){
+  try{
+    C=await get('catalog.json',true);
+    await syncRepoProgress(false);
+    home();
+  }catch(e){
+    app.innerHTML='<div class="card">Could not load the catalog. Open this page from your GitHub Pages link, and check that data/catalog.json exists.</div>';
+  }
+}
+
 const navHtml=()=>`<nav class="nav">${[['dash','Dashboard'],['study','Study'],['an','Analytics']].map(([k,l])=>btn('nv-'+k,l,'tab'+(view===k?' on':''))).join('')}</nav>`;
 const V=()=>document.getElementById('v');
 function home(){
@@ -288,7 +366,44 @@ function home(){
   ({dash,study,an:analytics}[view])();
 }
 
-/* ---------- Clean, Minimal Dashboard ---------- */
+/* ---------- Global Your Data Section (Moved to Dashboard) ---------- */
+function yourDataCard(){
+  const w=wrongIds().length,inkCount=Object.keys(INK).length,ansCount=Object.keys(P).length;
+  return`<div class="card" style="margin-top:16px">
+    <div class="row" style="flex-wrap:wrap;margin-bottom:6px">
+      <h2 style="margin:0">Your Data &amp; Progress Sync</h2>
+      <span class="mute">${ansCount} answered · ${inkCount} annotated page${inkCount===1?'':'s'} · ${LOG.length} log entries</span>
+    </div>
+    <p class="mute" style="margin:0 0 10px">Back up everything (all quiz answers, mistakes, notes &amp; PDF annotations, flags, and study logs) into one global JSON file. Upload it to GitHub as <code>data/progress.json</code> to auto-sync across devices and app updates.</p>
+    ${note?`<p><b>${note}</b></p>`:''}
+    <div class="cards">
+      ${act('wb','Wrong-answer bank ('+w+')','Retry missed across all subjects',!w)}
+      ${act('bk','Backup Progress (.json)','Save all quizzes, notes &amp; ink')}
+      ${act('rt','Restore from Backup','Load a saved .json progress file')}
+      ${act('rscan','Rescan GitHub Files','Sync data/progress.json &amp; new files')}
+      ${act('rs','Reset Progress','Erase local answers &amp; logs')}
+    </div>
+    <input type="file" id="fi" accept=".json,application/json" hidden>
+  </div>`;
+}
+
+function bindYourData(){
+  on('wb',async()=>{const q=await allQ();const ids=new Set(wrongIds());quiz(shuffle(q.filter(x=>ids.has(x.id))),home)});
+  on('bk',backup);
+  on('rt',()=>document.getElementById('fi').click());
+  const fi=document.getElementById('fi');
+  if(fi)fi.onchange=e=>{const f=e.target.files[0];if(f)restore(f)};
+  on('rscan',async()=>{
+    try{localStorage.removeItem('cpale-tree');localStorage.removeItem('cpale-gh-prog-stamp')}catch(e){}
+    treeP=null;IDX=null;cache={};
+    const res=await syncRepoProgress(true);
+    note=res.found?`Synced ${res.file} (${res.merged} record${res.merged===1?'':'s'} updated).`:'Rescanned repository files. (No data/progress.json found on GitHub yet.)';
+    home();
+  });
+  on('rs',function(){if(this.dataset.sure){P={};save();clearSession();LOG=[];put('cpale-log',LOG);FLAGS={};put('cpale-flags',FLAGS);note='Local progress reset.';home()}else{this.dataset.sure=1;this.querySelector('b').textContent='Tap again to erase'}});
+}
+
+/* ---------- Clean Dashboard with Global Your Data ---------- */
 async function dash(){
   const {d,n}=examInfo(),nice=new Date(d+'T00:00:00').toLocaleDateString('en-US',{year:'numeric',month:'long',day:'numeric'});
   const lines=['Small, honest reps beat last-minute cramming.','Review the misses. They are the fastest points.','One topic a day adds up faster than you think.','Accuracy first, speed second.','Show up today. Tomorrow will be easier.'];
@@ -322,18 +437,21 @@ async function dash(){
       </div>
     </div>
     ${resumeCard()}
+    ${yourDataCard()}
   </div>`;
+  note='';
   document.getElementById('ed').onchange=e=>{try{if(e.target.value)localStorage.setItem('cpale-exam',e.target.value)}catch(x){}home()};
   on('go-study',()=>{view='study';home()});
   on('rsm',async()=>{const by=Object.fromEntries((await allQ()).map(q=>[q.id,q])),l=S.ids.map(id=>by[id]).filter(Boolean);
     if(!l.length){clearSession();home();return}quiz(l,home,Math.min(S.i,l.length-1),S.score,S.ans||{})});
   on('dsc',()=>{clearSession();home()});
+  bindYourData();
   const X=await metrics();if(view!=='dash')return;
   document.getElementById('stk').textContent=X.streak+' day'+(X.streak===1?'':'s');
   if(X.maxStreak>0)document.getElementById('stk-sub').textContent='Best streak: '+X.maxStreak+' day'+(X.maxStreak===1?'':'s');
 }
 
-/* ---------- Study View ---------- */
+/* ---------- Study View (Clean, without Your Data block) ---------- */
 function study(){
   const ids=['ALL',...C.subjects.map(s=>s.id)];
   V().innerHTML=`<div class="tabs">${ids.map(id=>btn('tab-'+id,id.toUpperCase(),'tab'+(id===cur?' on':''))).join('')}</div>
@@ -384,9 +502,7 @@ async function drawMain(){
   }
   if(Q.bad&&Q.bad.length)html=`<div class="card flag"><b>Could not read:</b> ${Q.bad.join(', ')}. Check for a missing comma, quote or bracket, or wait a minute if you just added it.</div>`+html;
   html=resumeCard()+html;
-  html+=`<div class="card"><h2>Your data</h2>${note?`<p><b>${note}</b></p>`:''}<div class="cards">${act('wb','Wrong-answer bank ('+w+')','Across all subjects',!w)}${act('rscan','Rescan files','Find files you just added')}${act('bk','Back up progress','Download a file')}${act('rt','Restore from backup','Load a saved file')}${act('rs','Reset progress','Erase all answers')}</div>
-    <input type="file" id="fi" accept=".json,application/json" hidden></div>`;
-  m.innerHTML=html;note='';
+  m.innerHTML=html;
   if(st){const [s0,t]=st;
     on('wr',()=>quiz(shuffle(wr),home));
     on('nt',()=>notesView(s0,t,home));
@@ -395,32 +511,39 @@ async function drawMain(){
   on('rsm',async()=>{const by=Object.fromEntries((await allQ()).map(q=>[q.id,q])),l=S.ids.map(id=>by[id]).filter(Boolean);
     if(!l.length){clearSession();home();return}quiz(l,home,Math.min(S.i,l.length-1),S.score,S.ans||{})});
   on('dsc',()=>{clearSession();home()});
-  on('wb',async()=>{const q=await allQ();const ids=new Set(wrongIds());quiz(shuffle(q.filter(x=>ids.has(x.id))),home)});
-  on('rscan',()=>{try{localStorage.removeItem('cpale-tree')}catch(e){}treeP=null;IDX=null;cache={};home()});on('bk',backup);on('rt',()=>document.getElementById('fi').click());
-  document.getElementById('fi').onchange=e=>{const f=e.target.files[0];if(f)restore(f)};
-  on('rs',function(){if(this.dataset.sure){P={};save();clearSession();LOG=[];put('cpale-log',LOG);home()}else{this.dataset.sure=1;this.querySelector('b').textContent='Tap again to erase'}});
 }
 
+/* ---------- Complete Global Progress Backup & Restore ---------- */
 function backup(){
-  let ex='';try{ex=localStorage.getItem('cpale-exam')||''}catch(e){}
-  const blob=new Blob([JSON.stringify({app:'cpale-reviewer',saved:new Date().toISOString(),exam:ex,progress:P,ink:INK,log:LOG,flags:FLAGS})],{type:'application/json'});
+  let ex='',th='';
+  try{ex=localStorage.getItem('cpale-exam')||'';th=localStorage.getItem('cpale-theme')||''}catch(e){}
+  const payload={
+    app:'cpale-reviewer',
+    version:'1.1',
+    saved:new Date().toISOString(),
+    exam:ex,
+    theme:th,
+    progress:P,
+    ink:INK,
+    log:LOG,
+    flags:FLAGS,
+    session:S,
+    tools:{T,tool,touchDraw,straightLock}
+  };
+  const blob=new Blob([JSON.stringify(payload,null,2)],{type:'application/json'});
   const a=document.createElement('a');a.href=URL.createObjectURL(blob);
-  a.download='cpale-progress-'+new Date().toISOString().slice(0,10)+'.json';
+  a.download='progress.json';
   document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),5000);
-  note='Backup saved to your Downloads / Files app.';home();
+  note='Global backup saved as progress.json (includes all quiz history, mistakes, notes/PDF annotations, flags, and logs).';home();
 }
 function restore(file){
   const r=new FileReader();
   r.onload=()=>{try{
-    const d=JSON.parse(r.result);if(d.app!=='cpale-reviewer'||!d.progress||typeof d.progress!=='object')throw 0;
-    let n=0;for(const[k,v]of Object.entries(d.progress)){const o=P[k];if(!o||(v.right+v.wrong)>(o.right+o.wrong)){P[k]=v;n++}}
-    save();
-    for(const[k,v]of Object.entries(d.ink||{}))if(!INK[k])INK[k]=v;
-    if(d.flags)Object.assign(FLAGS,d.flags);
-    const have=new Set(LOG.map(x=>x.t+x.id));(d.log||[]).forEach(x=>{if(!have.has(x.t+x.id))LOG.push(x)});LOG.sort((a,b)=>a.t-b.t);put('cpale-ink',INK);put('cpale-log',LOG);put('cpale-flags',FLAGS);
-    try{if(d.exam&&!localStorage.getItem('cpale-exam'))localStorage.setItem('cpale-exam',d.exam)}catch(e){}
-    note='Restored '+n+' question record'+(n===1?'':'s')+'.';
-  }catch(e){note='That file is not a valid CPALE backup.'}home()};
+    const d=JSON.parse(r.result);
+    if(d.app!=='cpale-reviewer'||!d.progress||typeof d.progress!=='object')throw 0;
+    const n=mergeProgressPayload(d,'file');
+    note='Restored '+n+' question record'+(n===1?'':'s')+', all annotations, flags, and logs.';
+  }catch(e){note='That file is not a valid CPALE progress JSON backup.'}home()};
   r.readAsText(file);
 }
 
@@ -462,7 +585,7 @@ const tbHtml=extra=>`<div class="tb" id="tb">
   <div class="pop" id="pop" hidden></div>
 </div>`;
 
-/* ---------- Quiz Module with Question Number Jump Bar & Full Controls ---------- */
+/* ---------- Quiz Module (Without Your Data footer) ---------- */
 function quiz(list,back,i=0,score=0,ansMap={}){
   if(!list.length){back();return}
   if(i>=list.length){clearSession();app.className='narrow';
@@ -592,7 +715,7 @@ function quiz(list,back,i=0,score=0,ansMap={}){
   bindTools(false);
 }
 
-/* ---------- GoodNotes-style Drawing: Straight Lines, Shapes & Straight Highlighter ---------- */
+/* ---------- GoodNotes-style Drawing ---------- */
 const dist=(a,b)=>Math.hypot(a[0]-b[0],a[1]-b[1]);
 const sq=(a,b)=>{const dx=b[0]-a[0],dy=b[1]-a[1];if(Math.abs(dy)<.09*Math.abs(dx))return[b[0],a[1]];if(Math.abs(dx)<.09*Math.abs(dy))return[a[0],b[1]];return b};
 function recog(p){
@@ -716,30 +839,27 @@ function bindTools(ask){
   paint();
 }
 
-/* ---------- Notes: Organized Note Cards + Reader ---------- */
+/* ---------- Notes: Clean Topic Header + Markdown/PDF Only Cards + Side-by-Side Unlined Notepad ---------- */
 const getBuf=async p=>{const r=await fetch('data/'+p);if(!r.ok)throw new Error(p);return r.arrayBuffer()};
 let pdfP;
 const loadPdfJs=()=>pdfP||(pdfP=new Promise((res,rej)=>{const s=document.createElement('script');
   s.src='https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js';
   s.onload=()=>{pdfjsLib.GlobalWorkerOptions.workerSrc='https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';res(pdfjsLib)};
   s.onerror=()=>{pdfP=null;rej(new Error('pdfjs'))};document.head.appendChild(s)}));
-const idbDo=(mode,f)=>new Promise((res,rej)=>{const r=indexedDB.open('cpale',1);r.onupgradeneeded=()=>r.result.createObjectStore('files');
-  r.onerror=()=>rej(r.error);r.onsuccess=()=>{const tx=r.result.transaction('files',mode),rq=f(tx.objectStore('files'));tx.oncomplete=()=>res(rq&&rq.result);tx.onerror=()=>rej(tx.error)}});
 
 async function discover(t){
   const dir=topicDir(t);if(!dir)return[];
   return(await treePaths()).filter(p=>p.startsWith(dir+'/')&&/\.(md|pdf)$/i.test(p)).map(p=>{
     const rel=p.slice(dir.length+1),parts=rel.split('/'),fname=parts.pop();
-    return{p,src:'repo',group:parts.length?prettyG(parts.join('/')):'Topic Notes',name:fname}
+    return{p,group:parts.length?prettyG(parts.join('/')):'Topic Notes',name:fname}
   });
 }
 
 async function notesView(s,t,back,openKey){
   app.className='wide';layers=[];padL=[];lastLayer=null;
-  app.innerHTML=`<p class="crumb">${btn('bk','Back to Topic')}</p><div class="card"><h2 style="margin:0">${t.name} · Study Notes</h2><div class="mute">Loading notes…</div></div>`;on('bk',back);
-  const docs=(t.notes?[].concat(t.notes):[]).map(p=>({p,src:'repo',group:'Topic Notes',name:p.split('/').pop()})),pre='up:'+s.id+':'+t.id+':';
+  app.innerHTML=`<p class="crumb">${btn('bk','Back to Topic')}</p><div class="card"><h2 style="margin:0">${t.name}</h2><div class="mute">Loading notes…</div></div>`;on('bk',back);
+  const docs=(t.notes?[].concat(t.notes):[]).map(p=>({p,group:'Topic Notes',name:p.split('/').pop()}));
   try{for(const f of await discover(t))if(!docs.some(d=>d.p===f.p))docs.push(f)}catch(e){}
-  try{(await idbDo('readonly',st=>st.getAllKeys())).filter(k=>String(k).startsWith(pre)).forEach(k=>docs.push({p:k,src:'up',group:'Uploaded PDFs (This Device Only)',name:k.slice(pre.length)}))}catch(e){}
   let curDoc=openKey?docs.find(d=>d.p===openKey):null;
 
   const render=()=>{
@@ -747,53 +867,31 @@ async function notesView(s,t,back,openKey){
       const groups=[];
       docs.forEach(d=>{let g=groups.find(x=>x.name===d.group);if(!g)groups.push(g={name:d.group,items:[]});g.items.push(d)});
       app.innerHTML=`<p class="crumb">${btn('bk','Back to Topic')}</p>
-        <div class="card row" style="flex-wrap:wrap">
-          <div>
-            <span class="badge">${s.id.toUpperCase()}</span>
-            <h2 style="margin:6px 0 2px">${t.name} · Study Notes</h2>
-            <div class="mute">${docs.length} note${docs.length===1?'':'s'} available · Upload to GitHub (<code>data/${topicDir(t)||s.id+'/'+t.id}/</code>) to sync across all devices</div>
-          </div>
-          <div>
-            ${btn('upl','+ Local PDF (This Device)','pri')}
-            <input type="file" id="pf" accept="application/pdf,.pdf" hidden>
-          </div>
+        <div class="card">
+          <h2 style="margin:0 0 4px">${t.name}</h2>
+          <div class="mute">${docs.length} note${docs.length===1?'':'s'}</div>
         </div>
         ${docs.length
           ? groups.map(g=>`<h2 class="sh">${fx(g.name)}</h2><div class="note-grid">${g.items.map(d=>{
               const idx=docs.indexOf(d),isPdf=/\.pdf$/i.test(d.name),cleanTitle=prettyG(d.name.replace(/\.(md|pdf)$/i,''));
-              const inkKeys=Object.keys(INK).filter(k=>k===('n:'+d.p)||k.startsWith('n:'+d.p+'#'));
+              const inkKeys=Object.keys(INK).filter(k=>k===('n:'+d.p)||k.startsWith('n:'+d.p+'#')||k===('npad:'+d.p));
               return`<div class="note-card">
                 <div>
                   <div class="note-card-top">
                     <span class="note-tag ${isPdf?'pdf':'md'}">${isPdf?'PDF':'Markdown'}</span>
-                    ${d.src==='up'?'<span class="note-tag up">Device Only</span>':'<span class="note-tag">GitHub Synced</span>'}
                   </div>
                   <div class="note-card-title">${fx(cleanTitle)}</div>
                   <div class="mute">${inkKeys.length?'Has saved annotations':'Ready to study'}</div>
                 </div>
                 <div class="note-card-actions">
                   <button class="pri" id="op-${idx}">Open Note</button>
-                  ${d.src==='up'?`<button class="del" id="rm-${idx}" aria-label="Remove PDF">Remove</button>`:''}
                 </div>
               </div>`;
             }).join('')}</div>`).join('')
-          : '<div class="card mute">No notes added to this topic yet. Add a .md or .pdf file to this topic\'s folder on GitHub so all your devices can access it, or load a local PDF on this device.</div>'
+          : '<div class="card mute">No notes added to this topic yet.</div>'
         }`;
       on('bk',back);
-      on('upl',()=>document.getElementById('pf').click());
-      document.getElementById('pf').onchange=async e=>{const f=e.target.files[0];if(!f)return;
-        try{const buf=await f.arrayBuffer();await idbDo('readwrite',st=>st.put(buf,pre+f.name));notesView(s,t,back,pre+f.name)}
-        catch(x){alert('Could not save the PDF on this device.')}};
-      docs.forEach((d,idx)=>{
-        on('op-'+idx,()=>{curDoc=d;render()});
-        if(d.src==='up'){
-          on('rm-'+idx,async function(){
-            if(!this.dataset.sure){this.dataset.sure=1;this.textContent='Confirm';return}
-            try{await idbDo('readwrite',st=>st.delete(d.p))}catch(x){}
-            notesView(s,t,back);
-          });
-        }
-      });
+      docs.forEach((d,idx)=>on('op-'+idx,()=>{curDoc=d;render()}));
       return;
     }
 
@@ -802,20 +900,35 @@ async function notesView(s,t,back,openKey){
         <div class="row">${btn('alln','All Notes')}${btn('bk','Back to Topic')}</div>
         <span class="mute">${fx(cleanTitle)}</span>
       </div>
-      ${tbHtml('')}
-      <div id="nc"></div>`;
+      ${tbHtml(`<button class="tbb${padOn?' on':''}" id="npd" aria-label="Toggle Notepad">${padIcon}<span>${padOn?'Hide Notepad':'Show Notepad'}</span></button>`)}
+      <div class="qsplit${padOn?' padon':''}" id="nsp">
+        <div id="nc"></div>
+        <div class="card pad">
+          <div class="row"><h2 style="margin:0;display:inline-flex;align-items:center;gap:6px">${padIcon}<span>Notepad</span></h2>${btn('npcl','Clear','tab')}</div>
+          <div class="padbox" id="npb"><canvas class="ik"></canvas></div>
+          <div class="mute">Scratchpad saved automatically for this note.</div>
+        </div>
+      </div>`;
     on('alln',()=>{curDoc=null;render()});
     on('bk',back);
+
+    const nsp=document.getElementById('nsp');
+    on('npd',function(){padOn=!padOn;try{localStorage.setItem('cpale-padon',padOn?'1':'0')}catch(e){}
+      nsp.classList.toggle('padon',padOn);this.classList.toggle('on',padOn);
+      this.querySelector('span').textContent=padOn?'Hide Notepad':'Show Notepad'});
+    const npl=inkLayer(document.getElementById('npb'),document.querySelector('#npb canvas'),'npad:'+curDoc.p,{pad:true});
+    on('npcl',()=>npl.clear());
+
     show(curDoc);
   };
   render();
 
   async function show(d){
-    const nc=document.getElementById('nc');layers=[];padL=[];lastLayer=null;
+    const nc=document.getElementById('nc');layers=[];lastLayer=null;
     nc.innerHTML='<div class="card mute">Loading note…</div>';
     try{
       if(/\.pdf$/i.test(d.name)){
-        const lib=await loadPdfJs(),buf=d.src==='up'?await idbDo('readonly',st=>st.get(d.p)):await getBuf(d.p);
+        const lib=await loadPdfJs(),buf=await getBuf(d.p);
         const pdf=await lib.getDocument({data:buf}).promise;nc.innerHTML='';
         const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&!e.target._d){e.target._d=1;e.target._r()}}),{rootMargin:'800px'});
         for(let n=1;n<=pdf.numPages;n++){
