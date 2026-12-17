@@ -16,26 +16,28 @@
       "solution": {
         "rationale": [
           "Under PFRS 3, expected restructuring costs that are conditional on the business combination happening are NOT present obligations of the acquiree at the acquisition date and are excluded from the liabilities assumed.",
-          "Fair value of net identifiable assets = P7,680,000 - P4,320,000 = P3,360,000."
+          "Instead, these future exit, termination, and relocation costs are recognized as post-combination expenses in the periods in which they are incurred."
         ],
         "statement": {
-          "cols": ["Component", "Amount (P)"],
+          "cols": ["Item", "Amount (P)", "How / Basis"],
           "title": "FV of Net Identifiable Assets (Dorothy, Inc.)",
           "rows": [
-            { "kind": "line", "label": "Identifiable assets at fair value", "amt": "7,680,000" },
-            { "kind": "line", "label": "Less: Liabilities assumed at fair value", "amt": "(4,320,000)" },
-            { "kind": "line", "label": "Less: Conditional restructuring provision", "amt": "0" },
-            { "kind": "total", "label": "FV of Net Identifiable Assets", "amt": "3,360,000" }
+            { "kind": "line", "label": "Identifiable assets at fair value", "amt": "P 7,680,000", "how": "Acquisition-date FV" },
+            { "kind": "line", "label": "Less: Liabilities assumed at fair value", "amt": "(4,320,000)", "how": "Acquisition-date FV" },
+            { "kind": "line", "label": "Less: Conditional restructuring provision", "amt": "0", "how": "Excluded (not a Day 1 obligation)" },
+            { "kind": "total", "label": "Fair value of net identifiable assets", "amt": "P 3,360,000", "how": "7,680,000 - 4,320,000" }
           ]
         },
         "steps": [
-          "Ignore the P960,000 conditional restructuring provision (future expense).",
-          "Compute net assets: P7,680,000 - P4,320,000 = P3,360,000."
+          "Start with identifiable assets at fair value: P7,680,000.",
+          "Deduct liabilities assumed at fair value: P4,320,000.",
+          "Exclude the P960,000 conditional restructuring provision because it is not a present obligation of Dorothy, Inc. at the acquisition date.",
+          "Net identifiable assets = P7,680,000 - P4,320,000 = P3,360,000."
         ],
-        "layman": "Because the restructuring plan only happens *if* the deal closes, it isn't an existing debt on Dorothy's books. Just take assets (P7,680k) minus liabilities (P4,320k) = P3,360,000.",
+        "layman": "Because the restructuring plan only happens *if* the deal closes, it isn't an existing debt on Dorothy's books yet. Just take assets (P7,680,000) minus liabilities (P4,320,000) = P3,360,000.",
         "why": {
           "A": "P2,400,000 erroneously deducts the P960,000 restructuring provision.",
-          "C": "P5,280,000 adds P960,000 to liabilities improperly or mixes values.",
+          "C": "P5,280,000 adds P960,000 improperly or mixes values.",
           "D": "Dayag's summary answer key table prints 'b' (P3,360,000), while its explained text prints 'd' by typo—both agree on P3,360,000."
         },
         "traps": [
@@ -59,14 +61,23 @@
       "answer": "B",
       "solution": {
         "rationale": [
-          "Consideration transferred (Cash) = P4,800,000.",
-          "Less: FV of net identifiable assets acquired = P3,360,000 (from No. 36).",
-          "Goodwill = P4,800,000 - P3,360,000 = P1,440,000."
+          "Goodwill is the excess of the consideration transferred (P4,800,000 cash) over the fair value of net identifiable assets acquired (P3,360,000 from No. 36)."
         ],
+        "statement": {
+          "cols": ["Item", "Amount (P)", "How / Computation"],
+          "title": "Goodwill Computation (Kim Co. & Dorothy, Inc.)",
+          "rows": [
+            { "kind": "line", "label": "Consideration transferred (Cash)", "amt": "P 4,800,000", "how": "Cash paid" },
+            { "kind": "line", "label": "Identifiable assets at fair value", "amt": "P 7,680,000", "how": "From No. 36" },
+            { "kind": "line", "label": "Less: Liabilities assumed at fair value", "amt": "(4,320,000)", "how": "From No. 36" },
+            { "kind": "subtotal", "label": "Less: FV of net identifiable assets acquired", "amt": "(3,360,000)", "how": "7,680,000 - 4,320,000" },
+            { "kind": "total", "label": "Goodwill", "amt": "P 1,440,000", "how": "4,800,000 - 3,360,000" }
+          ]
+        },
         "steps": [
-          "Consideration transferred: P4,800,000.",
-          "Deduct net assets (P7,680,000 - P4,320,000 = P3,360,000).",
-          "Goodwill = P4,800,000 - P3,360,000 = P1,440,000."
+          "Take consideration transferred (Cash): P4,800,000.",
+          "Deduct FV of net identifiable assets (P7,680,000 - P4,320,000 = P3,360,000).",
+          "Compute Goodwill: P4,800,000 - P3,360,000 = P1,440,000."
         ],
         "layman": "Kim paid P4,800,000 cash for P3,360,000 worth of net assets = P1,440,000 goodwill.",
         "why": {
@@ -78,7 +89,7 @@
           "Including the P960,000 restructuring cost to arrive at P2,400,000."
         ],
         "tips": [
-          "Goodwill = P4,800,000 - P3,360,000 = P1,440,000."
+          "Goodwill = Consideration Transferred - FV of Net Identifiable Assets."
         ]
       }
     },
@@ -95,31 +106,33 @@
       "answer": "B",
       "solution": {
         "rationale": [
-          "Consideration transferred = Cash down payment (20% × P4,800,000 = P960,000) + PV of deferred balance (80% × P4,800,000 × 0.8264 = P3,173,376) + Land FV (P1,440,000) = P5,573,376.",
-          "Liabilities assumed = P4,320,000 - (P480,000 - P468,000) = P4,308,000 (per Dayag's solution adjusting the warranty liability from P480,000 to P468,000).",
-          "FV of net identifiable assets = P7,680,000 - P4,308,000 = P3,372,000.",
-          "Goodwill = P5,573,376 - P3,372,000 = P2,201,376."
+          "Deferred cash consideration is measured at its acquisition-date present value (80% × P4,800,000 × 0.8264). Non-cash assets transferred as consideration (Land) are measured at acquisition-date fair value (P1,440,000), not carrying amount.",
+          "Per Dayag's official solution, the assumed liabilities (P4,320,000) are reduced by P12,000 (P480,000 - P468,000) to P4,308,000 to reflect the warranty liability adjustment."
         ],
         "statement": {
-          "cols": ["Component", "Amount (P)"],
+          "cols": ["Item", "Amount (P)", "How / Computation"],
           "title": "Goodwill Computation (Drei Co. & Cerise, Inc.)",
           "rows": [
-            { "kind": "line", "label": "Down payment (20% × P4,800,000)", "amt": "960,000" },
-            { "kind": "line", "label": "Deferred cash PV (P3,840,000 × 0.8264)", "amt": "3,173,376" },
-            { "kind": "line", "label": "Land transferred at fair value", "amt": "1,440,000" },
-            { "kind": "subtotal", "label": "Total Consideration Transferred", "amt": "5,573,376" },
-            { "kind": "line", "label": "Less: FV of identifiable assets", "amt": "(7,680,000)" },
-            { "kind": "line", "label": "Add: Adjusted liabilities (4,320,000 - 12,000)", "amt": "4,308,000" },
-            { "kind": "total", "label": "Goodwill", "amt": "2,201,376" }
+            { "kind": "line", "label": "Down payment (20% × P4,800,000)", "amt": "P 960,000", "how": "Cash paid Jan 1, 20x5" },
+            { "kind": "line", "label": "Deferred cash PV (80% × P4,800,000 × 0.8264)", "amt": "3,173,376", "how": "P3,840,000 × 0.8264" },
+            { "kind": "line", "label": "Land transferred at fair value", "amt": "1,440,000", "how": "FV (not P2,400,000 BV)" },
+            { "kind": "subtotal", "label": "Total Consideration Transferred", "amt": "P 5,573,376", "how": "960k + 3,173,376 + 1,440k" },
+            { "kind": "line", "label": "Identifiable assets at fair value", "amt": "P 7,680,000", "how": "Given FV" },
+            { "kind": "line", "label": "Less: Liabilities assumed (adjusted)", "amt": "(4,308,000)", "how": "4,320,000 - (480,000 - 468,000)" },
+            { "kind": "subtotal", "label": "Less: FV of net identifiable assets acquired", "amt": "(3,372,000)", "how": "7,680,000 - 4,308,000" },
+            { "kind": "total", "label": "Goodwill", "amt": "P 2,201,376", "how": "5,573,376 - 3,372,000" }
           ]
         },
         "steps": [
-          "Compute consideration: P960,000 + P3,173,376 + P1,440,000 = P5,573,376.",
-          "Adjust liabilities per Dayag key: P4,320,000 - P12,000 = P4,308,000.",
-          "Compute net assets: P7,680,000 - P4,308,000 = P3,372,000.",
-          "Goodwill: P5,573,376 - P3,372,000 = P2,201,376."
+          "Compute down payment: 20% × P4,800,000 = P960,000.",
+          "Compute PV of deferred balance: (80% × P4,800,000) × 0.8264 = P3,840,000 × 0.8264 = P3,173,376.",
+          "Add Land at fair value: P1,440,000.",
+          "Total consideration transferred: P960,000 + P3,173,376 + P1,440,000 = P5,573,376.",
+          "Adjust liabilities assumed per Dayag solution: P4,320,000 - (P480,000 - P468,000) = P4,308,000.",
+          "Compute FV of net identifiable assets: P7,680,000 - P4,308,000 = P3,372,000.",
+          "Goodwill = P5,573,376 - P3,372,000 = P2,201,376."
         ],
-        "layman": "Discount the 80% delayed cash payment to today's value (P3,173,376), add the 20% down payment and the land's fair value (P1,440,000) to get P5,573,376. Subtract net assets of P3,372,000 = P2,201,376 goodwill.",
+        "layman": "Discount the 80% delayed cash payment to today's value (P3,173,376), add the 20% down payment (P960,000) and the land's fair value (P1,440,000) to get P5,573,376. Subtract net assets of P3,372,000 = P2,201,376 goodwill.",
         "why": {
           "A": "Erroneously uses an unadjusted liability or incorrect discount factor.",
           "C": "Uses P4,320,000 liabilities without the P12,000 warranty adjustment.",
@@ -146,14 +159,28 @@
       "answer": "D",
       "solution": {
         "rationale": [
-          "Per Dayag's solution, recognizable identifiable assets at FV = Current assets P1,500,000 + PPE P35,000,000 + Patents P2,000,000 + Completed technology P10,000,000 + Licensing agreements P4,000,000 = P52,500,000.",
-          "Less: Liabilities at FV = P30,000,000 -> Net identifiable assets = P22,500,000.",
-          "Goodwill = P100,000,000 - P22,500,000 = P77,500,000."
+          "Under PFRS 3, only tangible assets and identifiable intangible assets (those meeting the contractual-legal or separability criterion) are recognized separately from goodwill.",
+          "Non-identifiable items—broader customer base (P16M), technically skilled workforce (P3M), potentially profitable future contracts (P2M), potential contracts with new customers (P1.5M), advertising jingles (P1M), future cost savings (P1.8M), and Salt's pre-existing goodwill (P700k)—are all excluded and subsumed into goodwill."
         ],
+        "statement": {
+          "cols": ["Item", "Amount (P)", "How / PFRS 3 Treatment"],
+          "title": "Goodwill Computation (Salt & Pail)",
+          "rows": [
+            { "kind": "line", "label": "Consideration transferred (Cash)", "amt": "P 100,000,000", "how": "Cash paid" },
+            { "kind": "line", "label": "Current assets", "amt": "1,500,000", "how": "Identifiable" },
+            { "kind": "line", "label": "Plant & equipment (net)", "amt": "35,000,000", "how": "Identifiable" },
+            { "kind": "line", "label": "Patents", "amt": "2,000,000", "how": "Contractual-legal" },
+            { "kind": "line", "label": "Completed technology", "amt": "10,000,000", "how": "Separable" },
+            { "kind": "line", "label": "Licensing agreements", "amt": "4,000,000", "how": "Contractual-legal" },
+            { "kind": "line", "label": "Less: Liabilities", "amt": "(30,000,000)", "how": "Assumed liabilities" },
+            { "kind": "subtotal", "label": "Less: FV of net identifiable assets acquired", "amt": "(22,500,000)", "how": "52,500,000 - 30,000,000" },
+            { "kind": "total", "label": "Goodwill", "amt": "P 77,500,000", "how": "100,000,000 - 22,500,000" }
+          ]
+        },
         "steps": [
-          "Sum identifiable assets per key: P1.5M + P35M + P2M + P10M + P4M = P52.5M.",
-          "Subtract liabilities (P30M): P22.5M net identifiable assets.",
-          "Goodwill: P100M - P22.5M = P77,500,000."
+          "Sum recognizable identifiable assets at FV: P1,500,000 + P35,000,000 + P2,000,000 + P10,000,000 + P4,000,000 = P52,500,000.",
+          "Deduct liabilities at FV: P52,500,000 - P30,000,000 = P22,500,000.",
+          "Compute Goodwill: P100,000,000 - P22,500,000 = P77,500,000."
         ],
         "layman": "Exclude the non-identifiable items (broader customer base, workforce, potential contracts, jingles, future cost savings, and old goodwill). That leaves P52.5M assets minus P30M liabilities = P22.5M net assets. P100M paid - P22.5M = P77.5M goodwill.",
         "why": {
@@ -182,13 +209,21 @@
       "answer": "B",
       "solution": {
         "rationale": [
-          "FV of net identifiable assets (from No. 39) = P22,500,000.",
-          "Consideration transferred = P10,000,000.",
-          "Bargain purchase gain = P22,500,000 - P10,000,000 = P12,500,000."
+          "Because the consideration transferred (P10,000,000) is less than the fair value of net identifiable assets acquired (P22,500,000 from No. 39), the excess is recognized immediately in profit or loss as a bargain purchase gain."
         ],
+        "statement": {
+          "cols": ["Item", "Amount (P)", "How / Computation"],
+          "title": "Bargain Purchase Gain (Salt & Pail)",
+          "rows": [
+            { "kind": "line", "label": "Consideration transferred (Cash)", "amt": "P 10,000,000", "how": "Cash paid" },
+            { "kind": "line", "label": "Less: FV of net identifiable assets acquired", "amt": "(22,500,000)", "how": "From No. 39" },
+            { "kind": "total", "label": "Bargain purchase gain", "amt": "P 12,500,000", "how": "22,500,000 - 10,000,000" }
+          ]
+        },
         "steps": [
-          "Compare P10,000,000 consideration to P22,500,000 FV of net identifiable assets.",
-          "Bargain purchase gain = P12,500,000."
+          "Take FV of net identifiable assets from No. 39: P22,500,000.",
+          "Deduct consideration transferred: P10,000,000.",
+          "Bargain purchase gain = P22,500,000 - P10,000,000 = P12,500,000."
         ],
         "layman": "Buying P22.5M of net assets for P10M cash gives an immediate P12.5M bargain purchase gain.",
         "why": {
@@ -218,11 +253,19 @@
       "solution": {
         "rationale": [
           "The discovery happened 3 months after acquisition (within the 12-month measurement period) and reflects facts existing *as of the date of acquisition*.",
-          "Therefore, adjust retrospectively against goodwill: Dr. Goodwill 2,000,000 / Cr. Patents 2,000,000."
+          "Therefore, the provisional accounting is adjusted retrospectively against goodwill: Dr. Goodwill P2,000,000 / Cr. Patents P2,000,000."
         ],
+        "statement": {
+          "cols": ["Account", "Debit (P)", "Credit (P)"],
+          "title": "Adjusting Entry (Within Measurement Period)",
+          "rows": [
+            { "kind": "line", "label": "Goodwill", "amt": "2,000,000", "how": "—" },
+            { "kind": "line", "label": "    Patents", "amt": "—", "how": "2,000,000" }
+          ]
+        },
         "steps": [
-          "Verify within 12 months (3 months) and existed at acquisition date.",
-          "Reduce Patents by P2,000,000 and increase Goodwill by P2,000,000."
+          "Verify timing: 3 months is within the 12-month measurement period and relates to acquisition-date conditions.",
+          "Reduce Patents by P2,000,000 (credit) and increase Goodwill by P2,000,000 (debit)."
         ],
         "layman": "Since we learned within 3 months that the patents were already worthless on Day 1, shift that P2,000,000 from Patents into Goodwill.",
         "why": {
@@ -251,9 +294,17 @@
       "answer": "A",
       "solution": {
         "rationale": [
-          "Because the original deal resulted in a bargain purchase gain of P12,500,000 (not goodwill), recording an omitted acquisition-date liability of P2,000,000 within the measurement period reduces the bargain purchase gain.",
-          "Entry: Dr. Gain on acquisition (bargain purchase) 2,000,000 / Cr. Estimated liability for pending lawsuit 2,000,000."
+          "Because the original transaction resulted in a bargain purchase gain of P12,500,000 (not goodwill), recording an omitted acquisition-date liability of P2,000,000 within the 12-month measurement period reduces the bargain purchase gain.",
+          "Entry: Dr. Gain on acquisition (bargain purchase) P2,000,000 / Cr. Estimated liability for pending lawsuit P2,000,000."
         ],
+        "statement": {
+          "cols": ["Account", "Debit (P)", "Credit (P)"],
+          "title": "Adjusting Entry (Bargain Purchase Case)",
+          "rows": [
+            { "kind": "line", "label": "Gain on acquisition (bargain purchase)", "amt": "2,000,000", "how": "—" },
+            { "kind": "line", "label": "    Estimated liability for pending lawsuit", "amt": "—", "how": "2,000,000" }
+          ]
+        },
         "steps": [
           "Confirm original deal had a bargain purchase gain (P12.5M), not goodwill.",
           "Debit Gain on acquisition P2,000,000 and credit Liabilities P2,000,000."
@@ -285,10 +336,18 @@
       "answer": "D",
       "solution": {
         "rationale": [
-          "Shares issued = 50,000 × P20 FV = P1,000,000.",
-          "Contingent consideration FV = P130,000 × 50% probability × 0.961538 = P62,500.",
-          "Total consideration transferred = P1,000,000 + P62,500 = P1,062,500."
+          "Under PFRS 3, consideration transferred includes the acquisition-date fair value of newly issued shares (50,000 × P20 = P1,000,000) plus the acquisition-date fair value of contingent consideration (P130,000 × 50% × 0.961538 = P62,500).",
+          "Legal/accounting fees (P15,000) are expensed outright and stock issue costs (P9,000) reduce Share Premium (APIC)."
         ],
+        "statement": {
+          "cols": ["Item", "Amount (P)", "How / Computation"],
+          "title": "Consideration Transferred (PP Inc. & SS Co.)",
+          "rows": [
+            { "kind": "line", "label": "Shares issued at fair value", "amt": "P 1,000,000", "how": "50,000 × P20" },
+            { "kind": "line", "label": "Contingent consideration (PV of expected payout)", "amt": "62,500", "how": "P130,000 × 50% × 0.961538" },
+            { "kind": "total", "label": "Total Consideration Transferred", "amt": "P 1,062,500", "how": "1,000,000 + 62,500" }
+          ]
+        },
         "steps": [
           "Value shares issued: 50,000 × P20 = P1,000,000.",
           "Value contingent consideration: P130,000 × 0.50 × 0.961538 = P62,500.",
@@ -321,13 +380,23 @@
       "answer": "C",
       "solution": {
         "rationale": [
-          "PP's existing APIC = P400,000.",
-          "Add: APIC from newly issued shares = 50,000 × (P20 - P5) = P750,000.",
-          "Less: Stock issue and registration costs = P9,000.",
-          "Total APIC = P400,000 + P750,000 - P9,000 = P1,141,000."
+          "Combined APIC equals the acquirer's existing APIC plus the share premium from newly issued shares minus stock issuance costs."
         ],
+        "statement": {
+          "cols": ["Item", "Amount (P)", "How / Computation"],
+          "title": "Combined Additional Paid-in Capital",
+          "rows": [
+            { "kind": "line", "label": "Acquirer - PP APIC before combination", "amt": "P 400,000", "how": "At book value" },
+            { "kind": "line", "label": "Add: APIC from newly issued shares", "amt": "750,000", "how": "50,000 × (P20 - P5 par)" },
+            { "kind": "line", "label": "Less: Stock issue and registration costs", "amt": "(9,000)", "how": "Debited to APIC" },
+            { "kind": "total", "label": "Total APIC after combination", "amt": "P 1,141,000", "how": "400k + 750k - 9k" }
+          ]
+        },
         "steps": [
-          "P400,000 + P750,000 - P9,000 = P1,141,000."
+          "Take PP's existing APIC: P400,000.",
+          "Add APIC from new shares: 50,000 × (P20 - P5) = P750,000.",
+          "Subtract stock issue costs: P9,000.",
+          "Total: P400,000 + P750,000 - P9,000 = P1,141,000."
         ],
         "layman": "Start with PP's P400,000 APIC, add P750,000 premium on the new shares, and subtract P9,000 stock issue costs = P1,141,000.",
         "why": {
@@ -356,10 +425,19 @@
       "answer": "D",
       "solution": {
         "rationale": [
-          "Total 20x4 expenses = PP's operating expenses (P875,000) + expensed legal and accounting acquisition fees (P15,000) = P890,000."
+          "Under PFRS 3, direct acquisition-related fees (legal and accounting fees of P15,000) are expensed as incurred, increasing PP's 20x4 expenses."
         ],
+        "statement": {
+          "cols": ["Item", "Amount (P)", "How / Computation"],
+          "title": "Total 20x4 Expenses (PP Inc.)",
+          "rows": [
+            { "kind": "line", "label": "PP's 20x4 expenses before acquisition", "amt": "P 875,000", "how": "Operating expenses" },
+            { "kind": "line", "label": "Add: Acquisition-related legal/accounting fees", "amt": "15,000", "how": "Expensed outright" },
+            { "kind": "total", "label": "Total expenses for 20x4", "amt": "P 890,000", "how": "875,000 + 15,000" }
+          ]
+        },
         "steps": [
-          "P875,000 + P15,000 = P890,000."
+          "Add P875,000 + P15,000 = P890,000."
         ],
         "layman": "Just add the P15,000 acquisition fee to PP's P875,000 existing expenses = P890,000.",
         "why": {
@@ -388,10 +466,19 @@
       "answer": "B",
       "solution": {
         "rationale": [
-          "Net income = Revenues (P1,200,000) - Total expenses (P890,000) = P310,000."
+          "Net income for 20x4 equals PP's revenues (P1,200,000) less total 20x4 expenses (P890,000 from No. 45)."
         ],
+        "statement": {
+          "cols": ["Item", "Amount (P)", "How / Computation"],
+          "title": "Net Income for 20x4 (PP Inc.)",
+          "rows": [
+            { "kind": "line", "label": "PP's 20x4 revenues", "amt": "P 1,200,000", "how": "Given" },
+            { "kind": "line", "label": "Less: Total 20x4 expenses", "amt": "(890,000)", "how": "From No. 45" },
+            { "kind": "total", "label": "Net income for 20x4", "amt": "P 310,000", "how": "1,200,000 - 890,000" }
+          ]
+        },
         "steps": [
-          "P1,200,000 - P890,000 = P310,000."
+          "Subtract P890,000 from P1,200,000 = P310,000."
         ],
         "layman": "P1,200,000 revenue minus P890,000 expenses = P310,000 net income.",
         "why": {
@@ -420,10 +507,20 @@
       "answer": "B",
       "solution": {
         "rationale": [
-          "RE, 12/31/20x4 = Beginning RE (P950,000) + Net income (P310,000) - Dividends paid (P90,000) = P1,170,000 (or P1,185,000 - P15,000 = P1,170,000)."
+          "Ending retained earnings equals beginning retained earnings plus 20x4 net income (after acquisition expense) minus dividends paid."
         ],
+        "statement": {
+          "cols": ["Item", "Amount (P)", "How / Computation"],
+          "title": "Retained Earnings, December 31, 20x4",
+          "rows": [
+            { "kind": "line", "label": "PP's RE, January 1, 20x4", "amt": "P 950,000", "how": "Beginning balance" },
+            { "kind": "line", "label": "Add: 20x4 Net income", "amt": "310,000", "how": "From No. 46" },
+            { "kind": "line", "label": "Less: Dividends paid", "amt": "(90,000)", "how": "Given" },
+            { "kind": "total", "label": "Retained earnings, December 31, 20x4", "amt": "P 1,170,000", "how": "950k + 310k - 90k" }
+          ]
+        },
         "steps": [
-          "P950,000 + P310,000 - P90,000 = P1,170,000."
+          "Compute: P950,000 + P310,000 - P90,000 = P1,170,000."
         ],
         "layman": "PP's ending retained earnings drops by the P15,000 acquisition fee: P1,185,000 - P15,000 = P1,170,000.",
         "why": {
@@ -452,13 +549,23 @@
       "answer": "D",
       "solution": {
         "rationale": [
-          "Initial goodwill (12/31/20x4) = Consideration (P1,062,500) - FV of net assets (P985,000) = P77,500.",
-          "June 15, 20x5 is within the 1-year measurement period and reflects facts existing at acquisition date, so increase both the liability and goodwill by P12,500 (P75,000 - P62,500).",
-          "Revised goodwill = P77,500 + P12,500 = P90,000."
+          "June 15, 20x5 is within the 1-year measurement period (ended December 31, 20x5) and reflects facts existing at the acquisition date.",
+          "Therefore, the P12,500 increase in the contingent performance obligation (from P62,500 to P75,000) is adjusted retrospectively against goodwill."
         ],
+        "statement": {
+          "cols": ["Item", "Amount (P)", "How / Computation"],
+          "title": "Revised Goodwill (Within Measurement Period)",
+          "rows": [
+            { "kind": "line", "label": "Initial consideration transferred", "amt": "P 1,062,500", "how": "From No. 43" },
+            { "kind": "line", "label": "Less: FV of net identifiable assets (SS)", "amt": "(985,000)", "how": "Given" },
+            { "kind": "subtotal", "label": "Initial goodwill (Dec 31, 20x4)", "amt": "P 77,500", "how": "1,062,500 - 985,000" },
+            { "kind": "line", "label": "Add: Revision in contingent obligation", "amt": "12,500", "how": "75,000 - 62,500" },
+            { "kind": "total", "label": "Revised goodwill", "amt": "P 90,000", "how": "77,500 + 12,500" }
+          ]
+        },
         "steps": [
-          "Initial goodwill: P1,062,500 - P985,000 = P77,500.",
-          "Adjustment: P75,000 - P62,500 = +P12,500.",
+          "Compute initial goodwill: P1,062,500 - P985,000 = P77,500.",
+          "Compute adjustment: P75,000 - P62,500 = +P12,500.",
           "Revised goodwill: P77,500 + P12,500 = P90,000."
         ],
         "layman": "Because the P12,500 increase in the earnout happened within 6 months and was based on Day 1 facts, add P12,500 straight to Goodwill: P77,500 + P12,500 = P90,000.",
@@ -488,12 +595,20 @@
       "answer": "B",
       "solution": {
         "rationale": [
-          "July 31, 20x6 is *past* the 1-year measurement period (ended Dec 31, 20x5). Goodwill can no longer be adjusted and stays at P90,000.",
-          "The P5,000 increase in the contingent liability (P80,000 - P75,000) is recognized in profit or loss (Dr. Loss on contingent consideration 5,000 / Cr. Contingent performance obligation 5,000), bringing the obligation to P80,000."
+          "July 31, 20x6 is *past* the 1-year measurement period (ended December 31, 20x5). Goodwill can no longer be adjusted and remains locked at P90,000.",
+          "The P5,000 increase in the contingent liability (P80,000 - P75,000) is recognized in profit or loss: Dr. Loss on contingent consideration P5,000 / Cr. Contingent performance obligation P5,000."
         ],
+        "statement": {
+          "cols": ["Account", "Amount (P)", "Status"],
+          "title": "Balances at July 31, 20x6",
+          "rows": [
+            { "kind": "line", "label": "Goodwill", "amt": "P 90,000", "how": "Locked (past 1-yr period)" },
+            { "kind": "line", "label": "Contingent performance obligation", "amt": "P 80,000", "how": "75,000 + 5,000 P&L loss" }
+          ]
+        },
         "steps": [
-          "Goodwill remains frozen at P90,000.",
-          "Liability increases to P80,000 with the P5,000 difference charged to P&L."
+          "Leave Goodwill frozen at P90,000.",
+          "Increase Contingent performance obligation from P75,000 to P80,000 (P5,000 charged to P&L)."
         ],
         "layman": "Once the 1-year window closes, Goodwill is locked at P90,000. The extra P5,000 liability goes to P&L as a loss, raising the obligation to P80,000.",
         "why": {
@@ -589,6 +704,15 @@
           "Quietkey issued 4,000 new shares (16,000 - 12,000) directly to Video Junction (the entity selling the net assets).",
           "Immediately after the transaction (before any liquidation/distribution), Johnson owns 12,000 / 16,000 = 75% and Video Junction owns 4,000 / 16,000 = 25%."
         ],
+        "statement": {
+          "cols": ["Stockholder", "Shares", "Ownership %"],
+          "title": "Quietkey Ownership Immediately After Transaction",
+          "rows": [
+            { "kind": "line", "label": "Johnson (existing)", "amt": "12,000", "how": "75% (12,000 / 16,000)" },
+            { "kind": "line", "label": "Video Junction (new)", "amt": "4,000", "how": "25% (4,000 / 16,000)" },
+            { "kind": "total", "label": "Total shares outstanding", "amt": "16,000", "how": "100%" }
+          ]
+        },
         "steps": [
           "New shares issued to Video Junction: 16,000 - 12,000 = 4,000.",
           "Johnson: 12,000 / 16,000 = 75%.",

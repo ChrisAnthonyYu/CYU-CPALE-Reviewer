@@ -1,0 +1,824 @@
+{
+  "title": "AFAR – Business Combinations (Dayag Ch. 7): Problems Batch P5 (Q65–Q75)",
+  "source": "Dayag_Business Combination_full.pdf (Problems Q65–Q75)",
+  "questions": [
+    {
+      "id": "AFAR_DAYAG_P065",
+      "topic": "PFRS 3 - Inferring Number of Shares Issued (Zyxel & Globe Tattoo)",
+      "q": "Items 65 to 69 are based on the following information:\nZyxel Corporation acquired all the assets and liabilities of Globe Tattoo Corporation by issuing shares of its common stock on January 1, 2016. Partial balance sheet data for the companies prior to the business combination and immediately following the combination is provided:\nCash: Zyxel P65,000 | Globe P25,000 | Combination P90,000\nAccounts receivable: Zyxel P72,000 | Globe P20,000 | Combination P94,000\nInventory: Zyxel P33,000 | Globe P45,000 | Combination P88,000\nBuildings and equipment (net): Zyxel P400,000 | Globe P150,000 | Combination P650,000\nGoodwill: Combination ? | Total Assets: Zyxel P570,000 | Globe P240,000 | Combination ?\nAccounts payable: Zyxel P50,000 | Globe P25,000 | Combination P75,000\nBonds payable: Zyxel P250,000 | Globe P100,000 | Combination P350,000\nCommon stock, P2 par: Zyxel P100,000 | Globe P25,000 | Combination P160,000\nAdditional paid-in capital: Zyxel P65,000 | Globe P20,000 | Combination P245,000\nRetained earnings: Zyxel P105,000 | Globe P70,000 | Combination ?\n\n65. What number of shares did Zyxel issue for this acquisition?",
+      "choices": {
+        "A": "80,000",
+        "B": "50,000",
+        "C": "30,000",
+        "D": "17,500"
+      },
+      "answer": "C",
+      "solution": {
+        "rationale": [
+          "In a statutory merger (acquisition of assets and liabilities), the acquiree's equity accounts (Globe's P25,000 common stock) are closed out and NOT carried forward into the combined balance sheet.",
+          "Therefore, the increase in Common stock from Zyxel's pre-combination balance (P100,000) to the combined balance (P160,000) represents solely the par value of the new Zyxel shares issued to Globe Tattoo."
+        ],
+        "statement": {
+          "cols": ["Particulars", "Amount"],
+          "title": "Number of Shares Issued by Zyxel",
+          "rows": [
+            {
+              "kind": "line",
+              "label": "Common stock - combined",
+              "amt": "P160,000"
+            },
+            {
+              "kind": "line",
+              "label": "Less: Common stock - Acquirer Zyxel",
+              "amt": "100,000"
+            },
+            {
+              "kind": "line",
+              "label": "Common stock issued",
+              "amt": "P60,000"
+            },
+            {
+              "kind": "line",
+              "label": "Divided by: Par value of common stock",
+              "amt": "P2"
+            },
+            {
+              "kind": "total",
+              "label": "Number of Zyxel shares to acquire Globe Tattoo",
+              "amt": "30,000"
+            }
+          ]
+        },
+        "steps": [
+          "Compare combined Common stock (P160,000) with Zyxel's pre-combination Common stock (P100,000).",
+          "Compute par value of newly issued shares: P160,000 - P100,000 = P60,000.",
+          "Divide by the P2 par value per share: P60,000 / P2 = 30,000 shares."
+        ],
+        "layman": "Globe's old stock gets wiped out in a merger. Zyxel's stock bucket jumped from P100,000 to P160,000 (an extra P60,000). At P2 par per share, that means 30,000 new shares were issued.",
+        "why": {
+          "A": "80,000 is the *total* shares outstanding after the merger (P160,000 / P2), not the newly issued shares.",
+          "B": "50,000 is Zyxel's *original* shares before the merger (P100,000 / P2).",
+          "D": "17,500 improperly subtracts Globe's P25,000 common stock as well (P35,000 / P2)."
+        },
+        "traps": [
+          "Adding or subtracting Globe's Common stock (P25,000) when computing the increase in Zyxel's shares."
+        ],
+        "tips": [
+          "New Shares Issued = (Combined Common Stock - Acquirer's Pre-Combination Common Stock) / Acquirer's Par Value."
+        ]
+      }
+    },
+    {
+      "id": "AFAR_DAYAG_P066",
+      "topic": "PFRS 3 - Inferring Share Market Price on Issuance",
+      "q": "66. At what price was Zyxel stock trading when stock was issued for this acquisition?",
+      "choices": {
+        "A": "P2.00",
+        "B": "P5.63",
+        "C": "P6.00",
+        "D": "P8.00"
+      },
+      "answer": "D",
+      "solution": {
+        "rationale": [
+          "Total paid-in capital (Common stock + Additional paid-in capital) increases by the fair value of the shares issued by the acquirer on the acquisition date.",
+          "Because Globe Tattoo's equity is not carried forward, the entire increase in paid-in capital from Zyxel's books (P165,000) to the combined balance sheet (P405,000) equals the fair value of the 30,000 shares issued."
+        ],
+        "statement": {
+          "cols": ["Particulars", "Amount"],
+          "title": "Fair Value per Share Computation",
+          "rows": [
+            {
+              "kind": "line",
+              "label": "Paid-in capital books of Zyxel (P100,000 + P65,000)",
+              "amt": "P165,000"
+            },
+            {
+              "kind": "line",
+              "label": "Paid-in capital in the combined balance sheet (P160,000 + P245,000)",
+              "amt": "405,000"
+            },
+            {
+              "kind": "line",
+              "label": "Paid-in capital from the shares issued to acquire Globe Tattoo",
+              "amt": "P240,000"
+            },
+            {
+              "kind": "line",
+              "label": "Divided by: No. of shares issued (No. 65)",
+              "amt": "30,000"
+            },
+            {
+              "kind": "total",
+              "label": "Fair value per share when stock was issued",
+              "amt": "P8"
+            },
+            {
+              "kind": "line",
+              "label": "Alternative check:",
+              "amt": ""
+            },
+            {
+              "kind": "line",
+              "label": "  Par value of common stock of Zyxel",
+              "amt": "P2"
+            },
+            {
+              "kind": "line",
+              "label": "  Add: Share premium/APIC per share from issuance (P245,000 - P65,000) / 30,000",
+              "amt": "6"
+            },
+            {
+              "kind": "total",
+              "label": "  Fair value per share when stock was issued",
+              "amt": "P8"
+            }
+          ]
+        },
+        "steps": [
+          "Compute Zyxel's pre-combination paid-in capital: P100,000 + P65,000 = P165,000.",
+          "Compute combined paid-in capital: P160,000 + P245,000 = P405,000.",
+          "Subtract to get total fair value of shares issued: P405,000 - P165,000 = P240,000.",
+          "Divide by 30,000 shares issued (from No. 65): P240,000 / 30,000 = P8.00 per share."
+        ],
+        "layman": "Zyxel's total capital (par + APIC) grew by P240,000 after issuing 30,000 shares. Divide P240,000 by 30,000 shares and you get P8.00 per share.",
+        "why": {
+          "A": "P2.00 is the par value per share, not the trading/fair value.",
+          "B": "P5.63 improperly divides by a wrong base.",
+          "C": "P6.00 is only the APIC (share premium) per share, omitting the P2.00 par value."
+        },
+        "traps": [
+          "Forgetting to add the P2 par value when computing fair value per share from the APIC increase."
+        ],
+        "tips": [
+          "Fair Value per Share = Par Value + (Change in APIC / New Shares Issued)."
+        ]
+      }
+    },
+    {
+      "id": "AFAR_DAYAG_P067",
+      "topic": "PFRS 3 - Inferring Fair Value of Net Identifiable Assets Acquired",
+      "q": "67. What was the fair value of the net assets held by Globe Tattoo at the date of combination?",
+      "choices": {
+        "A": "P115,000",
+        "B": "P227,000",
+        "C": "P270,000",
+        "D": "P497,000"
+      },
+      "answer": "B",
+      "solution": {
+        "rationale": [
+          "Under the acquisition method, the combined balance sheet carries the acquirer's (Zyxel's) identifiable net assets at book value plus the acquiree's (Globe Tattoo's) identifiable net assets at acquisition-date fair value.",
+          "Therefore, subtracting Zyxel's pre-combination net identifiable assets (P270,000) from the combined net identifiable assets (P497,000) yields the fair value of Globe Tattoo's net identifiable assets acquired."
+        ],
+        "statement": {
+          "cols": ["Particulars", "Amount (P)"],
+          "title": "Fair Value of Globe Tattoo Net Identifiable Assets",
+          "rows": [
+            {
+              "kind": "line",
+              "label": "Net identifiable assets of Zyxel before acquisition: (P65,000 + P72,000 + P33,000 + P400,000 - P50,000 - P250,000)",
+              "amt": "P270,000"
+            },
+            {
+              "kind": "line",
+              "label": "Net identifiable assets in the combined balance sheet: (P90,000 + P94,000 + P88,000 + P650,000 - P75,000 - P350,000)",
+              "amt": "497,000"
+            },
+            {
+              "kind": "total",
+              "label": "Fair value of the net identifiable assets held by Globe Tattoo at the date of acquisition",
+              "amt": "P227,000"
+            }
+          ]
+        },
+        "steps": [
+          "Compute Zyxel's pre-combination identifiable net assets: P570,000 total assets - P300,000 total liabilities = P270,000.",
+          "Compute combined identifiable net assets (excluding goodwill): P922,000 total identifiable assets - P425,000 total liabilities = P497,000.",
+          "Subtract Zyxel's net assets from combined net assets: P497,000 - P270,000 = P227,000."
+        ],
+        "layman": "Before the merger, Zyxel's net assets were P270,000. After absorbing Globe (excluding Goodwill), net assets became P497,000. So Globe must have brought in P227,000 of net assets at fair value.",
+        "why": {
+          "A": "P115,000 is Globe's *book value* of net assets (P240,000 - P125,000), not fair value.",
+          "C": "P270,000 is Zyxel's own pre-combination net assets.",
+          "D": "P497,000 is the *combined* net identifiable assets."
+        },
+        "traps": [
+          "Using Globe's book value (P115,000) instead of working from the combined balance sheet fair values."
+        ],
+        "tips": [
+          "Acquiree's FV of Net Identifiable Assets = Combined Net Identifiable Assets (excl. Goodwill) - Acquirer's BV of Net Identifiable Assets."
+        ]
+      }
+    },
+    {
+      "id": "AFAR_DAYAG_P068",
+      "topic": "PFRS 3 - Goodwill on Combined Balance Sheet",
+      "q": "68. What amount of goodwill will be reported by the combined entity immediately following the combination?",
+      "choices": {
+        "A": "P13,000",
+        "B": "P125,000",
+        "C": "P173,000",
+        "D": "P413,000"
+      },
+      "answer": "A",
+      "solution": {
+        "rationale": [
+          "Goodwill equals the fair value of the consideration transferred (P240,000 from 30,000 shares x P8) minus the fair value of the identifiable net assets acquired (P227,000 from No. 67)."
+        ],
+        "statement": {
+          "cols": ["Particulars", "Amount (P)"],
+          "title": "Goodwill Computation",
+          "rows": [
+            {
+              "kind": "line",
+              "label": "Consideration transferred (30,000 shares x P8)",
+              "amt": "P240,000"
+            },
+            {
+              "kind": "line",
+              "label": "Less: Fair value of net identifiable assets acquired (No. 67)",
+              "amt": "227,000"
+            },
+            {
+              "kind": "total",
+              "label": "Goodwill",
+              "amt": "P13,000"
+            }
+          ]
+        },
+        "steps": [
+          "Take consideration transferred from No. 65 & 66: 30,000 shares x P8 = P240,000.",
+          "Subtract fair value of Globe Tattoo's net identifiable assets from No. 67: P227,000.",
+          "Compute goodwill: P240,000 - P227,000 = P13,000."
+        ],
+        "layman": "Zyxel paid P240,000 in stock for net assets worth P227,000. The extra P13,000 is Goodwill.",
+        "why": {
+          "B": "P125,000 compares consideration (P240,000) to Globe's *book value* (P115,000) instead of fair value.",
+          "C": "P173,000 is an incorrect figure.",
+          "D": "P413,000 does not match the goodwill formula."
+        },
+        "traps": [
+          "Deducting Globe's book value of net assets (P115,000) instead of fair value (P227,000)."
+        ],
+        "tips": [
+          "Goodwill = Consideration Transferred - Fair Value of Net Identifiable Assets Acquired."
+        ]
+      }
+    },
+    {
+      "id": "AFAR_DAYAG_P069",
+      "topic": "PFRS 3 - Retained Earnings After Acquisition",
+      "q": "69. What balance in retained earnings will the combined entity report immediately following the combination?",
+      "choices": {
+        "A": "P35,000",
+        "B": "P70,000",
+        "C": "P105,000",
+        "D": "P175,000"
+      },
+      "answer": "C",
+      "solution": {
+        "rationale": [
+          "Under the acquisition method (PFRS 3), only the acquirer's (Zyxel's) retained earnings balance is carried forward to the combined balance sheet. The acquiree's (Globe Tattoo's) retained earnings are NOT acquired.",
+          "Note that there was no bargain purchase gain (No. 68 resulted in goodwill) and no acquisition-related costs reported that would affect retained earnings on the acquisition date."
+        ],
+        "statement": {
+          "cols": ["Particulars", "Amount (P)"],
+          "title": "Combined Retained Earnings",
+          "rows": [
+            {
+              "kind": "line",
+              "label": "Acquirer - Zyxel (at book value)",
+              "amt": "P105,000"
+            },
+            {
+              "kind": "line",
+              "label": "Acquiree - Globe Tattoo (not acquired)",
+              "amt": "0"
+            },
+            {
+              "kind": "total",
+              "label": "Retained earnings",
+              "amt": "P105,000"
+            }
+          ]
+        },
+        "steps": [
+          "Take Zyxel's pre-combination retained earnings: P105,000.",
+          "Exclude Globe Tattoo's retained earnings (P70,000).",
+          "Check for acquisition-related costs or bargain purchase gain: none -> P105,000."
+        ],
+        "layman": "In a business combination, you never add the seller's retained earnings to yours. Only Zyxel's P105,000 stays on the books.",
+        "why": {
+          "A": "P35,000 subtracts Globe's retained earnings from Zyxel's.",
+          "B": "P70,000 is Globe Tattoo's retained earnings.",
+          "D": "P175,000 improperly adds both companies' retained earnings (old pooling-of-interests rule)."
+        },
+        "traps": [
+          "Adding the acquiree's retained earnings (P70,000) to the acquirer's (P105,000)."
+        ],
+        "tips": [
+          "Combined RE (Date of Acquisition) = Acquirer's RE - Acquisition-related costs + Bargain purchase gain."
+        ]
+      }
+    },
+    {
+      "id": "AFAR_DAYAG_P070",
+      "topic": "PFRS 3 - Shares Issued Based on Appraised Net Assets",
+      "q": "70. Ruben, Inc. is to acquire James Corp. by absorbing all the assets and assuming all the liabilities of the latter in exchange for shares of the former's stock. Below are the balance sheets of the two companies, with the corresponding appraised value increment for James Corp.\nAssets, per books: Ruben P4,000,000 | James P2,500,000\nAssets, appraisal increase: James P300,000\nLiabilities: Ruben P1,500,000 | James P800,000\nCommon stock (No par; P100 par): Ruben P2,000,000 | James P1,000,000\nAdditional paid-in capital: Ruben P700,000 | James P300,000\nRetained earnings (deficit): Ruben (P200,000) | James P400,000\nThe parties agree to use the appraised values, against which the fair market value of the shares will be matched. Ruben, Inc.'s common stock is currently selling at P100 per share. The number of shares to be issued by Ruben, Inc. is:",
+      "choices": {
+        "A": "10,000",
+        "B": "13,000",
+        "C": "17,000",
+        "D": "20,000"
+      },
+      "answer": "D",
+      "solution": {
+        "rationale": [
+          "Because the parties agreed to match the fair market value of Ruben's shares against the appraised value of James Corp.'s net assets, the number of shares to be issued equals James's net assets at appraised values divided by Ruben's current selling price per share."
+        ],
+        "statement": {
+          "cols": ["Particulars", "Amount"],
+          "title": "Number of Shares Issued by Ruben, Inc.",
+          "rows": [
+            {
+              "kind": "line",
+              "label": "Assets at appraised value (P2,500,000 + P300,000)",
+              "amt": "P2,800,000"
+            },
+            {
+              "kind": "line",
+              "label": "Less: Liabilities",
+              "amt": "800,000"
+            },
+            {
+              "kind": "line",
+              "label": "Net assets at appraised values",
+              "amt": "P2,000,000"
+            },
+            {
+              "kind": "line",
+              "label": "Divided by: Current selling price per share",
+              "amt": "P100"
+            },
+            {
+              "kind": "total",
+              "label": "Number of shares issued",
+              "amt": "20,000"
+            }
+          ]
+        },
+        "steps": [
+          "Add appraisal increase to James's book assets: P2,500,000 + P300,000 = P2,800,000.",
+          "Deduct James's liabilities: P2,800,000 - P800,000 = P2,000,000 net assets at appraised value.",
+          "Divide by Ruben's selling price per share (P100): P2,000,000 / P100 = 20,000 shares."
+        ],
+        "layman": "James's net assets are worth P2,000,000 after the appraisal bump. Paying with shares worth P100 each means Ruben hands over 20,000 shares.",
+        "why": {
+          "A": "10,000 only covers James's common stock (P1,000,000 / P100).",
+          "B": "13,000 only covers James's common stock + APIC (P1,300,000 / P100).",
+          "C": "17,000 omits the P300,000 appraisal increase (P1,700,000 / P100)."
+        },
+        "traps": [
+          "Forgetting to add the P300,000 appraisal increase to James's assets."
+        ],
+        "tips": [
+          "Shares to Issue = Acquiree's Net Assets at Fair/Appraised Value / Acquirer's Market Price per Share."
+        ]
+      }
+    },
+    {
+      "id": "AFAR_DAYAG_P071",
+      "topic": "PFRS 3 - Shares Issued to Recognize Target Goodwill",
+      "q": "71. Sicat Co. will issue shares of P10-par common stock for the net assets of Max Co. Sicat's common stock has a current market value of P40 per share. Max balance sheet accounts follow:\nCurrent assets: P320,000 | Property and Equipment: P880,000 | Liabilities: (P400,000) | Common stock, par P4: (P80,000) | Additional paid-in-capital: (P320,000) | Retained earnings: (P400,000)\nMax current assets and property and equipment, respectively, appraised at P400,000 and P1,600,000; its liabilities are fairly valued. Accordingly, Sicat Co. issued shares of its common stock with total market value equal to that of Max net assets. To recognize goodwill of P200,000, how many shares were issued?",
+      "choices": {
+        "A": "40,000",
+        "B": "45,000",
+        "C": "50,000",
+        "D": "55,000"
+      },
+      "answer": "B",
+      "solution": {
+        "rationale": [
+          "To recognize goodwill of P200,000, the total consideration transferred must equal the fair value of Max Co.'s net identifiable assets (P1,600,000) plus the goodwill (P200,000).",
+          "Dividing the total consideration (P1,800,000) by Sicat's current market value per share (P40) gives the number of shares issued."
+        ],
+        "statement": {
+          "cols": ["Particulars", "Amount"],
+          "title": "Shares Issued with Target Goodwill",
+          "rows": [
+            {
+              "kind": "line",
+              "label": "Fair value of net identifiable assets acquired:",
+              "amt": ""
+            },
+            {
+              "kind": "line",
+              "label": "  Current assets",
+              "amt": "P400,000"
+            },
+            {
+              "kind": "line",
+              "label": "  Property and equipment",
+              "amt": "1,600,000"
+            },
+            {
+              "kind": "line",
+              "label": "  Liabilities",
+              "amt": "(400,000)"
+            },
+            {
+              "kind": "line",
+              "label": "FMV of net assets",
+              "amt": "P1,600,000"
+            },
+            {
+              "kind": "line",
+              "label": "Add: Goodwill",
+              "amt": "200,000"
+            },
+            {
+              "kind": "line",
+              "label": "Consideration transferred",
+              "amt": "P1,800,000"
+            },
+            {
+              "kind": "line",
+              "label": "Divided by: Current market value per share",
+              "amt": "P40"
+            },
+            {
+              "kind": "total",
+              "label": "Number of shares issued",
+              "amt": "45,000"
+            }
+          ]
+        },
+        "steps": [
+          "Compute fair value of Max's net assets: P400,000 + P1,600,000 - P400,000 = P1,600,000.",
+          "Add target goodwill of P200,000 -> total consideration P1,800,000.",
+          "Divide by Sicat's market value per share (P40): P1,800,000 / P40 = 45,000 shares."
+        ],
+        "layman": "Max's net assets are worth P1,600,000. Add P200,000 of Goodwill and the total price is P1,800,000. At P40 per share, Sicat issues 45,000 shares.",
+        "why": {
+          "A": "40,000 omits the P200,000 goodwill (P1,600,000 / P40).",
+          "C": "50,000 ignores the P400,000 liabilities (P2,000,000 / P40).",
+          "D": "55,000 adds liabilities instead of deducting them."
+        },
+        "traps": [
+          "Using par value (P10) instead of market value (P40) to determine shares issued."
+        ],
+        "tips": [
+          "When goodwill is given: Shares Issued = (FV of Net Assets + Goodwill) / Acquirer Market Value per Share."
+        ]
+      }
+    },
+    {
+      "id": "AFAR_DAYAG_P072",
+      "topic": "PFRS 3 - Stock Exchange Ratio",
+      "q": "72. Philip Company will issue shares of its P10 par value stock for all of the outstanding stock of the Siylay Company. Philip Company stock has a market value of P40 per share. Siylay Company's balance sheet appears below:\nCurrent Assets: P160,000 | Property, plant and equipment: P440,000 | Current Liabilities: P50,000 | Long-term debt: P150,000 | Common stock, P4 par: P40,000 | Paid-in capital in excess of par: P160,000 | Retained Earnings: P200,000\nPhilip Company estimated that the current value of the current assets would be P200,000 and the property, plant, and equipment, P800,000; the liabilities were correctly stated. Accordingly, Philip Company issued sufficient shares of its stock so that the market value of the stock issued equalled the market value of Siylay Company's net assets. Compute the stock exchange ratio for Philip shares to Siylay shares:",
+      "choices": {
+        "A": "1:2",
+        "B": "2:1",
+        "C": "3:1",
+        "D": "1:3"
+      },
+      "answer": "B",
+      "solution": {
+        "rationale": [
+          "First determine the number of shares Philip must issue (Siylay's net assets at current value divided by Philip's P40 market price), then compare that to Siylay's existing shares outstanding (P40,000 common stock / P4 par)."
+        ],
+        "statement": {
+          "cols": ["Particulars", "Inner (P)", "Outer"],
+          "title": "Stock Exchange Ratio (Philip to Siylay)",
+          "rows": [
+            {
+              "kind": "line",
+              "label": "Total Assets, at Current Value:",
+              "amt": "",
+              "how": ""
+            },
+            {
+              "kind": "line",
+              "label": "  Current Assets",
+              "amt": "P200,000",
+              "how": ""
+            },
+            {
+              "kind": "line",
+              "label": "  Property, plant and equipment",
+              "amt": "800,000",
+              "how": "P1,000,000"
+            },
+            {
+              "kind": "line",
+              "label": "Less: Total Liabilities",
+              "amt": "",
+              "how": ""
+            },
+            {
+              "kind": "line",
+              "label": "  Current liabilities",
+              "amt": "P50,000",
+              "how": ""
+            },
+            {
+              "kind": "line",
+              "label": "  Long-term debt",
+              "amt": "150,000",
+              "how": "200,000"
+            },
+            {
+              "kind": "line",
+              "label": "Net assets at current value (market)",
+              "amt": "",
+              "how": "P800,000"
+            },
+            {
+              "kind": "line",
+              "label": "Divided by: Market value of Philip's stock",
+              "amt": "",
+              "how": "P40"
+            },
+            {
+              "kind": "line",
+              "label": "Shares to be issued by Philip",
+              "amt": "",
+              "how": "20,000"
+            },
+            {
+              "kind": "line",
+              "label": "Shares outstanding of Siylay (P40,000 / P4)",
+              "amt": "",
+              "how": "10,000"
+            },
+            {
+              "kind": "total",
+              "label": "Stock Exchange Ratio: Philip to Siylay (20,000 / 10,000)",
+              "amt": "",
+              "how": "2:1"
+            }
+          ]
+        },
+        "steps": [
+          "Compute Siylay's net assets at current value: (P200,000 + P800,000) - (P50,000 + P150,000) = P800,000.",
+          "Compute Philip shares to issue: P800,000 / P40 market price = 20,000 shares.",
+          "Compute Siylay's outstanding shares: P40,000 / P4 par = 10,000 shares.",
+          "Express ratio of Philip shares to Siylay shares: 20,000 : 10,000 = 2:1."
+        ],
+        "layman": "Philip gives 20,000 shares in exchange for Siylay's 10,000 shares. That's 2 Philip shares for every 1 Siylay share (2:1).",
+        "why": {
+          "A": "1:2 reverses the ratio (Siylay to Philip instead of Philip to Siylay).",
+          "C": "3:1 is an incorrect ratio.",
+          "D": "1:3 is an incorrect ratio."
+        },
+        "traps": [
+          "Reversing the ratio order (answering 1:2 instead of 2:1)."
+        ],
+        "tips": [
+          "Always read the exact order asked: 'Philip shares to Siylay shares' = Philip Issued / Siylay Outstanding."
+        ]
+      }
+    },
+    {
+      "id": "AFAR_DAYAG_P073",
+      "topic": "Statutory Consolidation - Goodwill via Excess Earnings Capitalization",
+      "q": "73. Companies A and B decide to consolidate. Asset and estimated annual earnings contributions are as follows:\nNet asset contribution: Co. A P300,000 | Co. B P400,000 | Total P700,000\nEstimated annual earnings contribution: Co. A P50,000 | Co. B P80,000 | Total P130,000\nStockholders of the two companies agree that a single class of stock be issued, that their contributions be measured by net assets plus allowances for goodwill, and that 10% be considered as a normal rate of return. Earnings in excess of the normal rate of return shall be capitalized at 20% in calculating goodwill. It was also agreed that the authorized capital stock of the new corporation shall be 20,000 shares with a par value of P100 a share.\n(1) The amount of goodwill credited to Co. A, and (2) the total contribution of Co. B (net assets plus goodwill);",
+      "choices": {
+        "A": "(1) P100,000; (2) P400,000",
+        "B": "(1) P150,000; (2) P500,000",
+        "C": "(1) P100,000; (2) P600,000",
+        "D": "(1) P200,000; (2) P600,000"
+      },
+      "answer": "C",
+      "solution": {
+        "rationale": [
+          "Under the excess earnings capitalization method for a consolidation, normal earnings equal Net Assets x Normal Rate of Return (10%).",
+          "Goodwill equals Excess Earnings (Annual Earnings - Normal Earnings) divided by the Capitalization Rate (20%)."
+        ],
+        "statement": {
+          "cols": ["Particulars", "Company A (P)", "Company B (P)"],
+          "title": "Goodwill & Total Contributions",
+          "rows": [
+            {
+              "kind": "line",
+              "label": "Net Asset Contributions",
+              "amt": "P300,000",
+              "how": "P400,000"
+            },
+            {
+              "kind": "line",
+              "label": "Add: Goodwill",
+              "amt": "",
+              "how": ""
+            },
+            {
+              "kind": "line",
+              "label": "  Average/Annual Earnings",
+              "amt": "P50,000",
+              "how": "P80,000"
+            },
+            {
+              "kind": "line",
+              "label": "  Less: Normal Earnings (10% on Net Asset)",
+              "amt": "30,000",
+              "how": "40,000"
+            },
+            {
+              "kind": "line",
+              "label": "  Excess earnings",
+              "amt": "P20,000",
+              "how": "P40,000"
+            },
+            {
+              "kind": "line",
+              "label": "  Divided by: Capitalized at",
+              "amt": "20%",
+              "how": "20%"
+            },
+            {
+              "kind": "line",
+              "label": "Goodwill",
+              "amt": "P100,000",
+              "how": "P200,000"
+            },
+            {
+              "kind": "total",
+              "label": "Total contribution (stock to be issued)",
+              "amt": "P400,000",
+              "how": "P600,000"
+            }
+          ]
+        },
+        "steps": [
+          "Company A: Normal earnings = 10% x P300,000 = P30,000. Excess = P50,000 - P30,000 = P20,000. Goodwill = P20,000 / 20% = P100,000.",
+          "Company B: Normal earnings = 10% x P400,000 = P40,000. Excess = P80,000 - P40,000 = P40,000. Goodwill = P40,000 / 20% = P200,000.",
+          "Total contribution of Co. B = P400,000 net assets + P200,000 goodwill = P600,000."
+        ],
+        "layman": "Co. A earns P20,000 above normal; dividing by 20% gives P100,000 Goodwill. Co. B earns P40,000 above normal; dividing by 20% gives P200,000 Goodwill, bringing B's total contribution to P600,000.",
+        "why": {
+          "A": "Omits Co. B's P200,000 goodwill from B's total contribution.",
+          "B": "Miscalculates both goodwill amounts.",
+          "D": "Reports Co. B's goodwill (P200,000) instead of Co. A's (P100,000)."
+        },
+        "traps": [
+          "Multiplying excess earnings by 20% instead of dividing by 20%."
+        ],
+        "tips": [
+          "Capitalizing excess earnings = Excess Earnings / Capitalization Rate (e.g., / 0.20)."
+        ]
+      }
+    },
+    {
+      "id": "AFAR_DAYAG_P074",
+      "topic": "Statutory Consolidation - Stock Distribution Ratio Based on Earnings",
+      "q": "74. Companies X, Y, and Z, parties to a consolidation, have the following data:\nNet assets: X Co. P400,000 | Y Co. P600,000 | Z Co. P1,000,000\nAverage annual earnings: X Co. P60,000 | Y Co. P60,000 | Z Co. P80,000\nThe parties collectively agreed that the new corporation, AA Co. will issue a single class of stock based on the earnings ratio. What is the stock distribution ratio to companies X, Y, and Z, respectively?",
+      "choices": {
+        "A": "20:30:50",
+        "B": "30:30:40",
+        "C": "30:40:30",
+        "D": "40:40:20"
+      },
+      "answer": "B",
+      "solution": {
+        "rationale": [
+          "Because the parties explicitly agreed to issue a single class of stock based on the earnings ratio, each company's share of total stock equals its average annual earnings divided by the combined average annual earnings (P200,000)."
+        ],
+        "statement": {
+          "cols": ["Company", "Earnings (P)", "Fraction / Ratio"],
+          "title": "Stock Distribution Ratio (Earnings Basis)",
+          "rows": [
+            {
+              "kind": "line",
+              "label": "X",
+              "amt": "P60,000",
+              "how": "6/20 = 30%"
+            },
+            {
+              "kind": "line",
+              "label": "Y",
+              "amt": "60,000",
+              "how": "6/20 = 30%"
+            },
+            {
+              "kind": "line",
+              "label": "Z",
+              "amt": "80,000",
+              "how": "8/20 = 40%"
+            },
+            {
+              "kind": "total",
+              "label": "Total",
+              "amt": "P200,000",
+              "how": "100%"
+            }
+          ]
+        },
+        "steps": [
+          "Sum the average annual earnings: P60,000 + P60,000 + P80,000 = P200,000.",
+          "Compute X's share: 60,000 / 200,000 = 30%.",
+          "Compute Y's share: 60,000 / 200,000 = 30%.",
+          "Compute Z's share: 80,000 / 200,000 = 40% -> Ratio 30:30:40."
+        ],
+        "layman": "Total earnings are P200,000 (60k + 60k + 80k). Each company's percentage is simply its earnings out of P200,000: 30%, 30%, and 40%.",
+        "why": {
+          "A": "20:30:50 uses the *net asset* ratio (400k : 600k : 1,000k) instead of the earnings ratio.",
+          "C": "30:40:30 swaps Y and Z.",
+          "D": "40:40:20 does not match either net assets or earnings."
+        },
+        "traps": [
+          "Accidentally using the net assets ratio (20:30:50) instead of the earnings ratio."
+        ],
+        "tips": [
+          "Ignore net assets when the problem explicitly states stock is issued based on the earnings ratio."
+        ]
+      }
+    },
+    {
+      "id": "AFAR_DAYAG_P075",
+      "topic": "Statutory Consolidation - Preferred & Common Stock Issuance with Goodwill",
+      "q": "75. Bats Inc., a new corporation formed and organized because of the recent consolidation of II Inc. and JJ, Inc., shall issue 10% participating preferred stocks with a par value of P100 for II and JJ net assets contributions, and common shares with a par value of P50 for the difference between the total shares to be issued and the preferred shares to be issued. The total shares to be issued by Bats shall be equivalent to average annual earnings capitalized at 10%. Relevant data on II and JJ follows:\nTotal assets: II P720,000 | JJ P921,600\nTotal liabilities: II P432,000 | JJ P345,600\nAnnual earnings (average): II P46,080 | JJ P69,120\nThe total preferred shares to be issued and the amount of goodwill to be recognized by Bats are:",
+      "choices": {
+        "A": "Preferred shares: 8,640 | Goodwill: P288,000",
+        "B": "Preferred shares: 5,760 | Goodwill: P288,000",
+        "C": "Preferred shares: 2,880 | Goodwill: P864,000",
+        "D": "Preferred shares: 7,280 | Goodwill: P864,000"
+      },
+      "answer": "A",
+      "solution": {
+        "rationale": [
+          "Total stock to be issued equals combined average annual earnings (P115,200) capitalized at 10% (P1,152,000).",
+          "Preferred stock (P100 par) is issued for total net assets contributed (P864,000 / P100 = 8,640 shares), and the excess (P288,000) represents goodwill issued in common stock."
+        ],
+        "statement": {
+          "cols": ["Particulars", "II (P)", "JJ (P)", "Total (P)"],
+          "title": "Preferred Shares & Goodwill Computation",
+          "rows": [
+            {
+              "kind": "line",
+              "label": "Average annual earnings",
+              "amt": "P46,080",
+              "how": "P69,120"
+            },
+            {
+              "kind": "line",
+              "label": "Combined average annual earnings",
+              "amt": "",
+              "how": "P115,200"
+            },
+            {
+              "kind": "line",
+              "label": "Divided by: Capitalized at",
+              "amt": "",
+              "how": "10%"
+            },
+            {
+              "kind": "line",
+              "label": "Total stock to be issued",
+              "amt": "",
+              "how": "P1,152,000"
+            },
+            {
+              "kind": "line",
+              "label": "Less: Net Assets (for P/S) [(720k-432k)+(921.6k-345.6k)]",
+              "amt": "",
+              "how": "864,000"
+            },
+            {
+              "kind": "total",
+              "label": "Goodwill (for Common Stock)",
+              "amt": "",
+              "how": "P288,000"
+            },
+            {
+              "kind": "total",
+              "label": "Preferred stock (same with Net Assets): P864,000 / P100 par",
+              "amt": "",
+              "how": "8,640 shares"
+            }
+          ]
+        },
+        "steps": [
+          "Compute net assets of II: P720,000 - P432,000 = P288,000.",
+          "Compute net assets of JJ: P921,600 - P345,600 = P576,000.",
+          "Total net assets = P288,000 + P576,000 = P864,000.",
+          "Preferred shares issued = P864,000 / P100 par = 8,640 shares.",
+          "Total stock value = (P46,080 + P69,120) / 10% = P115,200 / 0.10 = P1,152,000.",
+          "Goodwill = P1,152,000 - P864,000 = P288,000."
+        ],
+        "layman": "Total value is P115,200 / 10% = P1,152,000. Preferred shares cover the P864,000 net assets (8,640 shares at P100 par). The leftover P288,000 is Goodwill.",
+        "why": {
+          "B": "5,760 is only JJ's preferred shares (P576,000 / P100).",
+          "C": "2,880 is only II's preferred shares (P288,000 / P100) and P864,000 is total net assets.",
+          "D": "7,280 and P864,000 are incorrect."
+        },
+        "traps": [
+          "Dividing total net assets by P50 common par instead of P100 preferred par."
+        ],
+        "tips": [
+          "Total Stock = Total Earnings / Capitalization Rate | Preferred Stock = Total Net Assets | Goodwill = Total Stock - Total Net Assets."
+        ]
+      }
+    }
+  ]
+}

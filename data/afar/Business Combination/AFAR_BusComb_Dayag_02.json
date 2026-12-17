@@ -5,7 +5,7 @@
     {
       "id": "AFAR_DAYAG_P18",
       "topic": "PFRS 3 - Goodwill (Fay & May Linked Set)",
-      "q": "18. Fay acquires assets and liabilities of May Company on January 1, 20x6. Fay pays P400 (in thousands) cash and issues 10,000 shares of P20 par value common stock (FV P36/share). Fay also pays P15 to arrange the transaction and P10 in stock issuance costs. May holds a fully amortized trademark worth P40. May's fair values (in thousands): Cash P80; Receivables P160; Inventory P300; Land P130; Buildings (net) P280; Equipment (net) P75; Accounts payable P60; Long-term liabilities P300. Immediately after the acquisition, in Fay's balance sheet, what amount will be reported for goodwill?",
+      "q": "18. Fay acquires assets and liabilities of May Company on January 1, 20x6. To obtain these shares, Fay pays P400 (in thousands) and issues 10,000 shares of P20 par value common stock on this date. Fay's stock had a fair value of P36 per share on that date. Fay also pays P15 (in thousands) to a local investment firm for arranging the transaction. An additional P10 (in thousands) was paid by Fay in stock issuance costs. In addition, May holds a fully amortized trademark that still retains a P40 (in thousands) value. The figures are in thousands. Fay, Inc. / May Company (BV | FV): Cash P900 / P80 | P80; Receivables P480 / P180 | P160; Inventory P660 / P260 | P300; Land P300 / P120 | P130; Buildings (net) P1,200 / P220 | P280; Equipment (net) P360 / P100 | P75; Accounts payable P480 / P60 | P60; Long-term liabilities P1,140 / P340 | P300; Common stock P1,200 / P80; Retained earnings P1,080 / P480. Assuming the combination is accounted for as an acquisition, immediately after the acquisition, in the balance sheet of Fay, what amount will be reported for goodwill?",
       "choices": {
         "A": "P55",
         "B": "P65",
@@ -15,29 +15,37 @@
       "answer": "A",
       "solution": {
         "rationale": [
-          "Consideration transferred = P400 cash + (10,000 shares × P36 = P360) = P760.",
-          "FV of net identifiable assets = (P80 + P160 + P300 + P130 + P280 + P75 + P40 trademark) - (P60 + P300) = P1,065 - P360 = P705.",
-          "Goodwill = P760 - P705 = P55."
+          "Refer to No. 1 for further discussion on acquisition-related costs and costs to issue and register stocks.",
+          "Under PFRS 3, consideration transferred is measured at acquisition-date fair value (cash paid plus fair value of shares issued). Acquisition-related direct costs (P15) are expensed as incurred, and stock issuance costs (P10) are debited to APIC/Share Premium.",
+          "Identifiable assets acquired (including the unrecorded/fully amortized trademark worth P40) and liabilities assumed are measured at acquisition-date fair values."
         ],
         "statement": {
-          "cols": ["Component", "Amount (P000s)"],
+          "cols": ["Item", "Amount (P000s)", "How / Computation"],
           "title": "Goodwill Computation (Fay & May)",
           "rows": [
-            { "kind": "line", "label": "Cash paid", "amt": "400" },
-            { "kind": "line", "label": "Shares issued (10,000 × P36)", "amt": "360" },
-            { "kind": "subtotal", "label": "Total Consideration Transferred", "amt": "760" },
-            { "kind": "line", "label": "Less: FV of identifiable assets (incl. P40 trademark)", "amt": "(1,065)" },
-            { "kind": "line", "label": "Add: FV of liabilities assumed (60 + 300)", "amt": "360" },
-            { "kind": "total", "label": "Goodwill", "amt": "55" }
+            { "kind": "line", "label": "Cash", "amt": "P 400", "how": "Cash paid" },
+            { "kind": "line", "label": "Shares: (10,000 shares × P36)", "amt": "360", "how": "Equity issued at FV" },
+            { "kind": "subtotal", "label": "Total Consideration Transferred", "amt": "P 760", "how": "400 + 360" },
+            { "kind": "line", "label": "Cash", "amt": "P 80", "how": "Fair value" },
+            { "kind": "line", "label": "Receivables", "amt": "160", "how": "Fair value (not 180)" },
+            { "kind": "line", "label": "Inventory", "amt": "300", "how": "Fair value (not 260)" },
+            { "kind": "line", "label": "Land", "amt": "130", "how": "Fair value (not 120)" },
+            { "kind": "line", "label": "Buildings (net)", "amt": "280", "how": "Fair value (not 220)" },
+            { "kind": "line", "label": "Equipment (net)", "amt": "75", "how": "Fair value (not 100)" },
+            { "kind": "line", "label": "Trademark", "amt": "40", "how": "Unrecorded identifiable asset" },
+            { "kind": "line", "label": "Accounts payable", "amt": "(60)", "how": "Fair value" },
+            { "kind": "line", "label": "Long-term liabilities", "amt": "(300)", "how": "Fair value (not 340)" },
+            { "kind": "subtotal", "label": "Less: Fair value of net identifiable assets acquired", "amt": "(705)", "how": "1,065 - 360" },
+            { "kind": "total", "label": "Goodwill", "amt": "P 55", "how": "760 - 705" }
           ]
         },
         "steps": [
-          "Compute consideration transferred: P400 + P360 = P760.",
-          "Sum May's assets at FV including the P40 unrecorded trademark: P1,065.",
-          "Deduct May's liabilities at FV (P60 + P300 = P360) to get P705 net assets.",
-          "Subtract: P760 - P705 = P55 goodwill."
+          "Compute Consideration transferred: Cash (P400) + Shares (10,000 × P36 = P360) = P760.",
+          "Sum May's identifiable assets at FV: P80 + P160 + P300 + P130 + P280 + P75 + P40 (trademark) = P1,065.",
+          "Deduct May's liabilities at FV: P1,065 - (P60 + P300) = P705.",
+          "Compute Goodwill: P760 - P705 = P55."
         ],
-        "layman": "Fay paid P760 for net assets worth P705 (including the P40 trademark). That leaves P55 of goodwill. The P15 arrangement fee is expensed and the P10 stock issue cost reduces Share Premium.",
+        "layman": "Fay paid P760 in total (cash + stock) for May's net assets worth P705 (including the P40 trademark). That leaves P55 of goodwill. The P15 arrangement fee is expensed and the P10 stock issue cost reduces Share Premium.",
         "why": {
           "B": "P65 erroneously includes the P10 stock issue cost in consideration.",
           "C": "P70 erroneously includes the P15 acquisition-related fee.",
@@ -54,7 +62,7 @@
     {
       "id": "AFAR_DAYAG_P19",
       "topic": "PFRS 3 - Combined Balance Sheet (Receivables)",
-      "q": "19. Using the same information in No. 18 (Fay book value of receivables: P480; May book value: P180, fair value: P160), what amount will be reported for receivables immediately after the acquisition?",
+      "q": "19. Using the same information in No. 18, what amount will be reported for receivables?",
       "choices": {
         "A": "P660",
         "B": "P640",
@@ -64,15 +72,23 @@
       "answer": "B",
       "solution": {
         "rationale": [
-          "The acquirer's assets stay at book value (P480), while the acquiree's identifiable assets are added at acquisition-date fair value (P160).",
-          "Combined receivables = P480 + P160 = P640."
+          "In a statutory merger (acquisition of net assets), the acquirer's existing assets remain at book value while the acquiree's identifiable assets are recognized at acquisition-date fair value."
         ],
+        "statement": {
+          "cols": ["Item", "Amount (P000s)", "Basis"],
+          "title": "Combined Receivables",
+          "rows": [
+            { "kind": "line", "label": "Acquirer - Fay", "amt": "P 480", "how": "At book value" },
+            { "kind": "line", "label": "Acquiree - May", "amt": "160", "how": "Fair value, date of acquisition" },
+            { "kind": "total", "label": "Total Receivables", "amt": "P 640", "how": "480 + 160" }
+          ]
+        },
         "steps": [
-          "Fay's book value: P480.",
-          "Add May's fair value: P160.",
+          "Take Fay's receivables at book value: P480.",
+          "Add May's receivables at fair value: P160.",
           "Total: P480 + P160 = P640."
         ],
-        "layman": "Acquirer stays at book value (P480) + acquiree comes in at fair value (P160) = P640.",
+        "layman": "The buyer keeps its own accounts at book value (P480) and brings in the seller's accounts at fair value (P160) = P640.",
         "why": {
           "A": "P660 erroneously adds May's book value (P180) instead of fair value (P160).",
           "C": "Incorrect difference.",
@@ -82,14 +98,14 @@
           "Adding the acquiree's book value (P180) instead of its fair value (P160)."
         ],
         "tips": [
-          "Statutory Merger Rule: Combined Item = Acquirer BV + Acquiree FV."
+          "Combined Asset = Acquirer BV + Acquiree FV."
         ]
       }
     },
     {
       "id": "AFAR_DAYAG_P20",
       "topic": "PFRS 3 - Combined Balance Sheet (Inventory)",
-      "q": "20. Using the same information in No. 18 (Fay book value of inventory: P660; May book value: P260, fair value: P300), what amount will be reported for inventory immediately after the acquisition?",
+      "q": "20. Using the same information in No. 18, what amount will be reported for inventory?",
       "choices": {
         "A": "P960",
         "B": "P920",
@@ -99,10 +115,21 @@
       "answer": "A",
       "solution": {
         "rationale": [
-          "Combined inventory = Fay's book value (P660) + May's fair value (P300) = P960."
+          "Under PFRS 3, the acquirer's inventory remains at book value (P660) while the acquiree's inventory is recorded at acquisition-date fair value (P300)."
         ],
+        "statement": {
+          "cols": ["Item", "Amount (P000s)", "Basis"],
+          "title": "Combined Inventory",
+          "rows": [
+            { "kind": "line", "label": "Acquirer - Fay", "amt": "P 660", "how": "At book value" },
+            { "kind": "line", "label": "Acquiree - May", "amt": "300", "how": "Fair value, date of acquisition" },
+            { "kind": "total", "label": "Total Inventory", "amt": "P 960", "how": "660 + 300" }
+          ]
+        },
         "steps": [
-          "Add Fay's BV (P660) and May's FV (P300) = P960."
+          "Take Fay's inventory at book value: P660.",
+          "Add May's inventory at fair value: P300.",
+          "Total: P660 + P300 = P960."
         ],
         "layman": "Keep Fay's inventory at P660 and add May's at P300 fair value = P960.",
         "why": {
@@ -121,7 +148,7 @@
     {
       "id": "AFAR_DAYAG_P21",
       "topic": "PFRS 3 - Combined Balance Sheet (Buildings, net)",
-      "q": "21. Using the same information in No. 18 (Fay book value of buildings net: P1,200; May book value: P220, fair value: P280), what amount will be reported for buildings (net) immediately after the acquisition?",
+      "q": "21. Using the same information in No. 18, what amount will be reported for buildings (net)?",
       "choices": {
         "A": "P1,420",
         "B": "P1,260",
@@ -131,10 +158,21 @@
       "answer": "D",
       "solution": {
         "rationale": [
-          "Combined buildings (net) = Fay's book value (P1,200) + May's fair value (P280) = P1,480."
+          "Under PFRS 3, the acquirer's buildings remain at book value (P1,200) while the acquiree's buildings are recorded at acquisition-date fair value (P280)."
         ],
+        "statement": {
+          "cols": ["Item", "Amount (P000s)", "Basis"],
+          "title": "Combined Buildings (net)",
+          "rows": [
+            { "kind": "line", "label": "Acquirer - Fay", "amt": "P 1,200", "how": "At book value" },
+            { "kind": "line", "label": "Acquiree - May", "amt": "280", "how": "Fair value, date of acquisition" },
+            { "kind": "total", "label": "Total Buildings (net)", "amt": "P 1,480", "how": "1,200 + 280" }
+          ]
+        },
         "steps": [
-          "P1,200 + P280 = P1,480."
+          "Take Fay's buildings (net) at book value: P1,200.",
+          "Add May's buildings (net) at fair value: P280.",
+          "Total: P1,200 + P280 = P1,480."
         ],
         "layman": "Fay's P1,200 book value plus May's P280 fair value equals P1,480.",
         "why": {
@@ -153,7 +191,7 @@
     {
       "id": "AFAR_DAYAG_P22",
       "topic": "PFRS 3 - Combined Balance Sheet (Long-Term Liabilities)",
-      "q": "22. Using the same information in No. 18 (Fay book value of long-term liabilities: P1,140; May book value: P340, fair value: P300), what amount will be reported for long-term liabilities immediately after the acquisition?",
+      "q": "22. Using the same information in No. 18, what amount will be reported for long-term liabilities?",
       "choices": {
         "A": "P1,480",
         "B": "P1,440",
@@ -163,10 +201,21 @@
       "answer": "B",
       "solution": {
         "rationale": [
-          "Combined long-term liabilities = Fay's book value (P1,140) + May's fair value (P300) = P1,440."
+          "Under PFRS 3, the acquirer's liabilities remain at book value (P1,140) while the acquiree's assumed liabilities are recorded at acquisition-date fair value (P300)."
         ],
+        "statement": {
+          "cols": ["Item", "Amount (P000s)", "Basis"],
+          "title": "Combined Long-Term Liabilities",
+          "rows": [
+            { "kind": "line", "label": "Acquirer - Fay", "amt": "P 1,140", "how": "At book value" },
+            { "kind": "line", "label": "Acquiree - May", "amt": "300", "how": "Fair value, date of acquisition" },
+            { "kind": "total", "label": "Total Long-Term Liabilities", "amt": "P 1,440", "how": "1,140 + 300" }
+          ]
+        },
         "steps": [
-          "P1,140 + P300 = P1,440."
+          "Take Fay's long-term liabilities at book value: P1,140.",
+          "Add May's long-term liabilities at fair value: P300.",
+          "Total: P1,140 + P300 = P1,440."
         ],
         "layman": "Keep Fay's debt at P1,140 and bring in May's debt at fair value (P300) = P1,440.",
         "why": {
@@ -185,7 +234,7 @@
     {
       "id": "AFAR_DAYAG_P23",
       "topic": "PFRS 3 - Combined Balance Sheet (Common Stock)",
-      "q": "23. Using the same information in No. 18 (Fay common stock: P1,200; May common stock: P80; Fay issues 10,000 new shares of P20 par value), what amount will be reported for common stock immediately after the acquisition?",
+      "q": "23. Using the same information in No. 18, what amount will be reported for common stock?",
       "choices": {
         "A": "P1,200",
         "B": "P1,280",
@@ -195,12 +244,23 @@
       "answer": "C",
       "solution": {
         "rationale": [
-          "The acquiree's equity accounts (May's P80 common stock) are eliminated and NOT carried over.",
-          "Combined common stock = Fay's existing P1,200 + par value of newly issued shares (10,000 × P20 = P200) = P1,400."
+          "In a statutory merger, the acquiree's equity accounts (May's P80 common stock) are eliminated and NOT carried over.",
+          "Combined common stock equals the acquirer's existing common stock plus the par value of newly issued shares."
         ],
+        "statement": {
+          "cols": ["Item", "Amount (P000s)", "How / Computation"],
+          "title": "Combined Common Stock",
+          "rows": [
+            { "kind": "line", "label": "Acquirer - Fay", "amt": "P 1,200", "how": "At book value / par" },
+            { "kind": "line", "label": "Add: Issued shares (new)", "amt": "200", "how": "10,000 shares × P20 par" },
+            { "kind": "line", "label": "Acquiree - May", "amt": "0", "how": "Not acquired / eliminated" },
+            { "kind": "total", "label": "Total Common Stock", "amt": "P 1,400", "how": "1,200 + 200" }
+          ]
+        },
         "steps": [
           "Start with Fay's common stock: P1,200.",
-          "Add par value of new shares issued: 10,000 × P20 = P200 (in thousands).",
+          "Add par value of new shares issued: 10,000 × P20 = P200.",
+          "Exclude May's P80 common stock.",
           "Total: P1,200 + P200 = P1,400."
         ],
         "layman": "Never carry over the acquired company's equity. Just take Fay's P1,200 and add the P200 par value of the new shares it issued = P1,400.",
@@ -213,14 +273,14 @@
           "Adding the acquiree's common stock (P80) to the combined equity."
         ],
         "tips": [
-          "Acquirer Equity + Par Value of New Shares = Combined Common Stock."
+          "Combined Common Stock = Acquirer CS + Par Value of New Shares."
         ]
       }
     },
     {
       "id": "AFAR_DAYAG_P24",
       "topic": "PFRS 3 - Combined Balance Sheet (Retained Earnings)",
-      "q": "24. Using the same information in No. 18 (Fay retained earnings: P1,080; May retained earnings: P480; acquisition-related direct costs: P15; stock issuance costs: P10), what amount will be reported for retained earnings immediately after the acquisition?",
+      "q": "24. Using the same information in No. 18, what amount will be reported for retained earnings?",
       "choices": {
         "A": "P1,065",
         "B": "P1,080",
@@ -230,13 +290,24 @@
       "answer": "A",
       "solution": {
         "rationale": [
-          "May's retained earnings (P480) are NOT carried over.",
-          "Fay's direct acquisition-related costs (P15) are expensed immediately, reducing retained earnings from P1,080 to P1,065.",
-          "Stock issuance costs (P10) reduce APIC, not retained earnings."
+          "Refer to No. 1 for further discussion on acquisition-related costs.",
+          "It should be noted that there was no bargain purchase gain (refer to No. 18) which may affect retained earnings on the acquisition date. May's retained earnings (P480) are eliminated, while Fay's direct acquisition-related costs (P15) are expensed immediately, reducing retained earnings."
         ],
+        "statement": {
+          "cols": ["Item", "Amount (P000s)", "How / Computation"],
+          "title": "Combined Retained Earnings",
+          "rows": [
+            { "kind": "line", "label": "Acquirer - Fay", "amt": "P 1,080", "how": "At book value" },
+            { "kind": "line", "label": "Less: Acquisition-related costs (direct costs)", "amt": "(15)", "how": "Expensed outright" },
+            { "kind": "line", "label": "Acquiree - May", "amt": "0", "how": "Not acquired / eliminated" },
+            { "kind": "total", "label": "Total Retained Earnings", "amt": "P 1,065", "how": "1,080 - 15" }
+          ]
+        },
         "steps": [
           "Start with Fay's retained earnings: P1,080.",
-          "Deduct direct acquisition-related costs (P15): P1,080 - P15 = P1,065."
+          "Deduct direct acquisition-related costs (P15).",
+          "Exclude May's P480 retained earnings.",
+          "Total: P1,080 - P15 = P1,065."
         ],
         "layman": "Drop May's retained earnings completely. Subtract the P15 deal-arranging expense from Fay's P1,080 = P1,065.",
         "why": {
@@ -255,7 +326,7 @@
     {
       "id": "AFAR_DAYAG_P25",
       "topic": "PFRS 3 - Combined Balance Sheet (Additional Paid-in Capital)",
-      "q": "25. Using the same information in No. 18 (Fay has P0 APIC before acquisition; issues 10,000 shares of P20 par at P36 FV; stock issuance costs of P10), what amount will be reported for additional paid-in capital immediately after the acquisition?",
+      "q": "25. Using the same information in No. 18, what amount will be reported for additional paid-in capital?",
       "choices": {
         "A": "P165",
         "B": "P150",
@@ -265,12 +336,23 @@
       "answer": "B",
       "solution": {
         "rationale": [
-          "APIC from newly issued shares = 10,000 × (P36 FV - P20 par) = P160.",
-          "Under PAS 32, stock issuance costs (P10) are debited directly against APIC: P160 - P10 = P150."
+          "Refer to No. 1 for further discussion on stock issuance costs.",
+          "Under PAS 32, stock issuance costs (P10) are debited directly against Additional Paid-in Capital (Share Premium) arising from the newly issued shares."
         ],
+        "statement": {
+          "cols": ["Item", "Amount (P000s)", "How / Computation"],
+          "title": "Combined Additional Paid-in Capital",
+          "rows": [
+            { "kind": "line", "label": "Acquirer - Fay", "amt": "P 0", "how": "At book value" },
+            { "kind": "line", "label": "Add: APIC from newly issued shares", "amt": "160", "how": "10,000 × (P36 - P20 par)" },
+            { "kind": "line", "label": "Less: Stock issuance costs", "amt": "(10)", "how": "Debited to APIC" },
+            { "kind": "line", "label": "Acquiree - May", "amt": "0", "how": "Not acquired" },
+            { "kind": "total", "label": "Total Additional Paid-in Capital", "amt": "P 150", "how": "0 + 160 - 10" }
+          ]
+        },
         "steps": [
-          "Compute gross APIC: 10,000 × P16 = P160.",
-          "Deduct stock issuance costs (P10): P160 - P10 = P150."
+          "Compute gross APIC from new shares: 10,000 × (P36 - P20) = P160.",
+          "Deduct stock issuance costs: P160 - P10 = P150."
         ],
         "layman": "The shares sold for P16 above par (P160 total APIC), minus P10 stock issue costs = P150.",
         "why": {
@@ -282,14 +364,14 @@
           "Forgetting to deduct stock issuance costs (P10) from APIC."
         ],
         "tips": [
-          "APIC = Acquirer APIC + New Share Premium - Stock Issue Costs."
+          "Combined APIC = Acquirer APIC + New Share Premium - Stock Issue Costs."
         ]
       }
     },
     {
       "id": "AFAR_DAYAG_P26",
       "topic": "PFRS 3 - Combined Balance Sheet (Cash)",
-      "q": "26. Using the same information in No. 18 (Fay cash: P900; May cash: P80; cash paid for acquisition: P400; direct acquisition costs: P15; stock issuance costs: P10), what amount will be reported for cash after the purchase transaction?",
+      "q": "26. Using the same information in No. 18, what amount will be reported for cash after the purchase transaction?",
       "choices": {
         "A": "P980",
         "B": "P900",
@@ -299,8 +381,20 @@
       "answer": "D",
       "solution": {
         "rationale": [
-          "Combined cash = Fay's cash (P900) - cash paid for May (P400) - acquisition costs (P15) - stock issue costs (P10) + May's cash acquired (P80) = P555."
+          "Cash after the acquisition equals the acquirer's beginning cash minus all cash paid out (purchase price, direct acquisition costs, and stock issuance costs) plus the acquiree's cash acquired at fair value."
         ],
+        "statement": {
+          "cols": ["Item", "Amount (P000s)", "How / Computation"],
+          "title": "Combined Cash Balance",
+          "rows": [
+            { "kind": "line", "label": "Acquirer - Fay", "amt": "P 900", "how": "At book value" },
+            { "kind": "line", "label": "Less: Cash paid to acquire net assets of May", "amt": "(400)", "how": "Consideration paid" },
+            { "kind": "line", "label": "Less: Acquisition-related costs (direct)", "amt": "(15)", "how": "Cash outflow" },
+            { "kind": "line", "label": "Less: Stock issuance costs", "amt": "(10)", "how": "Cash outflow" },
+            { "kind": "line", "label": "Acquiree - May", "amt": "80", "how": "Fair value acquired" },
+            { "kind": "total", "label": "Cash after purchase transaction", "amt": "P 555", "how": "900 - 400 - 15 - 10 + 80" }
+          ]
+        },
         "steps": [
           "Start with Fay's cash: P900.",
           "Subtract all cash outflows: P900 - P400 - P15 - P10 = P475.",
@@ -316,14 +410,14 @@
           "Forgetting to add May's P80 cash or forgetting to deduct the P15 and P10 fees."
         ],
         "tips": [
-          "Track every single cash outflow (price + direct fees + stock issue fees) and inflow (acquiree's cash)."
+          "Track every cash outflow (price + direct fees + stock issue fees) and inflow (acquiree's cash)."
         ]
       }
     },
     {
       "id": "AFAR_DAYAG_P27",
       "topic": "PFRS 3 - Goodwill (CC & DD Co.)",
-      "q": "27. On January 1, 20x5, CC Co. acquired the identifiable net assets of DD, Inc. (FV of assets P6,680,000; FV of liabilities P4,320,000). CC transferred 9,600 shares (par P400, FV P500). CC also incurred legal fees P48,000, due diligence P480,000, internal acquisition dept G&A P96,000, and stock registration costs P192,000 (of which P24,000 pertains to listing fees of previously issued shares). How much is the goodwill (gain on bargain purchase) on the business combination? (Note: Dayag's solution uses P7,680,000 assets in its computation.)",
+      "q": "27. On January 1, 20x5, CC Co. acquired the identifiable net asset of DD, Inc. On this date, the identifiable assets acquired and liabilities assumed have fair values of P6,680,000 and P4,320,000, respectively. CC Co. incurred the following acquisition-related costs: legal fees, P48,000, due diligence costs, P480,000; and general and administrative costs of maintaining an internal acquisition, P96,000. As consideration, CC Co. transferred 9,600 of its own shares with par value and fair value per share of P400 and P500, respectively, to DD's former owners. Costs of registering the shares (previously issued and newly issued) amounted to P192,000 (P24,000 pertains to listing fees of previously issued shares). How much is the goodwill (gain on bargain purchase) on the business combination?",
       "choices": {
         "A": "P667,200",
         "B": "P720,000",
@@ -333,24 +427,34 @@
       "answer": "C",
       "solution": {
         "rationale": [
-          "Consideration transferred = 9,600 shares × P500 = P4,800,000.",
-          "In Dayag's official solution key (p. 470), FV of identifiable assets is computed as P7,680,000 - P4,320,000 = P3,360,000, yielding Goodwill = P4,800,000 - P3,360,000 = P1,440,000."
+          "Consideration transferred is measured at acquisition-date fair value of the 9,600 shares issued (P500/share = P4,800,000).",
+          "In Dayag's official solution key (p. 470), the fair value of identifiable assets acquired is computed as P7,680,000 less liabilities assumed of P4,320,000 = P3,360,000, resulting in goodwill of P1,440,000."
         ],
+        "statement": {
+          "cols": ["Item", "Amount", "How / Computation"],
+          "title": "Goodwill Computation (CC Co. & DD, Inc.)",
+          "rows": [
+            { "kind": "line", "label": "Consideration transferred: Common shares", "amt": "P 4,800,000", "how": "9,600 shares × P500" },
+            { "kind": "line", "label": "Less: FV of identifiable assets & liabilities assumed", "amt": "(3,360,000)", "how": "P7,680,000 - P4,320,000 (per key)" },
+            { "kind": "total", "label": "Positive excess - goodwill", "amt": "P 1,440,000", "how": "4,800,000 - 3,360,000" }
+          ]
+        },
         "steps": [
-          "Consideration transferred: 9,600 × P500 = P4,800,000.",
-          "Per Dayag key: P4,800,000 - (P7,680,000 - P4,320,000) = P1,440,000."
+          "Compute consideration transferred: 9,600 shares × P500 = P4,800,000.",
+          "Per Dayag key: subtract FV of net identifiable assets (P7,680,000 - P4,320,000 = P3,360,000).",
+          "Goodwill = P4,800,000 - P3,360,000 = P1,440,000."
         ],
-        "layman": "9,600 shares at P500 FV = P4,800,000 consideration. Following Dayag's answer key solution (which uses P7,680,000 assets less P4,320,000 liabilities = P3,360,000), goodwill is P1,440,000.",
+        "layman": "9,600 shares at P500 FV = P4,800,000 consideration. Following Dayag's printed solution (which uses P7,680,000 assets less P4,320,000 liabilities = P3,360,000), goodwill is P1,440,000.",
         "why": {
           "A": "Incorrect figure.",
           "B": "Incorrect figure.",
-          "D": "Strictly speaking, using the printed P6,680,000 assets would give P2,440,000 (None of the above), so flag this as a textbook typo in Dayag."
+          "D": "Using the printed P6,680,000 assets would give P2,440,000; this is a known typo in Dayag's textbook stem."
         },
         "traps": [
           "Dayag prints P6,680,000 in the problem stem but uses P7,680,000 in the solution key to arrive at (C) P1,440,000."
         ],
         "tips": [
-          "CPA Board Alert: Always double-check arithmetic against the printed problem stem vs. textbook typo."
+          "Always verify the textbook problem stem against the solution key for typos."
         ]
       }
     },
@@ -367,11 +471,21 @@
       "answer": "B",
       "solution": {
         "rationale": [
-          "Under PFRS 3 and PIC Q&A, acquisition-related costs (legal fees P48,000, due diligence P480,000, internal acquisition department G&A P96,000) AND listing fees for *previously issued* shares (P24,000) are expensed in profit or loss.",
-          "Total expensed = P48,000 + P480,000 + P96,000 + P24,000 = P648,000."
+          "Under PFRS 3 and PIC Q&A, all direct and indirect acquisition-related costs (legal fees, due diligence costs, and internal acquisition department G&A) AND listing fees pertaining to *previously issued* shares (P24,000) are expensed in profit or loss."
         ],
+        "statement": {
+          "cols": ["Item", "Amount", "How / Classification"],
+          "title": "Total Amount Charged to Profit or Loss",
+          "rows": [
+            { "kind": "line", "label": "Legal fees", "amt": "P 48,000", "how": "Acquisition-related (Expense)" },
+            { "kind": "line", "label": "Due diligence costs", "amt": "480,000", "how": "Acquisition-related (Expense)" },
+            { "kind": "line", "label": "G&A maintaining internal acquisition dept", "amt": "96,000", "how": "Indirect cost (Expense)" },
+            { "kind": "line", "label": "Listing fees of previously issued shares", "amt": "24,000", "how": "Not new equity (Expense)" },
+            { "kind": "total", "label": "Total charged to profit or loss", "amt": "P 648,000", "how": "48k + 480k + 96k + 24k" }
+          ]
+        },
         "steps": [
-          "Add direct/indirect costs: P48,000 + P480,000 + P96,000 = P624,000.",
+          "Sum direct and indirect acquisition costs: P48,000 + P480,000 + P96,000 = P624,000.",
           "Add listing fees of previously issued shares: P624,000 + P24,000 = P648,000."
         ],
         "layman": "All acquisition fees (P624,000) plus the P24,000 fee to list *old* shares go straight to expense = P648,000. Only the P168,000 cost to register *new* shares reduces APIC.",
@@ -391,7 +505,7 @@
     {
       "id": "AFAR_DAYAG_P29",
       "topic": "PFRS 3 - Goodwill with Bonds Issued & Bond Issue Costs",
-      "q": "29. Ignoring the consideration and issue costs in No. 27, suppose instead CC Co. issued bonds with face value and fair value of P4,800,000 before incurring transaction costs. Transaction costs in issuing the bonds amounted to P240,000. How much is the goodwill (gain on bargain purchase) on the business combination?",
+      "q": "29. Ignoring the consideration and issue costs above, but instead, CC Co. issued bonds with face value and fair value of P4,800,000 before incurring the transaction costs. Transaction costs in issuing the bonds amounted to P240,000. How much is the goodwill (gain on bargain purchase) on the business combination?",
       "choices": {
         "A": "P667,200",
         "B": "P720,000",
@@ -401,9 +515,17 @@
       "answer": "C",
       "solution": {
         "rationale": [
-          "Bond issue costs (P240,000) are accounted for under PFRS 9 as a deduction from the initial carrying amount of the bonds payable (bond issue costs) and do NOT affect consideration transferred (P4,800,000) or goodwill.",
-          "Per Dayag's solution key (consistent with Q27): P4,800,000 - (P7,680,000 - P4,320,000) = P1,440,000."
+          "Bond issue costs (P240,000) are accounted for under PFRS 9 as a deduction from the initial carrying amount of the bonds payable (bond issue costs) and do NOT affect consideration transferred (P4,800,000) or goodwill."
         ],
+        "statement": {
+          "cols": ["Item", "Amount", "How / Computation"],
+          "title": "Goodwill Computation (Bonds Issued)",
+          "rows": [
+            { "kind": "line", "label": "Consideration transferred: PV or FV of Bonds", "amt": "P 4,800,000", "how": "Before bond issue costs" },
+            { "kind": "line", "label": "Less: FV of identifiable assets & liabilities assumed", "amt": "(3,360,000)", "how": "P7,680,000 - P4,320,000 (per key)" },
+            { "kind": "total", "label": "Positive excess - goodwill", "amt": "P 1,440,000", "how": "4,800,000 - 3,360,000" }
+          ]
+        },
         "steps": [
           "Exclude the P240,000 bond issue costs from goodwill.",
           "Consideration remains P4,800,000; Goodwill remains P1,440,000 (per Dayag key)."
@@ -425,7 +547,7 @@
     {
       "id": "AFAR_DAYAG_P30",
       "topic": "PFRS 3 - Consideration Transferred with Contingent Consideration",
-      "q": "30. On January 2, 20x8, Velasco issues new stock with a market value of P700,000 to acquire the assets and liabilities of Sandy. Stock registration fees are P100,000; consulting/accounting/legal fees are P150,000. In addition, Velasco enters into an earnings contingency agreement with an acquisition-date present value of P50,000. Consideration transferred amounted to:",
+      "q": "30. On January 2, 20x8, Velasco issues new stock with a market value of P700,000 to acquire the assets and liabilities of Sandy. Stock registration fees are P100,000 paid in cash. Consulting, accounting and legal fees connected with the merger are P150,000, paid in cash. In addition, Velasco enters into an earnings contingency agreement, whereby Velasco will pay the former shareholders of Sandy an additional amount if Sandy's performance meets certain minimum levels. The present value of the contingency is estimated at P50,000. Consideration transferred amounted to:",
       "choices": {
         "A": "P0",
         "B": "P50,000",
@@ -435,11 +557,20 @@
       "answer": "D",
       "solution": {
         "rationale": [
-          "Under PFRS 3 (par. 39), consideration transferred includes the acquisition-date fair value of contingent consideration.",
-          "Total consideration transferred = P700,000 shares + P50,000 contingent consideration = P750,000."
+          "Refer to No. 32 for computations.",
+          "Under PFRS 3 (par. 39), consideration transferred includes the acquisition-date fair value of contingent consideration."
         ],
+        "statement": {
+          "cols": ["Item", "Amount", "How / Computation"],
+          "title": "Consideration Transferred (Velasco & Sandy)",
+          "rows": [
+            { "kind": "line", "label": "Shares", "amt": "P 700,000", "how": "Market value of new stock" },
+            { "kind": "line", "label": "Add: Estimated liability for Contingent Consideration", "amt": "50,000", "how": "PV at acquisition date" },
+            { "kind": "total", "label": "Consideration transferred", "amt": "P 750,000", "how": "700,000 + 50,000" }
+          ]
+        },
         "steps": [
-          "Add stock issued (P700,000) + FV of contingent consideration (P50,000) = P750,000."
+          "Add stock issued (P700,000) + PV of contingent consideration (P50,000) = P750,000."
         ],
         "layman": "Add the P700,000 stock plus the P50,000 estimated earnout promise = P750,000 total price.",
         "why": {
@@ -458,7 +589,7 @@
     {
       "id": "AFAR_DAYAG_P31",
       "topic": "PFRS 3 - FV of Net Identifiable Assets (Sandy Corp.)",
-      "q": "31. Using Sandy Corporation's Jan 2, 20x8 balance sheet (Cash & AR P200,000; Inv P600,000 overvalued by P200,000; PPE net P7,500,000 overvalued by P2,000,000; Current liab P400,000; LT debt P7,200,000 undervalued by P100,000) and unrecorded items (Customer contracts P25,000; Skilled workforce P45,000; IPR&D P300,000; Potential contracts P15,000; Unrecorded warranty liability P10,000), the market value of net assets acquired amounted to:",
+      "q": "31. Using Sandy Corporation's Jan 2, 20x8 balance sheet (Cash and receivables P200,000; Inventories P600,000 overvalued by P200,000; PPE net P7,500,000 overvalued by P2,000,000; Current liabilities P400,000; Long-term debt P7,200,000 undervalued by P100,000) and unrecorded items (Customer contracts P25,000; Skilled work force P45,000; In-process R&D P300,000; Potential contracts with prospective customers P15,000; Expected future warranty liabilities PV P10,000), the market value of assets and liabilities / net assets acquired amounted to:",
       "choices": {
         "A": "P1,285,000",
         "B": "P1,335,000",
@@ -468,15 +599,29 @@
       "answer": "A",
       "solution": {
         "rationale": [
-          "Assets at FV: Cash & AR P200,000 + Inv (600k - 200k = P400,000) + PPE (7,500k - 2,000k = P5,500,000) + Customer contracts P25,000 + IPR&D P300,000 = P6,425,000.",
-          "Skilled workforce (P45,000) and potential contracts (P15,000) are NOT identifiable assets under PFRS 3.",
-          "Liabilities at FV: Current liab P400,000 + LT debt (7,200k + 100k = P7,300,000) + Warranty liab P10,000 = P7,710,000.",
-          "Net identifiable liabilities = P6,425,000 - P7,710,000 = (P1,285,000)."
+          "Refer to No. 32 for computations.",
+          "1. Skilled (assembled) workforce is not identifiable at the date of acquisition; it is just a collection of employees rather than an individual employee and does not arise from contractual or legal rights.",
+          "2. Potential contracts do not qualify as assets at the acquisition date."
         ],
+        "statement": {
+          "cols": ["Item", "Amount", "How / Computation"],
+          "title": "MV of Assets and Liabilities Acquired (Sandy Corp.)",
+          "rows": [
+            { "kind": "line", "label": "Cash and receivables", "amt": "P 200,000", "how": "Fair value" },
+            { "kind": "line", "label": "Inventories", "amt": "400,000", "how": "600,000 - 200,000 overvalued" },
+            { "kind": "line", "label": "Property, plant & equipment", "amt": "5,500,000", "how": "7,500,000 - 2,000,000 overvalued" },
+            { "kind": "line", "label": "Customer contracts", "amt": "25,000", "how": "Unrecorded identifiable" },
+            { "kind": "line", "label": "In-process R&D", "amt": "300,000", "how": "Unrecorded identifiable" },
+            { "kind": "line", "label": "Current liabilities", "amt": "(400,000)", "how": "Fair value" },
+            { "kind": "line", "label": "Long-term debt", "amt": "(7,300,000)", "how": "7,200,000 + 100,000 undervalued" },
+            { "kind": "line", "label": "Warranty liability", "amt": "(10,000)", "how": "Unrecorded liability PV" },
+            { "kind": "total", "label": "Net identifiable assets / (liabilities)", "amt": "P (1,285,000)", "how": "6,425,000 - 7,710,000" }
+          ]
+        },
         "steps": [
-          "Sum identifiable assets at FV: P6,425,000.",
-          "Sum liabilities at FV: P7,710,000.",
-          "Net = P6,425,000 - P7,710,000 = -P1,285,000 (net liability)."
+          "Sum identifiable assets at FV: P200,000 + P400,000 + P5,500,000 + P25,000 + P300,000 = P6,425,000.",
+          "Sum liabilities at FV: P400,000 + P7,300,000 + P10,000 = P7,710,000.",
+          "Net = P6,425,000 - P7,710,000 = P(1,285,000)."
         ],
         "layman": "Exclude the skilled workforce and potential contracts (not allowed). Total assets (P6,425,000) minus total liabilities (P7,710,000) = negative P1,285,000 net assets.",
         "why": {
@@ -505,11 +650,22 @@
       "answer": "C",
       "solution": {
         "rationale": [
-          "Goodwill = Consideration transferred (P750,000) - FV of net identifiable assets (-P1,285,000).",
-          "Subtracting a negative adds it: P750,000 + P1,285,000 = P2,035,000."
+          "Goodwill equals consideration transferred (P750,000) less the fair value of net identifiable assets acquired. Since net identifiable assets is a negative P1,285,000 (net liabilities), subtracting a negative adds it to consideration transferred."
         ],
+        "statement": {
+          "cols": ["Item", "Amount", "How / Computation"],
+          "title": "Goodwill Computation (Velasco & Sandy)",
+          "rows": [
+            { "kind": "line", "label": "Shares", "amt": "P 700,000", "how": "New stock issued" },
+            { "kind": "line", "label": "Add: Estimated liability for Contingent Consideration", "amt": "50,000", "how": "PV at acquisition date" },
+            { "kind": "subtotal", "label": "Consideration transferred", "amt": "P 750,000", "how": "700,000 + 50,000" },
+            { "kind": "line", "label": "Less: MV of Assets and Liabilities Acquired", "amt": "1,285,000", "how": "-(-1,285,000)" },
+            { "kind": "total", "label": "Positive excess: Goodwill", "amt": "P 2,035,000", "how": "750,000 + 1,285,000" }
+          ]
+        },
         "steps": [
-          "Goodwill = P750,000 - (-P1,285,000) = P2,035,000."
+          "Take consideration transferred: P750,000.",
+          "Subtract negative net assets (-P1,285,000): P750,000 + P1,285,000 = P2,035,000."
         ],
         "layman": "When you pay P750,000 to take over a company that is P1,285,000 underwater, your total Goodwill is P750k + P1,285k = P2,035,000.",
         "why": {
@@ -538,10 +694,11 @@
       "answer": "C",
       "solution": {
         "rationale": [
+          "Refer to No. 32 for computations.",
           "In a statutory merger (acquisition of net assets), goodwill recorded in the books of the acquirer (P2,035,000) is the exact same amount reported on the balance sheet."
         ],
         "steps": [
-          "Carry over goodwill from Q32: P2,035,000."
+          "Carry over goodwill from No. 32: P2,035,000."
         ],
         "layman": "Same goodwill as Q32—P2,035,000.",
         "why": {
@@ -570,12 +727,21 @@
       "answer": "C",
       "solution": {
         "rationale": [
-          "Assumed liabilities of acquiree at FV = P400,000 + P7,300,000 + P10,000 = P7,710,000.",
-          "Plus additional liability incurred for contingent consideration = P50,000.",
-          "Total liabilities = P7,710,000 + P50,000 = P7,760,000."
+          "Total liabilities on the balance sheet after the combination include all assumed liabilities of the acquiree at fair value plus the additional liability incurred by the acquirer for the contingent consideration."
         ],
+        "statement": {
+          "cols": ["Item", "Amount", "How / Computation"],
+          "title": "Total Liabilities After Combination",
+          "rows": [
+            { "kind": "line", "label": "Existing liabilities of the Acquirer", "amt": "P 0", "how": "Not given / -0-" },
+            { "kind": "line", "label": "Acquired liabilities of the acquiree", "amt": "7,710,000", "how": "P400k + P7,300k + P10k" },
+            { "kind": "subtotal", "label": "Total", "amt": "P 7,710,000", "how": "0 + 7,710,000" },
+            { "kind": "line", "label": "Additional liabilities incurred due to contingency", "amt": "50,000", "how": "Contingent consideration PV" },
+            { "kind": "total", "label": "Total liabilities in the balance sheet after combination", "amt": "P 7,760,000", "how": "7,710,000 + 50,000" }
+          ]
+        },
         "steps": [
-          "Sum assumed liabilities at FV: P7,710,000.",
+          "Sum assumed liabilities at FV: P400,000 + P7,300,000 + P10,000 = P7,710,000.",
           "Add contingent consideration liability: P50,000.",
           "Total: P7,710,000 + P50,000 = P7,760,000."
         ],
@@ -589,14 +755,14 @@
           "Forgetting to add the P50,000 contingent consideration liability."
         ],
         "tips": [
-          "Remember: Contingent cash/earnout promises create a liability at acquisition date."
+          "Contingent cash/earnout promises create a liability at acquisition date."
         ]
       }
     },
     {
       "id": "AFAR_DAYAG_P35",
       "topic": "PFRS 3 - Total Shareholders' Equity After Combination",
-      "q": "35. Using the same information in Nos. 30 to 34 (ignoring acquirer's prior equity balance), total stockholders'/shareholders' equity after combination amounted to:",
+      "q": "35. Using the same information in Nos. 30 to 34, total stockholders'/shareholders' equity after combination amounted to:",
       "choices": {
         "A": "P0",
         "B": "P700,000",
@@ -606,9 +772,18 @@
       "answer": "B",
       "solution": {
         "rationale": [
-          "Acquiree's equity is eliminated and not carried over.",
-          "The only equity transaction recorded in the combination (per Dayag's solution) is the P700,000 fair value of newly issued stock."
+          "Refer to No. 32 for computations.",
+          "The acquiree's equity is eliminated and not carried over. Per Dayag's solution, only the additional stockholders' equity transaction (P700,000 fair value of newly issued stock) is shown."
         ],
+        "statement": {
+          "cols": ["Item", "Amount", "How / Computation"],
+          "title": "Total Stockholders' Equity After Combination",
+          "rows": [
+            { "kind": "line", "label": "Existing stockholders' equity of the Acquirer", "amt": "P 0", "how": "Not given / -0-" },
+            { "kind": "line", "label": "Additional stockholders' equity transaction", "amt": "700,000", "how": "FV of new stock issued" },
+            { "kind": "total", "label": "Total stockholders' equity", "amt": "P 700,000", "how": "0 + 700,000" }
+          ]
+        },
         "steps": [
           "Record newly issued stock at fair value: P700,000."
         ],
