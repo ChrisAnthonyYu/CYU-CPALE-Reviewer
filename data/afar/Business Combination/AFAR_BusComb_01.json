@@ -1,0 +1,694 @@
+{
+  "title": "AFAR – Business Combinations (PFRS 3): Set 01",
+  "source": "AFAR_BusComb_01",
+  "questions": [
+    {
+      "id": "AFAR_BC_001",
+      "topic": "PFRS 3 - Types of Mergers",
+      "q": "1. A shoe manufacturing firm acquiring a brokerage house is an example of a:",
+      "choices": {
+        "A": "Vertical merger",
+        "B": "Horizontal merger",
+        "C": "Congeneric merger",
+        "D": "Conglomerate merger"
+      },
+      "answer": "D",
+      "solution": {
+        "rationale": [
+          "A conglomerate merger occurs when two companies engaged in completely unrelated lines of business combine.",
+          "Shoe manufacturing (consumer goods/manufacturing) and a brokerage house (financial services) operate in unrelated industries with no buyer-seller relationship or overlapping products."
+        ],
+        "statement": {
+          "cols": ["Merger Type", "Relationship", "Example"],
+          "title": "Classification of Mergers",
+          "rows": [
+            {
+              "kind": "line",
+              "label": "Vertical merger",
+              "amt": "Same supply chain",
+              "how": "Shoe manufacturer buying a leather tannery or shoe retailer"
+            },
+            {
+              "kind": "line",
+              "label": "Horizontal merger",
+              "amt": "Direct competitors",
+              "how": "Shoe manufacturer buying another shoe manufacturer"
+            },
+            {
+              "kind": "line",
+              "label": "Congeneric merger",
+              "amt": "Related industries/markets",
+              "how": "Shoe manufacturer buying a sock or sportswear maker"
+            },
+            {
+              "kind": "total",
+              "label": "Conglomerate merger",
+              "amt": "Unrelated industries",
+              "how": "Shoe manufacturer buying a brokerage house"
+            }
+          ]
+        },
+        "steps": [
+          "Identify the industries of both entities: shoe manufacturing (manufacturing) and brokerage house (financial services).",
+          "Determine if there is a competitive, supply-chain, or related-market link. None exists.",
+          "Classify the combination as a conglomerate merger."
+        ],
+        "layman": "When two businesses that have nothing to do with each other team up—like a shoemaker buying a stockbroker—it's a conglomerate merger.",
+        "why": {
+          "A": "Vertical applies to firms in different stages of the same supply chain (supplier or customer).",
+          "B": "Horizontal applies to direct competitors in the same line of business.",
+          "C": "Congeneric applies to firms in related industries using similar technology or distribution channels."
+        },
+        "traps": [
+          "Confusing congeneric (related but not identical products) with conglomerate (totally unrelated industries)."
+        ],
+        "tips": [
+          "Horizontal = Competitors | Vertical = Supply Chain | Congeneric = Related | Conglomerate = Unrelated."
+        ]
+      }
+    },
+    {
+      "id": "AFAR_BC_002",
+      "topic": "PFRS 3 - Acquisition Method",
+      "q": "2. Which of the following accounting methods must be applied to all business combinations under PFRS 3, Business Combinations?",
+      "choices": {
+        "A": "Pooling of interests method.",
+        "B": "Acquisition method",
+        "C": "Equity method",
+        "D": "Proportionate consolidation"
+      },
+      "answer": "B",
+      "solution": {
+        "rationale": [
+          "Under PFRS 3 (par. 4), an entity shall account for each business combination within its scope by applying the acquisition method.",
+          "The pooling of interests method is strictly prohibited under PFRS 3."
+        ],
+        "statement": {
+          "cols": ["Method", "Applicable Standard / Scope", "Valid for BusComb?"],
+          "title": "Accounting Methods Comparison",
+          "rows": [
+            {
+              "kind": "line",
+              "label": "Pooling of interests",
+              "amt": "Prohibited under PFRS 3",
+              "how": "No"
+            },
+            {
+              "kind": "total",
+              "label": "Acquisition method",
+              "amt": "PFRS 3 (Business Combinations)",
+              "how": "Yes"
+            },
+            {
+              "kind": "line",
+              "label": "Equity method",
+              "amt": "PAS 28 (Associates & Joint Ventures)",
+              "how": "No"
+            },
+            {
+              "kind": "line",
+              "label": "Proportionate consolidation",
+              "amt": "Replaced by PFRS 11 (Joint Operations)",
+              "how": "No"
+            }
+          ]
+        },
+        "steps": [
+          "Recall PFRS 3 paragraph 4: Every business combination must be accounted for using the acquisition method."
+        ],
+        "layman": "PFRS 3 only allows one rulebook for buying another business: the Acquisition Method. No more pooling of interests.",
+        "why": {
+          "A": "Pooling of interests was eliminated by PFRS 3.",
+          "C": "Used for investments in associates (significant influence) and joint ventures under PAS 28.",
+          "D": "No longer allowed for joint ventures under PFRS 11."
+        },
+        "traps": [
+          "Choosing 'Pooling of interests' because it sounds familiar from older accounting standards."
+        ],
+        "tips": [
+          "PFRS 3 = Acquisition Method ONLY (Identify acquirer, determine acquisition date, recognize/measure assets & NCI, recognize goodwill/gain)."
+        ]
+      }
+    },
+    {
+      "id": "AFAR_BC_003",
+      "topic": "PFRS 3 - Goodwill with Contingent Consideration",
+      "q": "3. On October 1, 20x1 The Tingling Company acquired 100% of The Greenbank Company when the fair value of Greenbank's net assets was P1,160,000 and their carrying amount was P1,200,000. The consideration transferred comprised P2,000,000 in cash transferred at the acquisition date, plus another P600,000 in cash to be transferred 11 months after the acquisition date if a specified profit target was met by Greenbank. At the acquisition date there was only a low probability of the profit target being met, so the fair value of the additional consideration liability was P100,000. In the event, the profit target was met, and the P600,000 cash was transferred. What amount should Tingling present for goodwill in its statement of consolidated financial position on December 31, 20x1, according to PFRS 3 Business Combinations?",
+      "choices": {
+        "A": "P840,000",
+        "B": "P1,440,000",
+        "C": "P800,000",
+        "D": "P940,000"
+      },
+      "answer": "D",
+      "solution": {
+        "rationale": [
+          "Under PFRS 3 (par. 39), contingent consideration is measured at its acquisition-date fair value and included in the consideration transferred.",
+          "Under PFRS 3 (par. 58), subsequent changes in the fair value of contingent consideration classified as a liability (e.g., meeting the profit target after acquisition date) are recognized in profit or loss, NOT as an adjustment to goodwill."
+        ],
+        "statement": {
+          "cols": ["Component", "Amount (P)", "PFRS 3 Rule"],
+          "title": "Goodwill Computation (Acquisition Date)",
+          "rows": [
+            {
+              "kind": "line",
+              "label": "Cash transferred at acquisition date",
+              "amt": "2,000,000",
+              "how": "Included at acquisition-date fair value"
+            },
+            {
+              "kind": "line",
+              "label": "Contingent consideration (Fair Value)",
+              "amt": "100,000",
+              "how": "PFRS 3 par. 39 (NOT the P600,000 payout)"
+            },
+            {
+              "kind": "subtotal",
+              "label": "Total Consideration Transferred",
+              "amt": "2,100,000",
+              "how": "2,000,000 + 100,000"
+            },
+            {
+              "kind": "line",
+              "label": "Less: Fair value of net identifiable assets",
+              "amt": "(1,160,000)",
+              "how": "Use FV, NOT carrying amount of P1,200,000"
+            },
+            {
+              "kind": "total",
+              "label": "Goodwill (Dec. 31, 20x1)",
+              "amt": "940,000",
+              "how": "2,100,000 - 1,160,000"
+            }
+          ]
+        },
+        "steps": [
+          "Compute total consideration transferred at acquisition date: P2,000,000 cash + P100,000 FV of contingent consideration = P2,100,000.",
+          "Deduct the acquisition-date fair value of Greenbank's net assets: P2,100,000 - P1,160,000 = P940,000.",
+          "Ignore the subsequent P500,000 difference (P600,000 paid - P100,000 FV); it is charged to profit or loss, not goodwill."
+        ],
+        "layman": "Goodwill is locked in on Day 1 using the fair value of what you promised to pay (P2M + P100k). If the subsidiary crushes its target later and you end up paying the full P600k, the extra P500k goes to expense (profit or loss)—it does NOT change goodwill.",
+        "why": {
+          "A": "P840,000 omits the P100,000 contingent consideration (P2,000,000 - P1,160,000).",
+          "B": "P1,440,000 incorrectly uses the P600,000 actual cash payout instead of the P100,000 acquisition-date FV.",
+          "C": "P800,000 omits contingent consideration and incorrectly uses carrying amount (P1,200,000) instead of fair value."
+        },
+        "traps": [
+          "Using the actual contingent payout (P600,000) instead of acquisition-date fair value (P100,000).",
+          "Using carrying amount of net assets (P1,200,000) instead of fair value (P1,160,000)."
+        ],
+        "tips": [
+          "Contingent consideration liability: Initial = Acquisition-date FV (affects Goodwill). Subsequent change = Profit or Loss (no effect on Goodwill)."
+        ]
+      }
+    },
+    {
+      "id": "AFAR_BC_004",
+      "topic": "PFRS 10 - Presumption of Control",
+      "q": "4. Control is presumed to exist when the parent owns directly or indirectly through subsidiaries:",
+      "choices": {
+        "A": "Equal or greater than half of the ordinary shares of an entity",
+        "B": "More than half of the voting power of an entity.",
+        "C": "More than half of the preference and ordinary shares of an entity",
+        "D": "Equal or greater than half of the voting power of an entity."
+      },
+      "answer": "B",
+      "solution": {
+        "rationale": [
+          "Under traditional/presumptive control guidelines (retained in CPALE review materials and legacy PAS 27, aligned with PFRS 10's focus on voting rights), control is presumed to exist when an investor owns directly or indirectly through subsidiaries MORE THAN half (> 50%) of the voting power of an entity.",
+          "Owning exactly 50% does not grant control (it may indicate joint control)."
+        ],
+        "statement": {
+          "cols": ["Ownership Level", "Basis", "Presumed Status"],
+          "title": "Voting Power Thresholds",
+          "rows": [
+            {
+              "kind": "line",
+              "label": "Equal to 50%",
+              "amt": "Voting power",
+              "how": "Not presumed control (potential joint control)"
+            },
+            {
+              "kind": "total",
+              "label": "More than 50%",
+              "amt": "Voting power",
+              "how": "Presumed control (Parent-Subsidiary)"
+            },
+            {
+              "kind": "line",
+              "label": "Preference & ordinary shares",
+              "amt": "Total shares",
+              "how": "Incorrect (preference shares are generally non-voting)"
+            }
+          ]
+        },
+        "steps": [
+          "Check the key words: 'more than half' (> 50%) and 'voting power' (not total shares or preference shares)."
+        ],
+        "layman": "To win a vote and control a company, you need 50% + 1 share—strictly MORE than half of the voting power.",
+        "why": {
+          "A": "'Equal or greater than half' includes 50%, which is insufficient for presumed control; also specifies ordinary shares rather than voting power.",
+          "C": "Preference shares typically do not carry voting rights.",
+          "D": "'Equal to half' (50%) does not constitute control."
+        },
+        "traps": [
+          "Choosing 'Equal or greater than half' instead of strictly 'More than half'."
+        ],
+        "tips": [
+          "Control = > 50% (More than half) of VOTING POWER."
+        ]
+      }
+    },
+    {
+      "id": "AFAR_BC_005",
+      "topic": "PFRS 3 - Stock Acquisition",
+      "q": "5. Which of the following is true with regard to a business combination accomplished in the form of a stock acquisition?\nI. Two companies remain in existence after the combination\nII. A parent-subsidiary relationship is said to exist\nIII. Consolidated financial statements are normally required",
+      "choices": {
+        "A": "I, II and III",
+        "B": "I and II only",
+        "C": "III only",
+        "D": "None of the choices"
+      },
+      "answer": "A",
+      "solution": {
+        "rationale": [
+          "In a stock acquisition, the acquirer purchases a controlling interest in the voting shares of the acquiree without dissolving it.",
+          "Therefore: (I) both legal entities continue to exist separately, (II) a parent-subsidiary relationship is formed, and (III) under PFRS 10, the parent is normally required to present consolidated financial statements."
+        ],
+        "statement": {
+          "cols": ["Statement", "True / False", "Explanation"],
+          "title": "Evaluation of Stock Acquisition Characteristics",
+          "rows": [
+            {
+              "kind": "line",
+              "label": "I. Two companies remain in existence",
+              "amt": "True",
+              "how": "Acquiree is not liquidated or dissolved."
+            },
+            {
+              "kind": "line",
+              "label": "II. Parent-subsidiary relationship exists",
+              "amt": "True",
+              "how": "Acquirer becomes the parent; acquiree becomes the subsidiary."
+            },
+            {
+              "kind": "total",
+              "label": "III. Consolidated FS normally required",
+              "amt": "True",
+              "how": "Required under PFRS 10 unless exempted."
+            }
+          ]
+        },
+        "steps": [
+          "Verify Statement I: Stock acquisition keeps both legal entities alive (unlike statutory merger/consolidation).",
+          "Verify Statement II: Acquirer controls acquiree -> parent-subsidiary relationship.",
+          "Verify Statement III: PFRS 10 normally requires consolidated financial statements."
+        ],
+        "layman": "Buying a company's stock doesn't erase it. Both companies stay open as separate legal businesses, becoming Parent and Subsidiary, and they have to prepare combined (consolidated) financial reports.",
+        "why": {
+          "B": "Omits Statement III, which is also true under PFRS 10.",
+          "C": "Omits Statements I and II, both of which are true.",
+          "D": "All three statements are true."
+        },
+        "traps": [
+          "Confusing stock acquisition (2 entities remain) with statutory merger (1 entity remains) or consolidation (1 new entity created)."
+        ],
+        "tips": [
+          "Stock Acquisition = Separate legal entities + Parent-Subsidiary + Consolidated FS."
+        ]
+      }
+    },
+    {
+      "id": "AFAR_BC_006",
+      "topic": "PFRS 3 - Goodwill with Contingent Consideration",
+      "q": "6. On October 1, 20x0, Partner Company acquired 100% of Staff Company when the fair value of Austria's net assets was P232 million and their carrying amount was P230 million. The consideration transferred comprised P400 million in cash transferred at the acquisition date, plus another P120 million in cash to be transferred 11 months after the acquisition date if a specified profit target was met by Staff. At the acquisition date there was only a low probability of the profit target being met, so the fair value of the additional consideration liability was P20 million. In the event, the profit target was met and the P120 million cash was transferred.\nWhat amount should Partner present for goodwill in its statement of consolidated financial position on December 31, 20x1, according to PFRS 3 Business Combinations?",
+      "choices": {
+        "A": "P160,000,000",
+        "B": "P188,000,000",
+        "C": "P168,000,000",
+        "D": "P288,000,000"
+      },
+      "answer": "B",
+      "solution": {
+        "rationale": [
+          "Under PFRS 3 (par. 39), contingent consideration is recognized at its acquisition-date fair value (P20,000,000) as part of the consideration transferred.",
+          "The subsequent settlement of the contingent consideration liability for P120,000,000 does not adjust goodwill; the P100,000,000 difference is recognized in profit or loss (PFRS 3 par. 58)."
+        ],
+        "statement": {
+          "cols": ["Component", "Amount (P)", "Note"],
+          "title": "Goodwill Computation (Oct. 1, 20x0 / Dec. 31, 20x1)",
+          "rows": [
+            {
+              "kind": "line",
+              "label": "Cash transferred at acquisition date",
+              "amt": "400,000,000",
+              "how": "Acquisition-date FV"
+            },
+            {
+              "kind": "line",
+              "label": "Contingent consideration (Fair Value)",
+              "amt": "20,000,000",
+              "how": "PFRS 3 par. 39"
+            },
+            {
+              "kind": "subtotal",
+              "label": "Total Consideration Transferred",
+              "amt": "420,000,000",
+              "how": "400M + 20M"
+            },
+            {
+              "kind": "line",
+              "label": "Less: Fair value of net identifiable assets",
+              "amt": "(232,000,000)",
+              "how": "Use FV, NOT P230M carrying amount"
+            },
+            {
+              "kind": "total",
+              "label": "Goodwill (Dec. 31, 20x1)",
+              "amt": "188,000,000",
+              "how": "420M - 232M"
+            }
+          ]
+        },
+        "steps": [
+          "Add cash paid at acquisition date and acquisition-date FV of contingent consideration: P400M + P20M = P420M.",
+          "Subtract acquisition-date FV of net assets: P420M - P232M = P188M.",
+          "Note that the extra P100M paid later (P120M - P20M) is recognized in profit or loss and does not alter goodwill."
+        ],
+        "layman": "Same rule as Question 3: Goodwill is computed once on the acquisition date using fair values (P400M + P20M - P232M = P188M). Note: The source text had a typo saying 'Austria's' instead of 'Staff's' net assets—it refers to the acquiree.",
+        "why": {
+          "A": "P160,000,000 is P400M - P230M = P170M (incorrectly omitting P20M and using carrying amount).",
+          "C": "P168,000,000 omits the P20,000,000 contingent consideration (P400M - P232M).",
+          "D": "P288,000,000 incorrectly includes the P120,000,000 actual cash payout instead of the P20,000,000 acquisition-date FV."
+        },
+        "traps": [
+          "Notice this question uses the exact same structure as Q3 (just scaled up 200x). Don't adjust goodwill for the subsequent P100M profit-target payout."
+        ],
+        "tips": [
+          "Audit note: Source typo says 'Austria's net assets' for 'Staff's net assets'."
+        ]
+      }
+    },
+    {
+      "id": "AFAR_BC_007",
+      "topic": "PFRS 3 - Goodwill via Share Issuance",
+      "q": "7. Leni entered into a business combination with Bong Inc. on January 1, 20x1. The book value and fair value of Bong's accounts on that date (prior to the combination) follow, along with the book value of Leni's accounts:\n- Cash and receivables: Bong BV P70,000 | Bong FV P70,000\n- Inventory: Bong BV P170,000 | Bong FV P210,000\n- Land: Bong BV P220,000 | Bong FV P240,000\n- Buildings (net): Bong BV P240,000 | Bong FV P270,000\n- Equipment (net): Bong BV P90,000 | Bong FV P90,000\n- Liabilities: Bong BV P420,000 | Bong FV P420,000\nAssume that Leni issued 12,000 shares of common stock with a P5 par value and a P47 fair value to obtain all of Bong's outstanding stock. In this transaction, how much goodwill should be recognized?",
+      "choices": {
+        "A": "P64,000",
+        "B": "P60,000",
+        "C": "P144,000",
+        "D": "P104,000"
+      },
+      "answer": "D",
+      "solution": {
+        "rationale": [
+          "Under PFRS 3 (par. 37), equity interests issued as consideration transferred are measured at their acquisition-date fair value (12,000 shares x P47 = P564,000).",
+          "Goodwill is the excess of consideration transferred (P564,000) over the acquisition-date fair value of the acquiree's identifiable net assets (P880,000 - P420,000 = P460,000)."
+        ],
+        "statement": {
+          "cols": ["Item", "Amount (P)", "Computation"],
+          "title": "Goodwill Computation (Bong Inc. Acquisition)",
+          "rows": [
+            {
+              "kind": "line",
+              "label": "Cash and receivables (FV)",
+              "amt": "70,000",
+              "how": "Given"
+            },
+            {
+              "kind": "line",
+              "label": "Inventory (FV)",
+              "amt": "210,000",
+              "how": "Given"
+            },
+            {
+              "kind": "line",
+              "label": "Land (FV)",
+              "amt": "240,000",
+              "how": "Given"
+            },
+            {
+              "kind": "line",
+              "label": "Buildings, net (FV)",
+              "amt": "270,000",
+              "how": "Given"
+            },
+            {
+              "kind": "line",
+              "label": "Equipment, net (FV)",
+              "amt": "90,000",
+              "how": "Given"
+            },
+            {
+              "kind": "subtotal",
+              "label": "Total Fair Value of Assets",
+              "amt": "880,000",
+              "how": "70k + 210k + 240k + 270k + 90k"
+            },
+            {
+              "kind": "line",
+              "label": "Less: Fair value of liabilities",
+              "amt": "(420,000)",
+              "how": "Given"
+            },
+            {
+              "kind": "subtotal",
+              "label": "FV of Net Identifiable Assets",
+              "amt": "460,000",
+              "how": "880,000 - 420,000"
+            },
+            {
+              "kind": "line",
+              "label": "Consideration Transferred (Shares)",
+              "amt": "564,000",
+              "how": "12,000 shares x P47 FV"
+            },
+            {
+              "kind": "total",
+              "label": "Goodwill",
+              "amt": "104,000",
+              "how": "564,000 - 460,000"
+            }
+          ]
+        },
+        "steps": [
+          "Compute consideration transferred at fair value: 12,000 shares x P47 = P564,000.",
+          "Sum Bong's identifiable assets at fair value: P70,000 + P210,000 + P240,000 + P270,000 + P90,000 = P880,000.",
+          "Deduct fair value of liabilities: P880,000 - P420,000 = P460,000.",
+          "Compute goodwill: P564,000 - P460,000 = P104,000."
+        ],
+        "layman": "Leni paid P564,000 worth of shares for a company whose net assets are worth P460,000 at today's prices. The P104,000 extra Leni paid is Goodwill.",
+        "why": {
+          "A": "P64,000 uses incorrect asset fair value totals.",
+          "B": "P60,000 equals only the par value of shares issued (12,000 x P5).",
+          "C": "P144,000 incorrectly adds/subtracts book value adjustments."
+        },
+        "traps": [
+          "Using par value (P5) instead of fair value (P47) to measure consideration transferred.",
+          "Mixing up Leni's book values or Bong's book values with Bong's fair values."
+        ],
+        "tips": [
+          "Always use FV of Shares Issued minus FV of Acquiree's Net Assets."
+        ]
+      }
+    },
+    {
+      "id": "AFAR_BC_008",
+      "topic": "PFRS 3 - Definition of Business Combination",
+      "q": "8. A business combination is a transaction where:",
+      "choices": {
+        "A": "A vendor and a customer enter into a mutual business deal",
+        "B": "An acquirer obtains significant influence over one or more businesses",
+        "C": "An acquirer obtains control over one or more businesses",
+        "D": "Two or more business merge into one single entity"
+      },
+      "answer": "C",
+      "solution": {
+        "rationale": [
+          "Per PFRS 3 Appendix A, a business combination is a transaction or other event in which an acquirer obtains control of one or more businesses.",
+          "Merging into a single entity (Option D) is only one form of business combination, not the complete PFRS 3 definition."
+        ],
+        "statement": {
+          "cols": ["Option", "Concept / Standard", "Correct?"],
+          "title": "Analysis of Business Relationships",
+          "rows": [
+            {
+              "kind": "line",
+              "label": "Vendor-customer deal",
+              "amt": "Ordinary revenue contract (PFRS 15)",
+              "how": "No"
+            },
+            {
+              "kind": "line",
+              "label": "Significant influence",
+              "amt": "Associate (PAS 28)",
+              "how": "No"
+            },
+            {
+              "kind": "total",
+              "label": "Control over one or more businesses",
+              "amt": "Business combination (PFRS 3)",
+              "how": "Yes"
+            },
+            {
+              "kind": "line",
+              "label": "Merge into one single entity",
+              "amt": "Narrow description (excludes stock acquisitions)",
+              "how": "No"
+            }
+          ]
+        },
+        "steps": [
+          "Recall the exact PFRS 3 Appendix A definition: 'a transaction or other event in which an acquirer obtains control of one or more businesses.'"
+        ],
+        "layman": "No control = no business combination under PFRS 3. The keyword is always 'control'.",
+        "why": {
+          "A": "Describes an ordinary commercial contract, not a business combination.",
+          "B": "Significant influence (usually 20%–50%) creates an associate under PAS 28, not a business combination.",
+          "D": "Too narrow; excludes stock acquisitions where both companies stay legally separate."
+        },
+        "traps": [
+          "Choosing 'significant influence' or 'merge into one single entity' instead of 'obtains control'."
+        ],
+        "tips": [
+          "PFRS 3 Keyword = CONTROL over one or more businesses."
+        ]
+      }
+    },
+    {
+      "id": "AFAR_BC_009",
+      "topic": "PFRS 3 - Partial Goodwill (NCI at Proportionate Share)",
+      "q": "9. The Lampard Company acquired a 70% interest in The Ohau Company for P1,960,000 when the fair value of Ohau's identifiable assets and liabilities was P700,000 and elected to measure the non-controlling interest at its share of the identifiable net assets. Annual impairment reviews of goodwill have not resulted in any impairment losses being recognized. Ohau's current statement of financial position shows share capital of P100,000, a revaluation reserve of P300,000 and retained earnings of P1,400,000. Under PFRS 3 Business Combinations, what figure in respect of goodwill should now be carried in Lampard's consolidated statement of financial position?",
+      "choices": {
+        "A": "P1,260,000",
+        "B": "P160,000",
+        "C": "P1,470,000",
+        "D": "P700,000"
+      },
+      "answer": "C",
+      "solution": {
+        "rationale": [
+          "Under PFRS 3 (par. 19), when NCI is measured at its proportionate share of the acquiree's identifiable net assets (partial goodwill method), goodwill is equal to the excess of consideration transferred over the parent's share of the acquisition-date fair value of net identifiable assets.",
+          "Post-acquisition equity balances (share capital P100k, revaluation reserve P300k, retained earnings P1,400k) are irrelevant to goodwill computation because no impairment has occurred."
+        ],
+        "statement": {
+          "cols": ["Component", "Amount (P)", "Computation"],
+          "title": "Goodwill Computation (Proportionate Share / Partial Method)",
+          "rows": [
+            {
+              "kind": "line",
+              "label": "Consideration transferred (70%)",
+              "amt": "1,960,000",
+              "how": "Given"
+            },
+            {
+              "kind": "line",
+              "label": "Non-controlling interest (30%)",
+              "amt": "210,000",
+              "how": "30% x P700,000"
+            },
+            {
+              "kind": "subtotal",
+              "label": "Total",
+              "amt": "2,170,000",
+              "how": "1,960,000 + 210,000"
+            },
+            {
+              "kind": "line",
+              "label": "Less: FV of net identifiable assets",
+              "amt": "(700,000)",
+              "how": "Given at acquisition date"
+            },
+            {
+              "kind": "total",
+              "label": "Goodwill (Parent's share only)",
+              "amt": "1,470,000",
+              "how": "2,170,000 - 700,000 (or 1,960,000 - 70% x 700,000)"
+            }
+          ]
+        },
+        "steps": [
+          "Compute NCI at proportionate share: 30% x P700,000 = P210,000.",
+          "Add consideration transferred and NCI: P1,960,000 + P210,000 = P2,170,000.",
+          "Subtract acquisition-date FV of net assets: P2,170,000 - P700,000 = P1,470,000.",
+          "Verify using shortcut: P1,960,000 - (70% x P700,000) = P1,960,000 - P490,000 = P1,470,000."
+        ],
+        "layman": "Under the partial goodwill method, you simply compare what Lampard paid for 70% (P1,960,000) against 70% of what Ohau's net assets were worth on the day of purchase (P490,000). The P1,470,000 difference is goodwill. Ohau's current equity (P1.8M total) is a distractor!",
+        "why": {
+          "A": "P1,260,000 forgets to multiply P700,000 by 70% (computes P1,960,000 - P700,000).",
+          "B": "P160,000 uses current equity of P1,800,000 (P1,960,000 - P1,800,000).",
+          "D": "P700,000 uses current equity multiplied by 70% (P1,960,000 - P1,260,000)."
+        },
+        "traps": [
+          "Deducting 100% of net assets instead of 70% when using the partial goodwill method.",
+          "Using Ohau's current equity (P1,800,000) instead of acquisition-date fair value of net assets (P700,000)."
+        ],
+        "tips": [
+          "Partial Goodwill Shortcut = Consideration - (% Acquired x FV of Net Assets)."
+        ]
+      }
+    },
+    {
+      "id": "AFAR_BC_010",
+      "topic": "PFRS 3 - Definition of a Business",
+      "q": "10. It is referred to as an integrated set of activities and assets that is capable of being conducted and managed for the purpose of providing goods or services to customers, generating investment income (such as dividends or interest) or generating other income from ordinary activities.",
+      "choices": {
+        "A": "Separate vehicle",
+        "B": "Investment vehicle",
+        "C": "Business",
+        "D": "Cash generating unit"
+      },
+      "answer": "C",
+      "solution": {
+        "rationale": [
+          "Per PFRS 3 Appendix A (as amended), a 'business' is defined verbatim as an integrated set of activities and assets that is capable of being conducted and managed for the purpose of providing goods or services to customers, generating investment income (such as dividends or interest) or generating other income from ordinary activities."
+        ],
+        "statement": {
+          "cols": ["Term", "PFRS / PAS Standard", "Core Meaning"],
+          "title": "Definition Comparison",
+          "rows": [
+            {
+              "kind": "line",
+              "label": "Separate vehicle",
+              "amt": "PFRS 11 (Joint Arrangements)",
+              "how": "Separately identifiable financial structure (e.g., legal entity)"
+            },
+            {
+              "kind": "line",
+              "label": "Investment vehicle",
+              "amt": "PFRS 10 (Investment Entities)",
+              "how": "Entity investing funds solely for capital appreciation/income"
+            },
+            {
+              "kind": "total",
+              "label": "Business",
+              "amt": "PFRS 3 (Business Combinations)",
+              "how": "Integrated set of activities & assets capable of generating outputs"
+            },
+            {
+              "kind": "line",
+              "label": "Cash-generating unit",
+              "amt": "PAS 36 (Impairment of Assets)",
+              "how": "Smallest identifiable group of assets generating independent cash inflows"
+            }
+          ]
+        },
+        "steps": [
+          "Match the exact PFRS 3 Appendix A phrasing ('integrated set of activities and assets capable of being conducted and managed...') directly to 'Business'."
+        ],
+        "layman": "Think of a 'business' under PFRS 3 as a working kit of inputs and processes that can produce goods, services, or income for customers.",
+        "why": {
+          "A": "Term from PFRS 11 relating to joint arrangements.",
+          "B": "Not the PFRS 3 definition of an operating business.",
+          "D": "Term from PAS 36 used for impairment testing."
+        },
+        "traps": [
+          "Confusing 'Cash-generating unit' (PAS 36 impairment) with 'Business' (PFRS 3)."
+        ],
+        "tips": [
+          "Business = Inputs + Processes (capable of creating Outputs)."
+        ]
+      }
+    }
+  ]
+}
