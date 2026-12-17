@@ -5,7 +5,7 @@
     {
       "id": "AFAR_DAYAG_P01",
       "topic": "PFRS 3 - Acquisition-Related Costs (Expensed)",
-      "q": "1. Rivendell paid finder's fees of P40,000, accountant's fee (advisory) of P10,000, legal fees (advisory) of P15,000, salaries of Rivendell's employees assigned to the implementation of the merger of P16,000, cost of closing duplicate facilities of P12,000, cost of shareholder's meeting to vote on the merger of P14,000, cost of printing stock certificates of P7,000, audit and accountant's fee related to the stock issuance of P3,000, SEC registration fee of P5,000 and stock listing application fees of P4,000. Based on the preceding information, under the acquisition method following PFRS 3, what amount relating to the business combination would be expensed?",
+      "q": "1. Rivendell paid finder's fees of P40,000, accountant's fee (Advisory) of P10,000, legal fees (advisory) of P15,000, salaries of Rivendell's employees assigned to the implementation of the merger of P16,000, cost of closing duplicate facilities of P12,000, cost of shareholder's meeting to vote on the merger of P14,000, cost of printing stock certificates of P7,000, audit and accountant's fee related to the stock issuance of P3,000, SEC registration fee of P5,000 and stock listing application fees of P4,000. Based on the preceding information, under the acquisition method following PFRS 3, what amount relating to the business combination would be expensed?",
       "choices": {
         "A": "P42,000",
         "B": "P50,000",
@@ -15,38 +15,39 @@
       "answer": "C",
       "solution": {
         "rationale": [
-          "Under PFRS 3 (par. 53), all direct and indirect acquisition-related costs (finder's fees, advisory fees, internal merger implementation salaries, closing duplicate facilities, and shareholder's meeting costs) are expensed as incurred.",
-          "Stock issuance costs (printing stock certificates, audit/accountant's fee for stock issuance, SEC registration fee, and stock listing application fees totaling P19,000) are debited to Share Premium (APIC) per PAS 32 and are not expensed in this solution."
+          "Acquisition-related costs are the costs that the acquirer incurs to effect a business combination. Those costs include direct costs such as finder's fee, advisory, legal, accounting, valuation, and other professional or consulting fees; indirect costs such as general administrative costs, cost of duplicating facilities and costs of maintaining an internal acquisitions department, and cost of issuing and registering equity securities.",
+          "Under PFRS 3, the acquirer is required to recognize acquisition-related costs as expenses (direct costs and indirect costs) in the periods in which the costs are incurred and services are rendered, with an exception, i.e., the costs to issue debt or equity securities are recognized in accordance with PAS 32 (for equity - debited to APIC account) and PFRS 9 (for debt - debited to Bond Issue Costs)."
         ],
         "statement": {
-          "cols": ["Cost Item", "Amount (P)", "Classification"],
-          "title": "Acquisition-Related Costs Expensed",
+          "cols": ["Item", "Amount", "How / Classification"],
+          "title": "Total Expenses as a Result of Business Combination",
           "rows": [
-            { "kind": "line", "label": "Finder's fees", "amt": "40,000", "how": "Direct (Expense)" },
-            { "kind": "line", "label": "Accountant's fee (advisory)", "amt": "10,000", "how": "Direct (Expense)" },
-            { "kind": "line", "label": "Legal fees (advisory)", "amt": "15,000", "how": "Direct (Expense)" },
-            { "kind": "line", "label": "Salaries of employees implementing merger", "amt": "16,000", "how": "Indirect (Expense)" },
-            { "kind": "line", "label": "Cost of closing duplicate facilities", "amt": "12,000", "how": "Indirect (Expense)" },
-            { "kind": "line", "label": "Cost of shareholder's meeting", "amt": "14,000", "how": "Indirect (Expense)" },
-            { "kind": "total", "label": "Total Amount Expensed", "amt": "107,000", "how": "Sum of above" }
+            { "kind": "line", "label": "Finder's fees", "amt": "P 40,000", "how": "Direct cost (Expense)" },
+            { "kind": "line", "label": "Accountant's fee (advisory)", "amt": "10,000", "how": "Direct cost (Expense)" },
+            { "kind": "line", "label": "Legal fees (advisory)", "amt": "15,000", "how": "Direct cost (Expense)" },
+            { "kind": "line", "label": "Salary of Rivendell's employees", "amt": "16,000", "how": "Indirect cost (Expense)" },
+            { "kind": "line", "label": "Cost of closing duplicate facilities", "amt": "12,000", "how": "Indirect cost (Expense)" },
+            { "kind": "line", "label": "Cost of shareholder's meeting to vote on the merger", "amt": "14,000", "how": "Indirect cost (Expense)" },
+            { "kind": "total", "label": "Total expenses", "amt": "P 107,000", "how": "Sum of direct & indirect" }
           ]
         },
         "steps": [
-          "Sum direct acquisition costs: P40,000 + P10,000 + P15,000 = P65,000.",
-          "Sum indirect acquisition costs: P16,000 + P12,000 + P14,000 = P42,000.",
-          "Add together: P65,000 + P42,000 = P107,000."
+          "List every direct acquisition-related cost: Finder's fees (P40,000), Accountant's fee (P10,000), and Legal fees (P15,000).",
+          "List every indirect acquisition-related cost: Salary of Rivendell's employees (P16,000), Cost of closing duplicate facilities (P12,000), and Cost of shareholder's meeting (P14,000).",
+          "Exclude stock issuance costs (printing P7,000 + audit/accountant P3,000 + SEC registration P5,000 + stock listing P4,000 = P19,000), which are debited to APIC.",
+          "Sum the six expensed items: P40,000 + P10,000 + P15,000 + P16,000 + P12,000 + P14,000 = P107,000."
         ],
-        "layman": "Finder's fees, legal/accounting advice, internal staff time, closing duplicate offices, and shareholder meeting costs are all immediate expenses (P107,000). The stock-related fees (P19,000) reduce Share Premium instead.",
+        "layman": "Under PFRS 3, you can't capitalize deal costs into the purchase price. Finder's fees, advisory fees, staff salaries, closing duplicate offices, and the shareholder meeting are all immediate expenses (P107,000). The stock-issuance fees (P19,000) reduce Share Premium instead.",
         "why": {
-          "A": "P42,000 includes only the indirect costs (P16k + P12k + P14k).",
+          "A": "P42,000 includes only the indirect costs (P16,000 + P12,000 + P14,000).",
           "B": "P50,000 is an incomplete subset of costs.",
           "D": "P124,000 improperly includes stock issue costs."
         },
         "traps": [
-          "Excluding indirect costs like internal salaries or closing duplicate facilities from total expenses."
+          "Forgetting to include indirect costs such as internal employee salaries and closing duplicate facilities in total expenses."
         ],
         "tips": [
-          "PFRS 3 Rule: Direct & Indirect Acquisition Costs = Expense | Stock Issue Costs = Share Premium (APIC)."
+          "PFRS 3 Rule: Direct & Indirect Acquisition Costs = Expense | Stock Issue Costs = Debited to APIC / Share Premium."
         ]
       }
     },
@@ -63,41 +64,42 @@
       "answer": "B",
       "solution": {
         "rationale": [
-          "Under PAS 32 (par. 35), transaction costs directly attributable to issuing equity instruments are accounted for as a deduction from equity (debited to Share Premium / APIC), reducing the net issue price."
+          "Under PAS 32 (par. 35), transaction costs directly attributable to issuing equity instruments are debited to Additional Paid-in Capital (Share Premium) as a reduction in the issue price."
         ],
         "statement": {
-          "cols": ["Stock Issue Cost Item", "Amount (P)"],
-          "title": "Total Stock Issuance Costs (Debited to APIC)",
+          "cols": ["Item", "Amount", "How / Classification"],
+          "title": "Items Debited to Additional Paid-in Capital (Share Premium)",
           "rows": [
-            { "kind": "line", "label": "Cost of printing stock certificates", "amt": "7,000" },
-            { "kind": "line", "label": "Audit and accountant's fee (stock issuance)", "amt": "3,000" },
-            { "kind": "line", "label": "SEC registration fee", "amt": "5,000" },
-            { "kind": "line", "label": "Stock listing application fees", "amt": "4,000" },
-            { "kind": "total", "label": "Total Stock Issue Costs", "amt": "19,000" }
+            { "kind": "line", "label": "Cost of printing stock certificates", "amt": "P 7,000", "how": "Stock issue cost (APIC)" },
+            { "kind": "line", "label": "Audit and accountant's fee related to the stock issuance", "amt": "3,000", "how": "Stock issue cost (APIC)" },
+            { "kind": "line", "label": "SEC registration fee", "amt": "5,000", "how": "Stock issue cost (APIC)" },
+            { "kind": "line", "label": "Stock listing application fees", "amt": "4,000", "how": "Stock issue cost (APIC)" },
+            { "kind": "total", "label": "Total", "amt": "P 19,000", "how": "Reduction in issue price" }
           ]
         },
         "steps": [
-          "Add the four stock issuance costs: P7,000 + P3,000 + P5,000 + P4,000 = P19,000.",
-          "Classify P19,000 as a reduction in equity (APIC/Share Premium)."
+          "Isolate only the costs related to issuing stock from Problem No. 1.",
+          "Add: P7,000 + P3,000 + P5,000 + P4,000 = P19,000.",
+          "Treat P19,000 as a reduction in the issue price (debit to APIC / Share Premium)."
         ],
-        "layman": "Costs to print, audit, register, and list the new shares total P19,000. Those reduce Share Premium rather than hitting profit or loss.",
+        "layman": "Costs to print, audit, register, and list the new shares total P19,000. Instead of hitting net income as an expense, they reduce the Share Premium recorded from issuing the stock.",
         "why": {
-          "A": "P44,000 incorrectly adds non-stock costs.",
-          "C": "Stock issue costs reduce equity (APIC), not expense.",
-          "D": "Both amount and treatment are incorrect."
+          "A": "P44,000 improperly includes non-stock costs.",
+          "C": "Stock issue costs are not expensed; they reduce equity (APIC).",
+          "D": "Both the P44,000 amount and the expense treatment are incorrect."
         },
         "traps": [
-          "Expensing stock issuance costs instead of debiting Share Premium."
+          "Treating stock issuance costs as outright expenses instead of debiting Share Premium (APIC)."
         ],
         "tips": [
-          "Audit note: In strict PIC Q&A practice, listing fees for *already issued* shares are expensed, while Dayag's textbook key treats all four items (P19,000) as APIC deductions."
+          "Stock Issue Costs = Reduction in Issue Price (Debit to APIC)."
         ]
       }
     },
     {
       "id": "AFAR_DAYAG_P03",
       "topic": "PFRS 3 - Acquired Identifiable Intangible Assets",
-      "q": "3. ABC Co. is acquiring XYZ Inc. XYZ has the following intangible assets:\n- Patent on a product that is deemed to have no useful life: P10,000\n- Customer list with an observable fair value: P50,000\n- A 5-year operating lease with favorable terms with a discounted present value: P8,000\n- Identifiable R & D: P100,000\nABC will record how much for acquired Intangible Assets from the purchase of XYZ Inc.?",
+      "q": "3. ABC Co. is acquiring XYZ Inc. XYZ has the following intangible asset:\n• Patent on a product that is deemed to have no useful life P10,000.\n• Customer list with an observable fair value of P50,000.\n• A 5-year operating lease with favorable terms with a discounted present value of P8,000.\n• Identifiable R & D of P100,000.\nABC will record how much for acquired Intangible Assets from the purchase of XYZ Inc?",
       "choices": {
         "A": "P168,000",
         "B": "P158,000",
@@ -107,35 +109,40 @@
       "answer": "B",
       "solution": {
         "rationale": [
-          "Under PFRS 3 (par. B31–B33), an acquirer recognizes separately from goodwill all identifiable intangible assets that meet the contractual-legal or separability criterion: Customer list (P50,000), Favorable 5-year operating lease (P8,000), and Identifiable in-process R&D (P100,000).",
-          "A patent deemed to have *no useful life* (P10,000) provides no future economic benefits and therefore does not qualify as an asset."
+          "The acquirer should recognize, separately from goodwill, the identifiable assets acquired in a business combination. [PFRS 3.B31]",
+          "A patent that has no useful life is not considered an asset.",
+          "An intangible is separable if it is capable of being separated or divided from the entity and sold, transferred, licensed, rented or exchanged, either individually or together with a related contract.",
+          "The amount by which the lease terms are favorable compared with the terms of current market transactions for the same or similar items is an intangible asset that meets the contractual-legal criterion for recognition separately from goodwill, even though the acquirer cannot sell or otherwise transfer the lease contract. [PFRS 3.B32(a)]",
+          "Customer and subscriber lists are frequently licensed and thus meet the separability criterion. [PFRS 3.B33]",
+          "All intangible assets must meet the identifiability criterion; identifiable R&D is recognized separately at fair value."
         ],
         "statement": {
-          "cols": ["Intangible Item", "Amount (P)", "Recognized Separately?"],
+          "cols": ["Intangible Asset Item", "Amount", "How / PFRS 3 Criterion"],
           "title": "Acquired Identifiable Intangible Assets",
           "rows": [
-            { "kind": "line", "label": "Patent with no useful life", "amt": "0", "how": "No future economic benefit" },
-            { "kind": "line", "label": "Customer list", "amt": "50,000", "how": "Yes (Separable)" },
-            { "kind": "line", "label": "Favorable 5-year operating lease", "amt": "8,000", "how": "Yes (Contractual-legal)" },
-            { "kind": "line", "label": "Identifiable R & D", "amt": "100,000", "how": "Yes (Identifiable at FV)" },
-            { "kind": "total", "label": "Total Acquired Intangibles", "amt": "158,000", "how": "50k + 8k + 100k" }
+            { "kind": "line", "label": "Patent with no useful life", "amt": "P 0", "how": "Excluded (no useful life)" },
+            { "kind": "line", "label": "Customer list", "amt": "50,000", "how": "Separability criterion" },
+            { "kind": "line", "label": "Favorable 5-year operating lease", "amt": "8,000", "how": "Contractual-legal criterion" },
+            { "kind": "line", "label": "Identifiable R & D", "amt": "100,000", "how": "Identifiable at fair value" },
+            { "kind": "total", "label": "Total Acquired Intangible Assets", "amt": "P 158,000", "how": "50,000 + 8,000 + 100,000" }
           ]
         },
         "steps": [
-          "Exclude the P10,000 patent with no useful life.",
-          "Sum the remaining identifiable intangibles: P50,000 + P8,000 + P100,000 = P158,000."
+          "Exclude the P10,000 patent because it has no useful life.",
+          "Include Customer list (P50,000), Favorable 5-year operating lease (P8,000), and Identifiable R&D (P100,000).",
+          "Add together: P50,000 + P8,000 + P100,000 = P158,000."
         ],
-        "layman": "Customer lists, favorable leases, and identifiable R&D all count as real intangible assets in a business combination (P158,000). A patent with no useful life is worthless, so skip it.",
+        "layman": "Customer lists, favorable lease terms, and identifiable R&D all qualify as separate intangible assets when buying a business (P158,000). A patent with no useful life provides zero future value, so drop it.",
         "why": {
-          "A": "P168,000 erroneously includes the worthless patent (P10,000).",
-          "C": "P150,000 omits the favorable operating lease (P8,000).",
-          "D": "P58,000 omits identifiable R&D (P100,000)."
+          "A": "P168,000 erroneously includes the P10,000 patent with no useful life.",
+          "C": "P150,000 omits the P8,000 favorable operating lease.",
+          "D": "P58,000 omits the P100,000 identifiable R&D."
         },
         "traps": [
-          "Forgetting that in-process R&D *is* capitalized at fair value in a business combination (unlike internally generated R&D under PAS 38)."
+          "Including a patent with no useful life or excluding in-process R&D (which *is* capitalized in a business combination)."
         ],
         "tips": [
-          "In-Process R&D in PFRS 3 = Capitalized as an Intangible Asset at FV."
+          "Identifiability Test = Separability Criterion OR Contractual-Legal Criterion."
         ]
       }
     },
@@ -152,31 +159,39 @@
       "answer": "A",
       "solution": {
         "rationale": [
-          "Under PFRS 3 (par. 50), the measurement period cannot exceed one year from the acquisition date.",
-          "Because Planet Co. was acquired in 20x4 and the patent was only valued at the end of 20x5 (beyond the 12-month measurement period), it cannot be reclassified out of goodwill; Goodwill remains P100,000 and Patent remains P0."
+          "PFRS 3 requires that, at the acquisition date, the identifiable assets acquired and liabilities assumed should be designated as necessary to apply other PFRSs subsequently. The acquirer makes those classifications or designations on the basis of contractual terms as they exist at the acquisition date.",
+          "Since the patent was not recorded separately as an identifiable intangible asset on the date of acquisition (and the 12-month measurement period has passed by the end of 20x5), no amount of patent should be subsequently recognized."
         ],
+        "statement": {
+          "cols": ["Asset Account", "Amount", "How / Treatment"],
+          "title": "Reported Balances at Beginning of 20x6",
+          "rows": [
+            { "kind": "line", "label": "Goodwill", "amt": "P 100,000", "how": "Unchanged (past 1-yr period)" },
+            { "kind": "line", "label": "Patent", "amt": "0", "how": "Not separately recognized" }
+          ]
+        },
         "steps": [
-          "Check timing: acquired in 20x4, valued at end of 20x5 (past the 1-year measurement period).",
-          "Leave Goodwill at P100,000 and Patent at P0."
+          "Note that Planet Co. was acquired in 20x4 and the patent valuation occurred at the end of 20x5.",
+          "Because the patent was not separately recognized at acquisition date and the measurement period expired, leave Goodwill at P100,000 and Patent at P0."
         ],
-        "layman": "You only get 12 months after buying a company to tweak the Day 1 asset list. By the end of 20x5, that window is closed—so the patent stays buried inside Goodwill (P100,000).",
+        "layman": "Once the acquisition window closes (more than 1 year has passed), you can't pull an unrecorded patent out of Goodwill. Goodwill stays P100,000 and Patent stays P0.",
         "why": {
-          "B": "Would improperly add P15,000 to goodwill.",
+          "B": "Improperly adds P15,000 to goodwill.",
           "C": "Double-counts the P15,000 patent.",
-          "D": "Reclassification is not allowed after the 1-year measurement period expires."
+          "D": "Reclassifying P15,000 out of goodwill into patents is prohibited after the measurement period."
         },
         "traps": [
-          "Reclassifying an unrecorded intangible out of goodwill after the 12-month measurement period."
+          "Reclassifying an unrecorded intangible out of goodwill after the 1-year measurement period."
         ],
         "tips": [
-          "Measurement Period Cap = Maximum 1 year from acquisition date."
+          "Measurement Period Cap = 1 year from acquisition date."
         ]
       }
     },
     {
       "id": "AFAR_DAYAG_P05",
       "topic": "PFRS 3 - Measurement of Identifiable Assets Acquired",
-      "q": "5. Acme Co. paid P110,000 for the net assets of Comb Corp. At the time of the acquisition the following information was available related to Comb's balance sheet:\n- Current Assets: BV P50,000 | FV P50,000\n- Building: BV P80,000 | FV P100,000\n- Equipment: BV P40,000 | FV P50,000\n- Liabilities: BV P30,000 | FV P30,000\nWhat is the amount recorded by Acme for the Building?",
+      "q": "5. Acme Co. paid P110,000 for the net assets of Comb Corp. At the time of the acquisition the following information was available related to Comb's balance sheet:\nCurrent Assets: BV P50,000 | FV P50,000\nBuilding: BV P80,000 | FV P100,000\nEquipment: BV P40,000 | FV P50,000\nLiabilities: BV P30,000 | FV P30,000\nWhat is the amount recorded by Acme for the Building?",
       "choices": {
         "A": "P20,000",
         "B": "P80,000",
@@ -186,23 +201,33 @@
       "answer": "C",
       "solution": {
         "rationale": [
-          "Under PFRS 3 (par. 18), identifiable assets acquired and liabilities assumed in a business combination are measured at their acquisition-date fair values.",
-          "The building's fair value at the acquisition date is P100,000."
+          "PFRS 3, par. 18 requires that identifiable assets acquired and liabilities assumed are measured at their acquisition-date fair values."
         ],
+        "statement": {
+          "cols": ["Item", "Book Value", "Fair Value (Recorded)"],
+          "title": "Comb Corp. Net Assets",
+          "rows": [
+            { "kind": "line", "label": "Current Assets", "amt": "P 50,000", "how": "P 50,000" },
+            { "kind": "line", "label": "Building", "amt": "80,000", "how": "P 100,000" },
+            { "kind": "line", "label": "Equipment", "amt": "40,000", "how": "P 50,000" },
+            { "kind": "line", "label": "Liabilities", "amt": "(30,000)", "how": "(P 30,000)" }
+          ]
+        },
         "steps": [
-          "Look up the acquisition-date fair value of the Building: P100,000."
+          "Apply PFRS 3 par. 18: record identifiable assets at acquisition-date fair value.",
+          "The fair value of the Building is P100,000."
         ],
-        "layman": "The buyer always records acquired buildings at today's fair value (P100,000), ignoring the seller's old book value (P80,000).",
+        "layman": "Even if the buyer got a bargain price overall, the Building still goes onto Acme's books at its full fair value of P100,000—never the seller's old book value.",
         "why": {
-          "A": "P20,000 is only the undervaluation (P100,000 - P80,000).",
-          "B": "P80,000 is the acquiree's carrying amount (book value).",
-          "D": "P110,000 is the total cash paid for the entire business."
+          "A": "P20,000 is only the difference between fair value and book value.",
+          "B": "P80,000 is Comb's historical book value.",
+          "D": "P110,000 is the total cash paid for all net assets."
         },
         "traps": [
-          "Using book value or allocating a bargain purchase discount to reduce the building."
+          "Using book value or reducing the building's recorded amount for a bargain purchase."
         ],
         "tips": [
-          "PFRS 3 par. 18: Identifiable assets acquired = Acquisition-date Fair Value."
+          "PFRS 3 par. 18: Identifiable Assets & Liabilities = Acquisition-Date Fair Value."
         ]
       }
     },
@@ -219,34 +244,36 @@
       "answer": "C",
       "solution": {
         "rationale": [
-          "From the seller's (Comb Corp.'s) perspective, the gain or loss on disposal equals the selling price (P110,000) minus the carrying amount (book value) of net assets sold.",
-          "Book value of net assets sold = P50,000 + P80,000 + P40,000 - P30,000 = P140,000.",
-          "Loss on disposal = P110,000 - P140,000 = (P30,000)."
+          "From the acquiree's (Comb Corp.'s) perspective, the gain or loss on disposal of the business equals the selling price received less the book value (carrying amount) of net assets sold."
         ],
         "statement": {
-          "cols": ["Component", "Amount (P)"],
-          "title": "Comb Corp. Gain / (Loss) on Disposal",
+          "cols": ["Item", "Amount", "How / Computation"],
+          "title": "Gain (Loss) on Sale of Business by Comb Corp.",
           "rows": [
-            { "kind": "line", "label": "Selling price (cash received)", "amt": "110,000" },
-            { "kind": "line", "label": "Less: Book value of net assets sold", "amt": "(140,000)" },
-            { "kind": "total", "label": "Loss on sale of business", "amt": "(30,000)" }
+            { "kind": "line", "label": "Selling price", "amt": "P 110,000", "how": "Cash received from Acme" },
+            { "kind": "line", "label": "Current Assets (BV)", "amt": "50,000", "how": "Book value" },
+            { "kind": "line", "label": "Building (BV)", "amt": "80,000", "how": "Book value" },
+            { "kind": "line", "label": "Equipment (BV)", "amt": "40,000", "how": "Book value" },
+            { "kind": "line", "label": "Liabilities (BV)", "amt": "(30,000)", "how": "Book value assumed" },
+            { "kind": "subtotal", "label": "Less: Book value of Comb's net assets", "amt": "(140,000)", "how": "50k + 80k + 40k - 30k" },
+            { "kind": "total", "label": "Loss on sale of business by the acquiree (Comb)", "amt": "P (30,000)", "how": "110,000 - 140,000" }
           ]
         },
         "steps": [
           "Compute Comb's book value of net assets: P50,000 + P80,000 + P40,000 - P30,000 = P140,000.",
-          "Subtract from selling price: P110,000 - P140,000 = -P30,000 (Loss)."
+          "Subtract from selling price: P110,000 - P140,000 = P(30,000) loss."
         ],
-        "layman": "Comb sold net assets sitting on its books at P140,000 for only P110,000 cash—that's a P30,000 loss.",
+        "layman": "Comb gave up net assets sitting on its own books at P140,000 and received only P110,000 cash. That is a P30,000 loss on disposal.",
         "why": {
           "A": "Wrong sign (it is a loss, not a gain).",
           "B": "Wrong sign and uses fair value instead of book value.",
-          "D": "P60,000 loss compares selling price (P110k) to fair value (P170k) instead of book value (P140k)."
+          "D": "Compares P110,000 selling price against P170,000 fair value instead of P140,000 book value."
         },
         "traps": [
-          "Using fair value instead of book value when computing the *seller's* gain or loss."
+          "Using fair value instead of book value to compute the seller's gain or loss."
         ],
         "tips": [
-          "Seller's Gain/Loss = Proceeds Received - Carrying Amount (Book Value) of Net Assets Sold."
+          "Acquiree's Gain/Loss = Selling Price - Book Value of Net Assets Sold."
         ]
       }
     },
@@ -263,29 +290,30 @@
       "answer": "B",
       "solution": {
         "rationale": [
-          "Under PFRS 3, finder's fees (P3,000) are expensed as incurred and excluded from goodwill.",
-          "FV of net identifiable assets = P98,000 assets - P23,000 liabilities = P75,000.",
-          "Goodwill = P80,000 consideration - P75,000 FV = P5,000."
+          "A net identifiable asset means net assets excluding goodwill (unidentifiable asset).",
+          "Acquisition-related costs (such as the P3,000 finder's fee) are considered outright expenses and are excluded from goodwill."
         ],
         "statement": {
-          "cols": ["Item", "Amount (P)"],
-          "title": "Goodwill Computation",
+          "cols": ["Item", "Amount", "How / Computation"],
+          "title": "Goodwill Computation (Burrough & Helyar)",
           "rows": [
-            { "kind": "line", "label": "Consideration transferred (Cash)", "amt": "80,000" },
-            { "kind": "line", "label": "Less: FV of net assets (98,000 - 23,000)", "amt": "(75,000)" },
-            { "kind": "total", "label": "Goodwill", "amt": "5,000" }
+            { "kind": "line", "label": "Consideration transferred (fair value)", "amt": "P 80,000", "how": "Cash paid" },
+            { "kind": "line", "label": "Fair value of assets", "amt": "98,000", "how": "Given FV" },
+            { "kind": "line", "label": "Less: Present value / Fair value of liabilities", "amt": "(23,000)", "how": "Given FV" },
+            { "kind": "subtotal", "label": "Less: Fair value of net identifiable assets acquired", "amt": "(75,000)", "how": "98,000 - 23,000" },
+            { "kind": "total", "label": "Goodwill", "amt": "P 5,000", "how": "80,000 - 75,000" }
           ]
         },
         "steps": [
-          "Compute FV of net identifiable assets: P98,000 - P23,000 = P75,000.",
-          "Exclude the P3,000 finder's fee (expensed).",
-          "Compute goodwill: P80,000 - P75,000 = P5,000."
+          "Compute fair value of net identifiable assets: P98,000 - P23,000 = P75,000.",
+          "Exclude the P3,000 finder's fee (expensed outright).",
+          "Subtract from consideration transferred: P80,000 - P75,000 = P5,000."
         ],
-        "layman": "Burrough paid P80,000 for net assets worth P75,000. Goodwill is P5,000. Ignore the P3,000 finder's fee.",
+        "layman": "Burrough paid P80,000 for net assets worth P75,000, so Goodwill is P5,000. The P3,000 finder's fee is just an expense.",
         "why": {
           "A": "Goodwill is positive (P5,000).",
-          "C": "P8,000 erroneously capitalizes the P3,000 finder's fee.",
-          "D": "P13,000 is an incorrect difference."
+          "C": "P8,000 improperly adds the P3,000 finder's fee to consideration.",
+          "D": "Incorrect difference."
         },
         "traps": [
           "Adding the P3,000 finder's fee to the consideration transferred."
@@ -298,7 +326,7 @@
     {
       "id": "AFAR_DAYAG_P08",
       "topic": "PFRS 3 - Goodwill with Unrecorded IPR&D & Existing Goodwill",
-      "q": "8. On June 1, 20x6, Cline Company paid P800,000 cash for the assets and liabilities of Renn Corp. The carrying values for Renn's assets and liabilities on June 1, 20x6 follow:\n- Cash: P150,000\n- Accounts receivable: P180,000 (FV P140,000)\n- Capitalized software costs: P320,000\n- Goodwill: P100,000\n- Liabilities: (P130,000)\n- Net assets: P620,000\nAdditionally, Renn's in-process research and development costs were estimated to have a fair value of P200,000. All other items were stated at their fair values. On Cline's June 1 balance sheet, how much is reported for goodwill?",
+      "q": "8. On June 1, 20x6, Cline Company paid P800,000 cash for the assets and liabilities of Renn Corp. The carrying values for Renn's assets and liabilities on June 1, 20x6 follow:\nCash: P150,000\nAccounts receivable: P180,000\nCapitalized software costs: P320,000\nGoodwill: P100,000\nLiabilities: (P130,000)\nNet assets: P620,000\nOn June 1, 20x6, Renn's accounts receivable had a fair value of P140,000. Additionally, Renn's in-process research and development costs was estimated to have a fair value of P200,000. All other items were stated at their fair values. On Cline's June 1 balance sheet, how much is reported for goodwill?",
       "choices": {
         "A": "P320,000",
         "B": "P120,000",
@@ -308,48 +336,47 @@
       "answer": "B",
       "solution": {
         "rationale": [
-          "The acquiree's previously recorded goodwill (P100,000) is NOT an identifiable asset and is excluded.",
-          "In-process R&D (P200,000) IS recognized separately at fair value under PFRS 3.",
-          "FV of net identifiable assets = P150,000 + P140,000 + P320,000 + P200,000 - P130,000 = P680,000.",
-          "Goodwill = P800,000 - P680,000 = P120,000."
+          "In a business combination, an acquirer must recognize separately intangible assets that the acquiree had not recognized in its records, such as in-process research and development (IPR&D) that cannot be recognized under PAS 38 as internally generated assets.",
+          "As noted in PFRS 3 par. 34, In-Process Research and Development is capitalized as an asset of the combination and reported as an intangible asset with indefinite life subject to impairment reviews. The acquiree's previously recorded goodwill (P100,000) is excluded."
         ],
         "statement": {
-          "cols": ["Component", "Fair Value (P)"],
-          "title": "Goodwill Computation (Renn Corp.)",
+          "cols": ["Item", "Amount", "How / Computation"],
+          "title": "Goodwill Computation (Cline & Renn)",
           "rows": [
-            { "kind": "line", "label": "Cash", "amt": "150,000" },
-            { "kind": "line", "label": "Accounts receivable (FV)", "amt": "140,000" },
-            { "kind": "line", "label": "Capitalized software costs", "amt": "320,000" },
-            { "kind": "line", "label": "In-process R&D (unrecorded)", "amt": "200,000" },
-            { "kind": "line", "label": "Less: Liabilities", "amt": "(130,000)" },
-            { "kind": "subtotal", "label": "FV of Net Identifiable Assets", "amt": "680,000" },
-            { "kind": "line", "label": "Consideration transferred (Cash)", "amt": "800,000" },
-            { "kind": "total", "label": "Goodwill", "amt": "120,000" }
+            { "kind": "line", "label": "Consideration transferred (fair value)", "amt": "P 800,000", "how": "Cash paid" },
+            { "kind": "line", "label": "Cash", "amt": "150,000", "how": "Fair value" },
+            { "kind": "line", "label": "Accounts receivable", "amt": "140,000", "how": "Fair value (not 180k)" },
+            { "kind": "line", "label": "Software", "amt": "320,000", "how": "Fair value" },
+            { "kind": "line", "label": "In-process R&D", "amt": "200,000", "how": "Unrecorded identifiable asset" },
+            { "kind": "line", "label": "Liabilities", "amt": "(130,000)", "how": "Fair value" },
+            { "kind": "subtotal", "label": "Less: Fair value of net identifiable assets acquired", "amt": "(680,000)", "how": "150k+140k+320k+200k-130k" },
+            { "kind": "total", "label": "Goodwill", "amt": "P 120,000", "how": "800,000 - 680,000" }
           ]
         },
         "steps": [
-          "Sum identifiable assets at FV (excluding P100k old goodwill, including P200k IPR&D): P150k + P140k + P320k + P200k = P810,000.",
-          "Deduct liabilities: P810,000 - P130,000 = P680,000.",
+          "Exclude Renn's existing goodwill of P100,000.",
+          "List all identifiable assets at FV: Cash (P150,000), AR (P140,000), Software (P320,000), In-process R&D (P200,000) = P810,000.",
+          "Deduct liabilities (P130,000) to get P680,000 net identifiable assets.",
           "Subtract from consideration: P800,000 - P680,000 = P120,000."
         ],
-        "layman": "Toss out Renn's old P100,000 goodwill, add in the P200,000 IPR&D project at fair value, and update AR to P140,000. That gives P680,000 of net assets bought for P800,000 cash = P120,000 goodwill.",
+        "layman": "Drop Renn's old P100,000 goodwill, add in the P200,000 in-process R&D project at fair value, and write AR down to P140,000. That gives P680,000 net assets bought for P800,000 = P120,000 goodwill.",
         "why": {
-          "A": "P320,000 omits the P200,000 IPR&D.",
+          "A": "P320,000 omits the P200,000 in-process R&D.",
           "C": "P80,000 fails to adjust AR or excludes software.",
           "D": "P20,000 erroneously includes Renn's old P100,000 goodwill."
         },
         "traps": [
-          "Carrying over the acquiree's existing goodwill (P100,000) or forgetting to recognize IPR&D (P200,000)."
+          "Carrying over the acquiree's existing goodwill (P100,000) or failing to capitalize IPR&D (P200,000)."
         ],
         "tips": [
-          "Acquiree's Old Goodwill = Always Excluded | IPR&D = Always Included at FV."
+          "Old Goodwill = Excluded | Unrecorded In-Process R&D = Included at FV."
         ]
       }
     },
     {
       "id": "AFAR_DAYAG_P09",
       "topic": "PFRS 3 - Goodwill (Statutory Merger)",
-      "q": "9. On April 1, 20x6, ZZ Corp. paid cash of P620,000 for all of the net assets of AA Company appropriately accounted for as a merger. The recorded assets and liabilities of AA Corporation follow:\n- Cash: P60,000\n- Inventory: P180,000 (FV P150,000)\n- Property, plant and equipment (net): P320,000 (FV P380,000)\n- Goodwill (net): P100,000\n- Liabilities: (P120,000)\n- Net assets: P540,000\nThe amount of goodwill recorded in the books of ZZ as a result of the business combination should be:",
+      "q": "9. On April 1, 20x6, ZZ Corp. paid cash of P620,000 for all of the net assets of AA Company appropriately accounted for as a merger. The recorded assets and liabilities of AA Corporation on April 5, 20x6 follow:\nCash: P60,000\nInventory: P180,000\nProperty, plant and equipment (net of accumulated depreciation of P220,000): P320,000\nGoodwill (net of accumulated amortization of P50,000): P100,000\nLiabilities: (P120,000)\nNet assets: P540,000\nOn April 1, 20x6, AA's inventory had a fair value of P150,000, and the property, plant and equipment (net) had a fair value of P380,000. The amount of goodwill recorded in the books of ZZ as a result of the business combination should be:",
       "choices": {
         "A": "P150,000",
         "B": "P120,000",
@@ -359,46 +386,45 @@
       "answer": "A",
       "solution": {
         "rationale": [
-          "Exclude AA's previously recorded goodwill (P100,000).",
-          "FV of net identifiable assets = P60,000 cash + P150,000 inventory + P380,000 PPE - P120,000 liabilities = P470,000.",
-          "Goodwill = P620,000 - P470,000 = P150,000."
+          "The acquiree's previously recorded goodwill (P100,000) is excluded because it is not an identifiable asset. All identifiable assets and liabilities are measured at acquisition-date fair values."
         ],
         "statement": {
-          "cols": ["Component", "Fair Value (P)"],
-          "title": "Goodwill Computation (AA Company)",
+          "cols": ["Item", "Amount", "How / Computation"],
+          "title": "Goodwill Computation (ZZ Corp. & AA Co.)",
           "rows": [
-            { "kind": "line", "label": "Cash", "amt": "60,000" },
-            { "kind": "line", "label": "Inventory (FV)", "amt": "150,000" },
-            { "kind": "line", "label": "PPE, net (FV)", "amt": "380,000" },
-            { "kind": "line", "label": "Less: Liabilities", "amt": "(120,000)" },
-            { "kind": "subtotal", "label": "FV of Net Identifiable Assets", "amt": "470,000" },
-            { "kind": "line", "label": "Consideration transferred (Cash)", "amt": "620,000" },
-            { "kind": "total", "label": "Goodwill", "amt": "150,000" }
+            { "kind": "line", "label": "Consideration transferred (fair value)", "amt": "P 620,000", "how": "Cash paid" },
+            { "kind": "line", "label": "Cash", "amt": "60,000", "how": "Fair value" },
+            { "kind": "line", "label": "Inventory", "amt": "150,000", "how": "Fair value (not 180k)" },
+            { "kind": "line", "label": "Property, plant and equipment", "amt": "380,000", "how": "Fair value (not 320k)" },
+            { "kind": "line", "label": "Liabilities", "amt": "(120,000)", "how": "Fair value" },
+            { "kind": "subtotal", "label": "Less: Fair value of net identifiable assets", "amt": "(470,000)", "how": "60k + 150k + 380k - 120k" },
+            { "kind": "total", "label": "Goodwill", "amt": "P 150,000", "how": "620,000 - 470,000" }
           ]
         },
         "steps": [
+          "Exclude AA's old goodwill of P100,000.",
           "Sum identifiable assets at FV: P60,000 + P150,000 + P380,000 = P590,000.",
-          "Deduct liabilities: P590,000 - P120,000 = P470,000.",
+          "Deduct liabilities (P120,000) to get P470,000.",
           "Subtract from consideration: P620,000 - P470,000 = P150,000."
         ],
-        "layman": "Drop AA's old P100k goodwill, update Inventory and PPE to fair value, subtract liabilities (P470k net assets), and compare against P620k paid = P150,000 goodwill.",
+        "layman": "Toss out AA's old P100,000 goodwill, use the fair values of Inventory (P150k) and PPE (P380k), subtract liabilities (P120k) to get P470k net assets. P620k paid minus P470k = P150,000 goodwill.",
         "why": {
           "B": "P120,000 uses an unadjusted net asset value.",
-          "C": "P50,000 improperly includes AA's old P100,000 goodwill.",
+          "C": "P50,000 erroneously includes AA's old P100,000 goodwill.",
           "D": "P0 ignores the excess consideration."
         },
         "traps": [
           "Including AA's existing P100,000 goodwill in identifiable assets."
         ],
         "tips": [
-          "Exclude seller's existing goodwill before computing new goodwill."
+          "Always eliminate the acquiree's pre-existing goodwill."
         ]
       }
     },
     {
       "id": "AFAR_DAYAG_P10",
       "topic": "PFRS 3 - Assumed Contingent Liability",
-      "q": "10. The VV Company had these accounts at the time it was acquired by Bush Co.:\n- Cash: P36,000\n- Accounts receivable: P457,000\n- Inventories: P120,000 (FV P133,000)\n- Plant, property, and equipment: P696,400 (FV P900,000)\n- Accounts payable: P350,800\nBush Co. paid P1,400,000 for net assets of VV Company. An assumed contingent liability arising from past events had a fair value of P10,000 (reliably measurable). In the books of Bush Co., this transaction resulted in:",
+      "q": "10. The VV Company had these accounts at the time it was acquired by Bush Co.:\nCash: P36,000\nAccounts receivable: P457,000\nInventories: P120,000\nPlant, property, and equipment: P696,400\nAccounts payable: P350,800\nBush Co. paid P1,400,000 for net assets of VV Company. It was determined that fair market values of inventories and plant, property, and equipment were P133,000 and P900,000, respectively. An assumed contingent liability arising from past events with a fair value amounting to P10,000 and such amount is considered a reliable measurement. In the books of Bush Co., this transaction resulted in:",
       "choices": {
         "A": "Goodwill recorded at P441,400",
         "B": "Goodwill recorded at P224,800",
@@ -408,45 +434,47 @@
       "answer": "C",
       "solution": {
         "rationale": [
-          "Under PFRS 3 (par. 23), a contingent liability assumed in a business combination is recognized at acquisition-date fair value if it is a present obligation arising from past events and its fair value can be measured reliably—even if outflow is not probable.",
-          "FV of net identifiable assets = (P36,000 + P457,000 + P133,000 + P900,000) - (P350,800 + P10,000) = P1,165,200.",
-          "Goodwill = P1,400,000 - P1,165,200 = P234,800."
+          "PFRS 3, par. 23 requires that the acquirer should recognize a contingent liability assumed in a business combination as of the date of acquisition if: (1) it is a present obligation that arises from past events; and (2) its fair value can be measured reliably.",
+          "Therefore, contrary to PAS 37, the acquirer recognizes a contingent liability assumed in a business combination at the acquisition date even if it is not probable that an outflow of resources embodying economic benefits will be required to settle the obligation."
         ],
         "statement": {
-          "cols": ["Component", "Fair Value (P)"],
-          "title": "Goodwill with Contingent Liability",
+          "cols": ["Item", "Amount", "How / Computation"],
+          "title": "Goodwill Computation (Bush Co. & VV Co.)",
           "rows": [
-            { "kind": "line", "label": "Cash + AR + Inventory FV + PPE FV", "amt": "1,526,000" },
-            { "kind": "line", "label": "Less: Accounts payable", "amt": "(350,800)" },
-            { "kind": "line", "label": "Less: Contingent liability (present obligation)", "amt": "(10,000)" },
-            { "kind": "subtotal", "label": "FV of Net Identifiable Assets", "amt": "1,165,200" },
-            { "kind": "line", "label": "Consideration transferred", "amt": "1,400,000" },
-            { "kind": "total", "label": "Goodwill", "amt": "234,800" }
+            { "kind": "line", "label": "Consideration transferred (fair value)", "amt": "P 1,400,000", "how": "Cash paid" },
+            { "kind": "line", "label": "Cash", "amt": "36,000", "how": "Fair value" },
+            { "kind": "line", "label": "Accounts receivable", "amt": "457,000", "how": "Fair value" },
+            { "kind": "line", "label": "Inventories", "amt": "133,000", "how": "Fair value (not 120k)" },
+            { "kind": "line", "label": "Property, plant and equipment", "amt": "900,000", "how": "Fair value (not 696.4k)" },
+            { "kind": "line", "label": "Accounts payable", "amt": "(350,800)", "how": "Fair value" },
+            { "kind": "line", "label": "Provision for liability (contingent)", "amt": "(10,000)", "how": "PFRS 3 par. 23" },
+            { "kind": "subtotal", "label": "Less: Fair value of net identifiable assets acquired", "amt": "(1,165,200)", "how": "1,526,000 - 360,800" },
+            { "kind": "total", "label": "Goodwill", "amt": "P 234,800", "how": "1,400,000 - 1,165,200" }
           ]
         },
         "steps": [
           "Sum assets at FV: P36,000 + P457,000 + P133,000 + P900,000 = P1,526,000.",
-          "Deduct liabilities including the P10,000 contingent liability: P1,526,000 - P360,800 = P1,165,200.",
-          "Compute goodwill: P1,400,000 - P1,165,200 = P234,800."
+          "Deduct liabilities including the P10,000 contingent liability: P1,526,000 - (P350,800 + P10,000) = P1,165,200.",
+          "Subtract from consideration: P1,400,000 - P1,165,200 = P234,800."
         ],
-        "layman": "Even if it's only a contingent liability, PFRS 3 makes you deduct it (P10,000) as long as it's from a past event and reliably measurable. That bumps goodwill up by P10,000 to P234,800.",
+        "layman": "Unlike normal PAS 37 rules, a business combination forces you to record a contingent liability (P10,000) as long as it's from a past event and reliably measurable—even if payment isn't probable.",
         "why": {
           "A": "P441,400 uses book values instead of fair values.",
           "B": "P224,800 omits the P10,000 contingent liability.",
           "D": "Goodwill is a non-current intangible asset, not a current asset."
         },
         "traps": [
-          "Omitting the P10,000 contingent liability by applying PAS 37's 'probable' test instead of PFRS 3 par. 23."
+          "Omitting the P10,000 contingent liability by applying PAS 37's 'probable' criterion."
         ],
         "tips": [
-          "PFRS 3 par. 23: Contingent Liability = Present Obligation + Reliable FV (Probability NOT required)."
+          "PFRS 3 par. 23: Contingent Liability = Present Obligation + Reliable FV."
         ]
       }
     },
     {
       "id": "AFAR_DAYAG_P11",
       "topic": "PFRS 3 - Asset Revaluation & Zero Goodwill",
-      "q": "11. KK Inc. was merged into LL Inc. KK's assets (book value / fair value): Current assets P1,627,600 / P1,653,600; Plant & equipment net P1,040,000 / P1,248,000; Patents P260,000 / P338,000. Liabilities are properly valued at P171,600. LL purchases KK's net assets for P3,068,000. How should the difference between the book value of KK's net assets and the consideration paid by LL be considered?",
+      "q": "11. KK Inc. was merged into LL Inc. in a combination properly accounted for as acquisition of interests. Per independent appraiser's report, KK's assets have fair market values of P1,653,600 for current assets (BV P1,627,600), P1,248,000 for plant and equipment (BV P1,040,000) and P338,000 for patents (BV P260,000). KK's liabilities are properly valued at P171,600. LL purchases KK's net assets for P3,068,000. How should the difference between the book value of KK's net assets and the consideration paid by LL be considered?",
       "choices": {
         "A": "Goodwill: P0; Increase in Assets: P234,000",
         "B": "Goodwill: P0; Increase in Assets: P312,000",
@@ -456,33 +484,49 @@
       "answer": "B",
       "solution": {
         "rationale": [
-          "FV of KK's net assets = (P1,653,600 + P1,248,000 + P338,000) - P171,600 = P3,068,000.",
-          "Consideration paid (P3,068,000) equals FV of net assets (P3,068,000), so Goodwill = P0.",
-          "Increase in assets from BV to FV = (P1,653,600 - P1,627,600) + (P1,248,000 - P1,040,000) + (P338,000 - P260,000) = P26,000 + P208,000 + P78,000 = P312,000."
+          "Because the consideration transferred (P3,068,000) exactly equals the fair value of net identifiable assets acquired (P3,068,000), Goodwill is P0.",
+          "The entire P312,000 excess over book value is allocated to the fair value increases of KK's identifiable assets."
         ],
+        "statement": {
+          "cols": ["Item", "Amount", "How / Computation"],
+          "title": "Goodwill & Increase in Assets (KK Inc. & LL Inc.)",
+          "rows": [
+            { "kind": "line", "label": "Consideration transferred", "amt": "P 3,068,000", "how": "Purchase price" },
+            { "kind": "line", "label": "Current Assets (FV)", "amt": "1,653,600", "how": "BV 1,627,600 (+26,000)" },
+            { "kind": "line", "label": "Plant and Equipment (FV)", "amt": "1,248,000", "how": "BV 1,040,000 (+208,000)" },
+            { "kind": "line", "label": "Patents (FV)", "amt": "338,000", "how": "BV 260,000 (+78,000)" },
+            { "kind": "line", "label": "Liabilities", "amt": "(171,600)", "how": "Properly valued" },
+            { "kind": "subtotal", "label": "Less: Market value of net assets acquired, excl. GW", "amt": "(3,068,000)", "how": "3,239,600 - 171,600" },
+            { "kind": "total", "label": "Goodwill", "amt": "P 0", "how": "3,068,000 - 3,068,000" },
+            { "kind": "line", "label": "Increase in Current Assets", "amt": "P 26,000", "how": "1,653,600 - 1,627,600" },
+            { "kind": "line", "label": "Increase in Plant and Equipment", "amt": "208,000", "how": "1,248,000 - 1,040,000" },
+            { "kind": "line", "label": "Increase in Patents", "amt": "78,000", "how": "338,000 - 260,000" },
+            { "kind": "total", "label": "Total Increase in Assets", "amt": "P 312,000", "how": "26k + 208k + 78k" }
+          ]
+        },
         "steps": [
-          "Compute total FV of net assets: P3,239,600 - P171,600 = P3,068,000.",
-          "Goodwill: P3,068,000 - P3,068,000 = P0.",
-          "Sum asset write-ups: P26,000 + P208,000 + P78,000 = P312,000."
+          "Compute FV of net assets: P1,653,600 + P1,248,000 + P338,000 - P171,600 = P3,068,000.",
+          "Compute Goodwill: P3,068,000 - P3,068,000 = P0.",
+          "Compute Increase in Assets: P26,000 + P208,000 + P78,000 = P312,000."
         ],
-        "layman": "The entire P312,000 difference between book value and purchase price is explained by fair value increases in KK's assets—leaving P0 Goodwill.",
+        "layman": "The P312,000 extra price over book value is 100% explained by higher fair values of KK's assets (Current Assets +P26k, PPE +P208k, Patents +P78k). That leaves P0 Goodwill.",
         "why": {
           "A": "P234,000 omits the P78,000 patent write-up.",
-          "C": "P338,000 is the FV of patents, not goodwill.",
+          "C": "P338,000 is the fair value of patents, not goodwill.",
           "D": "Both figures are incorrect."
         },
         "traps": [
-          "Forgetting to include the P78,000 write-up on patents."
+          "Forgetting to include the P78,000 increase in Patents."
         ],
         "tips": [
-          "Total FV Write-up = P26k + P208k + P78k = P312,000."
+          "Total FV Write-up = (FV - BV) of each identifiable asset."
         ]
       }
     },
     {
       "id": "AFAR_DAYAG_P12",
       "topic": "PFRS 3 - Provisional Accounting Adjustment (Measurement Period)",
-      "q": "12. On 1 December 20x5, Casio Ltd. acquired all the assets and liabilities of Aurora Ltd. by issuing 100,000 shares (FV P1.90/share = P190,000). Fair values at acquisition date: Cash P50,000; Furniture & fittings P20,000; AR P5,000; Plant (provisional) P125,000; AP P15,000; Current tax liability P8,000; Provision for annual leave P2,000. On 1 March 20x6, Casio received the final appraisal showing the Plant's acquisition-date fair value was P131,000. The amount of goodwill arising from the business combination at December 1, 20x5 is:",
+      "q": "12. On 1 December 20x5, Casio Ltd. acquired all the assets and liabilities of Aurora Ltd. with Casio Ltd. issuing 100,000 shares to acquire these net assets. The fair value of Aurora Ltd.'s assets and liabilities at this date were: Cash P50,000; Furniture and fittings P20,000; Accounts receivable P5,000; Plant (provisional) P125,000; Accounts payable P15,000; Current tax liability P8,000; Provision for annual leave P2,000. The fair value of each Casio Ltd. share at acquisition date is P1.90. On 1 March 20x6, Casio Ltd. received the final value from the independent appraisal, the fair value at acquisition date being P131,000. Assuming the plant had a further five-year life from the acquisition date, the amount of goodwill arising from the business combination at December 1, 20x5 is:",
       "choices": {
         "A": "P15,000",
         "B": "P9,000",
@@ -492,16 +536,32 @@
       "answer": "B",
       "solution": {
         "rationale": [
-          "Because the final appraisal was received on March 1, 20x6 (3 months after acquisition, within the 12-month measurement period), the adjustment retrospectively updates the acquisition-date fair value of the Plant to P131,000.",
-          "FV of net assets = (P50,000 + P20,000 + P5,000 + P131,000) - (P15,000 + P8,000 + P2,000) = P181,000.",
-          "Goodwill = P190,000 - P181,000 = P9,000."
+          "If the initial accounting for a business combination is incomplete by the end of the reporting period, the acquirer reports provisional amounts and adjusts them retrospectively during the measurement period (not exceeding one year from the acquisition date) with a corresponding adjustment to goodwill.",
+          "The carrying amount of the plant must be calculated as if its fair value at the acquisition date (P131,000) had been recognized from that date. Extra depreciation of P100 (1/5 × 1/12 × P6,000) is adjusted to Retained Earnings (Dr. Retained Earnings 100 / Cr. Accumulated Depreciation 100)."
         ],
+        "statement": {
+          "cols": ["Item", "Amount", "How / Computation"],
+          "title": "Goodwill Computation (Casio Ltd. & Aurora Ltd.)",
+          "rows": [
+            { "kind": "line", "label": "Consideration transferred", "amt": "P 190,000", "how": "100,000 shares × P1.90" },
+            { "kind": "line", "label": "Cash", "amt": "50,000", "how": "Fair value" },
+            { "kind": "line", "label": "Furniture and fittings", "amt": "20,000", "how": "Fair value" },
+            { "kind": "line", "label": "Accounts receivable", "amt": "5,000", "how": "Fair value" },
+            { "kind": "line", "label": "Plant (finalized FV)", "amt": "131,000", "how": "Provisional 125k + 6k adj." },
+            { "kind": "line", "label": "Accounts payable", "amt": "(15,000)", "how": "Fair value" },
+            { "kind": "line", "label": "Current tax liability", "amt": "(8,000)", "how": "Fair value" },
+            { "kind": "line", "label": "Provision for annual leave", "amt": "(2,000)", "how": "Fair value" },
+            { "kind": "subtotal", "label": "Less: Fair value of net identifiable assets acquired", "amt": "(181,000)", "how": "206,000 - 25,000" },
+            { "kind": "total", "label": "Goodwill", "amt": "P 9,000", "how": "190,000 - 181,000" }
+          ]
+        },
         "steps": [
-          "Compute consideration transferred: 100,000 x P1.90 = P190,000.",
-          "Use finalized Plant FV (P131,000) to compute net assets: P206,000 - P25,000 = P181,000.",
-          "Goodwill = P190,000 - P181,000 = P9,000."
+          "Compute consideration transferred: 100,000 × P1.90 = P190,000.",
+          "Replace provisional Plant FV (P125,000) with finalized FV (P131,000).",
+          "Sum net identifiable assets: P50,000 + P20,000 + P5,000 + P131,000 - P15,000 - P8,000 - P2,000 = P181,000.",
+          "Compute goodwill: P190,000 - P181,000 = P9,000."
         ],
-        "layman": "Since the final Plant value (P131k instead of P125k) arrived just 3 months later, adjust Goodwill down by P6,000 (from P15k to P9k).",
+        "layman": "The final Plant appraisal arrived just 3 months after the purchase (within the 1-year window), so update Plant up by P6,000 and drop Goodwill down by P6,000 (from P15k to P9k).",
         "why": {
           "A": "P15,000 uses the provisional P125,000 plant value.",
           "C": "P5,000 is an incorrect difference.",
@@ -518,7 +578,7 @@
     {
       "id": "AFAR_DAYAG_P13",
       "topic": "PFRS 3 - Measurement Period vs Post-Acquisition Value Drop",
-      "q": "13. Diwalwal acquired Coal on January 1, 20x5. Provisional values were: consideration P10M (10M shares) and net assets P7M. On November 30, 20x5, the acquisition-date fair values were finally determined to be P11M for the shares and P7.5M for Coal's net assets. On February 1, 20x6, because the shares declined in value since acquisition, directors wish to change the purchase consideration to P9M. What value should be placed on the purchase consideration and assets of Coal as at the date of acquisition?",
+      "q": "13. Diwalwal, a private limited company, has acquired Coal, a private limited company, on January 1, 20x5. The fair value of the purchase consideration was 10 million ordinary shares of P1 of Diwalwal, and the fair value of the net assets acquired was P7 million. At the time of the acquisition, the value of the ordinary shares of Diwalwal and the net assets of Coal were only provisionally determined. The value of the shares of Diwalwal (P11 million) and the net assets of Coal (P7.5 million) on January 1, 20x5, were finally determined on November 30, 20x5. However, the directors of Diwalwal have seen the value of the company decline since January 1, 20x5, and as of February 1, 20x6, wish to change the value of the purchase consideration to P9 million. What value should be placed on the purchase consideration and assets of Coal as at the date of acquisition?",
       "choices": {
         "A": "Purchase consideration P10 million, net asset value P7 million.",
         "B": "Purchase consideration P11 million, net asset value P7.5 million.",
@@ -528,12 +588,21 @@
       "answer": "B",
       "solution": {
         "rationale": [
-          "The November 30, 20x5 finalized values (11 months after acquisition, within the 12-month measurement period) establish the true acquisition-date fair values: P11 million consideration and P7.5 million net assets.",
-          "The February 1, 20x6 decline occurred *after* acquisition and past the 12-month measurement period, so it cannot adjust acquisition-date values."
+          "Provisional amounts are retrospectively adjusted to reflect acquisition-date fair values finalized within the 12-month measurement period (November 30, 20x5 is 11 months after January 1, 20x5).",
+          "Post-acquisition declines occurring after the acquisition date and beyond the 12-month measurement period (February 1, 20x6) cannot change acquisition-date values."
         ],
+        "statement": {
+          "cols": ["Date", "Purchase Consideration", "Net Asset Value", "Status"],
+          "title": "Provisional vs. Finalized Values",
+          "rows": [
+            { "kind": "line", "label": "Jan 1, 20x5 (Provisional)", "amt": "P 10 million", "how": "P 7 million (Replaced)" },
+            { "kind": "total", "label": "Nov 30, 20x5 (Finalized Day 1 FV)", "amt": "P 11 million", "how": "P 7.5 million (USE THIS)" },
+            { "kind": "line", "label": "Feb 1, 20x6 (Decline)", "amt": "P 9 million", "how": "Post-acquisition (Ignore)" }
+          ]
+        },
         "steps": [
-          "Accept the November 30, 20x5 finalized acquisition-date values: P11M consideration, P7.5M net assets.",
-          "Ignore the post-acquisition P9M decline."
+          "Accept the November 30, 20x5 finalized acquisition-date values (P11M consideration, P7.5M net assets).",
+          "Ignore the February 1, 20x6 post-acquisition decline (P9M)."
         ],
         "layman": "Use the finalized Day 1 values found within the first year (P11M and P7.5M). Later market drops don't rewrite acquisition history.",
         "why": {
@@ -542,17 +611,17 @@
           "D": "Updates consideration but forgets to update net assets."
         },
         "traps": [
-          "Using the February 1, 20x6 post-acquisition market decline."
+          "Using the February 1, 20x6 post-acquisition decline of P9M."
         ],
         "tips": [
-          "Always lock in acquisition-date values finalized within 12 months."
+          "Finalized within 12 months + reflects Day 1 facts = Valid measurement period adjustment."
         ]
       }
     },
     {
       "id": "AFAR_DAYAG_P14",
       "topic": "PFRS 3 - Goodwill with Liquidation Costs & Deferred Cash",
-      "q": "14. Richard Ltd. takes over all assets of Liway Ltd. except one vehicle (FV P48,000) and assumes all liabilities except Metrobank loan (P480,000). Liway FV of assets: AR P20k, Inv P125k, Land P840k, Buildings P550k, Farm eq P364k, Irrigation eq P225k (note: Dayag solution uses P225k), Vehicles P172k (less P48k retained = P124k), AP P80k. Consideration: 90,000 shares @ P14 (P1,260,000); Cash P20,000 now + P20,000 in 1 yr (PV @ 10% = 0.909091 = P18,182); Patent supplied by Richard (FV P60,000); Cash for Metrobank loan (P480,000), liquidation costs (P5,500), and wedding costs (P150,000); Prime land (FV P220,000). Richard also incurred P25,000 incidental acquisition costs and P18,000 share issue costs. The amount of goodwill or (bargain purchase gain) is:",
+      "q": "14. Richard Ltd. takes over all the assets of Liway Ltd. except one vehicle (carrying amount P45,000, fair value P48,000) and assumes all liabilities except the loan from Metrobank (P480,000). Liway Ltd.'s assets (fair value): Accounts receivable P20,000; Inventory P125,000 (Dayag solution uses P125,000); Land P840,000; Buildings P550,000; Farm equipment P364,000; Irrigation equipment P225,000 (Dayag solution uses P225,000); Vehicles P172,000; Accounts payable P80,000. Consideration: Cash of P20,000 now and P20,000 in one year (PV at 10% = 0.909091); Patent supplied by Richard (FV P60,000); Cash to pay Metrobank loan (P480,000), liquidation costs (P5,500), and wedding costs (P150,000); Prime land (FV P220,000); 90,000 shares (FV P14/share). Richard incurred incidental acquisition costs of P25,000 and share issue costs of P18,000. The amount of goodwill or (bargain purchase gain):",
       "choices": {
         "A": "P45,682",
         "B": "P70,682",
@@ -562,19 +631,42 @@
       "answer": "A",
       "solution": {
         "rationale": [
-          "Total consideration transferred = Shares (P1,260,000) + Cash now (P20,000) + Deferred cash PV (P18,182) + Patent (P60,000) + Cash for loan (P480,000) + Liquidation costs (P5,500) + Wedding cash (P150,000) + Land FV (P220,000) = P2,213,682.",
-          "Incidental acquisition costs (P25,000) are expensed and share issue costs (P18,000) reduce share premium.",
-          "FV of net identifiable assets = P20,000 + P125,000 + P840,000 + P550,000 + P364,000 + P225,000 + P124,000 - P80,000 = P2,168,000.",
-          "Goodwill = P2,213,682 - P2,168,000 = P45,682."
+          "Any costs of liquidation or similar items paid or supplied by the acquirer should be part of the consideration transferred because it was intended to complete the process of liquidation and pay for liabilities not assumed by the acquirer.",
+          "Incidental acquisition costs (P25,000) are expensed outright and share issue costs (P18,000) are debited to Share Premium."
         ],
+        "statement": {
+          "cols": ["Item", "Amount", "How / Computation"],
+          "title": "Goodwill Computation (Richard Ltd. & Liway Ltd.)",
+          "rows": [
+            { "kind": "line", "label": "Shares: (90,000 × P14 per share)", "amt": "P 1,260,000", "how": "Equity issued at FV" },
+            { "kind": "line", "label": "Cash: Payable Now", "amt": "20,000", "how": "Immediate payment" },
+            { "kind": "line", "label": "Cash: Deferred (P20,000 × 0.909091)", "amt": "18,182", "how": "PV at 10% for 1 yr" },
+            { "kind": "line", "label": "Patent", "amt": "60,000", "how": "Fair value" },
+            { "kind": "line", "label": "Cash (to Metrobank)", "amt": "480,000", "how": "Debt payoff cash" },
+            { "kind": "line", "label": "Liquidation costs", "amt": "5,500", "how": "Supplied to acquiree" },
+            { "kind": "line", "label": "Wedding costs", "amt": "150,000", "how": "Cash to owners" },
+            { "kind": "line", "label": "Land", "amt": "220,000", "how": "Fair value" },
+            { "kind": "subtotal", "label": "Total Consideration Transferred", "amt": "P 2,213,682", "how": "Sum of consideration" },
+            { "kind": "line", "label": "Accounts receivable", "amt": "P 20,000", "how": "Fair value" },
+            { "kind": "line", "label": "Inventory", "amt": "125,000", "how": "Per Dayag solution" },
+            { "kind": "line", "label": "Land", "amt": "840,000", "how": "Fair value" },
+            { "kind": "line", "label": "Buildings", "amt": "550,000", "how": "Fair value" },
+            { "kind": "line", "label": "Farm equipment", "amt": "364,000", "how": "Fair value" },
+            { "kind": "line", "label": "Irrigation equipment", "amt": "225,000", "how": "Per Dayag solution" },
+            { "kind": "line", "label": "Vehicles (P172,000 - P48,000)", "amt": "124,000", "how": "Excl. retained vehicle" },
+            { "kind": "line", "label": "Accounts payable", "amt": "(80,000)", "how": "Assumed liability" },
+            { "kind": "subtotal", "label": "Less: Fair value of net identifiable assets acquired", "amt": "(2,168,000)", "how": "Net assets acquired" },
+            { "kind": "total", "label": "Goodwill", "amt": "P 45,682", "how": "2,213,682 - 2,168,000" }
+          ]
+        },
         "steps": [
-          "Sum consideration transferred at FV: P2,213,682.",
-          "Sum acquired net identifiable assets at FV: P2,168,000.",
+          "Compute total consideration transferred at FV: P1,260,000 + P20,000 + P18,182 + P60,000 + P480,000 + P5,500 + P150,000 + P220,000 = P2,213,682.",
+          "Compute fair value of net identifiable assets acquired: P20,000 + P125,000 + P840,000 + P550,000 + P364,000 + P225,000 + P124,000 - P80,000 = P2,168,000.",
           "Subtract: P2,213,682 - P2,168,000 = P45,682."
         ],
-        "layman": "All cash, discounted future cash, shares, land, patent, and liquidation cash supplied to the seller count as purchase price (P2,213,682). Subtract the net assets received (P2,168,000) to get P45,682 goodwill.",
+        "layman": "Every payment Richard handed over—shares, cash now, discounted future cash, patent, land, loan payoff cash, liquidation cash, and wedding cash—adds up to P2,213,682. Subtract the net assets received (P2,168,000) = P45,682 goodwill.",
         "why": {
-          "B": "P70,682 erroneously includes P25,000 incidental acquisition costs.",
+          "B": "P70,682 erroneously includes the P25,000 incidental acquisition costs.",
           "C": "Includes unallowed items.",
           "D": "Omits cash distributed for wedding costs."
         },
@@ -589,7 +681,7 @@
     {
       "id": "AFAR_DAYAG_P15",
       "topic": "PFRS 3 - Goodwill with Acquiree Liquidation Costs",
-      "q": "15. Jane Ltd. acquired Mercy Ltd. for P20,000 cash plus 16,000 shares of Jane Ltd. (FV P2.50/share = P40,000). Mercy's identifiable net assets at FV: Plant P30,000, Inventory P28,000, AR P20,000, AP (P20,000). Mercy went into liquidation with liquidation costs of P1,000. Jane incurred P500 incidental acquisition costs and P400 share issue costs. The amount of goodwill is:",
+      "q": "15. Jane Ltd., a supplier of snooker equipment, agreed to acquire the business of a rival firm, Mercy Ltd., taking over all assets and liabilities as at 1 June 20x6. The price agreed upon was P20,000 cash and the balance by the issue of 16,000 fully paid shares in Jane Ltd. having a fair value of P2.50 per share. Mercy Ltd. trial balance: Plant (net) P30,000; Inventory P26,000 (FV P28,000); Accounts receivable P20,000; Accounts payable P20,000. Costs of liquidation amounted to P1,000. Jane Ltd. incurred incidental costs of P500 and costs of issuing shares of P400. The amount of goodwill:",
       "choices": {
         "A": "P0",
         "B": "P2,000",
@@ -599,16 +691,30 @@
       "answer": "B",
       "solution": {
         "rationale": [
-          "Consideration transferred = P20,000 cash + (16,000 x P2.50 = P40,000) = P60,000.",
-          "FV of net identifiable assets = P30,000 + P28,000 + P20,000 - P20,000 = P58,000.",
-          "Goodwill = P60,000 - P58,000 = P2,000. Liquidation costs paid by the acquiree (P1,000), incidental costs (P500), and share issue costs (P400) are all excluded from goodwill."
+          "When it liquidates, costs of liquidation paid by the acquiree are for the account of the acquiree and are considered expenses in the process of liquidation (not part of consideration transferred).",
+          "Incidental acquisition costs (P500) are expensed, and share issue costs (P400) reduce Share Premium."
         ],
+        "statement": {
+          "cols": ["Item", "Amount", "How / Computation"],
+          "title": "Goodwill Computation (Jane Ltd. & Mercy Ltd.)",
+          "rows": [
+            { "kind": "line", "label": "Cash", "amt": "P 20,000", "how": "Cash paid" },
+            { "kind": "line", "label": "Shares: 16,000 shares × P2.50", "amt": "40,000", "how": "Equity issued at FV" },
+            { "kind": "subtotal", "label": "Total Consideration Transferred", "amt": "P 60,000", "how": "20,000 + 40,000" },
+            { "kind": "line", "label": "Plant", "amt": "P 30,000", "how": "Fair value" },
+            { "kind": "line", "label": "Inventory", "amt": "28,000", "how": "Fair value (not 26k)" },
+            { "kind": "line", "label": "Accounts receivable", "amt": "20,000", "how": "Fair value" },
+            { "kind": "line", "label": "Accounts payable", "amt": "(20,000)", "how": "Assumed liability" },
+            { "kind": "subtotal", "label": "Less: Fair value of net identifiable assets acquired", "amt": "(58,000)", "how": "30k + 28k + 20k - 20k" },
+            { "kind": "total", "label": "Goodwill", "amt": "P 2,000", "how": "60,000 - 58,000" }
+          ]
+        },
         "steps": [
-          "Consideration transferred: P20,000 + P40,000 = P60,000.",
-          "FV of net assets: P30,000 + P28,000 + P20,000 - P20,000 = P58,000.",
-          "Goodwill: P60,000 - P58,000 = P2,000."
+          "Compute consideration transferred: P20,000 cash + (16,000 × P2.50) = P60,000.",
+          "Compute FV of net identifiable assets: P30,000 + P28,000 + P20,000 - P20,000 = P58,000.",
+          "Subtract: P60,000 - P58,000 = P2,000."
         ],
-        "layman": "P60,000 paid minus P58,000 net assets = P2,000 goodwill. All three extra fees (P1,000, P500, P400) are excluded.",
+        "layman": "Jane paid P60,000 for net assets worth P58,000, leaving P2,000 goodwill. All three extra fees (P1,000 liquidation, P500 incidental, P400 share issue) stay out of goodwill.",
         "why": {
           "A": "Ignores the P2,000 excess.",
           "C": "Erroneously adds P500 and P400.",
@@ -618,7 +724,7 @@
           "Adding acquisition, share issue, or acquiree-paid liquidation costs to goodwill."
         ],
         "tips": [
-          "Always exclude acquirer's incidental and share issue costs from goodwill."
+          "Exclude all transaction costs from goodwill."
         ]
       }
     },
@@ -635,30 +741,40 @@
       "answer": "C",
       "solution": {
         "rationale": [
-          "Under PFRS 3 (par. 34), consideration (P112M) minus FV of net identifiable assets (P120M) = (P8M) gain on bargain purchase, recognized immediately in profit or loss after reassessment."
+          "A bargain purchase is a business combination in which the net fair value of the identifiable assets acquired and liabilities assumed exceeds the aggregate of the consideration transferred.",
+          "Before determining that a gain has arisen, the acquirer must reassess whether it has correctly identified all of the assets acquired and all of the liabilities assumed. Any balance remaining should be recognized immediately in profit or loss (PFRS 3 par. 34)."
         ],
+        "statement": {
+          "cols": ["Item", "Amount", "How / Computation"],
+          "title": "Bargain Purchase Gain Computation",
+          "rows": [
+            { "kind": "line", "label": "Consideration transferred", "amt": "P 112 million", "how": "Cash paid" },
+            { "kind": "line", "label": "Less: Fair value of net identifiable assets acquired", "amt": "(120 million)", "how": "Given FV (not 100M BV)" },
+            { "kind": "total", "label": "Gain on bargain purchase (Profit or Loss)", "amt": "P 8 million", "how": "120M - 112M" }
+          ]
+        },
         "steps": [
-          "Compare P112M consideration to P120M FV of net assets.",
-          "Recognize P8M gain in profit or loss."
+          "Compare P112 million consideration to P120 million fair value of net identifiable assets.",
+          "Recognize the P8 million excess immediately in profit or loss."
         ],
-        "layman": "Buying P120M of net assets for P112M gives an instant P8M gain in Profit or Loss.",
+        "layman": "Buying P120M worth of net assets for only P112M gives an immediate P8M gain in Profit or Loss.",
         "why": {
-          "A": "Bargain gains go to Profit or Loss, not OCI.",
-          "B": "Not deducted from intangibles.",
-          "D": "Erroneously uses carrying amount (P100M) instead of fair value."
+          "A": "Bargain purchase gains are recognized in Profit or Loss, not OCI.",
+          "B": "Not deducted from intangible assets.",
+          "D": "Erroneously uses the P100M carrying amount instead of the P120M fair value."
         },
         "traps": [
           "Using carrying amount (P100M) instead of fair value (P120M)."
         ],
         "tips": [
-          "Bargain Purchase Gain = Profit or Loss."
+          "Bargain Purchase Gain = Profit or Loss (after reassessment)."
         ]
       }
     },
     {
       "id": "AFAR_DAYAG_P17",
       "topic": "PFRS 3 - Goodwill (Air Philippines)",
-      "q": "17. Philippine Airlines acquired Air Philippines on June 1, 20x5 for P8,000 (000s omitted) cash. Air Philippines' fair values (000s omitted): Cash P1,400; Receivables P650; Investments P1,000; Maintenance supplies P400; Flight equipment P12,000; International routes P500; Unrecorded favorable leases P800; Current liabilities P3,200; Long-term debt P6,000. The gain/goodwill arising from the business combination is:",
+      "q": "17. Philippine Airlines acquired Air Philippines on June 1, 20x5 for P8,000 (000s omitted) cash. Air Philippines' fair values (000s omitted): Cash and receivables P2,050 (Cash P1,400 + Rec P650); Investments P1,000; Maintenance supplies P400; Flight equipment P12,000; International routes P500; Unrecorded favorable leases P800; Current liabilities P3,200; Long-term debt P6,000. The gain/goodwill arising from the business combination (in millions):",
       "choices": {
         "A": "P1,250 gain",
         "B": "P1,650 gain",
@@ -668,38 +784,42 @@
       "answer": "C",
       "solution": {
         "rationale": [
-          "Total FV of identifiable assets = P1,400 + P650 + P1,000 + P400 + P12,000 + P500 + P800 = P16,750.",
-          "Total FV of liabilities assumed = P3,200 + P6,000 = P9,200.",
-          "FV of net identifiable assets = P16,750 - P9,200 = P7,550.",
-          "Goodwill = P8,000 consideration - P7,550 = P450 goodwill."
+          "Under PFRS 3, all identifiable assets (including unrecorded favorable leases) and liabilities assumed are measured at acquisition-date fair values."
         ],
         "statement": {
-          "cols": ["Component", "Fair Value (P000s)"],
-          "title": "Goodwill Computation (Air Philippines)",
+          "cols": ["Item", "Amount (P000s)", "How / Computation"],
+          "title": "Goodwill Computation (PAL & Air Philippines)",
           "rows": [
-            { "kind": "line", "label": "Total identifiable assets (incl. P800 leases)", "amt": "16,750" },
-            { "kind": "line", "label": "Less: Current liab (3,200) + Long-term debt (6,000)", "amt": "(9,200)" },
-            { "kind": "subtotal", "label": "FV of Net Identifiable Assets", "amt": "7,550" },
-            { "kind": "line", "label": "Consideration transferred (Cash)", "amt": "8,000" },
-            { "kind": "total", "label": "Goodwill", "amt": "450" }
+            { "kind": "line", "label": "Consideration transferred", "amt": "P 8,000", "how": "Cash paid" },
+            { "kind": "line", "label": "Cash", "amt": "1,400", "how": "Fair value" },
+            { "kind": "line", "label": "Receivables", "amt": "650", "how": "Fair value" },
+            { "kind": "line", "label": "Investments", "amt": "1,000", "how": "Fair value" },
+            { "kind": "line", "label": "Maintenance supplies", "amt": "400", "how": "Fair value (not 150)" },
+            { "kind": "line", "label": "Flight equipment", "amt": "12,000", "how": "Fair value (not 8,500)" },
+            { "kind": "line", "label": "International routes", "amt": "500", "how": "Fair value (not 700)" },
+            { "kind": "line", "label": "Favorable leases (unrecorded)", "amt": "800", "how": "Contractual-legal" },
+            { "kind": "line", "label": "Current liabilities", "amt": "(3,200)", "how": "Fair value" },
+            { "kind": "line", "label": "Long-term debt", "amt": "(6,000)", "how": "Fair value (not 5,000)" },
+            { "kind": "subtotal", "label": "Less: Fair value of net identifiable assets acquired", "amt": "(7,550)", "how": "16,750 - 9,200" },
+            { "kind": "total", "label": "Goodwill", "amt": "P 450", "how": "8,000 - 7,550" }
           ]
         },
         "steps": [
-          "Sum all assets at FV (including unrecorded P800 favorable leases): P16,750.",
-          "Subtract liabilities at FV (P3,200 + P6,000 = P9,200): P7,550.",
-          "Goodwill: P8,000 - P7,550 = P450."
+          "Sum all identifiable assets at FV (including P800 favorable leases): P1,400 + P650 + P1,000 + P400 + P12,000 + P500 + P800 = P16,750.",
+          "Deduct liabilities at FV (P3,200 + P6,000 = P9,200) to get P7,550 net assets.",
+          "Subtract from consideration: P8,000 - P7,550 = P450 goodwill."
         ],
-        "layman": "Total assets at FV (P16,750) minus liabilities at FV (P9,200) equals P7,550 net assets. Paying P8,000 cash leaves P450 of goodwill.",
+        "layman": "Total assets at fair value (P16,750) minus liabilities at fair value (P9,200) equals P7,550 net assets. Paying P8,000 cash leaves P450 of goodwill.",
         "why": {
           "A": "Incorrectly treats goodwill as a gain.",
           "B": "Omits favorable leases or uses book value of debt.",
           "D": "Erroneously uses book value of maintenance supplies/debt."
         },
         "traps": [
-          "Forgetting to include the unrecorded favorable lease (P800) or using the P5,000 book value of long-term debt instead of P6,000 FV."
+          "Forgetting to include the unrecorded favorable lease (P800) or using the P5,000 book value of long-term debt instead of P6,000 fair value."
         ],
         "tips": [
-          "Always include unrecorded favorable leases as identifiable intangible assets."
+          "Always list every single asset and liability at fair value, including unrecorded favorable leases."
         ]
       }
     }
