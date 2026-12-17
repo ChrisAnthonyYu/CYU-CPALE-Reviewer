@@ -40,7 +40,8 @@ button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
 .ch.sel{border-color:var(--acc);box-shadow:inset 4px 0 0 var(--acc);background:var(--bg)}
 .ch.ok{background:var(--okbg);border-color:var(--ok);box-shadow:none}
 .ch.bad{background:var(--badbg);border-color:var(--bad);box-shadow:none}
-.sub-row{display:flex;justify-content:flex-end;margin-top:12px}
+.sub-row{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-top:14px;padding-top:12px;border-top:1px solid var(--line)}
+.sub-row .right-acts{display:flex;gap:8px;align-items:center;margin-left:auto;flex-wrap:wrap}
 .sol{border-top:1px solid var(--line);margin-top:12px;padding-top:12px}
 .sol ul{padding-left:20px;margin:6px 0}
 .bar{height:6px;background:var(--line);border-radius:3px;margin:8px 0}
@@ -60,6 +61,8 @@ input[type=date]{font:inherit;color:var(--ink);background:var(--bg);border:1px s
 .tp{display:flex;gap:10px;align-items:center;text-align:left;width:100%}
 .tp.on{border-color:var(--acc);box-shadow:inset 4px 0 0 var(--acc)}
 .badge{font:700 .7rem/1 system-ui,sans-serif;letter-spacing:.05em;padding:4px 8px;border:1px solid var(--line);border-radius:6px;color:var(--mute);flex:none}
+.badge.ok{background:var(--okbg);border-color:var(--ok);color:var(--ok)}
+.badge.bad{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
 .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:12px;margin:12px 0}
 .cards .card{margin:0}
 .act{display:flex;flex-direction:column;gap:4px;align-items:flex-start;text-align:left;padding:16px}
@@ -75,13 +78,10 @@ input[type=date]{font:inherit;color:var(--ink);background:var(--bg);border:1px s
 .pw{position:relative;margin:10px auto;padding:0 var(--g);max-width:1100px}
 .pc{display:block;width:100%;height:auto;background:#fff;box-shadow:0 1px 6px rgba(0,0,0,.35)}
 
-/* Zoomable & Pannable Notepad (Quiz only) */
-.pad-ctrl{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
-.pad-ctrl .tab{min-height:34px;padding:4px 10px;font-size:.85rem;font-family:system-ui,-apple-system,sans-serif}
-.pad-zoom-lbl{font:600 .8rem/1 system-ui,sans-serif;color:var(--mute);min-width:44px;text-align:center}
-.pad-vp{position:relative;height:560px;min-height:460px;margin:10px 0;border:1px solid var(--line);border-radius:10px;background:var(--bg);overflow:auto;-webkit-overflow-scrolling:touch}
-@media(min-width:820px){.pad-vp{height:calc(100vh - 280px);min-height:500px}}
-.padbox{position:relative;width:100%;height:100%;min-width:100%;min-height:100%;transform-origin:0 0;background:var(--bg)}
+/* Pinch-to-Zoom Notepad (Quiz only) */
+.pad-vp{position:relative;height:560px;min-height:460px;margin:10px 0;border:1px solid var(--line);border-radius:10px;background:var(--bg);overflow:hidden;touch-action:none}
+@media(min-width:820px){.pad-vp{height:calc(100vh - 265px);min-height:500px}}
+.padbox{position:relative;width:100%;height:100%;transform-origin:0 0;background:var(--bg);will-change:transform}
 
 .bars{display:flex;align-items:flex-end;gap:6px;height:110px}
 .bars div{flex:1;background:var(--acc);border-radius:4px 4px 0 0;min-height:2px}
@@ -132,7 +132,17 @@ input[type=date]{font:inherit;color:var(--ink);background:var(--bg);border:1px s
 .qmeta-left{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
 .flgbtn{min-height:32px;padding:4px 10px;font-size:.82rem;border-radius:8px;display:inline-flex;align-items:center;gap:5px}
 .flgbtn.on{background:var(--flgbg);border-color:var(--flg);color:var(--flg);font-weight:600}
-.qfoot{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-top:12px}
+
+/* Quiz Completion Summary Banner */
+.res-hero{border-width:2px;text-align:center;padding:24px 18px}
+.res-hero.pass{border-color:var(--ok);background:var(--okbg)}
+.res-hero.fail{border-color:var(--bad);background:var(--badbg)}
+.res-badge{display:inline-block;font:800 .85rem/1 system-ui,sans-serif;letter-spacing:.12em;padding:7px 16px;border-radius:99px;margin-bottom:10px}
+.res-hero.pass .res-badge{background:var(--ok);color:#fff}
+.res-hero.fail .res-badge{background:var(--bad);color:#fff}
+.res-score{font-size:2.6rem;font-weight:700;line-height:1.1;margin:4px 0}
+.res-list{display:grid;gap:6px;margin-top:8px}
+.res-row{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);font-size:.9rem}
 
 /* Clean Dashboard Styles */
 .dash-wrap{max-width:860px;margin:0 auto}
@@ -164,6 +174,7 @@ input[type=date]{font:inherit;color:var(--ink);background:var(--bg);border:1px s
 .setc .row{gap:8px;margin-top:6px;flex-wrap:wrap}
 .setc .row button{flex:1;min-width:90px}
 .set-prog{font-size:.82rem;color:var(--flg);font-weight:600;margin-top:2px}
+.set-tries{font-size:.8rem;color:var(--mute);font-family:system-ui,-apple-system,sans-serif;margin-top:2px}
 
 .sx{border:1px solid var(--line);border-radius:10px;margin:10px 0;background:var(--bg)}
 .sx>summary{cursor:pointer;padding:12px 14px;font-weight:bold;list-style:none;display:flex;justify-content:space-between;align-items:center}
@@ -245,13 +256,11 @@ async function silentPrecacheAll(){
     const paths=await treePaths();
     if(!paths.length)return;
     const urls=paths.filter(p=>/\.(json|md|pdf)$/i.test(p)).map(p=>'data/'+p);
-    // Also send list to Service Worker if active
     if(navigator.serviceWorker&&navigator.serviceWorker.controller){
       navigator.serviceWorker.controller.postMessage({type:'PRECACHE_URLS',urls});
     }
-    // Silent background fetch into Cache Storage (throttled gently so UI stays fast)
     if('caches' in window){
-      const c=await caches.open('cpale-v6');
+      const c=await caches.open('cpale-v7');
       for(const u of urls){
         try{
           const hit=await c.match(u);
@@ -370,11 +379,12 @@ document.getElementById('theme').onclick=()=>{
 };
 try{const t=localStorage.getItem('cpale-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}
 
-/* Global Top Brand Click -> Goes to Dashboard (all per-quiz sessions remain saved independently) */
+/* Global Top Brand Click -> Goes to Dashboard */
 document.getElementById('brand').onclick=()=>{
   put('cpale-sessions',SESSIONS);
   put('cpale-ink',INK);
   put('cpale-flags',FLAGS);
+  put('cpale-attempts',ATTEMPTS);
   view='dash';
   home();
 };
@@ -392,7 +402,7 @@ function md(t){const o=[],L=t.split('\n');let i=0,m;
   return o.join('')}
 
 let cur='ALL',note='',sel=null,filt='';
-let INK={},LOG=[],SESSIONS={},padOn=false,tool='pen',layers=[],padL=[],lastLayer=null,IDX=null,FLAGS={},padZoom=1;
+let INK={},LOG=[],SESSIONS={},ATTEMPTS={},padOn=false,tool='pen',layers=[],padL=[],lastLayer=null,IDX=null,FLAGS={};
 let T={pen:{col:'#e5484d',w:3},hl:{col:'#ffd60a',w:18}},touchDraw=false,straightLock=false,view='dash',trendSub='all';
 const SW=[['ink','Black'],['#2f6fed','Blue'],['#e5484d','Red'],['#2e9e5b','Green'],['#8e4ec6','Purple'],['#f08a24','Orange'],['#ffd60a','Yellow'],['#00a896','Teal']];
 const SZ={pen:[1.5,3,5,8],hl:[12,18,26,34],er:[12,24,40]};
@@ -403,7 +413,7 @@ try{
   INK=JSON.parse(localStorage.getItem('cpale-ink')||'{}');
   LOG=JSON.parse(localStorage.getItem('cpale-log')||'[]');
   SESSIONS=JSON.parse(localStorage.getItem('cpale-sessions')||'{}');
-  // Migrate legacy single cpale-session if present
+  ATTEMPTS=JSON.parse(localStorage.getItem('cpale-attempts')||'{}');
   const oldS=JSON.parse(localStorage.getItem('cpale-session')||'null');
   if(oldS&&oldS.ids&&oldS.ids.length){
     const k=oldS.key||('legacy:'+slugify(oldS.label||'quiz'));
@@ -413,8 +423,20 @@ try{
   }
   padOn=localStorage.getItem('cpale-padon')==='1';
   FLAGS=JSON.parse(localStorage.getItem('cpale-flags')||'{}');
-  padZoom=parseFloat(localStorage.getItem('cpale-padzoom')||'1')||1;
 }catch(e){}
+
+const recordQuizAttempt=(key,score,total)=>{
+  if(!key)return;
+  const r=ATTEMPTS[key]||{count:0,bestPct:null,lastPct:null,lastPassed:null,lastDate:null};
+  const pct=total?Math.round((score/total)*100):0;
+  r.count=(r.count||0)+1;
+  r.lastPct=pct;
+  r.lastPassed=pct>=75;
+  r.lastDate=new Date().toISOString();
+  if(r.bestPct===null||pct>r.bestPct)r.bestPct=pct;
+  ATTEMPTS[key]=r;
+  put('cpale-attempts',ATTEMPTS);
+};
 
 const clearQuizSession=key=>{if(key&&SESSIONS[key]){delete SESSIONS[key];put('cpale-sessions',SESSIONS)}};
 const allQ=async()=>{const q=[];for(const s of C.subjects)for(const t of s.topics)q.push(...await loadQ(t,s.id));return q};
@@ -448,6 +470,13 @@ function mergeProgressPayload(d, sourceLabel=''){
     if(!INK[k]||v.length>INK[k].length)INK[k]=v;
   }
   if(d.flags)Object.assign(FLAGS,d.flags);
+  if(d.attempts&&typeof d.attempts==='object'){
+    for(const[ak,av]of Object.entries(d.attempts)){
+      const curA=ATTEMPTS[ak];
+      if(!curA||(av.count||0)>(curA.count||0))ATTEMPTS[ak]=av;
+    }
+    put('cpale-attempts',ATTEMPTS);
+  }
   const have=new Set(LOG.map(x=>x.t+x.id));
   (d.log||[]).forEach(x=>{if(!have.has(x.t+x.id))LOG.push(x)});
   LOG.sort((a,b)=>a.t-b.t);
@@ -492,7 +521,7 @@ async function syncRepoProgress(force=false){
   return{found:false,merged:0};
 }
 
-/* Daily Auto-Backup Reminder / Optional Automatic Daily Download */
+/* Daily Auto-Backup */
 function checkDailyBackup(){
   const today=new Date().toISOString().slice(0,10);
   const last=localStorage.getItem('cpale-last-dl')||'';
@@ -510,7 +539,6 @@ async function init(){
     await syncRepoProgress(false);
     checkDailyBackup();
     home();
-    // Kick off silent background pre-caching after initial paint
     setTimeout(silentPrecacheAll,1200);
   }catch(e){
     app.innerHTML='<div class="card">Could not load the catalog. Open this page from your GitHub Pages link, and check that data/catalog.json exists.</div>';
@@ -556,7 +584,7 @@ function yourDataCard(){
       <h2 style="margin:0">Your Data &amp; Progress Sync</h2>
       <span class="mute">${ansCount} answered · ${inkCount} annotated page${inkCount===1?'':'s'} · ${LOG.length} log entries</span>
     </div>
-    <p class="mute" style="margin:0 0 10px">Back up everything (all quiz answers, mistakes, study notes annotations, flags, active quiz sessions, and study logs) into one global JSON file. Upload it to GitHub as <code>data/progress.json</code> to auto-sync across devices. Last download: <b>${lastDl}</b>.</p>
+    <p class="mute" style="margin:0 0 10px">Back up everything (all quiz answers, attempt counters, mistakes, study notes annotations, flags, active quiz sessions, and study logs) into one global JSON file. Upload it to GitHub as <code>data/progress.json</code> to auto-sync across devices. Last download: <b>${lastDl}</b>.</p>
     ${note?`<p><b>${note}</b></p>`:''}
     <div class="cards">
       ${act('wb','Wrong-answer bank ('+w+')','Retry missed across all subjects',!w)}
@@ -594,7 +622,7 @@ function bindYourData(){
       :'Rescanned all GitHub folders & files. Any new topic folders and subfolders are now loaded.';
     home();
   });
-  on('rs',function(){if(this.dataset.sure){P={};save();SESSIONS={};put('cpale-sessions',SESSIONS);LOG=[];put('cpale-log',LOG);FLAGS={};put('cpale-flags',FLAGS);note='Local progress reset.';home()}else{this.dataset.sure=1;this.querySelector('b').textContent='Tap again to erase'}});
+  on('rs',function(){if(this.dataset.sure){P={};save();SESSIONS={};put('cpale-sessions',SESSIONS);ATTEMPTS={};put('cpale-attempts',ATTEMPTS);LOG=[];put('cpale-log',LOG);FLAGS={};put('cpale-flags',FLAGS);note='Local progress reset.';home()}else{this.dataset.sure=1;this.querySelector('b').textContent='Tap again to erase'}});
 }
 
 /* ---------- Clean Dashboard ---------- */
@@ -681,7 +709,6 @@ async function drawMain(){
     try{Q=await loadQ(st[1],st[0].id)}catch(e){m.innerHTML='<div class="card">Could not load this topic\'s files. Check the paths in catalog.json.</div>';return}
     if(findT()?.[1]!==st[1])return;
     const [s,t]=st,a=Q.filter(q=>P[q.id]),good=a.filter(q=>P[q.id].last).length;
-    // Per-Topic Wrong Answer Bank: combines ALL missed questions across EVERY quiz file in this topic
     wr=Q.filter(q=>P[q.id]&&P[q.id].last===false);
     wrKey=`wrong:${s.id}:${t.id}`;
     const wrSess=SESSIONS[wrKey];
@@ -692,13 +719,24 @@ async function drawMain(){
       const i=flat.push(x)-1;
       const skey='quiz:'+x.file;
       const sess=SESSIONS[skey];
+      const att=ATTEMPTS[skey]||{count:0,bestPct:null,lastPct:null,lastPassed:null};
       const a2=x.qs.filter(q=>P[q.id]).length,g2=x.qs.filter(q=>P[q.id]&&P[q.id].last).length;
       const progLine=sess&&sess.ids&&sess.ids.length
         ?`<div class="set-prog">In progress: Q${Math.min(sess.i+1,sess.ids.length)} of ${sess.ids.length} · Score ${sess.score||0}</div>`
         :'';
+      const tryLabel=att.count
+        ?`Tries: <b>${att.count}</b>${att.bestPct!==null?` · Best: ${att.bestPct}%`:''}`
+        :'Tries: <b>0</b> (not taken yet)';
+      const statusBadge=att.count
+        ?`<span class="badge ${att.lastPassed?'ok':'bad'}">${att.lastPassed?'PASS':'FAIL'} ${att.lastPct}%</span>`
+        :'';
       return`<div class="card setc">
         <div>
-          <b>${fx(x.title)}</b>
+          <div class="row" style="align-items:flex-start;gap:6px">
+            <b>${fx(x.title)}</b>
+            ${statusBadge}
+          </div>
+          <div class="set-tries">${tryLabel}</div>
           <div class="mute" style="margin-top:4px">${x.qs.length} questions · ${a2} answered · ${g2} correct</div>
           ${progLine}
           <div class="bar"><i style="width:${x.qs.length?g2/x.qs.length*100:0}%"></i></div>
@@ -712,9 +750,10 @@ async function drawMain(){
       </div>`;
     };
 
+    const wrAtt=ATTEMPTS[wrKey]||{count:0};
     const wrSub=wrSess&&wrSess.ids&&wrSess.ids.length
-      ?`Resume Q${Math.min(wrSess.i+1,wrSess.ids.length)} of ${wrSess.ids.length} (tap to continue)`
-      :`Retry all ${wr.length} missed question${wr.length===1?'':'s'} across ${t.name}`;
+      ?`Resume Q${Math.min(wrSess.i+1,wrSess.ids.length)} of ${wrSess.ids.length}`
+      :`Retry all ${wr.length} missed question${wr.length===1?'':'s'} across ${t.name} · Tries: ${wrAtt.count||0}`;
 
     html=`<div class="card"><span class="badge">${s.id.toUpperCase()}</span><h2 style="margin:8px 0">${t.name}</h2>
       <div class="bar"><i style="width:${Q.length?good/Q.length*100:0}%"></i></div><div class="mute">${Q.length} questions in ${Q.sets.length} set${Q.sets.length===1?'':'s'} · ${a.length} answered · ${good} correct on last try</div></div>
@@ -765,11 +804,12 @@ function backup(silent=false){
   try{ex=localStorage.getItem('cpale-exam')||'';th=localStorage.getItem('cpale-theme')||''}catch(e){}
   const payload={
     app:'cpale-reviewer',
-    version:'1.4',
+    version:'1.5',
     saved:new Date().toISOString(),
     exam:ex,
     theme:th,
     progress:P,
+    attempts:ATTEMPTS,
     ink:INK,
     log:LOG,
     flags:FLAGS,
@@ -782,7 +822,7 @@ function backup(silent=false){
   document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),5000);
   try{localStorage.setItem('cpale-last-dl',new Date().toISOString().slice(0,10))}catch(e){}
   if(!silent){
-    note='Downloaded progress.json (all quiz history, active sessions, study notes annotations, flags, and logs).';
+    note='Downloaded progress.json (all quiz history, attempt counters, active sessions, study notes annotations, flags, and logs).';
     home();
   }
 }
@@ -792,7 +832,7 @@ function restore(file){
     const d=JSON.parse(r.result);
     if(d.app!=='cpale-reviewer'||!d.progress||typeof d.progress!=='object')throw 0;
     const n=mergeProgressPayload(d,'file');
-    note='Restored '+n+' question record'+(n===1?'':'s')+', all sessions, annotations, flags, and logs.';
+    note='Restored '+n+' question record'+(n===1?'':'s')+', attempt counters, all sessions, annotations, flags, and logs.';
   }catch(e){note='That file is not a valid CPALE progress JSON backup.'}home()};
   r.readAsText(file);
 }
@@ -820,6 +860,63 @@ function solHtml(q,ok){
     sec('Calculator (AX-120ST)',(s.calc&&s.calc.length)?ul(s.calc)+'<p class="mute">Keystrokes are for Casio-style desktop calculators. Check the keys on your unit.</p>':'')+'</div>';
 }
 
+/* ---------- Quiz Completion Analytics Screen (PASS/FAIL + Stats) ---------- */
+function renderQuizSummary(list,ansMap,sKey,sLabel,back){
+  const total=list.length;
+  const correct=list.filter(q=>ansMap[q.id]&&ansMap[q.id].ok).length;
+  const wrongList=list.filter(q=>!ansMap[q.id]||!ansMap[q.id].ok);
+  const wrong=wrongList.length;
+  const pct=total?Math.round((correct/total)*100):0;
+  const passed=pct>=75;
+  const att=ATTEMPTS[sKey]||{count:1,bestPct:pct};
+
+  clearQuizInk(list.map(x=>x.id));
+  clearQuizSession(sKey);
+  app.className='narrow';
+
+  const breakdownHtml=wrongList.length
+    ?`<div class="card">
+        <h2 style="margin:0 0 6px">Missed Questions (${wrongList.length})</h2>
+        <div class="res-list">
+          ${wrongList.map(q=>{
+            const idx=list.indexOf(q)+1;
+            const picked=ansMap[q.id]?ansMap[q.id].picked:'Unanswered';
+            return`<div class="res-row">
+              <span><b>Q${idx}</b> · ${fx((q.ask||q.q||'').slice(0,85))}…</span>
+              <span class="badge bad">${picked} → ${q.answer}</span>
+            </div>`;
+          }).join('')}
+        </div>
+      </div>`
+    :`<div class="card" style="text-align:center"><b style="color:var(--ok)">Perfect score! No missed questions.</b></div>`;
+
+  app.innerHTML=`
+    <div class="card res-hero ${passed?'pass':'fail'}">
+      <div class="res-badge">${passed?'PASSED (≥ 75%)':'FAILED (< 75%)'}</div>
+      <h2 style="margin:0">${fx(sLabel)}</h2>
+      <div class="res-score">${pct}%</div>
+      <div class="mute" style="color:var(--ink)">${correct} correct out of ${total} questions · Attempt #${att.count}</div>
+    </div>
+    <div class="cards">
+      ${stat('Correct',correct)}
+      ${stat('Incorrect',wrong)}
+      ${stat('Accuracy',pct+'%')}
+      ${stat('Attempt #',att.count)}
+      ${stat('Best Score',(att.bestPct??pct)+'%')}
+      ${stat('Target','75%')}
+    </div>
+    ${breakdownHtml}
+    <div class="row" style="flex-wrap:wrap;margin-top:12px">
+      ${wrongList.length?btn('rt-miss','Retry Missed ('+wrongList.length+')'):''}
+      ${btn('rt-all','Retake Full Quiz')}
+      ${btn('h','Back to Study','pri')}
+    </div>`;
+
+  on('h',back);
+  on('rt-all',()=>{clearQuizInk(list.map(x=>x.id));quiz(list,back,sKey,sLabel)});
+  on('rt-miss',()=>{const mList=shuffle(wrongList);clearQuizInk(mList.map(x=>x.id));quiz(mList,back,sKey+':missed',sLabel+' — Missed Only')});
+}
+
 /* ---------- GoodNotes-Style Toolbar ---------- */
 const padIcon=`<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><line x1="8" y1="8" x2="16" y2="8"/><line x1="8" y1="12" x2="16" y2="12"/><line x1="8" y1="16" x2="12" y2="16"/></svg>`;
 const rulerIcon=`<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="20" x2="20" y2="4"/><circle cx="4" cy="20" r="1.5"/><circle cx="20" cy="4" r="1.5"/></svg>`;
@@ -839,16 +936,16 @@ const tbHtml=extra=>`<div class="tb" id="tb">
   <div class="pop" id="pop" hidden></div>
 </div>`;
 
-/* ---------- Quiz Module (Per-Quiz Session + Zoomable Notepad) ---------- */
+/* ---------- Quiz Module (Inline Prev/Next/Discard at Submit Location + Pinch-to-Zoom Notepad) ---------- */
 function quiz(list,back,sessionKey='',sessionLabel='',i=0,score=0,ansMap={}){
   if(!list.length){back();return}
   const sKey=sessionKey||('quiz:'+(list[0].file||slugify(list[0].set||'quiz')));
   const sLabel=sessionLabel||list[0].set||'Practice Quiz';
   if(i>=list.length){
-    clearQuizInk(list.map(x=>x.id));
-    clearQuizSession(sKey);
-    app.className='narrow';
-    app.innerHTML=`<div class="card"><h2>Done</h2><p>You scored <b>${score}</b> of <b>${list.length}</b>.</p></div><div class="grid">${btn('h','Back','pri')}</div>`;on('h',back);return}
+    recordQuizAttempt(sKey,score,list.length);
+    renderQuizSummary(list,ansMap,sKey,sLabel,back);
+    return;
+  }
   app.className=padOn?'wide':'narrow';layers=[];padL=[];lastLayer=null;
   const sessObj={key:sKey,label:sLabel,ids:list.map(q=>q.id),i,score,ans:ansMap};
   SESSIONS[sKey]=sessObj;
@@ -862,12 +959,25 @@ function quiz(list,back,sessionKey='',sessionLabel='',i=0,score=0,ansMap={}){
   const solvedCount=pRec.right+pRec.wrong;
   const subLabel=(q.sub||'FAR').toUpperCase();
   const isFlagged=!!FLAGS[q.id];
+  const quizAtt=ATTEMPTS[sKey]||{count:0};
 
   const jumpBtns=list.map((item,idx)=>{
     const st=ansMap[item.id];
     const cls=['qnum',idx===i?'cur':'',st?(st.ok?'ok':'bad'):'',FLAGS[item.id]?'flg':''].filter(Boolean).join(' ');
     return`<button class="${cls}" id="qn-${idx}" aria-label="Jump to question ${idx+1}">${idx+1}</button>`;
   }).join('');
+
+  const actionRowHtml=()=>answered
+    ? `<button id="pv"${i===0?' disabled':''}>← Previous</button>
+       <div class="right-acts">
+         <button id="dc">Discard</button>
+         <button class="pri" id="nx">${i+1===list.length?'Finish':'Next →'}</button>
+       </div>`
+    : `<button id="pv"${i===0?' disabled':''}>← Previous</button>
+       <div class="right-acts">
+         <button id="dc">Discard</button>
+         <button class="pri" id="sub-ans"${selectedKey?'':' disabled'}>Submit Answer</button>
+       </div>`;
 
   app.innerHTML=`
     <div class="card qhdr">
@@ -876,6 +986,7 @@ function quiz(list,back,sessionKey='',sessionLabel='',i=0,score=0,ansMap={}){
           <div class="qhdr-badges">
             <span class="badge">${subLabel}</span>
             <span class="badge">${fx(q.topic||'REVIEW')}</span>
+            <span class="badge">Tries: ${quizAtt.count||0}</span>
           </div>
           <h2 class="qhdr-title">${fx(sLabel)}</h2>
           <div class="qhdr-sub">[${fx(q.id)}] ${fx(q.topicName||q.topic||'')}</div>
@@ -900,43 +1011,64 @@ function quiz(list,back,sessionKey='',sessionLabel='',i=0,score=0,ansMap={}){
       <div class="card">
         <div class="qa" id="qa">${qHtml(q)}<canvas class="ik"></canvas></div>
         <div id="ch"></div>
-        <div class="sub-row" id="sub-wrap" ${answered?'hidden':''}>
-          <button class="pri" id="sub-ans" disabled>Submit Answer</button>
-        </div>
+        <div class="sub-row" id="act-row">${actionRowHtml()}</div>
         <div id="sol">${prevAns?solHtml(q,prevAns.ok):''}</div>
       </div>
       <div class="card pad">
         <div class="row" style="flex-wrap:wrap;gap:8px">
           <h2 style="margin:0;display:inline-flex;align-items:center;gap:6px">${padIcon}<span>Notepad</span></h2>
-          <div class="pad-ctrl">
-            <button class="tab" id="pz-out" aria-label="Zoom out">−</button>
-            <span class="pad-zoom-lbl" id="pz-lbl">${Math.round(padZoom*100)}%</span>
-            <button class="tab" id="pz-in" aria-label="Zoom in">+</button>
-            <button class="tab" id="pz-rst" aria-label="Reset zoom">100%</button>
+          <div class="row" style="gap:8px">
+            <span class="mute" id="pz-lbl" style="font-size:.82rem">100%</span>
             ${btn('pcl','Clear','tab')}
           </div>
         </div>
         <div class="pad-vp" id="pvp">
           <div class="padbox" id="pb"><canvas class="ik"></canvas></div>
         </div>
-        <div class="mute">Zoom in to write smaller and pan around with one finger (when Touch draw is off). Clears on Next / Finish.</div>
-      </div>
-    </div>
-
-    <div class="qfoot">
-      <div>${btn('pv','← Previous')}</div>
-      <div class="row">
-        ${btn('dc','Discard')}
-        ${btn('nx',i+1===list.length?'Finish':'Next →','pri')}
+        <div class="mute">Pinch with two fingers to zoom &amp; pan like GoodNotes. Clears on Next / Finish.</div>
       </div>
     </div>`;
 
-  if(i===0)document.getElementById('pv').disabled=true;
+  const bindActionRow=()=>{
+    on('pv',()=>{if(i>0)quiz(list,back,sKey,sLabel,i-1,Object.values(ansMap).filter(x=>x.ok).length,ansMap)});
+    on('dc',()=>{clearQuizInk(list.map(x=>x.id));clearQuizSession(sKey);back()});
+    on('nx',()=>{
+      clearQuizInk(q.id);
+      const curScore=Object.values(ansMap).filter(x=>x.ok).length;
+      if(i+1>=list.length){
+        recordQuizAttempt(sKey,curScore,list.length);
+        renderQuizSummary(list,ansMap,sKey,sLabel,back);
+      }else{
+        quiz(list,back,sKey,sLabel,i+1,curScore,ansMap);
+      }
+    });
+    const subBtn=document.getElementById('sub-ans');
+    if(subBtn){
+      subBtn.onclick=()=>{
+        if(answered||!selectedKey)return;
+        answered=true;
+        const k=selectedKey;
+        const ok=k===q.answer;
+        [...ch.children].forEach(c=>{
+          c.classList.remove('sel');
+          if(c.dataset.key===k)c.classList.add(ok?'ok':'bad');
+          if(!ok&&c.dataset.key===q.answer)c.classList.add('ok');
+        });
+        const p=P[q.id]||{right:0,wrong:0};ok?p.right++:p.wrong++;p.last=ok;P[q.id]=p;save();
+        ansMap[q.id]={picked:k,ok};
+        const newScore=Object.values(ansMap).filter(x=>x.ok).length;
+        SESSIONS[sKey]={...sessObj,score:newScore,ans:ansMap};
+        put('cpale-sessions',SESSIONS);
+        LOG.push({t:Date.now(),id:q.id,ok,ms:Math.min(Date.now()-shown,6e5)});if(LOG.length>5000)LOG.splice(0,LOG.length-5000);put('cpale-log',LOG);
+        document.getElementById('sol').innerHTML=solHtml(q,ok);
+        const qnBtn=document.getElementById('qn-'+i);if(qnBtn)qnBtn.classList.add(ok?'ok':'bad');
+        document.getElementById('act-row').innerHTML=actionRowHtml();
+        bindActionRow();
+      };
+    }
+  };
 
   const ch=document.getElementById('ch');
-  const subBtn=document.getElementById('sub-ans');
-  const subWrap=document.getElementById('sub-wrap');
-
   Object.entries(q.choices).forEach(([k,t])=>{
     const b=document.createElement('button');b.className='ch';b.dataset.key=k;b.innerHTML=`<b>${k}.</b><span>${t}</span>`;
     if(prevAns){
@@ -947,33 +1079,12 @@ function quiz(list,back,sessionKey='',sessionLabel='',i=0,score=0,ansMap={}){
       if(answered)return;
       selectedKey=k;
       [...ch.children].forEach(c=>c.classList.toggle('sel',c.dataset.key===k));
-      if(subBtn)subBtn.disabled=false;
+      const sb=document.getElementById('sub-ans');if(sb)sb.disabled=false;
     };
     ch.appendChild(b);
   });
 
-  if(subBtn){
-    subBtn.onclick=()=>{
-      if(answered||!selectedKey)return;
-      answered=true;
-      const k=selectedKey;
-      const ok=k===q.answer;
-      [...ch.children].forEach(c=>{
-        c.classList.remove('sel');
-        if(c.dataset.key===k)c.classList.add(ok?'ok':'bad');
-        if(!ok&&c.dataset.key===q.answer)c.classList.add('ok');
-      });
-      if(subWrap)subWrap.hidden=true;
-      const p=P[q.id]||{right:0,wrong:0};ok?p.right++:p.wrong++;p.last=ok;P[q.id]=p;save();
-      ansMap[q.id]={picked:k,ok};
-      const newScore=Object.values(ansMap).filter(x=>x.ok).length;
-      SESSIONS[sKey]={...sessObj,score:newScore,ans:ansMap};
-      put('cpale-sessions',SESSIONS);
-      LOG.push({t:Date.now(),id:q.id,ok,ms:Math.min(Date.now()-shown,6e5)});if(LOG.length>5000)LOG.splice(0,LOG.length-5000);put('cpale-log',LOG);
-      document.getElementById('sol').innerHTML=solHtml(q,ok);
-      const qnBtn=document.getElementById('qn-'+i);if(qnBtn)qnBtn.classList.add(ok?'ok':'bad');
-    };
-  }
+  bindActionRow();
 
   list.forEach((_,idx)=>on('qn-'+idx,()=>{
     const curScore=Object.values(ansMap).filter(x=>x.ok).length;
@@ -987,39 +1098,56 @@ function quiz(list,back,sessionKey='',sessionLabel='',i=0,score=0,ansMap={}){
     this.textContent=onNow?'⚑ Flagged':'⚑ Flag';
     const qnBtn=document.getElementById('qn-'+i);if(qnBtn)qnBtn.classList.toggle('flg',onNow);
   });
-  on('pv',()=>{if(i>0)quiz(list,back,sKey,sLabel,i-1,Object.values(ansMap).filter(x=>x.ok).length,ansMap)});
-  on('nx',()=>{
-    clearQuizInk(q.id);
-    const curScore=Object.values(ansMap).filter(x=>x.ok).length;
-    if(i+1>=list.length){
-      clearQuizInk(list.map(x=>x.id));
-      clearQuizSession(sKey);
-      app.className='narrow';
-      app.innerHTML=`<div class="card"><h2>Quiz Complete</h2><p>You scored <b>${curScore}</b> of <b>${list.length}</b>.</p></div><div class="grid">${btn('h','Back to Study','pri')}</div>`;
-      on('h',back);
-    }else{
-      quiz(list,back,sKey,sLabel,i+1,curScore,ansMap);
-    }
-  });
   on('sx',back);
-  on('dc',()=>{clearQuizInk(list.map(x=>x.id));clearQuizSession(sKey);back()});
 
   const sp=document.getElementById('sp');
+  const pvp=document.getElementById('pvp');
   const pb=document.getElementById('pb');
   const pzLbl=document.getElementById('pz-lbl');
-  const applyPadZoom=()=>{
-    padZoom=Math.max(0.5,Math.min(3.5,Math.round(padZoom*100)/100));
-    if(pb){
-      pb.style.width=(padZoom*100)+'%';
-      pb.style.height=(padZoom*100)+'%';
+
+  // Native two-finger Pinch-to-Zoom & Pan on the Notepad
+  let pz={scale:1,x:0,y:0};
+  const applyPz=()=>{
+    const r=pvp.getBoundingClientRect();
+    if(pz.scale<=1){pz.scale=1;pz.x=0;pz.y=0;}
+    else{
+      const minX=r.width*(1-pz.scale),minY=r.height*(1-pz.scale);
+      pz.x=Math.min(0,Math.max(minX,pz.x));
+      pz.y=Math.min(0,Math.max(minY,pz.y));
     }
-    if(pzLbl)pzLbl.textContent=Math.round(padZoom*100)+'%';
-    try{localStorage.setItem('cpale-padzoom',String(padZoom))}catch(e){}
+    pb.style.transform=`translate(${pz.x}px,${pz.y}px) scale(${pz.scale})`;
+    if(pzLbl)pzLbl.textContent=Math.round(pz.scale*100)+'%';
   };
-  applyPadZoom();
-  on('pz-in',()=>{padZoom+=0.25;applyPadZoom()});
-  on('pz-out',()=>{padZoom-=0.25;applyPadZoom()});
-  on('pz-rst',()=>{padZoom=1;applyPadZoom()});
+  let pDist=0,pMid=null,pStart=null;
+  pvp.addEventListener('touchstart',e=>{
+    if(e.touches.length===2){
+      const t1=e.touches[0],t2=e.touches[1];
+      pDist=Math.hypot(t2.clientX-t1.clientX,t2.clientY-t1.clientY)||1;
+      const r=pvp.getBoundingClientRect();
+      pMid={x:(t1.clientX+t2.clientX)/2-r.left,y:(t1.clientY+t2.clientY)/2-r.top};
+      pStart={scale:pz.scale,x:pz.x,y:pz.y};
+    }
+  },{passive:true});
+  pvp.addEventListener('touchmove',e=>{
+    if(e.touches.length===2&&pStart&&pMid){
+      e.preventDefault();
+      const t1=e.touches[0],t2=e.touches[1];
+      const d=Math.hypot(t2.clientX-t1.clientX,t2.clientY-t1.clientY)||1;
+      const r=pvp.getBoundingClientRect();
+      const mid={x:(t1.clientX+t2.clientX)/2-r.left,y:(t1.clientY+t2.clientY)/2-r.top};
+      const newScale=Math.max(1,Math.min(4,pStart.scale*(d/pDist)));
+      const contentX=(pMid.x-pStart.x)/pStart.scale;
+      const contentY=(pMid.y-pStart.y)/pStart.scale;
+      pz.scale=newScale;
+      pz.x=mid.x-contentX*newScale;
+      pz.y=mid.y-contentY*newScale;
+      applyPz();
+    }
+  },{passive:false});
+  pvp.addEventListener('touchend',e=>{
+    if(e.touches.length<2){pStart=null;pMid=null;}
+  },{passive:true});
+  if(pzLbl)pzLbl.onclick=()=>{pz={scale:1,x:0,y:0};applyPz()};
 
   on('pd',function(){padOn=!padOn;try{localStorage.setItem('cpale-padon',padOn?'1':'0')}catch(e){}
     sp.classList.toggle('padon',padOn);this.classList.toggle('on',padOn);
@@ -1031,7 +1159,7 @@ function quiz(list,back,sessionKey='',sessionLabel='',i=0,score=0,ansMap={}){
   bindTools(false);
 }
 
-/* ---------- GoodNotes-style Drawing ---------- */
+/* ---------- GoodNotes-style Drawing (Transform-aware for Pinch-Zoomed Notepad) ---------- */
 const dist=(a,b)=>Math.hypot(a[0]-b[0],a[1]-b[1]);
 const sq=(a,b)=>{const dx=b[0]-a[0],dy=b[1]-a[1];if(Math.abs(dy)<.09*Math.abs(dx))return[b[0],a[1]];if(Math.abs(dx)<.09*Math.abs(dy))return[a[0],b[1]];return b};
 function recog(p){
@@ -1079,8 +1207,9 @@ function inkLayer(box,cv,key,o={}){
     else{P.forEach(([x,y],j)=>j?ctx.lineTo(x,y):ctx.moveTo(x,y));if(P.length===1)ctx.lineTo(P[0][0]+.1,P[0][1])}};
   const draw=()=>{const w=W(),k=cv.width/w;ctx.clearRect(0,0,cv.width,cv.height);ctx.lineCap=tool==='hl'?'butt':'round';ctx.lineJoin='round';
     strokes.concat(cur?[cur]:[]).forEach(s=>{ctx.lineCap=s.c==='hl'?'butt':'round';ctx.strokeStyle=colour(s);ctx.lineWidth=(s.w||(s.c==='hl'?18:3))*k;trace(s,w,k);ctx.stroke()})};
-  const size=()=>{const r=box.getBoundingClientRect(),d=window.devicePixelRatio||1;cv.width=Math.round(r.width*d);cv.height=Math.round(r.height*d);cv.style.width=r.width+'px';cv.style.height=r.height+'px';draw()};
-  const pt=e=>{const r=box.getBoundingClientRect(),w=W();return[Math.round((e.clientX-r.left)/w*1e4)/1e4,Math.round((e.clientY-r.top)/w*1e4)/1e4]};
+  const size=()=>{const lw=box.clientWidth||1,lh=box.clientHeight||1,d=window.devicePixelRatio||1;cv.width=Math.round(lw*d);cv.height=Math.round(lh*d);cv.style.width=lw+'px';cv.style.height=lh+'px';draw()};
+  // Correctly map pointer coordinates even when box is CSS-scaled via pinch-zoom
+  const pt=e=>{const r=box.getBoundingClientRect(),scale=(r.width/(box.clientWidth||1))||1,w=W();return[Math.round(((e.clientX-r.left)/scale)/w*1e4)/1e4,Math.round(((e.clientY-r.top)/scale)/w*1e4)/1e4]};
   const keep=()=>{strokes.length?INK[key]=strokes:delete INK[key];put('cpale-ink',INK)};
   const snap=()=>{hist.push(strokes.slice());if(hist.length>60)hist.shift();fut=[]};
   const hold=()=>{if(!cur||cur.snapped)return;const r=recog(cur.p);if(!r)return;Object.assign(cur,r,{snapped:true});draw()};
