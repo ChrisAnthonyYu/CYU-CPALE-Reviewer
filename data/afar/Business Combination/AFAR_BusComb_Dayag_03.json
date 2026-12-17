@@ -1,0 +1,644 @@
+{
+  "title": "AFAR – Business Combinations (Dayag Ch. 7 Problems): P3 (Q36–Q53)",
+  "source": "Dayag_Business_Combination_full",
+  "questions": [
+    {
+      "id": "AFAR_DAYAG_P36",
+      "topic": "PFRS 3 - Net Assets Acquired (Restructuring Provisions)",
+      "q": "36. On January 1, 20x5, Kim Co. acquired all of the identifiable assets and assumed all liabilities of Dorothy, Inc. by paying cash of P4,800,000. On this date, identifiable assets and liabilities assumed have fair value of P7,680,000 and P4,320,000, respectively. Kim has estimated restructuring provisions of P960,000 representing exit cost of the acquiree's activities, termination costs of employees of Dorothy and relocation costs of the said employees. The restructuring plan is conditional until the business combination process is done; if the combination will not happen, no restructuring will happen. For purposes of computing the goodwill (gain on bargain purchase), how much is the fair value of net assets to be deducted from the consideration transferred?",
+      "choices": {
+        "A": "P2,400,000",
+        "B": "P3,360,000",
+        "C": "P5,280,000",
+        "D": "None of the above"
+      },
+      "answer": "B",
+      "solution": {
+        "rationale": [
+          "Under PFRS 3, expected restructuring costs that are conditional on the business combination happening are NOT present obligations of the acquiree at the acquisition date and are excluded from the liabilities assumed.",
+          "Fair value of net identifiable assets = P7,680,000 - P4,320,000 = P3,360,000."
+        ],
+        "statement": {
+          "cols": ["Component", "Amount (P)"],
+          "title": "FV of Net Identifiable Assets (Dorothy, Inc.)",
+          "rows": [
+            { "kind": "line", "label": "Identifiable assets at fair value", "amt": "7,680,000" },
+            { "kind": "line", "label": "Less: Liabilities assumed at fair value", "amt": "(4,320,000)" },
+            { "kind": "line", "label": "Less: Conditional restructuring provision", "amt": "0" },
+            { "kind": "total", "label": "FV of Net Identifiable Assets", "amt": "3,360,000" }
+          ]
+        },
+        "steps": [
+          "Ignore the P960,000 conditional restructuring provision (future expense).",
+          "Compute net assets: P7,680,000 - P4,320,000 = P3,360,000."
+        ],
+        "layman": "Because the restructuring plan only happens *if* the deal closes, it isn't an existing debt on Dorothy's books. Just take assets (P7,680k) minus liabilities (P4,320k) = P3,360,000.",
+        "why": {
+          "A": "P2,400,000 erroneously deducts the P960,000 restructuring provision.",
+          "C": "P5,280,000 adds P960,000 to liabilities improperly or mixes values.",
+          "D": "Dayag's summary answer key table prints 'b' (P3,360,000), while its explained text prints 'd' by typo—both agree on P3,360,000."
+        },
+        "traps": [
+          "Deducting conditional post-combination restructuring costs from the acquiree's net assets."
+        ],
+        "tips": [
+          "PFRS 3 Restructuring Rule: Only an *existing* obligation of the acquiree at acquisition date is recognized; acquirer's planned exit costs are expensed later."
+        ]
+      }
+    },
+    {
+      "id": "AFAR_DAYAG_P37",
+      "topic": "PFRS 3 - Goodwill (Kim Co. & Dorothy, Inc.)",
+      "q": "37. Using the same information in No. 36, how much is the goodwill (gain on bargain purchase) on the business combination?",
+      "choices": {
+        "A": "(P480,000)",
+        "B": "P1,440,000",
+        "C": "P2,400,000",
+        "D": "None of the above"
+      },
+      "answer": "B",
+      "solution": {
+        "rationale": [
+          "Consideration transferred (Cash) = P4,800,000.",
+          "Less: FV of net identifiable assets acquired = P3,360,000 (from No. 36).",
+          "Goodwill = P4,800,000 - P3,360,000 = P1,440,000."
+        ],
+        "steps": [
+          "Consideration transferred: P4,800,000.",
+          "Deduct net assets (P7,680,000 - P4,320,000 = P3,360,000).",
+          "Goodwill = P4,800,000 - P3,360,000 = P1,440,000."
+        ],
+        "layman": "Kim paid P4,800,000 cash for P3,360,000 worth of net assets = P1,440,000 goodwill.",
+        "why": {
+          "A": "Incorrect negative amount.",
+          "C": "P2,400,000 erroneously includes the P960,000 restructuring provision.",
+          "D": "B is exact."
+        },
+        "traps": [
+          "Including the P960,000 restructuring cost to arrive at P2,400,000."
+        ],
+        "tips": [
+          "Goodwill = P4,800,000 - P3,360,000 = P1,440,000."
+        ]
+      }
+    },
+    {
+      "id": "AFAR_DAYAG_P38",
+      "topic": "PFRS 3 - Goodwill (Deferred Payment & Warranty Liability)",
+      "q": "38. On January 1, 20x5, Drei Co. acquired all of the identifiable assets and assumed all liabilities of Cerise, Inc. by paying P4,800,000 (identifiable assets FV P7,680,000; liabilities FV P4,320,000). Terms: (a) 20% paid on Jan 1, 20x5 and the balance on Dec 31, 20x6 (market rate 10%, PV factor 0.8264); (b) acquirer transfers land with BV P2,400,000 and FV P1,440,000. Included in liabilities assumed is an estimated warranty liability with carrying amount P576,000 and fair value P468,000. The acquiree guarantees the warranty liability would only be settled for P480,000. How much is the goodwill on the business combination?",
+      "choices": {
+        "A": "P2,105,376",
+        "B": "P2,201,376",
+        "C": "P2,213,376",
+        "D": "None of the above"
+      },
+      "answer": "B",
+      "solution": {
+        "rationale": [
+          "Consideration transferred = Cash down payment (20% × P4,800,000 = P960,000) + PV of deferred balance (80% × P4,800,000 × 0.8264 = P3,173,376) + Land FV (P1,440,000) = P5,573,376.",
+          "Liabilities assumed = P4,320,000 - (P480,000 - P468,000) = P4,308,000 (per Dayag's solution adjusting the warranty liability from P480,000 to P468,000).",
+          "FV of net identifiable assets = P7,680,000 - P4,308,000 = P3,372,000.",
+          "Goodwill = P5,573,376 - P3,372,000 = P2,201,376."
+        ],
+        "statement": {
+          "cols": ["Component", "Amount (P)"],
+          "title": "Goodwill Computation (Drei Co. & Cerise, Inc.)",
+          "rows": [
+            { "kind": "line", "label": "Down payment (20% × P4,800,000)", "amt": "960,000" },
+            { "kind": "line", "label": "Deferred cash PV (P3,840,000 × 0.8264)", "amt": "3,173,376" },
+            { "kind": "line", "label": "Land transferred at fair value", "amt": "1,440,000" },
+            { "kind": "subtotal", "label": "Total Consideration Transferred", "amt": "5,573,376" },
+            { "kind": "line", "label": "Less: FV of identifiable assets", "amt": "(7,680,000)" },
+            { "kind": "line", "label": "Add: Adjusted liabilities (4,320,000 - 12,000)", "amt": "4,308,000" },
+            { "kind": "total", "label": "Goodwill", "amt": "2,201,376" }
+          ]
+        },
+        "steps": [
+          "Compute consideration: P960,000 + P3,173,376 + P1,440,000 = P5,573,376.",
+          "Adjust liabilities per Dayag key: P4,320,000 - P12,000 = P4,308,000.",
+          "Compute net assets: P7,680,000 - P4,308,000 = P3,372,000.",
+          "Goodwill: P5,573,376 - P3,372,000 = P2,201,376."
+        ],
+        "layman": "Discount the 80% delayed cash payment to today's value (P3,173,376), add the 20% down payment and the land's fair value (P1,440,000) to get P5,573,376. Subtract net assets of P3,372,000 = P2,201,376 goodwill.",
+        "why": {
+          "A": "Erroneously uses an unadjusted liability or incorrect discount factor.",
+          "C": "Uses P4,320,000 liabilities without the P12,000 warranty adjustment.",
+          "D": "B matches Dayag's solution."
+        },
+        "traps": [
+          "Using the land's P2,400,000 book value instead of its P1,440,000 fair value."
+        ],
+        "tips": [
+          "Non-cash assets transferred as consideration are always measured at acquisition-date fair value."
+        ]
+      }
+    },
+    {
+      "id": "AFAR_DAYAG_P39",
+      "topic": "PFRS 3 - Goodwill & Identifiable Intangibles (Salt & Pail)",
+      "q": "39. Salt Company's market values: Current assets P1,500,000; Plant & equipment (net) P35,000,000; Patents P2,000,000; Completed technology P10,000,000; Broader customer base P16,000,000; Technically skilled workforce P3,000,000; Potentially profitable future contracts P2,000,000; Licensing agreements P4,000,000; Potential contracts with new customers P1,500,000; Advertising jingles P1,000,000; Future cost savings P1,800,000; Goodwill P700,000; Liabilities P30,000,000. Pail Company pays P100,000,000 in cash for Salt's assets and liabilities. Pail records goodwill of:",
+      "choices": {
+        "A": "P50,000,000",
+        "B": "P66,800,000",
+        "C": "P72,500,000",
+        "D": "P77,500,000"
+      },
+      "answer": "D",
+      "solution": {
+        "rationale": [
+          "Per Dayag's solution, recognizable identifiable assets at FV = Current assets P1,500,000 + PPE P35,000,000 + Patents P2,000,000 + Completed technology P10,000,000 + Licensing agreements P4,000,000 = P52,500,000.",
+          "Less: Liabilities at FV = P30,000,000 -> Net identifiable assets = P22,500,000.",
+          "Goodwill = P100,000,000 - P22,500,000 = P77,500,000."
+        ],
+        "steps": [
+          "Sum identifiable assets per key: P1.5M + P35M + P2M + P10M + P4M = P52.5M.",
+          "Subtract liabilities (P30M): P22.5M net identifiable assets.",
+          "Goodwill: P100M - P22.5M = P77,500,000."
+        ],
+        "layman": "Exclude the non-identifiable items (broader customer base, workforce, potential contracts, jingles, future cost savings, and old goodwill). That leaves P52.5M assets minus P30M liabilities = P22.5M net assets. P100M paid - P22.5M = P77.5M goodwill.",
+        "why": {
+          "A": "Includes non-qualifying items.",
+          "B": "Includes future cost savings and/or other excluded items.",
+          "C": "Includes P5M of excluded items."
+        },
+        "traps": [
+          "Including Salt's old P700,000 goodwill, workforce, potential contracts, or future cost savings."
+        ],
+        "tips": [
+          "Stick to tangible assets + contractual/separable intangibles (Patents, Completed Technology, Licensing Agreements)."
+        ]
+      }
+    },
+    {
+      "id": "AFAR_DAYAG_P40",
+      "topic": "PFRS 3 - Bargain Purchase Gain (Salt & Pail)",
+      "q": "40. Using the same information in No. 39, now assume Pail Company pays P10,000,000 in cash to acquire the assets and liabilities of Salt Company. Pail records a bargain purchase gain on acquisition of:",
+      "choices": {
+        "A": "Zero",
+        "B": "P12,500,000",
+        "C": "P17,500,000",
+        "D": "P28,500,000"
+      },
+      "answer": "B",
+      "solution": {
+        "rationale": [
+          "FV of net identifiable assets (from No. 39) = P22,500,000.",
+          "Consideration transferred = P10,000,000.",
+          "Bargain purchase gain = P22,500,000 - P10,000,000 = P12,500,000."
+        ],
+        "steps": [
+          "Compare P10,000,000 consideration to P22,500,000 FV of net identifiable assets.",
+          "Bargain purchase gain = P12,500,000."
+        ],
+        "layman": "Buying P22.5M of net assets for P10M cash gives an immediate P12.5M bargain purchase gain.",
+        "why": {
+          "A": "Gain is not zero.",
+          "C": "Includes P5M of excluded items.",
+          "D": "Includes P16M broader customer base."
+        },
+        "traps": [
+          "Recomputing net assets differently from Q39."
+        ],
+        "tips": [
+          "Bargain Purchase Gain = FV of Net Identifiable Assets - Consideration Transferred."
+        ]
+      }
+    },
+    {
+      "id": "AFAR_DAYAG_P41",
+      "topic": "PFRS 3 - Measurement Period Adjustment (Worthless Patents)",
+      "q": "41. Pail paid P100,000,000 in cash for Salt. Three months later, Salt's patents are determined to have been worthless as of the date of acquisition. The entry to record this information includes:",
+      "choices": {
+        "A": "a debit to loss of P2,000,000.",
+        "B": "a debit to patents of P2,000,000.",
+        "C": "a debit to goodwill of P2,000,000.",
+        "D": "a debit to retained earnings of P2,000,000."
+      },
+      "answer": "C",
+      "solution": {
+        "rationale": [
+          "The discovery happened 3 months after acquisition (within the 12-month measurement period) and reflects facts existing *as of the date of acquisition*.",
+          "Therefore, adjust retrospectively against goodwill: Dr. Goodwill 2,000,000 / Cr. Patents 2,000,000."
+        ],
+        "steps": [
+          "Verify within 12 months (3 months) and existed at acquisition date.",
+          "Reduce Patents by P2,000,000 and increase Goodwill by P2,000,000."
+        ],
+        "layman": "Since we learned within 3 months that the patents were already worthless on Day 1, shift that P2,000,000 from Patents into Goodwill.",
+        "why": {
+          "A": "Only goes to loss if the adjustment happens *after* the measurement period or relates to post-acquisition events.",
+          "B": "Patents must be credited (reduced), not debited.",
+          "D": "Not charged to retained earnings."
+        },
+        "traps": [
+          "Charging a measurement-period adjustment to profit or loss."
+        ],
+        "tips": [
+          "Within 1 year + existed on Day 1 = Adjust Goodwill."
+        ]
+      }
+    },
+    {
+      "id": "AFAR_DAYAG_P42",
+      "topic": "PFRS 3 - Measurement Period Adjustment (Bargain Purchase Case)",
+      "q": "42. Pail paid P10,000,000 in cash for Salt. Three months later, it is determined that Salt's acquisition-date liabilities omitted a pending lawsuit valued at P2,000,000. The entry to record this information includes:",
+      "choices": {
+        "A": "a debit to bargain purchase gain on acquisition of P2,000,000.",
+        "B": "a debit to liabilities of P2,000,000.",
+        "C": "a debit to goodwill of P2,000,000.",
+        "D": "a debit to retained earnings of P2,000,000."
+      },
+      "answer": "A",
+      "solution": {
+        "rationale": [
+          "Because the original deal resulted in a bargain purchase gain of P12,500,000 (not goodwill), recording an omitted acquisition-date liability of P2,000,000 within the measurement period reduces the bargain purchase gain.",
+          "Entry: Dr. Gain on acquisition (bargain purchase) 2,000,000 / Cr. Estimated liability for pending lawsuit 2,000,000."
+        ],
+        "steps": [
+          "Confirm original deal had a bargain purchase gain (P12.5M), not goodwill.",
+          "Debit Gain on acquisition P2,000,000 and credit Liabilities P2,000,000."
+        ],
+        "layman": "You originally booked a bargain gain. Finding a missed P2M lawsuit from Day 1 just shrinks that bargain gain by P2M.",
+        "why": {
+          "B": "Liabilities must be credited (increased), not debited.",
+          "C": "There is no goodwill to adjust because this was a bargain purchase.",
+          "D": "Not charged to retained earnings."
+        },
+        "traps": [
+          "Debiting Goodwill when the transaction was actually a bargain purchase (Q40)."
+        ],
+        "tips": [
+          "Measurement period error in a Bargain Purchase -> Adjust the Bargain Purchase Gain."
+        ]
+      }
+    },
+    {
+      "id": "AFAR_DAYAG_P43",
+      "topic": "PFRS 3 - Consideration Transferred (PP & SS Linked Set)",
+      "q": "43. On December 31, 20x4, PP Inc. acquired the assets and liabilities of SS Company by issuing 50,000 newly issued PP common shares (P20 market value, P5 par value) and agreeing to pay an additional P130,000 cash if SS meets certain project completion goals by December 31, 20x5. PP estimates a 50% probability that SS will meet these goals and uses a 4% discount rate (PV factor 0.961538). PP also paid P15,000 legal/accounting fees and P9,000 stock issue costs. The consideration transferred amounted to:",
+      "choices": {
+        "A": "P1,000,000",
+        "B": "P1,015,000",
+        "C": "P1,000,000",
+        "D": "P1,062,500"
+      },
+      "answer": "D",
+      "solution": {
+        "rationale": [
+          "Shares issued = 50,000 × P20 FV = P1,000,000.",
+          "Contingent consideration FV = P130,000 × 50% probability × 0.961538 = P62,500.",
+          "Total consideration transferred = P1,000,000 + P62,500 = P1,062,500."
+        ],
+        "steps": [
+          "Value shares issued: 50,000 × P20 = P1,000,000.",
+          "Value contingent consideration: P130,000 × 0.50 × 0.961538 = P62,500.",
+          "Add together: P1,000,000 + P62,500 = P1,062,500."
+        ],
+        "layman": "P1,000,000 in stock plus P62,500 discounted expected earnout = P1,062,500 total price. Ignore the P15k legal and P9k stock issue fees.",
+        "why": {
+          "A": "Omits the P62,500 contingent consideration.",
+          "B": "Erroneously adds P15,000 acquisition expenses instead of contingent consideration.",
+          "C": "Duplicate of A; omits contingent consideration."
+        },
+        "traps": [
+          "Using P130,000 undiscounted or adding the P15,000 acquisition fees."
+        ],
+        "tips": [
+          "Expected PV of Contingent Consideration = Payout × Probability × PV Factor."
+        ]
+      }
+    },
+    {
+      "id": "AFAR_DAYAG_P44",
+      "topic": "PFRS 3 - Combined APIC (PP & SS)",
+      "q": "44. Using the same information in No. 43 (PP's APIC before combination: P400,000; new shares issued: 50,000 shares, P20 FV, P5 par; stock issue costs: P9,000), the additional paid-in capital after combination amounted to:",
+      "choices": {
+        "A": "P400,000",
+        "B": "P600,000",
+        "C": "P1,141,000",
+        "D": "P1,150,000"
+      },
+      "answer": "C",
+      "solution": {
+        "rationale": [
+          "PP's existing APIC = P400,000.",
+          "Add: APIC from newly issued shares = 50,000 × (P20 - P5) = P750,000.",
+          "Less: Stock issue and registration costs = P9,000.",
+          "Total APIC = P400,000 + P750,000 - P9,000 = P1,141,000."
+        ],
+        "steps": [
+          "P400,000 + P750,000 - P9,000 = P1,141,000."
+        ],
+        "layman": "Start with PP's P400,000 APIC, add P750,000 premium on the new shares, and subtract P9,000 stock issue costs = P1,141,000.",
+        "why": {
+          "A": "Ignores the new shares issued.",
+          "B": "Erroneously adds SS's P200,000 APIC.",
+          "D": "Forgets to deduct the P9,000 stock issue costs."
+        },
+        "traps": [
+          "Forgetting to deduct P9,000 stock issue costs or adding SS's P200,000 APIC."
+        ],
+        "tips": [
+          "APIC = Acquirer APIC + New Share Premium - Stock Issue Costs."
+        ]
+      }
+    },
+    {
+      "id": "AFAR_DAYAG_P45",
+      "topic": "PFRS 3 - Combined Expenses for 20x4 (PP & SS)",
+      "q": "45. Using the same information in No. 43 (PP's 20x4 expenses before acquisition: P875,000; acquisition-related legal/accounting fees: P15,000; stock issue costs: P9,000), the expenses for 20x4 amounted to:",
+      "choices": {
+        "A": "P0",
+        "B": "P875,000",
+        "C": "P884,000",
+        "D": "P890,000"
+      },
+      "answer": "D",
+      "solution": {
+        "rationale": [
+          "Total 20x4 expenses = PP's operating expenses (P875,000) + expensed legal and accounting acquisition fees (P15,000) = P890,000."
+        ],
+        "steps": [
+          "P875,000 + P15,000 = P890,000."
+        ],
+        "layman": "Just add the P15,000 acquisition fee to PP's P875,000 existing expenses = P890,000.",
+        "why": {
+          "A": "Incorrect.",
+          "B": "Omits the P15,000 acquisition expense.",
+          "C": "Erroneously adds P9,000 stock issue costs instead of P15,000."
+        },
+        "traps": [
+          "Expensing the P9,000 stock issue costs."
+        ],
+        "tips": [
+          "Stock issue costs reduce APIC; acquisition fees increase Expenses."
+        ]
+      }
+    },
+    {
+      "id": "AFAR_DAYAG_P46",
+      "topic": "PFRS 3 - Net Income for 20x4 (PP & SS)",
+      "q": "46. Using the same information in No. 43 (PP's 20x4 revenues: P1,200,000; total expenses: P890,000), the net income for 20x4 amounted to:",
+      "choices": {
+        "A": "P0",
+        "B": "P310,000",
+        "C": "P316,000",
+        "D": "P325,000"
+      },
+      "answer": "B",
+      "solution": {
+        "rationale": [
+          "Net income = Revenues (P1,200,000) - Total expenses (P890,000) = P310,000."
+        ],
+        "steps": [
+          "P1,200,000 - P890,000 = P310,000."
+        ],
+        "layman": "P1,200,000 revenue minus P890,000 expenses = P310,000 net income.",
+        "why": {
+          "A": "Incorrect.",
+          "C": "Erroneously subtracts P9,000 stock issue costs.",
+          "D": "Omits the P15,000 acquisition expense."
+        },
+        "traps": [
+          "Using unadjusted expenses (P875,000)."
+        ],
+        "tips": [
+          "Check flow-through: Acquisition Expense reduces Net Income by P15,000."
+        ]
+      }
+    },
+    {
+      "id": "AFAR_DAYAG_P47",
+      "topic": "PFRS 3 - Retained Earnings, Dec 31, 20x4 (PP & SS)",
+      "q": "47. Using the same information in No. 43 (PP's RE 1/1/20x4: P950,000; dividends paid: P90,000; 20x4 net income: P310,000), the retained earnings on December 31, 20x4 amounted to:",
+      "choices": {
+        "A": "P435,000",
+        "B": "P1,170,000",
+        "C": "P1,185,000",
+        "D": "P1,620,000"
+      },
+      "answer": "B",
+      "solution": {
+        "rationale": [
+          "RE, 12/31/20x4 = Beginning RE (P950,000) + Net income (P310,000) - Dividends paid (P90,000) = P1,170,000 (or P1,185,000 - P15,000 = P1,170,000)."
+        ],
+        "steps": [
+          "P950,000 + P310,000 - P90,000 = P1,170,000."
+        ],
+        "layman": "PP's ending retained earnings drops by the P15,000 acquisition fee: P1,185,000 - P15,000 = P1,170,000.",
+        "why": {
+          "A": "SS's retained earnings (eliminated).",
+          "C": "Unadjusted PP ending RE (forgets P15,000 expense).",
+          "D": "Erroneously adds SS's P435,000 RE."
+        },
+        "traps": [
+          "Adding the acquiree's retained earnings (P435,000)."
+        ],
+        "tips": [
+          "Shortcut: Ending RE = Unadjusted Acquirer RE - Acquisition Expense."
+        ]
+      }
+    },
+    {
+      "id": "AFAR_DAYAG_P48",
+      "topic": "PFRS 3 - Goodwill Revision Within Measurement Period",
+      "q": "48. Using the same information in No. 43 (SS fair value of net assets: Cash P85,000 + Rec/Inv P180,000 + PPE P600,000 + Trademarks P200,000 + IPR&D P100,000 - Liabilities P180,000 = P985,000; initial goodwill = P77,500), assuming that on June 15, 20x5, the contingent performance obligation was revised to P75,000 due to facts existing on December 31, 20x4, determine the amount of goodwill:",
+      "choices": {
+        "A": "P0",
+        "B": "P62,500",
+        "C": "P75,000",
+        "D": "P90,000"
+      },
+      "answer": "D",
+      "solution": {
+        "rationale": [
+          "Initial goodwill (12/31/20x4) = Consideration (P1,062,500) - FV of net assets (P985,000) = P77,500.",
+          "June 15, 20x5 is within the 1-year measurement period and reflects facts existing at acquisition date, so increase both the liability and goodwill by P12,500 (P75,000 - P62,500).",
+          "Revised goodwill = P77,500 + P12,500 = P90,000."
+        ],
+        "steps": [
+          "Initial goodwill: P1,062,500 - P985,000 = P77,500.",
+          "Adjustment: P75,000 - P62,500 = +P12,500.",
+          "Revised goodwill: P77,500 + P12,500 = P90,000."
+        ],
+        "layman": "Because the P12,500 increase in the earnout happened within 6 months and was based on Day 1 facts, add P12,500 straight to Goodwill: P77,500 + P12,500 = P90,000.",
+        "why": {
+          "A": "Incorrect.",
+          "B": "Initial contingent consideration.",
+          "C": "Revised contingent consideration liability."
+        },
+        "traps": [
+          "Forgetting to compute the initial P77,500 goodwill first."
+        ],
+        "tips": [
+          "Within 1 year + Day 1 facts -> Adjust Goodwill and Contingent Liability."
+        ]
+      }
+    },
+    {
+      "id": "AFAR_DAYAG_P49",
+      "topic": "PFRS 3 - Goodwill Revision Past Measurement Period",
+      "q": "49. In relation to No. 48, assuming that on July 31, 20x6, the contingent performance obligation was revised to P80,000 due to facts existing on December 31, 20x4, determine the amount of goodwill and contingent performance obligation:",
+      "choices": {
+        "A": "Goodwill P90,000; Obligation P75,000",
+        "B": "Goodwill P90,000; Obligation P80,000",
+        "C": "Goodwill P95,000; Obligation P75,000",
+        "D": "Goodwill P95,000; Obligation P80,000"
+      },
+      "answer": "B",
+      "solution": {
+        "rationale": [
+          "July 31, 20x6 is *past* the 1-year measurement period (ended Dec 31, 20x5). Goodwill can no longer be adjusted and stays at P90,000.",
+          "The P5,000 increase in the contingent liability (P80,000 - P75,000) is recognized in profit or loss (Dr. Loss on contingent consideration 5,000 / Cr. Contingent performance obligation 5,000), bringing the obligation to P80,000."
+        ],
+        "steps": [
+          "Goodwill remains frozen at P90,000.",
+          "Liability increases to P80,000 with the P5,000 difference charged to P&L."
+        ],
+        "layman": "Once the 1-year window closes, Goodwill is locked at P90,000. The extra P5,000 liability goes to P&L as a loss, raising the obligation to P80,000.",
+        "why": {
+          "A": "Fails to update the obligation to P80,000.",
+          "C": "Erroneously adjusts goodwill and leaves obligation at P75,000.",
+          "D": "Erroneously adjusts goodwill after the 1-year measurement period."
+        },
+        "traps": [
+          "Adjusting goodwill after the 12-month measurement period ends."
+        ],
+        "tips": [
+          "After 12 months: Goodwill is LOCKED; liability changes hit Profit or Loss."
+        ]
+      }
+    },
+    {
+      "id": "AFAR_DAYAG_P50",
+      "topic": "Legal Structure - Asset Acquisition (Acquirer Stockholders)",
+      "q": "50. Dull and Sharp are the stockholders of Knives Unlimited and Safe and Cracker are the owners of Quicky Locksmiths. Knives Unlimited purchases all of the assets of Quicky Locksmiths by paying cash and issuing notes payable. Who are the stockholders of Knives Unlimited immediately after the above transaction?",
+      "choices": {
+        "A": "Dull and Sharp (100%)",
+        "B": "Safe and Cracker (100%)",
+        "C": "Dull and Sharp (50%) and Safe and Cracker (50%)",
+        "D": "Dull and Sharp (50%) and Quicky Locksmiths (50%)"
+      },
+      "answer": "A",
+      "solution": {
+        "rationale": [
+          "Knives Unlimited paid cash and issued notes payable (no stock was issued). Therefore, its ownership structure is unchanged: Dull and Sharp remain 100% owners."
+        ],
+        "steps": [
+          "No shares issued -> ownership of acquirer (Knives Unlimited) does not change."
+        ],
+        "layman": "Paying with cash and notes doesn't give away any stock—Dull and Sharp still own 100% of Knives Unlimited.",
+        "why": {
+          "B": "Safe and Cracker received cash/notes, not stock.",
+          "C": "No stock was exchanged.",
+          "D": "No stock was issued."
+        },
+        "traps": [
+          "Assuming an asset acquisition always changes ownership."
+        ],
+        "tips": [
+          "Cash/Debt Acquisition = Zero change in acquirer's stockholders."
+        ]
+      }
+    },
+    {
+      "id": "AFAR_DAYAG_P51",
+      "topic": "Legal Structure - Asset Acquisition (Acquiree Stockholders)",
+      "q": "51. Using the same facts as No. 50 (Knives Unlimited purchases all assets of Quicky Locksmiths for cash and notes payable), who are the stockholders of Quicky Locksmiths immediately after the above transaction?",
+      "choices": {
+        "A": "Dull and Sharp (100%)",
+        "B": "Safe and Cracker (100%)",
+        "C": "Dull and Sharp (50%) and Safe and Cracker (50%)",
+        "D": "Dull and Sharp (50%) and Quicky Locksmiths (50%)"
+      },
+      "answer": "B",
+      "solution": {
+        "rationale": [
+          "An asset acquisition transfers assets, not stock of the selling company. Safe and Cracker remain 100% stockholders of Quicky Locksmiths."
+        ],
+        "steps": [
+          "Only assets were sold, not shares -> Safe and Cracker still own 100% of Quicky."
+        ],
+        "layman": "Quicky sold its assets, not its shares—so Safe and Cracker still own 100% of the Quicky shell company.",
+        "why": {
+          "A": "Dull and Sharp bought assets, not Quicky's shares.",
+          "C": "Incorrect.",
+          "D": "Incorrect."
+        },
+        "traps": [
+          "Confusing an asset purchase with a stock acquisition."
+        ],
+        "tips": [
+          "Asset Sale = Seller's stockholders remain unchanged."
+        ]
+      }
+    },
+    {
+      "id": "AFAR_DAYAG_P52",
+      "topic": "Legal Structure - Stock for Assets (Acquirer Stockholders)",
+      "q": "52. Quietkey is owned by Johnson and Video Junction is owned by Housewald. Quietkey issues new stock to acquire all of the net assets of Video Junction. Quietkey had 12,000 shares outstanding before the acquisition and 16,000 shares outstanding after the acquisition. Who is (are) the stockholder(s) of Quietkey immediately after the transaction?",
+      "choices": {
+        "A": "Johnson (100%)",
+        "B": "Housewald (100%)",
+        "C": "Johnson (75%) and Housewald (25%)",
+        "D": "Johnson (75%) and Video Junction (25%)"
+      },
+      "answer": "D",
+      "solution": {
+        "rationale": [
+          "Quietkey issued 4,000 new shares (16,000 - 12,000) directly to Video Junction (the entity selling the net assets).",
+          "Immediately after the transaction (before any liquidation/distribution), Johnson owns 12,000 / 16,000 = 75% and Video Junction owns 4,000 / 16,000 = 25%."
+        ],
+        "steps": [
+          "New shares issued to Video Junction: 16,000 - 12,000 = 4,000.",
+          "Johnson: 12,000 / 16,000 = 75%.",
+          "Video Junction: 4,000 / 16,000 = 25%."
+        ],
+        "layman": "Quietkey paid Video Junction *the company* with 4,000 new shares. Right after the deal, Johnson holds 75% and Video Junction holds 25%.",
+        "why": {
+          "A": "Ignores the 4,000 new shares issued.",
+          "B": "Incorrect.",
+          "C": "Housewald only gets the shares later *if* Video Junction liquidates and distributes them."
+        },
+        "traps": [
+          "Picking Housewald (25%) instead of Video Junction (25%) for the immediate moment after an asset purchase."
+        ],
+        "tips": [
+          "Stock-for-Assets (before liquidation): The Acquiree *Company* owns the newly issued stock."
+        ]
+      }
+    },
+    {
+      "id": "AFAR_DAYAG_P53",
+      "topic": "Legal Structure - Stock for Assets (Acquiree Stockholders)",
+      "q": "53. Using the same facts as No. 52 (Quietkey issues new stock to acquire all net assets of Video Junction), who is (are) the stockholder(s) of Video Junction immediately after the transaction?",
+      "choices": {
+        "A": "Johnson (100%)",
+        "B": "Housewald (100%)",
+        "C": "Johnson (75%) and Housewald (25%)",
+        "D": "Johnson (75%) and Video Junction (25%)"
+      },
+      "answer": "B",
+      "solution": {
+        "rationale": [
+          "Because only Video Junction's net assets were acquired (not its outstanding shares), Housewald remains 100% owner of Video Junction."
+        ],
+        "steps": [
+          "Video Junction sold net assets, not its shares -> Housewald still owns 100%."
+        ],
+        "layman": "Video Junction sold its assets for Quietkey stock—Housewald still owns 100% of Video Junction.",
+        "why": {
+          "A": "Incorrect.",
+          "C": "Incorrect.",
+          "D": "Incorrect."
+        },
+        "traps": [
+          "Mixing up the stockholders of Quietkey vs. Video Junction."
+        ],
+        "tips": [
+          "Asset sale leaves the acquiree's own stockholder list untouched (100% Housewald)."
+        ]
+      }
+    }
+  ]
+}
