@@ -587,53 +587,62 @@
       }
     },
     {
-      "id": "AFAR_DAYAG_P31",
-      "topic": "PFRS 3 - FV of Net Identifiable Assets (Sandy Corp.)",
-      "q": "31. Using Sandy Corporation's Jan 2, 20x8 balance sheet (Cash and receivables P200,000; Inventories P600,000 overvalued by P200,000; PPE net P7,500,000 overvalued by P2,000,000; Current liabilities P400,000; Long-term debt P7,200,000 undervalued by P100,000) and unrecorded items (Customer contracts P25,000; Skilled work force P45,000; In-process R&D P300,000; Potential contracts with prospective customers P15,000; Expected future warranty liabilities PV P10,000), the market value of assets and liabilities / net assets acquired amounted to:",
-      "choices": {
-        "A": "P1,285,000",
-        "B": "P1,335,000",
-        "C": "P1,575,000",
-        "D": "P1,345,000"
+     "id": "AFAR_DAYAG_P31",
+    "topic": "PFRS 3 - FV of Net Identifiable Assets (Sandy Corp.)",
+    "q": "31. Using Sandy Corporation's Jan 2, 20x8 balance sheet (Cash and receivables P200,000; Inventories P600,000 overvalued by P200,000; PPE net P7,500,000 overvalued by P2,000,000; Current liabilities P400,000; Long-term debt P7,200,000 undervalued by P100,000) and unrecorded items (Customer contracts P25,000; Skilled work force P45,000; In-process R&D P300,000; Potential contracts with prospective customers P15,000; Expected future warranty liabilities PV P10,000), the market value of assets and liabilities / net assets acquired amounted to:",
+    "choices": {
+      "A": "P1,285,000",
+      "B": "P1,335,000",
+      "C": "P1,575,000",
+      "D": "P1,345,000"
+    },
+    "answer": "A",
+    "solution": {
+      "rationale": [
+        "Under PFRS 3 (par. 18), identifiable assets acquired and liabilities assumed in a business combination are measured at their acquisition-date fair values.",
+        "Unrecorded intangible assets that meet the contractual-legal or separability criterion—such as customer contracts (P25,000) and in-process R&D (P300,000)—are recognized separately from goodwill at fair value.",
+        "A skilled (assembled) workforce (P45,000) is NOT separately identifiable at the acquisition date because it represents a collection of employees rather than individual rights arising from contractual or legal obligations; it remains subsumed in goodwill.",
+        "Potential contracts with prospective customers (P15,000) are not yet legally enforceable or separable assets at the acquisition date and are excluded.",
+        "Expected future warranty liabilities (PV P10,000) assumed as a present obligation arising from past events are recognized as part of liabilities assumed at fair value."
+      ],
+      "statement": {
+        "cols": ["Account / Item", "Amount (P)", "How / Fair Value Adjustment"],
+        "title": "Fair Value of Net Identifiable Assets Acquired (Sandy Corp.)",
+        "rows": [
+          { "kind": "line", "label": "Cash and receivables", "amt": "P 200,000", "how": "At fair value" },
+          { "kind": "line", "label": "Inventories", "amt": "400,000", "how": "600,000 - 200,000 overvalued" },
+          { "kind": "line", "label": "Property, plant & equipment", "amt": "5,500,000", "how": "7,500,000 - 2,000,000 overvalued" },
+          { "kind": "line", "label": "Customer contracts", "amt": "25,000", "how": "Unrecorded identifiable intangible" },
+          { "kind": "line", "label": "In-process R&D", "amt": "300,000", "how": "Unrecorded identifiable intangible" },
+          { "kind": "subtotal", "label": "Total Identifiable Assets (FV)", "amt": "P 6,425,000", "how": "Sum of identifiable assets" },
+          { "kind": "line", "label": "Current liabilities", "amt": "(400,000)", "how": "At fair value" },
+          { "kind": "line", "label": "Long-term debt", "amt": "(7,300,000)", "how": "7,200,000 + 100,000 undervalued" },
+          { "kind": "line", "label": "Warranty liability", "amt": "(10,000)", "how": "Unrecorded liability PV" },
+          { "kind": "subtotal", "label": "Total Liabilities Assumed (FV)", "amt": "(7,710,000)", "how": "Sum of liabilities assumed" },
+          { "kind": "total", "label": "Net identifiable assets / (liabilities)", "amt": "P (1,285,000)", "how": "6,425,000 - 7,710,000" }
+        ]
       },
-      "answer": "A",
-      "solution": {
-        "rationale": [
-          "Refer to No. 32 for computations.",
-          "1. Skilled (assembled) workforce is not identifiable at the date of acquisition; it is just a collection of employees rather than an individual employee and does not arise from contractual or legal rights.",
-          "2. Potential contracts do not qualify as assets at the acquisition date."
-        ],
-        "statement": {
-          "cols": ["Item", "Amount", "How / Computation"],
-          "title": "MV of Assets and Liabilities Acquired (Sandy Corp.)",
-          "rows": [
-            { "kind": "line", "label": "Cash and receivables", "amt": "P 200,000", "how": "Fair value" },
-            { "kind": "line", "label": "Inventories", "amt": "400,000", "how": "600,000 - 200,000 overvalued" },
-            { "kind": "line", "label": "Property, plant & equipment", "amt": "5,500,000", "how": "7,500,000 - 2,000,000 overvalued" },
-            { "kind": "line", "label": "Customer contracts", "amt": "25,000", "how": "Unrecorded identifiable" },
-            { "kind": "line", "label": "In-process R&D", "amt": "300,000", "how": "Unrecorded identifiable" },
-            { "kind": "line", "label": "Current liabilities", "amt": "(400,000)", "how": "Fair value" },
-            { "kind": "line", "label": "Long-term debt", "amt": "(7,300,000)", "how": "7,200,000 + 100,000 undervalued" },
-            { "kind": "line", "label": "Warranty liability", "amt": "(10,000)", "how": "Unrecorded liability PV" },
-            { "kind": "total", "label": "Net identifiable assets / (liabilities)", "amt": "P (1,285,000)", "how": "6,425,000 - 7,710,000" }
-          ]
-        },
-        "steps": [
-          "Sum identifiable assets at FV: P200,000 + P400,000 + P5,500,000 + P25,000 + P300,000 = P6,425,000.",
-          "Sum liabilities at FV: P400,000 + P7,300,000 + P10,000 = P7,710,000.",
-          "Net = P6,425,000 - P7,710,000 = P(1,285,000)."
-        ],
-        "layman": "Exclude the skilled workforce and potential contracts (not allowed). Total assets (P6,425,000) minus total liabilities (P7,710,000) = negative P1,285,000 net assets.",
-        "why": {
-          "B": "Improperly includes skilled workforce or omits warranty liability.",
-          "C": "Incorrect calculation.",
-          "D": "Improperly includes skilled workforce (P45k) and potential contracts (P15k)."
-        },
-        "traps": [
-          "Including assembled/skilled workforce (P45,000) or potential customer contracts (P15,000)."
-        ],
-        "tips": [
-          "Assembled Workforce & Potential Contracts = NEVER recognized separately from goodwill."
+      "steps": [
+        "Adjust overvalued recorded assets: Inventories (P600,000 - P200,000 = P400,000) and PPE (P7,500,000 - P2,000,000 = P5,500,000).",
+        "Add valid unrecorded identifiable assets: Customer contracts (P25,000) and In-process R&D (P300,000).",
+        "Exclude skilled workforce (P45,000) and potential contracts (P15,000).",
+        "Total identifiable assets at FV: P200,000 + P400,000 + P5,500,000 + P25,000 + P300,000 = P6,425,000.",
+        "Adjust undervalued long-term debt (P7,200,000 + P100,000 = P7,300,000) and add current liabilities (P400,000) and warranty liability (P10,000) = P7,710,000.",
+        "Compute net identifiable assets: P6,425,000 - P7,710,000 = P(1,285,000) net liability."
+      ],
+      "layman": "Toss out the skilled workforce and potential contracts because PFRS 3 doesn't let you book them separately. After adjusting inventories and PPE down and debt up, Sandy's identifiable assets total P6,425,000 against P7,710,000 of liabilities—a net liability of P1,285,000.",
+      "why": {
+        "B": "P1,335,000 omits adjustments or improperly includes disallowed items.",
+        "C": "P1,575,000 is an incorrect net figure.",
+        "D": "P1,345,000 improperly includes the skilled workforce (P45,000) and potential contracts (P15,000)."
+      },
+      "traps": [
+        "Including an assembled/skilled workforce (P45,000) or potential customer contracts (P15,000) as separate identifiable assets.",
+        "Reducing liabilities when debt is undervalued instead of increasing it (P7,200,000 + P100,000 = P7,300,000)."
+      ],
+      "tips": [
+        "Assembled Workforce & Potential Contracts = NEVER recognized separately from goodwill.",
+        "Asset Overvalued = Subtract | Liability Undervalued = Add."
         ]
       }
     },
@@ -682,35 +691,48 @@
       }
     },
     {
-      "id": "AFAR_DAYAG_P33",
-      "topic": "PFRS 3 - Goodwill on Combined Balance Sheet",
-      "q": "33. Using the same information in Nos. 30 to 32, the amount of goodwill in the balance sheet amounted to:",
-      "choices": {
-        "A": "P0",
-        "B": "P1,785,000",
-        "C": "P2,035,000",
-        "D": "P2,095,000"
+     "id": "AFAR_DAYAG_P33",
+    "topic": "PFRS 3 - Goodwill on Combined Balance Sheet",
+    "q": "33. Using the same information in Nos. 30 to 32, the amount of goodwill in the balance sheet amounted to:",
+    "choices": {
+      "A": "P0",
+      "B": "P1,785,000",
+      "C": "P2,035,000",
+      "D": "P2,095,000"
+    },
+    "answer": "C",
+    "solution": {
+      "rationale": [
+        "In a statutory merger (acquisition of net assets), the acquirer directly records the acquiree's identifiable assets, liabilities assumed, and goodwill in its own books.",
+        "Therefore, the goodwill reported on the balance sheet after the combination is identical to the goodwill computed on the acquirer's books in No. 32: consideration transferred (P750,000) less the fair value of net identifiable assets acquired, P(1,285,000), which equals P2,035,000."
+      ],
+      "statement": {
+        "cols": ["Item", "Amount (P)", "How / Computation"],
+        "title": "Goodwill on Balance Sheet (Velasco & Sandy)",
+        "rows": [
+          { "kind": "line", "label": "Shares issued at market value", "amt": "P 700,000", "how": "New stock issued" },
+          { "kind": "line", "label": "Contingent consideration (PV)", "amt": "50,000", "how": "Estimated earnout liability" },
+          { "kind": "subtotal", "label": "Total Consideration Transferred", "amt": "P 750,000", "how": "700,000 + 50,000" },
+          { "kind": "line", "label": "Less: FV of net identifiable assets / (liabilities)", "amt": "1,285,000", "how": "-(-1,285,000) from No. 31" },
+          { "kind": "total", "label": "Goodwill on Balance Sheet", "amt": "P 2,035,000", "how": "750,000 + 1,285,000" }
+        ]
       },
-      "answer": "C",
-      "solution": {
-        "rationale": [
-          "Refer to No. 32 for computations.",
-          "In a statutory merger (acquisition of net assets), goodwill recorded in the books of the acquirer (P2,035,000) is the exact same amount reported on the balance sheet."
-        ],
-        "steps": [
-          "Carry over goodwill from No. 32: P2,035,000."
-        ],
-        "layman": "Same goodwill as Q32—P2,035,000.",
-        "why": {
-          "A": "Incorrect.",
-          "B": "Incorrect.",
-          "D": "Incorrect."
-        },
-        "traps": [
-          "None."
-        ],
-        "tips": [
-          "Statutory Merger Goodwill = Reported directly on the acquirer's balance sheet."
+      "steps": [
+        "Take total consideration transferred from No. 30: P750,000.",
+        "Subtract the net identifiable liability from No. 31 (-P1,285,000), which adds P1,285,000.",
+        "Goodwill on the combined balance sheet = P750,000 + P1,285,000 = P2,035,000."
+      ],
+      "layman": "Because this is a statutory merger, there's no separate consolidation worksheet—whatever goodwill Velasco recorded on its books (P2,035,000) goes straight onto the balance sheet.",
+      "why": {
+        "A": "Goodwill is positive (P2,035,000), not zero.",
+        "B": "P1,785,000 omits P250,000 of the required goodwill.",
+        "D": "P2,095,000 erroneously includes the disallowed P45,000 workforce and P15,000 potential contracts."
+      },
+      "traps": [
+        "Subtracting P1,285,000 instead of adding it when net assets are negative (a net liability)."
+      ],
+      "tips": [
+        "Statutory Merger Goodwill = Consideration Paid + Net Liability Assumed."
         ]
       }
     },
