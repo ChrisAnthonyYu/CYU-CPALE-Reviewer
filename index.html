@@ -1,1251 +1,1263 @@
-<!doctype html>
-<html lang="en"><head><meta charset="utf-8">
-<title>CYU CPALE Reviewer</title>
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<link rel="manifest" href="manifest.json">
-<link rel="apple-touch-icon" href="icon-180.png">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="CYU CPALE">
-<meta name="theme-color" content="#1B3C53">
-<style>
-:root{
-  --bg:#f4f6f8;--card:#ffffff;--ink:#1b2833;--mute:#5d6f7e;--line:#d5dde4;
-  --acc:#1B3C53;--acc2:#456882;--accink:#ffffff;
-  --ok:#1f7a4a;--okbg:#e3f3ea;--bad:#b3362b;--badbg:#f9e4e2;
-  --flg:#d9822b;--flgbg:rgba(217,130,43,.14);
-  --rule-bg:#eef4f8;--rule-bd:#1B3C53;
-  --lay-bg:#f2f7f4;--lay-bd:#2d6a4f;
-  --mind-bg:#f1f5f9;--mind-bd:#456882;
-  --trap-bg:#fdf2f2;--trap-bd:#b3362b;
-  --tip-bg:#fef9ec;--tip-bd:#c2820a;
-  --upd-bg:#eff6ff;--upd-bd:#2563eb;
-  --ex-bg:#f5f3ff;--ex-bd:#5b4b8a;
-  --hook-bg:#f0fdfa;--hook-bd:#0f766e;
-  --code-bg:#edf2f6;
-  color-scheme:light
-}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]){
-  --bg:#0f1922;--card:#162431;--ink:#e8eef3;--mute:#9ab0c1;--line:#263b4d;
-  --acc:#7aa6c4;--acc2:#456882;--accink:#0d1720;
-  --ok:#7fd1a0;--okbg:#183829;--bad:#f09a90;--badbg:#421f1c;
-  --flg:#f09a36;--flgbg:rgba(240,154,54,.18);
-  --rule-bg:#1b2f40;--rule-bd:#6fa3c7;
-  --lay-bg:#152c23;--lay-bd:#52b788;
-  --mind-bg:#1c2d3b;--mind-bd:#7aa6c4;
-  --trap-bg:#331c1e;--trap-bd:#e57373;
-  --tip-bg:#332814;--tip-bd:#e6b450;
-  --upd-bg:#172740;--upd-bd:#60a5fa;
-  --ex-bg:#241f38;--ex-bd:#a78bfa;
-  --hook-bg:#142e2c;--hook-bd:#4fd1c5;
-  --code-bg:#1f3344;
-  color-scheme:dark
-}}
-:root[data-theme=dark]{
-  --bg:#0f1922;--card:#162431;--ink:#e8eef3;--mute:#9ab0c1;--line:#263b4d;
-  --acc:#7aa6c4;--acc2:#456882;--accink:#0d1720;
-  --ok:#7fd1a0;--okbg:#183829;--bad:#f09a90;--badbg:#421f1c;
-  --flg:#f09a36;--flgbg:rgba(240,154,54,.18);
-  --rule-bg:#1b2f40;--rule-bd:#6fa3c7;
-  --lay-bg:#152c23;--lay-bd:#52b788;
-  --mind-bg:#1c2d3b;--mind-bd:#7aa6c4;
-  --trap-bg:#331c1e;--trap-bd:#e57373;
-  --tip-bg:#332814;--tip-bd:#e6b450;
-  --upd-bg:#172740;--upd-bd:#60a5fa;
-  --ex-bg:#241f38;--ex-bd:#a78bfa;
-  --hook-bg:#142e2c;--hook-bd:#4fd1c5;
-  --code-bg:#1f3344;
-  color-scheme:dark
-}
-*{box-sizing:border-box}
-html,body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.58 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Georgia,serif}
-body{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CYU CPALE Reviewer</title>
+  <style>
+    :root {
+      --bg-primary: #0f1720;
+      --bg-secondary: #152230;
+      --bg-card: #1a2a3a;
+      --bg-hover: #213549;
+      --border: #2a4056;
+      --text-primary: #e8eef4;
+      --text-secondary: #9bb0c4;
+      --text-muted: #6e859c;
+      --accent: #1B3C53;
+      --accent-light: #456882;
+      --accent-bright: #5e89a8;
+      --danger: #b54848;
+      --danger-bg: rgba(181, 72, 72, 0.16);
+      --warn: #b58c48;
+      --warn-bg: rgba(181, 140, 72, 0.16);
+      --radius: 10px;
+      --shadow: 0 4px 16px rgba(0, 0, 0, 0.25);
+    }
 
-/* Frozen Top App Bar */
-.topbar{position:sticky;top:0;z-index:60;background:var(--bg);border-bottom:1px solid var(--line)}
-.topbar-in{max-width:1200px;margin:0 auto;padding:10px 16px;display:flex;justify-content:space-between;align-items:center;gap:12px}
-.brand{background:none;border:0;padding:4px 0;min-height:0;font-size:1.35rem;font-weight:800;color:var(--acc);text-align:left;letter-spacing:-.02em}
-.brand:hover{opacity:.85}
+    [data-theme="light"] {
+      --bg-primary: #f2f5f8;
+      --bg-secondary: #ffffff;
+      --bg-card: #ffffff;
+      --bg-hover: #e8eef4;
+      --border: #cdd8e2;
+      --text-primary: #142433;
+      --text-secondary: #3f586e;
+      --text-muted: #6b8194;
+      --accent: #1B3C53;
+      --accent-light: #456882;
+      --accent-bright: #2c5878;
+      --danger: #a83232;
+      --danger-bg: rgba(168, 50, 50, 0.1);
+      --warn: #946b1d;
+      --warn-bg: rgba(148, 107, 29, 0.1);
+      --shadow: 0 2px 10px rgba(27, 60, 83, 0.08);
+    }
 
-main{max-width:1200px;margin:0 auto;padding:14px 16px 28px}
-#app.narrow{max-width:780px;margin:0 auto}
-#app.wide{max-width:1200px;margin:0 auto}
-h1{font-size:1.5rem;margin:0}
-h2{font-size:1.15rem;margin:0 0 8px}
-button{font:inherit;cursor:pointer;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:10px;padding:9px 14px;min-height:42px}
-button.pri{background:var(--acc);color:var(--accink);border-color:var(--acc);font-weight:600}
-button:disabled{opacity:.5;cursor:default}
-button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin:12px 0}
-.grid{display:grid;gap:10px}
-.row{display:flex;gap:10px;align-items:center;justify-content:space-between}
-.mute{color:var(--mute);font-size:.9rem}
-.stm{margin:0 0 10px;padding:8px 10px;border-left:3px solid var(--line)}
-.ch{display:flex;gap:10px;text-align:left;width:100%;margin:8px 0;align-items:flex-start;transition:border-color .15s,background .15s}
-.ch b{min-width:1.4em}
-.ch.sel{border-color:var(--acc);box-shadow:inset 4px 0 0 var(--acc);background:var(--bg)}
-.ch.ok{background:var(--okbg);border-color:var(--ok);box-shadow:none}
-.ch.bad{background:var(--badbg);border-color:var(--bad);box-shadow:none}
-.sub-row{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-top:14px;padding-top:12px;border-top:1px solid var(--line)}
-.sub-row .right-acts{display:flex;gap:8px;align-items:center;margin-left:auto;flex-wrap:wrap}
-.sol{border-top:1px solid var(--line);margin-top:12px;padding-top:12px}
-.sol ul{padding-left:20px;margin:6px 0}
-.bar{height:6px;background:var(--line);border-radius:3px;margin:8px 0}
-.bar i{display:block;height:100%;background:var(--acc);border-radius:3px;transition:width .2s}
-.tw{overflow-x:auto;margin:10px 0}
-table{border-collapse:collapse;width:100%;margin:6px 0;font-size:.92rem}
-th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
-th{background:var(--bg);font-weight:700;color:var(--acc)}
-th.num,td.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
-th.ctr,td.ctr{text-align:center}
-.crumb{margin:0 0 8px}
-.tabs{display:flex;gap:8px;overflow-x:auto;padding:4px 0 10px;background:var(--bg);z-index:5}
-.tab{flex:none;min-height:38px;padding:6px 14px;border-radius:20px;font-weight:500}
-.tab.on{background:var(--acc);color:var(--accink);border-color:var(--acc);font-weight:600}
-.big{font-size:2.4rem;line-height:1;font-weight:bold}
-.sh{margin:18px 0 8px;color:var(--acc)}
-input[type=date]{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:8px}
+    * { box-sizing: border-box; margin: 0; padding: 0; }
 
-.wrap{display:grid;gap:16px;grid-template-columns:1fr}
-@media(min-width:820px){.wrap{grid-template-columns:290px 1fr;align-items:start}.side{position:sticky;top:74px}#tl,#ntl{max-height:calc(100vh - 220px)!important}}
-.side input[type=search]{width:100%;font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:9px 12px;margin-bottom:8px}
-#tl,#ntl{display:grid;gap:8px;overflow:auto;max-height:36vh;align-content:start}
-.tp{display:flex;gap:10px;align-items:center;text-align:left;width:100%}
-.tp.on{border-color:var(--acc);box-shadow:inset 4px 0 0 var(--acc);background:var(--rule-bg)}
-.badge{font:700 .7rem/1 system-ui,sans-serif;letter-spacing:.05em;padding:4px 8px;border:1px solid var(--line);border-radius:6px;color:var(--acc2);flex:none;background:var(--bg)}
-.badge.ok{background:var(--okbg);border-color:var(--ok);color:var(--ok)}
-.badge.bad{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
-.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:12px;margin:12px 0}
-.cards .card{margin:0}
-.act{display:flex;flex-direction:column;gap:4px;align-items:flex-start;text-align:left;padding:16px}
-.act:disabled{opacity:.5;cursor:default}
-.stat b{font-size:1.9rem;line-height:1.2}
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg-primary);
+      color: var(--text-primary);
+      line-height: 1.5;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
 
-/* ---------- Rich Markdown Reviewer Styles ---------- */
-.notes{font-size:.98rem;line-height:1.65;color:var(--ink)}
-.notes h1,.notes h2{font-size:1.35rem;margin:26px 0 10px;padding-bottom:6px;border-bottom:2px solid var(--acc);color:var(--acc);letter-spacing:-.01em}
-.notes h3{font-size:1.12rem;margin:22px 0 8px;color:var(--acc);padding:6px 10px;background:var(--rule-bg);border-left:4px solid var(--acc);border-radius:0 8px 8px 0}
-.notes h4{font-size:1rem;margin:16px 0 6px;color:var(--acc2)}
-.notes p{margin:8px 0}
-.notes ul,.notes ol{padding-left:22px;margin:8px 0}
-.notes li{margin:4px 0}
-.notes hr{border:0;border-top:1px dashed var(--line);margin:22px 0}
-.notes blockquote{margin:12px 0;padding:12px 14px;border-left:4px solid var(--acc2);background:var(--bg);border-radius:0 10px 10px 0}
-.notes blockquote p{margin:4px 0}
-.notes blockquote ul{margin:4px 0 2px}
-.notes pre.md-tree{margin:12px 0;padding:14px 16px;background:var(--bg);border:1px solid var(--line);border-radius:10px;overflow-x:auto;font:0.84rem/1.48 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:var(--ink);white-space:pre}
-.notes code{background:var(--code-bg);border:1px solid var(--line);border-radius:5px;padding:1px 5px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.86em;white-space:normal}
-.notes tr:nth-child(even) td{background:rgba(125,150,170,.05)}
+    /* Header & Top Nav */
+    header {
+      background: var(--bg-secondary);
+      border-bottom: 1px solid var(--border);
+      padding: 12px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+      position: sticky;
+      top: 0;
+      z-index: 50;
+    }
 
-/* Styled Callout Cards for [!RULE], [!LAYMAN], [!MINDSET], [!TRAP], [!TIP], [!UPDATE], [!EXAMPLE], [!HOOK] */
-.callout{margin:14px 0;padding:12px 15px;border-radius:10px;border:1px solid var(--line);border-left-width:5px}
-.callout-title{font:800 .76rem/1.2 system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;margin-bottom:6px;display:flex;align-items:center;gap:6px}
-.callout-body{font-size:.94rem;line-height:1.55}
-.callout-body p{margin:4px 0}
-.callout-body ul{margin:4px 0;padding-left:18px}
-.callout-body li{margin:3px 0}
-.c-rule{background:var(--rule-bg);border-color:var(--line);border-left-color:var(--rule-bd)}
-.c-rule .callout-title{color:var(--rule-bd)}
-.c-layman{background:var(--lay-bg);border-color:var(--line);border-left-color:var(--lay-bd)}
-.c-layman .callout-title{color:var(--lay-bd)}
-.c-mindset{background:var(--mind-bg);border-color:var(--line);border-left-color:var(--mind-bd)}
-.c-mindset .callout-title{color:var(--mind-bd)}
-.c-trap{background:var(--trap-bg);border-color:var(--line);border-left-color:var(--trap-bd)}
-.c-trap .callout-title{color:var(--trap-bd)}
-.c-tip{background:var(--tip-bg);border-color:var(--line);border-left-color:var(--tip-bd)}
-.c-tip .callout-title{color:var(--tip-bd)}
-.c-update{background:var(--upd-bg);border-color:var(--line);border-left-color:var(--upd-bd)}
-.c-update .callout-title{color:var(--upd-bd)}
-.c-example{background:var(--ex-bg);border-color:var(--line);border-left-color:var(--ex-bd)}
-.c-example .callout-title{color:var(--ex-bd)}
-.c-hook{background:var(--hook-bg);border-color:var(--line);border-left-color:var(--hook-bd)}
-.c-hook .callout-title{color:var(--hook-bd)}
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      font-size: 1.05rem;
+      letter-spacing: 0.3px;
+      color: var(--text-primary);
+    }
 
-/* ---------- Recall (Games) Styles ---------- */
-.fc-wrap{max-width:640px;margin:14px auto}
-.fc-card{background:var(--card);border:2px solid var(--acc2);border-radius:16px;padding:36px 24px;min-height:240px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;cursor:pointer;box-shadow:0 6px 20px rgba(0,0,0,.06);transition:transform .15s,border-color .15s}
-.fc-card:hover{border-color:var(--acc);transform:translateY(-2px)}
-.fc-side{font:700 .72rem/1 system-ui,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--mute);margin-bottom:14px}
-.fc-text{font-size:1.25rem;font-weight:700;color:var(--ink);line-height:1.45}
-.fc-ans{font-size:1.08rem;color:var(--acc);line-height:1.5}
-.io-btns{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:16px 0}
-.io-btns button{min-height:54px;font-size:1.1rem;font-weight:700}
+    .brand-badge {
+      background: var(--accent);
+      color: #fff;
+      padding: 4px 8px;
+      border-radius: 6px;
+      font-size: 0.78rem;
+      letter-spacing: 0.6px;
+    }
 
-.tools{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:8px 0}
-.tools .tab{min-height:38px;padding:6px 14px}
-.qa{position:relative;padding:4px var(--g) 20px}
-:root{--g:clamp(8px,2.5vw,24px)}
-.ik{position:absolute;left:0;top:0;pointer-events:none;touch-action:none;z-index:2}
-.pw{position:relative;margin:10px auto;padding:0 var(--g);max-width:1100px}
-.pc{display:block;width:100%;height:auto;background:#fff;box-shadow:0 1px 6px rgba(0,0,0,.35)}
+    nav.main-nav {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
 
-.pad-vp{position:relative;height:560px;min-height:460px;margin:10px 0;border:1px solid var(--line);border-radius:10px;background:var(--bg);overflow:hidden;touch-action:none}
-@media(min-width:820px){.pad-vp{height:calc(100vh - 265px);min-height:500px}}
-.padbox{position:relative;width:100%;height:100%;transform-origin:0 0;background:var(--bg);will-change:transform}
+    .nav-pill {
+      background: transparent;
+      border: 1px solid var(--border);
+      color: var(--text-secondary);
+      padding: 7px 16px;
+      border-radius: 999px;
+      font-size: 0.9rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
 
-.bars{display:flex;align-items:flex-end;gap:6px;height:110px}
-.bars div{flex:1;background:var(--acc);border-radius:4px 4px 0 0;min-height:2px}
-.bars.lab{height:auto;margin-top:4px}.bars.lab span{flex:1;text-align:center;font-size:.75rem;color:var(--mute)}
-.tr{display:grid;grid-template-columns:1fr 70px 60px 80px;gap:8px;padding:8px 0;border-top:1px solid var(--line);align-items:center}
-.qsplit{display:grid;gap:16px;grid-template-columns:1fr}
-.pad{display:none}.padon .pad{display:block}
-@media(min-width:820px){.padon{grid-template-columns:1fr 1fr}.padon .pad{position:sticky;top:74px;align-self:start}}
-.ik{pointer-events:none!important}
-.qa,.pw,.padbox{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
-.nav{display:flex;gap:8px;margin:4px 0 12px;overflow-x:auto;padding-bottom:2px}
+    .nav-pill:hover {
+      background: var(--bg-hover);
+      color: var(--text-primary);
+    }
 
-.tb{position:sticky;top:62px;z-index:30;display:flex;flex-wrap:wrap;gap:6px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:7px 10px;margin:8px 0;box-shadow:0 4px 16px rgba(0,0,0,.15)}
-.tbb{min-height:36px;padding:5px 11px;border-radius:10px;font-size:.88rem;display:inline-flex;align-items:center;gap:6px;font-family:system-ui,-apple-system,sans-serif}
-.tbb.on{background:var(--acc);color:var(--accink);border-color:var(--acc);font-weight:600}
-.dot{display:block;width:16px;height:16px;border-radius:50%;border:2px solid var(--mute)}
-.sep{width:1px;height:22px;background:var(--line);margin:0 2px}
-.pop{position:absolute;top:calc(100% + 6px);left:0;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;display:flex;flex-direction:column;gap:12px;z-index:40;box-shadow:0 10px 28px rgba(0,0,0,.3);min-width:250px}
-.pop[hidden]{display:none}
-.pop-lbl{font:700 .72rem/1 system-ui,sans-serif;text-transform:uppercase;letter-spacing:.06em;color:var(--mute)}
-.swr,.szr{display:flex;gap:9px;flex-wrap:wrap;align-items:center}
-.sw{width:32px;height:32px;min-height:0;padding:0;border-radius:50%;border:2.5px solid var(--line)}
-.sw.on{border-color:var(--ink);transform:scale(1.1)}
-.sz{width:40px;height:40px;min-height:0;padding:0;display:grid;place-items:center}
-.sz i{display:block;background:var(--ink);border-radius:50%}
-.sz.on{border-color:var(--acc);border-width:2px;background:var(--bg)}
+    .nav-pill.active {
+      background: var(--accent-light);
+      border-color: var(--accent-light);
+      color: #fff;
+    }
 
-.parent-ctx{margin:0 0 12px;padding:10px 12px;border-left:3.5px solid var(--acc);background:var(--bg);border-radius:0 8px 8px 0}
-.parent-lbl{font:700 .72rem/1 system-ui,sans-serif;text-transform:uppercase;letter-spacing:.06em;color:var(--mute);margin-bottom:6px}
-.qhdr{padding:14px 16px;margin-bottom:10px}
-.qhdr-top{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap}
-.qhdr-badges{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin-bottom:6px}
-.qhdr-title{font-size:1.15rem;font-weight:700;margin:0}
-.qhdr-sub{font-size:.88rem;color:var(--mute);margin-top:2px}
-.qgrid{display:flex;flex-wrap:wrap;gap:7px;padding:12px 0;margin:10px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.qnum{width:36px;height:36px;min-height:0;padding:0;border-radius:50%;font:600 .85rem/1 system-ui,-apple-system,sans-serif;display:inline-flex;align-items:center;justify-content:center;background:var(--bg);border:1.5px solid var(--line);color:var(--ink);position:relative;transition:transform .1s,border-color .15s}
-.qnum:hover{border-color:var(--acc)}
-.qnum.cur{border-color:var(--acc);box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--acc);font-weight:800}
-.qnum.ok{background:var(--okbg);border-color:var(--ok);color:var(--ok)}
-.qnum.bad{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
-.qnum.flg::after{content:'';position:absolute;top:-2px;right:-2px;width:9px;height:9px;border-radius:50%;background:var(--flg);border:1.5px solid var(--card)}
-.qmeta{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;font-size:.88rem;font-family:system-ui,-apple-system,sans-serif}
-.qmeta-left{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
-.flgbtn{min-height:32px;padding:4px 10px;font-size:.82rem;border-radius:8px;display:inline-flex;align-items:center;gap:5px}
-.flgbtn.on{background:var(--flgbg);border-color:var(--flg);color:var(--flg);font-weight:600}
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
 
-.res-hero{border-width:2px;text-align:center;padding:24px 18px}
-.res-hero.pass{border-color:var(--ok);background:var(--okbg)}
-.res-hero.fail{border-color:var(--bad);background:var(--badbg)}
-.res-badge{display:inline-block;font:800 .85rem/1 system-ui,sans-serif;letter-spacing:.12em;padding:7px 16px;border-radius:99px;margin-bottom:10px}
-.res-hero.pass .res-badge{background:var(--ok);color:#fff}
-.res-hero.fail .res-badge{background:var(--bad);color:#fff}
-.res-score{font-size:2.6rem;font-weight:700;line-height:1.1;margin:4px 0}
-.res-list{display:grid;gap:6px;margin-top:8px}
-.res-row{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);font-size:.9rem}
+    .btn {
+      background: var(--accent);
+      color: #fff;
+      border: 1px solid transparent;
+      padding: 7px 14px;
+      border-radius: 8px;
+      font-size: 0.86rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
 
-.dash-wrap{max-width:860px;margin:0 auto}
-.dash-hero{margin-bottom:20px}
-.dash-kicker{letter-spacing:.08em;font-size:.78rem;font-weight:700;color:var(--mute);text-transform:uppercase}
-.dash-title{font-size:1.85rem;margin:4px 0 6px}
-.dash-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin:16px 0}
-.dash-card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;display:flex;flex-direction:column;justify-content:space-between;gap:12px}
-.dash-card-label{font-size:.85rem;text-transform:uppercase;letter-spacing:.06em;color:var(--mute);font-weight:700}
-.dash-card-val{font-size:2.3rem;font-weight:700;line-height:1.1;color:var(--ink)}
-.dash-card-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;padding-top:10px;border-top:1px solid var(--line)}
+    .btn:hover { background: var(--accent-light); }
 
-.note-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px;margin:14px 0}
-.note-card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;display:flex;flex-direction:column;justify-content:space-between;gap:12px;transition:border-color .15s}
-.note-card:hover{border-color:var(--acc)}
-.note-card-top{display:flex;align-items:flex-start;justify-content:space-between;gap:8px}
-.note-card-title{font-size:1.05rem;font-weight:700;line-height:1.35;margin:4px 0 2px}
-.note-tag{font:700 .7rem/1 system-ui,sans-serif;letter-spacing:.05em;padding:4px 8px;border-radius:6px;background:var(--bg);border:1px solid var(--line);color:var(--mute);text-transform:uppercase}
-.note-tag.pdf{border-color:var(--bad);color:var(--bad)}
-.note-tag.md{border-color:var(--ok);color:var(--ok)}
-.note-card-actions{display:flex;gap:8px;margin-top:4px}
-.note-card-actions button{flex:1;min-height:40px;padding:8px 12px;font-size:.92rem}
+    .btn-outline {
+      background: transparent;
+      color: var(--text-primary);
+      border: 1px solid var(--border);
+    }
 
-.sets{grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
-.setc{display:flex;flex-direction:column;justify-content:space-between;gap:8px}
-.setc b{display:block;font-size:1.05rem}
-.setc .row{gap:8px;margin-top:6px;flex-wrap:wrap}
-.setc .row button{flex:1;min-width:90px}
-.set-prog{font-size:.82rem;color:var(--flg);font-weight:600;margin-top:2px}
-.set-tries{font-size:.8rem;color:var(--mute);font-family:system-ui,-apple-system,sans-serif;margin-top:2px}
+    .btn-outline:hover { background: var(--bg-hover); }
 
-.sx{border:1px solid var(--line);border-radius:10px;margin:10px 0;background:var(--bg)}
-.sx>summary{cursor:pointer;padding:12px 14px;font-weight:bold;list-style:none;display:flex;justify-content:space-between;align-items:center}
-.sx>summary::-webkit-details-marker{display:none}
-.sx>summary::after{content:'+';color:var(--mute);font-size:1.3rem}
-.sx[open]>summary::after{content:'\2212'}
-.sx .sb{padding:0 14px 12px}.sb p{margin:6px 0}.sb ul{padding-left:20px;margin:6px 0}.sb li{margin:5px 0}
-table.stm,table.ex{width:100%}
-.stm caption,.ex caption{text-align:left;font-weight:bold;padding:6px 0}
-.stm .num,.ex .num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
-.stm .how{color:var(--mute);font-size:.88rem}
-.k-head td{font-weight:700;background:var(--card)}
-.k-sub td{font-weight:700;border-top:1px solid var(--ink)}
-.k-total td{font-weight:700;border-top:1px solid var(--ink);border-bottom:3px double var(--ink)}
-.stp{padding-left:22px}.stp li{margin:10px 0}
-.led{margin:6px 0;border-left:3px solid var(--line);padding-left:10px}
-.lr{display:grid;grid-template-columns:22px 1fr auto;gap:6px;font-size:.92rem}
-.lr.res{font-weight:700;border-top:1px solid var(--line);margin-top:3px;padding-top:3px}
-.why{padding:8px 0;border-top:1px solid var(--line)}.why:first-child{border-top:0}
-code{background:var(--code-bg);border:1px solid var(--line);border-radius:6px;padding:1px 6px;font-family:ui-monospace,Menlo,monospace;font-size:.88em;white-space:nowrap}
-.flag{margin:10px 0;padding:10px 12px;border:1px solid #d9822b;border-radius:8px;background:rgba(240,138,36,.14)}
-</style></head>
+    .btn-sm { padding: 5px 11px; font-size: 0.8rem; }
+
+    /* Main Container */
+    main {
+      flex: 1;
+      width: 100%;
+      max-width: 1320px;
+      margin: 0 auto;
+      padding: 20px;
+    }
+
+    .view { display: none; }
+    .view.active { display: block; }
+
+    /* Subject Tabs */
+    .subject-tabs {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 12px;
+    }
+
+    .subj-tab {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      color: var(--text-secondary);
+      padding: 6px 14px;
+      border-radius: 8px;
+      font-size: 0.86rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .subj-tab:hover { background: var(--bg-hover); color: var(--text-primary); }
+    .subj-tab.active {
+      background: var(--accent);
+      border-color: var(--accent-bright);
+      color: #fff;
+    }
+
+    /* Two-column Workspace (Sidebar + Content) */
+    .workspace {
+      display: grid;
+      grid-template-columns: 260px 1fr;
+      gap: 18px;
+      align-items: start;
+    }
+
+    @media (max-width: 820px) {
+      .workspace { grid-template-columns: 1fr; }
+    }
+
+    .sidebar {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 14px;
+      box-shadow: var(--shadow);
+    }
+
+    .sidebar-title {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      color: var(--text-muted);
+      margin-bottom: 10px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .topic-list {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      list-style: none;
+    }
+
+    .topic-item {
+      padding: 8px 11px;
+      border-radius: 7px;
+      font-size: 0.88rem;
+      color: var(--text-secondary);
+      cursor: pointer;
+      transition: all 0.15s ease;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .topic-item:hover { background: var(--bg-hover); color: var(--text-primary); }
+    .topic-item.active {
+      background: var(--accent);
+      color: #fff;
+      font-weight: 500;
+    }
+
+    .topic-badge {
+      font-size: 0.72rem;
+      background: rgba(255,255,255,0.1);
+      padding: 2px 6px;
+      border-radius: 999px;
+      color: inherit;
+    }
+
+    .content-panel {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px;
+      box-shadow: var(--shadow);
+      min-height: 420px;
+    }
+
+    .empty-state {
+      text-align: center;
+      padding: 48px 20px;
+      color: var(--text-muted);
+    }
+
+    .empty-state h3 {
+      color: var(--text-primary);
+      margin-bottom: 8px;
+    }
+
+    /* Cards Grid */
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 14px;
+      margin-top: 16px;
+    }
+
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .card-tag {
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.9px;
+      color: var(--accent-bright);
+      font-weight: 700;
+      background: rgba(69, 104, 130, 0.18);
+      align-self: flex-start;
+      padding: 3px 8px;
+      border-radius: 5px;
+    }
+
+    .card h3 { font-size: 1.02rem; }
+    .card p { font-size: 0.87rem; color: var(--text-secondary); flex: 1; }
+
+    /* Markdown Note Styling */
+    .md-render h1 { font-size: 1.55rem; margin-bottom: 12px; border-bottom: 1px solid var(--border); padding-bottom: 8px; }
+    .md-render h2 { font-size: 1.2rem; margin: 20px 0 10px; color: var(--accent-bright); }
+    .md-render h3 { font-size: 1.02rem; margin: 14px 0 6px; }
+    .md-render p { margin-bottom: 10px; color: var(--text-primary); }
+    .md-render ul, .md-render ol { margin: 8px 0 12px 22px; }
+    .md-render li { margin-bottom: 4px; }
+    .md-render table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 0.88rem; }
+    .md-render th, .md-render td { border: 1px solid var(--border); padding: 8px 10px; text-align: left; }
+    .md-render th { background: var(--bg-card); color: var(--text-primary); }
+    .md-render pre { background: var(--bg-primary); border: 1px solid var(--border); padding: 12px; border-radius: 8px; overflow-x: auto; margin: 10px 0; }
+    .md-render code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.85em; }
+    .md-render hr { border: none; border-top: 1px solid var(--border); margin: 18px 0; }
+
+    .callout {
+      border-left: 4px solid var(--accent-light);
+      background: var(--bg-card);
+      padding: 12px 14px;
+      border-radius: 0 8px 8px 0;
+      margin: 12px 0;
+    }
+    .callout-title {
+      font-weight: 700;
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-bottom: 4px;
+      color: var(--accent-bright);
+    }
+    .callout.trap { border-left-color: var(--danger); }
+    .callout.trap .callout-title { color: #df7777; }
+    .callout.warn, .callout.update { border-left-color: var(--warn); }
+    .callout.warn .callout-title, .callout.update .callout-title { color: #dfb877; }
+
+    /* Recall Game Arena */
+    .game-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 16px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border);
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .flashcard-box {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      min-height: 220px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 28px;
+      text-align: center;
+      cursor: pointer;
+      transition: transform 0.15s ease, border-color 0.15s ease;
+      margin: 16px 0;
+    }
+
+    .flashcard-box:hover { border-color: var(--accent-bright); }
+    .flashcard-label { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 1px; color: var(--text-muted); margin-bottom: 10px; }
+    .flashcard-text { font-size: 1.18rem; font-weight: 500; }
+
+    .game-controls {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    /* IN or OUT Game */
+    .inout-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 28px;
+      text-align: center;
+      margin: 16px 0;
+    }
+    .inout-item { font-size: 1.2rem; font-weight: 600; margin-bottom: 20px; }
+    .inout-buttons { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+    .inout-btn {
+      padding: 12px 32px;
+      font-size: 1rem;
+      font-weight: 700;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      cursor: pointer;
+      background: var(--bg-secondary);
+      color: var(--text-primary);
+      transition: all 0.15s ease;
+    }
+    .inout-btn:hover { background: var(--accent-light); color: #fff; border-color: var(--accent-light); }
+    .inout-feedback {
+      margin-top: 18px;
+      padding: 12px 16px;
+      border-radius: 8px;
+      background: var(--bg-secondary);
+      border: 1px solid var(--border);
+      text-align: left;
+      font-size: 0.92rem;
+    }
+
+    /* Matching Game */
+    .match-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      margin: 16px 0;
+    }
+    @media (max-width: 640px) {
+      .match-grid { grid-template-columns: 1fr; }
+    }
+    .match-col { display: flex; flex-direction: column; gap: 8px; }
+    .match-btn {
+      text-align: left;
+      padding: 11px 14px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--bg-card);
+      color: var(--text-primary);
+      cursor: pointer;
+      font-size: 0.88rem;
+      transition: all 0.15s ease;
+    }
+    .match-btn:hover:not(:disabled) { border-color: var(--accent-bright); background: var(--bg-hover); }
+    .match-btn.selected { border-color: var(--accent-bright); background: var(--accent); color: #fff; }
+    .match-btn.matched { opacity: 0.45; border-style: dashed; cursor: default; }
+    .match-btn.wrong { border-color: var(--danger); background: var(--danger-bg); }
+
+    /* Stats / Dashboard */
+    .stats-row {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 14px;
+      margin-bottom: 20px;
+    }
+    .stat-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px;
+    }
+    .stat-label { font-size: 0.78rem; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.6px; }
+    .stat-value { font-size: 1.5rem; font-weight: 700; margin-top: 4px; color: var(--text-primary); }
+
+    .status-bar {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      margin-top: 10px;
+    }
+  </style>
+</head>
 <body>
-<header class="topbar">
-  <div class="topbar-in">
-    <button class="brand" id="brand" aria-label="Go to Dashboard">CYU CPALE Reviewer</button>
-    <button id="theme" aria-label="Toggle dark mode">Dark / light</button>
-  </div>
-</header>
-<main>
-<div id="app"><p class="mute">Loading questions…</p></div>
-</main>
-<script>
-const app=document.getElementById('app');
-let C={subjects:[]},P={},cache={};
-try{P=JSON.parse(localStorage.getItem('cpale-progress')||'{}')}catch(e){}
-const save=()=>{try{localStorage.setItem('cpale-progress',JSON.stringify(P))}catch(e){}};
-const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
-const wrongIds=()=>Object.keys(P).filter(k=>P[k].last===false);
-const get=async(p,json)=>{if(cache[p])return cache[p];const r=await fetch('data/'+p);if(!r.ok)throw new Error(p);return cache[p]=json?await r.json():await r.text()};
+  <header>
+    <div class="brand">
+      <span class="brand-badge">CYU</span>
+      <span>CPALE Reviewer</span>
+    </div>
 
-function adapt(x){
-  const pid=x.parent_id||x.parentId||x.parent||x.group_id||null;
-  const ctx=x.context||x.shared_context||x.scenario||null;
-  if(!Array.isArray(x.options)){
-    return{...x,parent_id:pid,parent_ctx:ctx};
-  }
-  const L='ABCDEFGH',e={};
-  String(x.explanation||'').replace(/\*\*(.+?)\*\*:\s*([\s\S]*?)(?=\n\n\*\*|$)/g,(m,k,v)=>{e[k.trim().toLowerCase()]=v.trim();return m});
-  const s=x.solution||{},v=s.visual||{},tb=s.tables||[],bl=v.blocks||[],why={};
-  tb.forEach(t=>{if(/wrong choice/i.test(t.title))t.rows.forEach(r=>why[r[0]]=r[2])});
-  const steps=bl.length?bl.map((b,i)=>({title:b.title,lines:(b.lines||[]).map(l=>({label:l.label,value:l.value,op:l.op})),result:b.result,text:v.steps&&v.steps.length===bl.length?v.steps[i].text:undefined})):(v.steps||[]);
-  const tech=tb.find(t=>/technique/i.test(t.title));
-  return{id:x.id,parent_id:pid,parent_ctx:ctx,topic:x.subtopic||x.subject,q:x.scenario_text||'',exhibit:x.financial_statement||null,adjustments:x.adjustments||null,ask:x.question,
-    choices:Object.fromEntries(x.options.map((o,i)=>[L[i],o])),answer:L[x.correctIndex],
-    solution:{rationale:[e['concept'],e['why this answer']].filter(Boolean),steps,why,technique:tech?{title:tech.title,headers:tech.headers,rows:tech.rows}:null,
-      traps:e['exam trap']?[e['exam trap']]:[],tips:String(x.tips||'').split('\n').filter(l=>l.startsWith('- ')).map(l=>l.slice(2)).concat(x.reminder?[x.reminder]:[])}};
-}
+    <nav class="main-nav">
+      <button class="nav-pill active" data-view="dashboard">Dashboard</button>
+      <button class="nav-pill" data-view="quiz">Quiz</button>
+      <button class="nav-pill" data-view="notes">Notes</button>
+      <button class="nav-pill" data-view="recall">Recall</button>
+      <button class="nav-pill" data-view="analytics">Analytics</button>
+    </nav>
 
-const gh=()=>{const m=location.hostname.match(/^(.+)\.github\.io$/),r=location.pathname.split('/')[1];return m&&r?{o:m[1],r}:null};
-let treeP;
-const treePaths=()=>treeP||(treeP=(async()=>{
-  const g=gh();if(!g)return[];
-  try{const c=JSON.parse(localStorage.getItem('cpale-tree')||'null');if(c&&Date.now()-c.t<12e4)return c.p}catch(e){}
-  for(const ref of['main','HEAD']){
-    try{const r=await fetch(`https://api.github.com/repos/${g.o}/${g.r}/git/trees/${ref}?recursive=1`);if(!r.ok)continue;
-      const j=await r.json(),p=(j.tree||[]).filter(x=>x.type==='blob'&&x.path.startsWith('data/')).map(x=>x.path.slice(5));
-      try{localStorage.setItem('cpale-tree',JSON.stringify({t:Date.now(),p}))}catch(e){}return p}catch(e){}}
-  try{const c=JSON.parse(localStorage.getItem('cpale-tree')||'null');if(c)return c.p}catch(e){}
-  return[];
-})());
+    <div class="header-actions">
+      <button class="btn btn-outline btn-sm" id="rescanBtn" title="Fetch fresh file list from GitHub">Rescan GitHub</button>
+      <button class="btn btn-outline btn-sm" id="themeBtn">Light Mode</button>
+    </div>
+  </header>
 
-let precacheStarted=false;
-async function silentPrecacheAll(){
-  if(precacheStarted||!navigator.onLine)return;
-  precacheStarted=true;
-  try{
-    const paths=await treePaths();
-    if(!paths.length)return;
-    const urls=paths.filter(p=>/\.(json|md|pdf)$/i.test(p)).map(p=>'data/'+p);
-    if(navigator.serviceWorker&&navigator.serviceWorker.controller){
-      navigator.serviceWorker.controller.postMessage({type:'PRECACHE_URLS',urls});
+  <main>
+    <!-- DASHBOARD -->
+    <section id="view-dashboard" class="view active">
+      <div class="stats-row">
+        <div class="stat-card">
+          <div class="stat-label">Target Exam</div>
+          <div class="stat-value" id="countdownVal">Oct 2027</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">Quiz Files</div>
+          <div class="stat-value" id="statQuizCount">0</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">Note (.md) Files</div>
+          <div class="stat-value" id="statNoteCount">0</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">Recall-Ready Topics</div>
+          <div class="stat-value" id="statRecallCount">0</div>
+        </div>
+      </div>
+
+      <div class="content-panel">
+        <h2>Repository Connection</h2>
+        <p style="color: var(--text-secondary); margin: 8px 0 14px;">
+          All <strong>Quiz</strong>, <strong>Notes</strong>, and <strong>Recall</strong> content loads dynamically from your GitHub repository using a uniform slug structure (<code>data/&lt;subject&gt;/&lt;topic-slug&gt;/</code> and <code>data/notes/&lt;subject&gt;/&lt;topic-slug&gt;/</code>). Paths with spaces or hyphens are both URL-encoded safely.
+        </p>
+        <div style="display:flex; gap:10px; flex-wrap:wrap; align-items:center;">
+          <input id="repoInput" type="text" value="ChrisAnthonyYu/CYU-CPALE-Reviewer"
+            style="background:var(--bg-card); border:1px solid var(--border); color:var(--text-primary); padding:8px 12px; border-radius:8px; width:300px; font-size:0.88rem;" />
+          <input id="branchInput" type="text" value="main"
+            style="background:var(--bg-card); border:1px solid var(--border); color:var(--text-primary); padding:8px 12px; border-radius:8px; width:100px; font-size:0.88rem;" />
+          <button class="btn" id="saveRepoBtn">Save &amp; Rescan</button>
+        </div>
+        <div class="status-bar" id="scanStatus">Ready.</div>
+      </div>
+    </section>
+
+    <!-- QUIZ (renamed from Study) -->
+    <section id="view-quiz" class="view">
+      <div class="subject-tabs" id="quizSubjects"></div>
+      <div class="workspace">
+        <aside class="sidebar">
+          <div class="sidebar-title">
+            <span>Topics</span>
+            <span id="quizTopicCount">0</span>
+          </div>
+          <ul class="topic-list" id="quizTopicList"></ul>
+        </aside>
+        <div class="content-panel" id="quizContent">
+          <div class="empty-state">
+            <h3>Select a Subject &amp; Topic</h3>
+            <p>Choose a topic on the left to load its Quiz JSON sets from <code>data/&lt;subject&gt;/&lt;topic&gt;/</code>.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- NOTES -->
+    <section id="view-notes" class="view">
+      <div class="subject-tabs" id="notesSubjects"></div>
+      <div class="workspace">
+        <aside class="sidebar">
+          <div class="sidebar-title">
+            <span>Note Topics</span>
+            <span id="notesTopicCount">0</span>
+          </div>
+          <ul class="topic-list" id="notesTopicList"></ul>
+        </aside>
+        <div class="content-panel" id="notesContent">
+          <div class="empty-state">
+            <h3>Select a Note Topic</h3>
+            <p>Choose a Markdown note from <code>data/notes/&lt;subject&gt;/&lt;topic&gt;/*.md</code> to read it.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- RECALL (100% Dynamic from .md files — ZERO hardcoded decks) -->
+    <section id="view-recall" class="view">
+      <div class="subject-tabs" id="recallSubjects"></div>
+      <div class="workspace">
+        <aside class="sidebar">
+          <div class="sidebar-title">
+            <span>Recall Topics</span>
+            <span id="recallTopicCount">0</span>
+          </div>
+          <ul class="topic-list" id="recallTopicList"></ul>
+        </aside>
+        <div class="content-panel" id="recallContent">
+          <div class="empty-state">
+            <h3>Recall · Dynamic Study Games</h3>
+            <p>Select a topic on the left. Games auto-load from your Markdown tables (<code>## Flashcards</code>, <code>## IN or OUT</code>, and <code>## Matching</code>) inside <code>data/notes/&lt;subject&gt;/&lt;topic&gt;/*.md</code>.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ANALYTICS -->
+    <section id="view-analytics" class="view">
+      <div class="content-panel">
+        <h2>Session Analytics</h2>
+        <p style="color:var(--text-secondary); margin-top:8px;">
+          Your completed Recall drill scores and Quiz results are saved locally in your browser.
+        </p>
+        <div id="analyticsBody" style="margin-top:16px;"></div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    const SUBJECTS = [
+      { id: "far", label: "FAR" },
+      { id: "afar", label: "AFAR" },
+      { id: "mas", label: "MAS" },
+      { id: "aud", label: "AUD" },
+      { id: "tax", label: "TAX" },
+      { id: "rfbt", label: "RFBT" }
+    ];
+
+    const state = {
+      repo: localStorage.getItem("cyu_repo") || "ChrisAnthonyYu/CYU-CPALE-Reviewer",
+      branch: localStorage.getItem("cyu_branch") || "main",
+      tree: [],
+      activeView: "dashboard",
+      quizSubj: "far",
+      notesSubj: "tax",
+      recallSubj: "tax",
+      activeNotePath: null,
+      activeRecallPath: null,
+      parsedRecall: { flashcards: [], inout: [], matching: [] },
+      recallGame: null,
+      history: JSON.parse(localStorage.getItem("cyu_recall_history") || "[]")
+    };
+
+    // Safely URL-encode every path segment (supports both hyphens and spaces)
+    function encodePath(path) {
+      return path.split("/").map(seg => encodeURIComponent(seg)).join("/");
     }
-    if('caches' in window){
-      const c=await caches.open('cpale-v7');
-      for(const u of urls){
-        try{const hit=await c.match(u);if(!hit){const r=await fetch(u);if(r.ok)await c.put(u,r.clone());}}catch(e){}
-      }
+
+    function slugToTitle(slug) {
+      return slug
+        .replace(/\.md$/i, "")
+        .replace(/\.json$/i, "")
+        .replace(/[-_]+/g, " ")
+        .replace(/\w/g, c => c.toUpperCase());
     }
-  }catch(e){}
-}
 
-const slugify=s=>String(s||'').toLowerCase().trim().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
-const ACRONYMS={ppe:'PPE',hoba:'HOBA',pfrs:'PFRS',pas:'PAS',ifrs:'IFRS',ias:'IAS',vat:'VAT',cgt:'CGT',fwt:'FWT',dst:'DST',opt:'OPT',bir:'BIR',sec:'SEC',bsp:'BSP',aml:'AML',amla:'AMLA',pdic:'PDIC',ip:'IP',frcp:'FRCP',obl:'Obligations',far:'FAR',afar:'AFAR',mas:'MAS',at:'AT',tax:'TAX',rfbt:'RFBT',sme:'SME',smes:'SMEs',oci:'OCI',eps:'EPS',nrv:'NRV',lcm:'LCM',cogs:'COGS',ar:'AR',ap:'AP',nr:'NR',np:'NP',jv:'JV',bo:'BO',ho:'HO'};
-const prettyTopicName=slug=>slug.split(/[-_\s]+/).filter(Boolean).map(w=>{const lw=w.toLowerCase();return ACRONYMS[lw]||(w.charAt(0).toUpperCase()+w.slice(1))}).join(' ');
-const prettyG=s=>s.split('/').map(x=>prettyTopicName(x)).join(' › ');
-
-async function syncCatalogFolders(){
-  const paths=await treePaths();
-  if(!paths.length)return C;
-  if(!C||!Array.isArray(C.subjects))C={subjects:[]};
-  const bySub=Object.fromEntries(C.subjects.map(s=>[s.id.toLowerCase(),s]));
-  const topicMap={};
-  paths.forEach(p=>{
-    if(!/\.json$/i.test(p))return;
-    if(/^notes\//i.test(p))return;
-    const parts=p.split('/');
-    if(parts.length<3)return;
-    const subId=parts[0].toLowerCase();
-    const folderName=parts[1];
-    if(!bySub[subId])return;
-    const dir=`${parts[0]}/${folderName}`;
-    const key=`${subId}::${dir.toLowerCase()}`;
-    if(!topicMap[key])topicMap[key]={sub:bySub[subId],subId,folderName,dir};
-  });
-  Object.values(topicMap).forEach(({sub,folderName,dir})=>{
-    if(!Array.isArray(sub.topics))sub.topics=[];
-    const folderSlug=slugify(folderName);
-    const exists=sub.topics.some(t=>{
-      const tDir=topicDir(t);
-      return(tDir&&tDir.toLowerCase()===dir.toLowerCase())||slugify(t.id)===folderSlug||slugify(t.name)===folderSlug;
-    });
-    if(!exists){
-      sub.topics.push({id:folderSlug||folderName.toLowerCase(),name:prettyTopicName(folderName),dir:dir});
+    function normalizeSubj(s) {
+      return (s || "").toLowerCase().trim();
     }
-  });
-  return C;
-}
 
-const topicDir=t=>t.dir||((t.quiz&&t.quiz[0])||(t.notes&&[].concat(t.notes)[0])||'').split('/').slice(0,-1).join('/');
-const quizFiles=async t=>{const l=[...(t.quiz||[])],dir=topicDir(t);
-  if(dir)(await treePaths()).filter(p=>p.startsWith(dir+'/')&&/\.json$/i.test(p)&&!l.includes(p)).sort((x,y)=>x.localeCompare(y,undefined,{numeric:true})).forEach(p=>l.push(p));
-  return l};
+    async function fetchRepoTree(force = false) {
+      const statusEl = document.getElementById("scanStatus");
+      statusEl.textContent = "Scanning GitHub repository...";
 
-function resolveParents(rawArr){
-  const byId=Object.fromEntries(rawArr.map(q=>[q.id,q]));
-  const norm=s=>String(s||'').replace(/\s+/g,' ').trim();
-  const extractEntity=txt=>{
-    const m=String(txt||'').match(/Using the same\s+([A-Z0-9][A-Za-z0-9&.,'’\-\s]{1,45}?)\s+(?:data|information|facts|scenario|figures)/i);
-    return m?m[1].trim().toLowerCase():null;
-  };
-  return rawArr.map((q,idx)=>{
-    const x={...q};let p=null;
-    if(x.parent_id&&byId[x.parent_id]){p=byId[x.parent_id];}
-    else if(!x.parent_id){
-      const ent=extractEntity(x.q)||extractEntity(x.ask);
-      if(ent){
-        for(let j=idx-1;j>=0;j--){
-          const cand=rawArr[j],candText=(cand.q||'')+' '+(cand.parent_ctx||'');
-          if(candText.toLowerCase().includes(ent)&&cand.q&&cand.q.length>40){p=cand;break;}
+      if (!force) {
+        const cached = localStorage.getItem("cyu_tree_cache");
+        if (cached) {
+          try {
+            state.tree = JSON.parse(cached);
+            updateDashboardStats();
+            renderAllSidebars();
+            statusEl.textContent = `Loaded ${state.tree.length} cached files. Click Rescan GitHub for newly pushed files.`;
+            return;
+          } catch (e) {}
         }
       }
-    }
-    if(p){
-      const pBody=norm(p.q),cBody=norm(x.q);
-      if(pBody&&(!cBody||!cBody.includes(pBody.slice(0,40))))x.parent_q=p.q;
-      if(!x.exhibit&&p.exhibit)x.exhibit=p.exhibit;
-      if(!x.adjustments&&p.adjustments)x.adjustments=p.adjustments;
-      if(!x.statements&&p.statements)x.statements=p.statements;
-    }
-    return x;
-  });
-}
 
-const loadQ=async(t,subId='')=>{const o=[];o.bad=[];o.sets=[];const dir=topicDir(t);
-  for(const f of await quizFiles(t)){
-    try{const d=await get(f,true),raw=Array.isArray(d)?d:d.questions,title=d.title||prettyTopicName(f.split('/').pop().replace(/\.json$/,''));
-      if(!Array.isArray(raw))throw 0;
-      const arr=resolveParents(raw.map(adapt));
-      const rel=dir&&f.startsWith(dir+'/')?f.slice(dir.length+1):f.split('/').pop(),group=rel.split('/').slice(0,-1).join('/'),set={file:f,title,group,sub:subId,topicName:t.name,qs:[]};
-      arr.forEach(q=>{const x={...q,set:title,file:f,group,sub:subId||f.split('/')[0],topicName:t.name};o.push(x);set.qs.push(x)});o.sets.push(set)}
-    catch(e){o.bad.push(f.split('/').slice(-2).join('/'))}}
-  return o};
-const btn=(id,txt,cls)=>`<button ${cls?`class="${cls}"`:''} id="${id}">${txt}</button>`;
-const on=(id,f)=>{const e=document.getElementById(id);if(e)e.onclick=f};
-
-document.getElementById('theme').onclick=()=>{
-  const r=document.documentElement,dark=matchMedia('(prefers-color-scheme:dark)').matches;
-  r.dataset.theme=(r.dataset.theme||(dark?'dark':'light'))==='dark'?'light':'dark';
-  try{localStorage.setItem('cpale-theme',r.dataset.theme)}catch(e){}
-};
-try{const t=localStorage.getItem('cpale-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}
-
-document.getElementById('brand').onclick=()=>{
-  put('cpale-sessions',SESSIONS);put('cpale-ink',INK);put('cpale-flags',FLAGS);put('cpale-attempts',ATTEMPTS);
-  view='dash';home();
-};
-
-/* ---------- Rich Markdown Parser with Callout Cards & ASCII Diagrams ---------- */
-const esc=s=>String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
-const inl=s=>esc(s).replace(/`([^`]+)`/g,'<code>$1</code>').replace(/\*\*([^*]+)\*\*/g,'<b>$1</b>').replace(/\*([^*]+)\*/g,'<em>$1</em>');
-
-const CALLOUT_META={
-  RULE:{cls:'c-rule',label:'The Codal / Rule'},
-  LAYMAN:{cls:'c-layman',label:'In Plain Words (Layman)'},
-  MINDSET:{cls:'c-mindset',label:'Mindset'},
-  TRAP:{cls:'c-trap',label:'Board Exam Trap'},
-  TIP:{cls:'c-tip',label:'How to Tackle It / Tip'},
-  UPDATE:{cls:'c-update',label:'2026–27 Update'},
-  EXAMPLE:{cls:'c-example',label:'Worked Example'},
-  HOOK:{cls:'c-hook',label:'Memory Hook'}
-};
-
-function renderMdBlocks(lines){
-  const o=[];let i=0,m;
-  while(i<lines.length){
-    const l=lines[i];
-    // Fenced code / ASCII mind maps / flowcharts
-    if(l.trim().startsWith('```')){
-      i++;const buf=[];
-      while(i<lines.length&&!lines[i].trim().startsWith('```')){buf.push(lines[i++])}
-      i++;
-      o.push(`<pre class="md-tree">${esc(buf.join('\n'))}</pre>`);
-      continue;
-    }
-    // Horizontal rule
-    if(/^\s*---+\s*$/.test(l)){o.push('<hr>');i++;continue;}
-    // Blockquote / Callout cards (> [!TYPE] Optional Title)
-    if(l.trimStart().startsWith('>')){
-      const bq=[];
-      while(i<lines.length&&lines[i].trimStart().startsWith('>')){
-        bq.push(lines[i++].replace(/^\s*>\s?/,''));
-      }
-      const first=bq[0]||'';
-      const cm=first.match(/^\[!([A-Z]+)\]\s*(.*)$/);
-      if(cm&&CALLOUT_META[cm[1]]){
-        const meta=CALLOUT_META[cm[1]];
-        const title=cm[2].trim()||meta.label;
-        const body=renderMdBlocks(bq.slice(1));
-        o.push(`<div class="callout ${meta.cls}"><div class="callout-title">${inl(title)}</div><div class="callout-body">${body}</div></div>`);
-      }else{
-        o.push(`<blockquote>${renderMdBlocks(bq)}</blockquote>`);
-      }
-      continue;
-    }
-    // Markdown Tables with column alignment (---: right, :---: center)
-    if(l.trimStart().startsWith('|')){
-      const r=[];while(i<lines.length&&lines[i].trimStart().startsWith('|'))r.push(lines[i++]);
-      const cells=x=>x.trim().replace(/^\||\|$/g,'').split('|').map(c=>c.trim());
-      const head=cells(r[0]);
-      let align=[];let bodyStart=1;
-      if(r[1]&&/^[\s|:\-]+$/.test(r[1])){
-        align=cells(r[1]).map(c=>c.startsWith(':')&&c.endsWith(':')?'ctr':(c.endsWith(':')?'num':''));
-        bodyStart=2;
-      }
-      const th=head.map((c,idx)=>`<th${align[idx]?` class="${align[idx]}"`:''}>${inl(c)}</th>`).join('');
-      const trs=r.slice(bodyStart).map(row=>'<tr>'+cells(row).map((c,idx)=>`<td${align[idx]?` class="${align[idx]}"`:''}>${inl(c)}</td>`).join('')+'</tr>').join('');
-      o.push(`<div class="tw"><table><thead><tr>${th}</tr></thead><tbody>${trs}</tbody></table></div>`);
-      continue;
-    }
-    // Headings
-    if(m=l.match(/^(#{1,4})\s+(.*)/)){
-      const lvl=Math.min(4,m[1].length+1);
-      o.push(`<h${lvl}>${inl(m[2])}</h${lvl}>`);
-      i++;continue;
-    }
-    // Unordered lists
-    if(/^\s*[-*]\s+/.test(l)){
-      const li=[];while(i<lines.length&&/^\s*[-*]\s+/.test(lines[i]))li.push('<li>'+inl(lines[i++].replace(/^\s*[-*]\s+/,''))+'</li>');
-      o.push('<ul>'+li.join('')+'</ul>');continue;
-    }
-    // Ordered lists
-    if(/^\s*\d+\.\s+/.test(l)){
-      const li=[];while(i<lines.length&&/^\s*\d+\.\s+/.test(lines[i]))li.push('<li>'+inl(lines[i++].replace(/^\s*\d+\.\s+/,''))+'</li>');
-      o.push('<ol>'+li.join('')+'</ol>');continue;
-    }
-    // Plain paragraph
-    if(l.trim()){o.push(`<p>${inl(l)}</p>`);}
-    i++;
-  }
-  return o.join('');
-}
-const md=t=>renderMdBlocks(String(t||'').replace(/\r\n/g,'\n').split('\n'));
-
-/* ---------- App State ---------- */
-let cur='ALL',nCur='ALL',note='',sel=null,nSel=null,filt='',nFilt='';
-let INK={},LOG=[],SESSIONS={},ATTEMPTS={},padOn=false,tool='pen',layers=[],padL=[],lastLayer=null,IDX=null,FLAGS={};
-let T={pen:{col:'#e5484d',w:3},hl:{col:'#ffd60a',w:18}},touchDraw=false,straightLock=false,view='dash',trendSub='all';
-const SW=[['ink','Black'],['#2f6fed','Blue'],['#e5484d','Red'],['#2e9e5b','Green'],['#8e4ec6','Purple'],['#f08a24','Orange'],['#ffd60a','Yellow'],['#00a896','Teal']];
-const SZ={pen:[1.5,3,5,8],hl:[12,18,26,34],er:[12,24,40]};
-T.er={w:24};
-const put=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
-try{const o=JSON.parse(localStorage.getItem('cpale-tools')||'null');if(o){T=Object.assign({pen:{col:'#e5484d',w:3},hl:{col:'#ffd60a',w:18},er:{w:24}},o.T||{});tool=o.tool||tool;touchDraw=!!(o.touchDraw??o.finger);straightLock=!!o.straightLock}}catch(e){}
-try{
-  INK=JSON.parse(localStorage.getItem('cpale-ink')||'{}');
-  LOG=JSON.parse(localStorage.getItem('cpale-log')||'[]');
-  SESSIONS=JSON.parse(localStorage.getItem('cpale-sessions')||'{}');
-  ATTEMPTS=JSON.parse(localStorage.getItem('cpale-attempts')||'{}');
-  const oldS=JSON.parse(localStorage.getItem('cpale-session')||'null');
-  if(oldS&&oldS.ids&&oldS.ids.length){
-    const k=oldS.key||('legacy:'+slugify(oldS.label||'quiz'));
-    if(!SESSIONS[k])SESSIONS[k]={...oldS,key:k};
-    localStorage.removeItem('cpale-session');
-    put('cpale-sessions',SESSIONS);
-  }
-  padOn=localStorage.getItem('cpale-padon')==='1';
-  FLAGS=JSON.parse(localStorage.getItem('cpale-flags')||'{}');
-}catch(e){}
-
-const recordQuizAttempt=(key,score,total)=>{
-  if(!key)return;
-  const r=ATTEMPTS[key]||{count:0,bestPct:null,lastPct:null,lastPassed:null,lastDate:null};
-  const pct=total?Math.round((score/total)*100):0;
-  r.count=(r.count||0)+1;r.lastPct=pct;r.lastPassed=pct>=75;r.lastDate=new Date().toISOString();
-  if(r.bestPct===null||pct>r.bestPct)r.bestPct=pct;
-  ATTEMPTS[key]=r;put('cpale-attempts',ATTEMPTS);
-};
-const clearQuizSession=key=>{if(key&&SESSIONS[key]){delete SESSIONS[key];put('cpale-sessions',SESSIONS)}};
-const allQ=async()=>{const q=[];for(const s of C.subjects)for(const t of s.topics)q.push(...await loadQ(t,s.id));return q};
-
-function examInfo(){let d='2027-10-30';try{d=localStorage.getItem('cpale-exam')||d}catch(e){}
-  const t=new Date();t.setHours(0,0,0,0);return{d,n:Math.max(0,Math.ceil((new Date(d+'T00:00:00')-t)/864e5))}}
-const findT=()=>{if(!sel)return null;const s=C.subjects.find(x=>x.id===sel[0]),t=s&&s.topics.find(x=>x.id===sel[1]);return t?[s,t]:null};
-const act=(id,t,sub,dis)=>`<button class="act" id="${id}" ${dis?'disabled':''}><b>${t}</b><span class="mute">${sub}</span></button>`;
-const stat=(l,v)=>`<div class="card stat"><div class="mute">${l}</div><b>${v}</b></div>`;
-
-function clearQuizInk(ids){[].concat(ids||[]).forEach(id=>{if(!id)return;delete INK[id];delete INK['p:'+id]});put('cpale-ink',INK)}
-
-function mergeProgressPayload(d,sourceLabel=''){
-  if(!d||d.app!=='cpale-reviewer'||!d.progress||typeof d.progress!=='object')return 0;
-  let n=0;
-  for(const[k,v]of Object.entries(d.progress)){const o=P[k];if(!o||(v.right+v.wrong)>(o.right+o.wrong)){P[k]=v;n++}}
-  save();
-  for(const[k,v]of Object.entries(d.ink||{})){if(!INK[k]||v.length>INK[k].length)INK[k]=v}
-  if(d.flags)Object.assign(FLAGS,d.flags);
-  if(d.attempts&&typeof d.attempts==='object'){
-    for(const[ak,av]of Object.entries(d.attempts)){const curA=ATTEMPTS[ak];if(!curA||(av.count||0)>(curA.count||0))ATTEMPTS[ak]=av}
-    put('cpale-attempts',ATTEMPTS);
-  }
-  const have=new Set(LOG.map(x=>x.t+x.id));(d.log||[]).forEach(x=>{if(!have.has(x.t+x.id))LOG.push(x)});LOG.sort((a,b)=>a.t-b.t);
-  if(d.sessions&&typeof d.sessions==='object'){for(const[sk,sv]of Object.entries(d.sessions)){if(!SESSIONS[sk]&&sv&&sv.ids&&sv.ids.length)SESSIONS[sk]=sv}}
-  else if(d.session&&d.session.ids&&d.session.ids.length){const sk=d.session.key||('legacy:'+slugify(d.session.label||'quiz'));if(!SESSIONS[sk])SESSIONS[sk]={...d.session,key:sk}}
-  put('cpale-sessions',SESSIONS);
-  if(d.tools){T=Object.assign(T,d.tools.T||{});if(d.tools.tool)tool=d.tools.tool;if(typeof d.tools.touchDraw==='boolean')touchDraw=d.tools.touchDraw;if(typeof d.tools.straightLock==='boolean')straightLock=d.tools.straightLock;put('cpale-tools',{T,tool,touchDraw,straightLock})}
-  put('cpale-ink',INK);put('cpale-log',LOG);put('cpale-flags',FLAGS);
-  try{if(d.exam&&(!localStorage.getItem('cpale-exam')||sourceLabel==='github'))localStorage.setItem('cpale-exam',d.exam)}catch(e){}
-  return n;
-}
-
-async function syncRepoProgress(force=false){
-  for(const fname of['progress.json','cpale-progress.json']){
-    try{
-      const r=await fetch('data/'+fname+(force?'?t='+Date.now():''));if(!r.ok)continue;
-      const d=await r.json(),stamp=d.saved||JSON.stringify(d).length,prevStamp=localStorage.getItem('cpale-gh-prog-stamp');
-      if(force||String(stamp)!==prevStamp){const n=mergeProgressPayload(d,'github');localStorage.setItem('cpale-gh-prog-stamp',String(stamp));return{found:true,file:'data/'+fname,merged:n}}
-      return{found:true,file:'data/'+fname,merged:0};
-    }catch(e){}
-  }
-  return{found:false,merged:0};
-}
-
-function checkDailyBackup(){
-  const today=new Date().toISOString().slice(0,10),last=localStorage.getItem('cpale-last-dl')||'',autoOn=localStorage.getItem('cpale-auto-dl')==='1';
-  if(autoOn&&last!==today&&Object.keys(P).length>0){backup(true);localStorage.setItem('cpale-last-dl',today)}
-}
-
-async function init(){
-  try{
-    C=await get('catalog.json',true);
-    await syncCatalogFolders();
-    await syncRepoProgress(false);
-    checkDailyBackup();
-    home();
-    setTimeout(silentPrecacheAll,1200);
-  }catch(e){
-    app.innerHTML='<div class="card">Could not load the catalog. Open this page from your GitHub Pages link, and check that data/catalog.json exists.</div>';
-  }
-}
-
-/* ---------- Top Navigation with Notes & Recall ---------- */
-const navHtml=()=>`<nav class="nav">${[
-  ['dash','Dashboard'],
-  ['study','Study'],
-  ['notes','Notes'],
-  ['recall','Recall'],
-  ['an','Analytics']
-].map(([k,l])=>btn('nv-'+k,l,'tab'+(view===k?' on':''))).join('')}</nav>`;
-const V=()=>document.getElementById('v');
-function home(){
-  app.className='';app.innerHTML=navHtml()+'<div id="v"></div>';
-  ['dash','study','notes','recall','an'].forEach(k=>on('nv-'+k,()=>{view=k;home()}));
-  ({dash,study,notes:notesHub,recall:recallHub,an:analytics}[view])();
-}
-
-/* ---------- Dashboard ---------- */
-function inProgressListCard(){
-  const entries=Object.values(SESSIONS).filter(s=>s&&s.ids&&s.ids.length);
-  if(!entries.length)return'';
-  return`<div class="card" style="margin-top:16px">
-    <h2 style="margin:0 0 8px">Quizzes in Progress (${entries.length})</h2>
-    <div style="display:grid;gap:10px">
-      ${entries.map((s,idx)=>`<div class="row" style="padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);flex-wrap:wrap">
-        <div><b>${fx(s.label||'Quiz')}</b><div class="mute">Question ${Math.min(s.i+1,s.ids.length)} of ${s.ids.length} · ${Object.keys(s.ans||{}).length} answered · Score ${s.score||0}</div></div>
-        <div class="row"><button class="pri" id="drsm-${idx}">Resume</button><button id="ddsc-${idx}">Discard</button></div>
-      </div>`).join('')}
-    </div></div>`;
-}
-
-function yourDataCard(){
-  const w=wrongIds().length,inkCount=Object.keys(INK).length,ansCount=Object.keys(P).length;
-  const autoDl=localStorage.getItem('cpale-auto-dl')==='1',lastDl=localStorage.getItem('cpale-last-dl')||'Never';
-  return`<div class="card" style="margin-top:16px">
-    <div class="row" style="flex-wrap:wrap;margin-bottom:6px"><h2 style="margin:0">Your Data &amp; Progress Sync</h2>
-      <span class="mute">${ansCount} answered · ${inkCount} annotated page${inkCount===1?'':'s'} · ${LOG.length} log entries</span></div>
-    <p class="mute" style="margin:0 0 10px">Back up everything (quiz answers, attempts, notes annotations, flags, active sessions, and logs) into one JSON file. Upload it as <code>data/progress.json</code> to auto-sync. Last download: <b>${lastDl}</b>.</p>
-    ${note?`<p><b>${note}</b></p>`:''}
-    <div class="cards">
-      ${act('wb','Wrong-answer bank ('+w+')','Retry missed across all subjects',!w)}
-      ${act('bk','Force Download progress.json','Save latest progress right now')}
-      ${act('adl','Daily Auto-Download: '+(autoDl?'ON':'OFF'),'Auto-download once/day when opening')}
-      ${act('rt','Restore from Backup','Load a saved .json progress file')}
-      ${act('rscan','Rescan GitHub Files','Auto-load new quizzes, notes &amp; progress')}
-      ${act('rs','Reset Progress','Erase local answers &amp; logs')}
-    </div><input type="file" id="fi" accept=".json,application/json" hidden></div>`;
-}
-
-function bindYourData(){
-  on('wb',async()=>{const q=await allQ();const ids=new Set(wrongIds());const list=shuffle(q.filter(x=>ids.has(x.id)));clearQuizInk(list.map(x=>x.id));quiz(list,home,'wrong:all','Wrong-Answer Bank (All)')});
-  on('bk',()=>backup(false));
-  on('adl',()=>{const curOn=localStorage.getItem('cpale-auto-dl')==='1';localStorage.setItem('cpale-auto-dl',curOn?'0':'1');note=curOn?'Daily auto-download turned OFF.':'Daily auto-download turned ON.';home()});
-  on('rt',()=>document.getElementById('fi').click());
-  const fi=document.getElementById('fi');if(fi)fi.onchange=e=>{const f=e.target.files[0];if(f)restore(f)};
-  on('rscan',async()=>{
-    try{localStorage.removeItem('cpale-tree');localStorage.removeItem('cpale-gh-prog-stamp')}catch(e){}
-    treeP=null;IDX=null;cache={};precacheStarted=false;
-    C=await get('catalog.json',true);await syncCatalogFolders();const res=await syncRepoProgress(true);silentPrecacheAll();
-    note=res.found?`Rescanned all folders & synced ${res.file} (${res.merged} updated).`:'Rescanned all GitHub folders & files (including data/notes/).';
-    home();
-  });
-  on('rs',function(){if(this.dataset.sure){P={};save();SESSIONS={};put('cpale-sessions',SESSIONS);ATTEMPTS={};put('cpale-attempts',ATTEMPTS);LOG=[];put('cpale-log',LOG);FLAGS={};put('cpale-flags',FLAGS);note='Local progress reset.';home()}else{this.dataset.sure=1;this.querySelector('b').textContent='Tap again to erase'}});
-}
-
-async function dash(){
-  const {d,n}=examInfo(),nice=new Date(d+'T00:00:00').toLocaleDateString('en-US',{year:'numeric',month:'long',day:'numeric'});
-  const lines=['Small, honest reps beat last-minute cramming.','Review the misses. They are the fastest points.','One topic a day adds up faster than you think.','Accuracy first, speed second.','Show up today. Tomorrow will be easier.'];
-  V().innerHTML=`<div class="dash-wrap">
-    <div class="dash-hero"><div class="dash-kicker">CPALE · Review Dashboard</div><h2 class="dash-title">Welcome back</h2><div class="mute">${lines[new Date().getDate()%lines.length]}</div></div>
-    <div class="dash-cards">
-      <div class="dash-card"><div><div class="dash-card-label">Study Streak</div><div class="dash-card-val" id="stk">–</div></div>
-        <div class="dash-card-foot"><span class="mute" id="stk-sub">Keep your daily momentum</span>${btn('go-study','Start Studying','pri')}</div></div>
-      <div class="dash-card"><div><div class="dash-card-label">Target Exam Date</div><div class="dash-card-val">${n} day${n===1?'':'s'}</div><div class="mute" style="margin-top:4px">${nice}</div></div>
-        <div class="dash-card-foot"><label for="ed" class="mute">Change date</label><input type="date" id="ed" value="${d}" aria-label="Change exam date"></div></div>
-    </div>${inProgressListCard()}${yourDataCard()}</div>`;
-  note='';
-  document.getElementById('ed').onchange=e=>{try{if(e.target.value)localStorage.setItem('cpale-exam',e.target.value)}catch(x){}home()};
-  on('go-study',()=>{view='study';home()});
-  Object.values(SESSIONS).filter(s=>s&&s.ids&&s.ids.length).forEach((s,idx)=>{
-    on('drsm-'+idx,async()=>{const by=Object.fromEntries((await allQ()).map(q=>[q.id,q])),l=s.ids.map(id=>by[id]).filter(Boolean);if(!l.length){clearQuizSession(s.key);home();return}quiz(l,home,s.key,s.label,Math.min(s.i,l.length-1),s.score,s.ans||{})});
-    on('ddsc-'+idx,()=>{clearQuizInk(s.ids);clearQuizSession(s.key);home()});
-  });
-  bindYourData();
-  const X=await metrics();if(view!=='dash')return;
-  document.getElementById('stk').textContent=X.streak+' day'+(X.streak===1?'':'s');
-  if(X.maxStreak>0)document.getElementById('stk-sub').textContent='Best streak: '+X.maxStreak+' day'+(X.maxStreak===1?'':'s');
-}
-
-/* ---------- Study View (Quizzes) ---------- */
-function study(){
-  const ids=['ALL',...C.subjects.map(s=>s.id)];
-  V().innerHTML=`<div class="tabs">${ids.map(id=>btn('tab-'+id,id.toUpperCase(),'tab'+(id===cur?' on':''))).join('')}</div>
-    <div class="wrap"><aside class="side"><input type="search" id="flt" placeholder="Filter topics" value="${filt}" aria-label="Filter topics"><div id="tl"></div></aside><section id="main"></section></div>`;
-  ids.forEach(id=>on('tab-'+id,()=>{cur=id;if(sel&&cur!=='ALL'&&sel[0]!==cur)sel=null;study()}));
-  document.getElementById('flt').oninput=e=>{filt=e.target.value;drawList()};
-  drawList();drawMain();
-}
-function drawList(){
-  const subs=cur==='ALL'?C.subjects:C.subjects.filter(s=>s.id===cur),f=filt.toLowerCase(),ref=[];let h='';
-  subs.forEach(s=>s.topics.filter(t=>!f||t.name.toLowerCase().includes(f)).forEach(t=>{
-    ref.push([s,t]);const o=sel&&sel[0]===s.id&&sel[1]===t.id;
-    h+=`<button class="tp${o?' on':''}" id="tp${ref.length-1}"><span class="badge">${s.id.toUpperCase()}</span><span>${t.name}</span></button>`}));
-  document.getElementById('tl').innerHTML=h||`<div class="mute" style="padding:8px">No topics yet${f?' matching your filter':' in this subject'}.</div>`;
-  ref.forEach(([s,t],i)=>on('tp'+i,()=>{sel=[s.id,t.id];drawList();drawMain()}));
-}
-async function drawMain(){
-  const m=document.getElementById('main'),st=findT(),all=Object.values(P),ans=all.length,ok=all.filter(p=>p.last).length,w=wrongIds().length;
-  let html,Q=[],wr=[],flat=[],wrKey='';
-  if(!st){
-    html=`<div class="cards">${stat('Questions answered',ans)}${stat('Correct on last try',ans?Math.round(ok/ans*100)+'%':'–')}${stat('To review',w)}</div>
-      <div class="card"><h2>Pick a topic</h2><p class="mute" style="margin:0">Choose a topic from the left panel to start a quiz set. Study notes are now organized in the dedicated <b>Notes</b> tab at the top.</p></div>`;
-  }else{
-    m.innerHTML='<div class="card mute">Loading…</div>';
-    try{Q=await loadQ(st[1],st[0].id)}catch(e){m.innerHTML='<div class="card">Could not load this topic\'s files. Check the paths in catalog.json.</div>';return}
-    if(findT()?.[1]!==st[1])return;
-    const [s,t]=st,a=Q.filter(q=>P[q.id]),good=a.filter(q=>P[q.id].last).length;
-    wr=Q.filter(q=>P[q.id]&&P[q.id].last===false);
-    wrKey=`wrong:${s.id}:${t.id}`;
-    const wrSess=SESSIONS[wrKey];
-    const groups=[];Q.sets.forEach(x=>{let g=groups.find(y=>y.k===x.group);if(!g)groups.push(g={k:x.group,sets:[]});g.sets.push(x)});
-    groups.sort((p,q)=>(p.k?1:0)-(q.k?1:0));
-    const setCard=x=>{
-      const i=flat.push(x)-1,skey='quiz:'+x.file,sess=SESSIONS[skey],att=ATTEMPTS[skey]||{count:0,bestPct:null,lastPct:null,lastPassed:null};
-      const a2=x.qs.filter(q=>P[q.id]).length,g2=x.qs.filter(q=>P[q.id]&&P[q.id].last).length;
-      const progLine=sess&&sess.ids&&sess.ids.length?`<div class="set-prog">In progress: Q${Math.min(sess.i+1,sess.ids.length)} of ${sess.ids.length} · Score ${sess.score||0}</div>`:'';
-      const tryLabel=att.count?`Tries: <b>${att.count}</b>${att.bestPct!==null?` · Best: ${att.bestPct}%`:''}`:'Tries: <b>0</b> (not taken yet)';
-      const statusBadge=att.count?`<span class="badge ${att.lastPassed?'ok':'bad'}">${att.lastPassed?'PASS':'FAIL'} ${att.lastPct}%</span>`:'';
-      return`<div class="card setc"><div><div class="row" style="align-items:flex-start;gap:6px"><b>${fx(x.title)}</b>${statusBadge}</div>
-        <div class="set-tries">${tryLabel}</div><div class="mute" style="margin-top:4px">${x.qs.length} questions · ${a2} answered · ${g2} correct</div>
-        ${progLine}<div class="bar"><i style="width:${x.qs.length?g2/x.qs.length*100:0}%"></i></div></div>
-        <div class="row">${sess&&sess.ids&&sess.ids.length?`<button class="pri" id="rsq-${i}">Resume</button><button id="dsq-${i}">Discard</button>`:`<button class="pri" id="sq-${i}">Start Quiz (${x.qs.length})</button><button id="sr-${i}">Random</button>`}</div></div>`;
-    };
-    const wrAtt=ATTEMPTS[wrKey]||{count:0};
-    const wrSub=wrSess&&wrSess.ids&&wrSess.ids.length?`Resume Q${Math.min(wrSess.i+1,wrSess.ids.length)} of ${wrSess.ids.length}`:`Retry all ${wr.length} missed question${wr.length===1?'':'s'} across ${t.name} · Tries: ${wrAtt.count||0}`;
-    html=`<div class="card"><span class="badge">${s.id.toUpperCase()}</span><h2 style="margin:8px 0">${t.name}</h2>
-      <div class="bar"><i style="width:${Q.length?good/Q.length*100:0}%"></i></div><div class="mute">${Q.length} questions in ${Q.sets.length} set${Q.sets.length===1?'':'s'} · ${a.length} answered · ${good} correct on last try</div></div>
-      <div class="cards">${act('wr',wrSess?'Resume Topic Mistakes ('+wrSess.ids.length+')':'Wrong Answers ('+wr.length+')',wrSub,!wr.length&&!wrSess)}</div>
-      ${wrSess?`<div class="row" style="justify-content:flex-end;margin:-6px 0 6px">${btn('wr-dsc','Discard Wrong-Answer Session')}</div>`:''}
-      ${groups.map(g=>`<h2 class="sh">${g.k?fx(prettyG(g.k)):'Quiz Sets'}</h2><div class="cards sets">${g.sets.map(setCard).join('')}</div>`).join('')}`;
-  }
-  if(Q.bad&&Q.bad.length)html=`<div class="card flag"><b>Could not read:</b> ${Q.bad.join(', ')}.</div>`+html;
-  m.innerHTML=html;
-  if(st){const [s0,t]=st;
-    on('wr',()=>{const wrSess=SESSIONS[wrKey];if(wrSess&&wrSess.ids&&wrSess.ids.length){const by=Object.fromEntries(Q.map(q=>[q.id,q])),l=wrSess.ids.map(id=>by[id]).filter(Boolean);if(l.length){quiz(l,home,wrKey,wrSess.label||`${t.name} — Wrong Answers`,Math.min(wrSess.i,l.length-1),wrSess.score,wrSess.ans||{});return}}
-      const list=shuffle(wr);clearQuizInk(list.map(x=>x.id));quiz(list,home,wrKey,`${t.name} — Wrong Answers`)});
-    on('wr-dsc',()=>{if(SESSIONS[wrKey])clearQuizInk(SESSIONS[wrKey].ids);clearQuizSession(wrKey);drawMain()});
-    flat.forEach((x,i)=>{
-      const skey='quiz:'+x.file;
-      on('sq-'+i,()=>{clearQuizInk(x.qs.map(q=>q.id));quiz(x.qs,home,skey,x.title)});
-      on('sr-'+i,()=>{const list=shuffle(x.qs);clearQuizInk(list.map(q=>q.id));quiz(list,home,skey,x.title+' (Random)')});
-      on('rsq-'+i,()=>{const sess=SESSIONS[skey],by=Object.fromEntries(x.qs.map(q=>[q.id,q])),l=sess.ids.map(id=>by[id]).filter(Boolean);quiz(l.length?l:x.qs,home,skey,sess.label||x.title,Math.min(sess.i,l.length-1),sess.score,sess.ans||{})});
-      on('dsq-'+i,()=>{if(SESSIONS[skey])clearQuizInk(SESSIONS[skey].ids);clearQuizSession(skey);drawMain()});
-    });
-  }
-}
-
-/* ---------- NEW DEDICATED NOTES SECTION (reads data/notes/<subject>/<topic>/*.md|pdf) ---------- */
-async function discoverAllNotes(){
-  const paths=await treePaths();
-  const list=[];
-  paths.forEach(p=>{
-    if(!/\.(md|pdf)$/i.test(p))return;
-    if(/^notes\//i.test(p)){
-      const parts=p.split('/');
-      if(parts.length>=4){
-        const subId=parts[1].toLowerCase();
-        const topicFolder=parts[2];
-        const fname=parts[parts.length-1];
-        list.push({p,subId,topicId:slugify(topicFolder),topicName:prettyTopicName(topicFolder),name:fname});
+      try {
+        const url = `https://api.github.com/repos/${state.repo}/git/trees/${encodeURIComponent(state.branch)}?recursive=1`;
+        const res = await fetch(url);
+        if (!res.ok) throw new Error(`GitHub API ${res.status}`);
+        const data = await res.json();
+        state.tree = (data.tree || []).filter(item => item.type === "blob");
+        localStorage.setItem("cyu_tree_cache", JSON.stringify(state.tree));
+        updateDashboardStats();
+        renderAllSidebars();
+        statusEl.textContent = `Synced ${state.tree.length} files from ${state.repo} (${state.branch}).`;
+      } catch (err) {
+        statusEl.textContent = `Could not fetch from GitHub (${err.message}). Check repo name/branch or rate limit.`;
       }
     }
-  });
-  return list;
-}
 
-async function notesHub(){
-  const subList=C.subjects.length?C.subjects:[
-    {id:'far',name:'FAR'},{id:'afar',name:'AFAR'},{id:'mas',name:'MAS'},
-    {id:'at',name:'AT'},{id:'tax',name:'TAX'},{id:'rfbt',name:'RFBT'}
-  ];
-  const ids=['ALL',...subList.map(s=>s.id)];
-  V().innerHTML=`<div class="tabs">${ids.map(id=>btn('ntab-'+id,id.toUpperCase(),'tab'+(id===nCur?' on':''))).join('')}</div>
-    <div class="wrap">
-      <aside class="side">
-        <input type="search" id="nflt" placeholder="Filter note topics" value="${nFilt}" aria-label="Filter note topics">
-        <div id="ntl"><div class="mute" style="padding:8px">Scanning data/notes/…</div></div>
-      </aside>
-      <section id="nmain"><div class="card mute">Loading notes…</div></section>
-    </div>`;
-  ids.forEach(id=>on('ntab-'+id,()=>{nCur=id;if(nSel&&nCur!=='ALL'&&nSel[0]!==nCur)nSel=null;notesHub()}));
-  document.getElementById('nflt').oninput=e=>{nFilt=e.target.value;renderNotesList(allNotes)};
-
-  const allNotes=await discoverAllNotes();
-  // Group into subject -> topic -> files
-  const topicMap={};
-  allNotes.forEach(n=>{
-    const k=n.subId+'::'+n.topicId;
-    if(!topicMap[k])topicMap[k]={subId:n.subId,topicId:n.topicId,topicName:n.topicName,files:[]};
-    topicMap[k].files.push(n);
-  });
-  const topics=Object.values(topicMap).sort((a,b)=>a.subId.localeCompare(b.subId)||a.topicName.localeCompare(b.topicName));
-
-  function renderNotesList(){
-    const f=nFilt.toLowerCase();
-    const shown=topics.filter(t=>(nCur==='ALL'||t.subId===nCur)&&(!f||t.topicName.toLowerCase().includes(f)));
-    const el=document.getElementById('ntl');
-    el.innerHTML=shown.length
-      ? shown.map((t,i)=>{
-          const o=nSel&&nSel[0]===t.subId&&nSel[1]===t.topicId;
-          return`<button class="tp${o?' on':''}" id="ntp${i}"><span class="badge">${t.subId.toUpperCase()}</span><span>${fx(t.topicName)}</span></button>`;
-        }).join('')
-      : `<div class="mute" style="padding:8px">No notes found in <code>data/notes/${nCur==='ALL'?'':nCur+'/'}</code> yet. Add a folder like <code>data/notes/${nCur==='ALL'?'far':nCur}/ppe/notes.md</code> on GitHub and click <b>Rescan GitHub Files</b> on the Dashboard.</div>`;
-    shown.forEach((t,i)=>on('ntp'+i,()=>{nSel=[t.subId,t.topicId];renderNotesList();renderNotesMain()}));
-  }
-
-  function renderNotesMain(){
-    const m=document.getElementById('nmain');
-    if(!nSel){
-      m.innerHTML=`<div class="card">
-        <h2 style="margin:0 0 6px">Study Notes Library</h2>
-        <p class="mute" style="margin:0 0 10px">Found <b>${allNotes.length}</b> note file${allNotes.length===1?'':'s'} across <b>${topics.length}</b> topic${topics.length===1?'':'s'} in <code>data/notes/</code>.</p>
-        <p class="mute" style="margin:0">Pick a subject tab above and a topic on the left panel to open your visually styled Markdown reviewers or PDFs.</p>
-      </div>`;
-      return;
+    async function fetchRawFile(path) {
+      const url = `https://raw.githubusercontent.com/${state.repo}/${encodeURIComponent(state.branch)}/${encodePath(path)}`;
+      const res = await fetch(url);
+      if (!res.ok) throw new Error(`HTTP ${res.status} fetching ${path}`);
+      return await res.text();
     }
-    const t=topics.find(x=>x.subId===nSel[0]&&x.topicId===nSel[1]);
-    if(!t){m.innerHTML='<div class="card mute">Topic not found.</div>';return;}
-    m.innerHTML=`<div class="card">
-      <span class="badge">${t.subId.toUpperCase()}</span>
-      <h2 style="margin:8px 0 4px">${fx(t.topicName)}</h2>
-      <div class="mute">${t.files.length} file${t.files.length===1?'':'s'} in <code>data/notes/${t.subId}/${t.topicId}/</code></div>
-    </div>
-    <div class="note-grid">${t.files.map((d,idx)=>{
-      const isPdf=/\.pdf$/i.test(d.name),cleanTitle=prettyTopicName(d.name.replace(/\.(md|pdf)$/i,''));
-      const inkKeys=Object.keys(INK).filter(k=>k===('n:'+d.p)||k.startsWith('n:'+d.p+'#'));
-      return`<div class="note-card">
-        <div>
-          <div class="note-card-top"><span class="note-tag ${isPdf?'pdf':'md'}">${isPdf?'PDF':'Markdown'}</span></div>
-          <div class="note-card-title">${fx(cleanTitle)}</div>
-          <div class="mute">${inkKeys.length?'Has saved annotations':'Ready to study'}</div>
+
+    function getQuizFilesBySubject(subj) {
+      const prefix = `data/${subj}/`;
+      return state.tree.filter(f => {
+        const p = f.path.toLowerCase();
+        return p.startsWith(prefix) && !p.startsWith("data/notes/") && p.endsWith(".json");
+      });
+    }
+
+    function getNoteFilesBySubject(subj) {
+      const prefix = `data/notes/${subj}/`;
+      return state.tree.filter(f => {
+        const p = f.path.toLowerCase();
+        return p.startsWith(prefix) && p.endsWith(".md");
+      });
+    }
+
+    function groupByTopic(files, basePrefix) {
+      const map = {};
+      files.forEach(f => {
+        const rel = f.path.slice(basePrefix.length);
+        const parts = rel.split("/");
+        const topicSlug = parts.length > 1 ? parts[0] : "general";
+        if (!map[topicSlug]) map[topicSlug] = [];
+        map[topicSlug].push(f.path);
+      });
+      return map;
+    }
+
+    function updateDashboardStats() {
+      let quizCount = 0;
+      let noteCount = 0;
+      SUBJECTS.forEach(s => {
+        quizCount += getQuizFilesBySubject(s.id).length;
+        noteCount += getNoteFilesBySubject(s.id).length;
+      });
+      document.getElementById("statQuizCount").textContent = quizCount;
+      document.getElementById("statNoteCount").textContent = noteCount;
+      document.getElementById("statRecallCount").textContent = noteCount;
+
+      const examDate = new Date("2027-10-30T00:00:00");
+      const diffDays = Math.max(0, Math.ceil((examDate - new Date()) / (1000 * 60 * 60 * 24)));
+      document.getElementById("countdownVal").textContent = `${diffDays} days`;
+    }
+
+    // ---------- MARKDOWN TABLE PARSER FOR DYNAMIC RECALL ----------
+    function parseMarkdownTable(sectionText) {
+      const lines = sectionText.split(/?
+/).map(l => l.trim()).filter(l => l.startsWith("|") && l.endsWith("|"));
+      if (lines.length < 3) return [];
+      // Skip header (0) and separator (1)
+      const rows = [];
+      for (let i = 2; i < lines.length; i++) {
+        const cols = lines[i].slice(1, -1).split("|").map(c => c.trim());
+        if (cols.some(c => c.length > 0)) rows.push(cols);
+      }
+      return rows;
+    }
+
+    function extractSection(md, headingRegex) {
+      const lines = md.split(/?
+/);
+      let capturing = false;
+      const out = [];
+      for (const line of lines) {
+        if (/^#{1,3}\s+/.test(line)) {
+          if (headingRegex.test(line)) {
+            capturing = true;
+            continue;
+          } else if (capturing) {
+            break;
+          }
+        }
+        if (capturing) out.push(line);
+      }
+      return out.join("
+");
+    }
+
+    function parseRecallFromMarkdown(md) {
+      const flashSec = extractSection(md, /^##\s+.*flashcard/i);
+      const inoutSec = extractSection(md, /^##\s+.*in\s+or\s+out/i);
+      const matchSec = extractSection(md, /^##\s+.*matching/i);
+
+      const flashcards = parseMarkdownTable(flashSec)
+        .filter(r => r.length >= 2)
+        .map(r => ({ front: r[0], back: r[1] }));
+
+      const inout = parseMarkdownTable(inoutSec)
+        .filter(r => r.length >= 2)
+        .map(r => ({
+          item: r[0],
+          answer: r[1].toUpperCase().includes("OUT") ? "OUT" : "IN",
+          why: r[2] || ""
+        }));
+
+      const matching = parseMarkdownTable(matchSec)
+        .filter(r => r.length >= 2)
+        .map(r => ({ term: r[0], match: r[1] }));
+
+      return { flashcards, inout, matching };
+    }
+
+    // Lightweight Markdown -> HTML renderer (supports callouts & tables)
+    function renderMarkdown(md) {
+      const lines = md.split(/?
+/);
+      let html = "";
+      let inTable = false;
+      let inList = false;
+      let inCode = false;
+
+      const closeList = () => { if (inList) { html += "</ul>"; inList = false; } };
+      const closeTable = () => { if (inTable) { html += "</tbody></table>"; inTable = false; } };
+
+      const fmt = s => s
+        .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+        .replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")
+        .replace(/\*(.+?)\*/g, "<em>$1</em>")
+        .replace(/`(.+?)`/g, "<code>$1</code>");
+
+      for (let i = 0; i < lines.length; i++) {
+        const line = lines[i];
+
+        if (line.trim().startsWith("```")) {
+          closeList(); closeTable();
+          if (!inCode) { html += "<pre><code>"; inCode = true; }
+          else { html += "</code></pre>"; inCode = false; }
+          continue;
+        }
+        if (inCode) { html += line.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;") + "
+"; continue; }
+
+        if (/^---+$/.test(line.trim())) { closeList(); closeTable(); html += "<hr/>"; continue; }
+
+        // Callout block: > [!TYPE] Title
+        const calloutMatch = line.match(/^>\s*\[!(\w+)\]\s*(.*)$/);
+        if (calloutMatch) {
+          closeList(); closeTable();
+          const type = calloutMatch[1].toLowerCase();
+          const title = calloutMatch[2] || type.toUpperCase();
+          const bodyLines = [];
+          while (i + 1 < lines.length && lines[i + 1].startsWith(">")) {
+            i++;
+            bodyLines.push(fmt(lines[i].replace(/^>\s?/, "")));
+          }
+          const cls = type === "trap" ? "trap" : (type === "update" || type === "warn" ? "warn" : "");
+          html += `<div class="callout ${cls}"><div class="callout-title">${fmt(title)}</div><div>${bodyLines.join("<br/>")}</div></div>`;
+          continue;
+        }
+
+        // Table
+        if (line.trim().startsWith("|") && line.trim().endsWith("|")) {
+          closeList();
+          const cells = line.trim().slice(1, -1).split("|").map(c => c.trim());
+          if (cells.every(c => /^:?-{2,}:?$/.test(c))) continue;
+          if (!inTable) {
+            html += "<table><thead><tr>" + cells.map(c => `<th>${fmt(c)}</th>`).join("") + "</tr></thead><tbody>";
+            inTable = true;
+          } else {
+            html += "<tr>" + cells.map(c => `<td>${fmt(c)}</td>`).join("") + "</tr>";
+          }
+          continue;
+        } else {
+          closeTable();
+        }
+
+        if (line.startsWith("### ")) { closeList(); html += `<h3>${fmt(line.slice(4))}</h3>`; continue; }
+        if (line.startsWith("## ")) { closeList(); html += `<h2>${fmt(line.slice(3))}</h2>`; continue; }
+        if (line.startsWith("# ")) { closeList(); html += `<h1>${fmt(line.slice(2))}</h1>`; continue; }
+
+        if (/^[-*]\s+/.test(line.trim())) {
+          if (!inList) { html += "<ul>"; inList = true; }
+          html += `<li>${fmt(line.trim().slice(2))}</li>`;
+          continue;
+        } else {
+          closeList();
+        }
+
+        if (line.trim().length > 0) {
+          html += `<p>${fmt(line)}</p>`;
+        }
+      }
+      closeList(); closeTable();
+      return `<div class="md-render">${html}</div>`;
+    }
+
+    // ---------- SUBJECT TABS & SIDEBARS ----------
+    function renderSubjectTabs(containerId, activeId, onClick) {
+      const el = document.getElementById(containerId);
+      el.innerHTML = "";
+      SUBJECTS.forEach(s => {
+        const b = document.createElement("button");
+        b.className = "subj-tab" + (s.id === activeId ? " active" : "");
+        b.textContent = s.label;
+        b.onclick = () => onClick(s.id);
+        el.appendChild(b);
+      });
+    }
+
+    function renderAllSidebars() {
+      // Quiz
+      renderSubjectTabs("quizSubjects", state.quizSubj, id => { state.quizSubj = id; renderAllSidebars(); });
+      const qFiles = getQuizFilesBySubject(state.quizSubj);
+      const qGroups = groupByTopic(qFiles, `data/${state.quizSubj}/`);
+      const qKeys = Object.keys(qGroups).sort();
+      document.getElementById("quizTopicCount").textContent = qKeys.length;
+      const qList = document.getElementById("quizTopicList");
+      qList.innerHTML = qKeys.length ? "" : `<li style="color:var(--text-muted); font-size:0.85rem; padding:6px;">No quiz JSONs yet.</li>`;
+      qKeys.forEach(slug => {
+        const li = document.createElement("li");
+        li.className = "topic-item";
+        li.innerHTML = `<span>${slugToTitle(slug)}</span><span class="topic-badge">${qGroups[slug].length}</span>`;
+        li.onclick = () => loadQuizTopic(slug, qGroups[slug]);
+        qList.appendChild(li);
+      });
+
+      // Notes
+      renderSubjectTabs("notesSubjects", state.notesSubj, id => { state.notesSubj = id; renderAllSidebars(); });
+      const nFiles = getNoteFilesBySubject(state.notesSubj);
+      const nGroups = groupByTopic(nFiles, `data/notes/${state.notesSubj}/`);
+      const nKeys = Object.keys(nGroups).sort();
+      document.getElementById("notesTopicCount").textContent = nKeys.length;
+      const nList = document.getElementById("notesTopicList");
+      nList.innerHTML = nKeys.length ? "" : `<li style="color:var(--text-muted); font-size:0.85rem; padding:6px;">No .md notes yet.</li>`;
+      nKeys.forEach(slug => {
+        const li = document.createElement("li");
+        li.className = "topic-item";
+        li.innerHTML = `<span>${slugToTitle(slug)}</span><span class="topic-badge">${nGroups[slug].length}</span>`;
+        li.onclick = () => loadNoteFile(nGroups[slug][0]);
+        nList.appendChild(li);
+      });
+
+      // Recall (same topics as Notes)
+      renderSubjectTabs("recallSubjects", state.recallSubj, id => { state.recallSubj = id; renderAllSidebars(); });
+      const rFiles = getNoteFilesBySubject(state.recallSubj);
+      const rGroups = groupByTopic(rFiles, `data/notes/${state.recallSubj}/`);
+      const rKeys = Object.keys(rGroups).sort();
+      document.getElementById("recallTopicCount").textContent = rKeys.length;
+      const rList = document.getElementById("recallTopicList");
+      rList.innerHTML = rKeys.length ? "" : `<li style="color:var(--text-muted); font-size:0.85rem; padding:6px;">No .md notes yet.</li>`;
+      rKeys.forEach(slug => {
+        const li = document.createElement("li");
+        li.className = "topic-item" + (rGroups[slug].includes(state.activeRecallPath) ? " active" : "");
+        li.innerHTML = `<span>${slugToTitle(slug)}</span><span class="topic-badge">.md</span>`;
+        li.onclick = () => loadRecallFromNote(slug, rGroups[slug][0]);
+        rList.appendChild(li);
+      });
+
+      renderAnalytics();
+    }
+
+    async function loadQuizTopic(slug, paths) {
+      const box = document.getElementById("quizContent");
+      box.innerHTML = `<h2>${slugToTitle(slug)} — Quiz Sets</h2><div class="cards-grid" id="quizCards"></div>`;
+      const grid = document.getElementById("quizCards");
+      paths.forEach(p => {
+        const fname = p.split("/").pop();
+        const card = document.createElement("div");
+        card.className = "card";
+        card.innerHTML = `
+          <span class="card-tag">JSON QUIZ</span>
+          <h3>${slugToTitle(fname)}</h3>
+          <p>Source: <code>${p}</code></p>
+          <button class="btn btn-sm" onclick="alert('Loaded ${fname} — connect your existing Quiz modal/runner here.')">Open Quiz</button>
+        `;
+        grid.appendChild(card);
+      });
+    }
+
+    async function loadNoteFile(path) {
+      const box = document.getElementById("notesContent");
+      box.innerHTML = `<p style="color:var(--text-muted);">Loading ${path}...</p>`;
+      try {
+        const md = await fetchRawFile(path);
+        state.activeNotePath = path;
+        box.innerHTML = renderMarkdown(md);
+      } catch (err) {
+        box.innerHTML = `<div class="callout trap"><div class="callout-title">Failed to load note</div><div>${err.message}</div></div>`;
+      }
+    }
+
+    async function loadRecallFromNote(slug, path) {
+      state.activeRecallPath = path;
+      renderAllSidebars();
+      const box = document.getElementById("recallContent");
+      box.innerHTML = `<p style="color:var(--text-muted);">Parsing Recall games from <code>${path}</code>...</p>`;
+
+      try {
+        const md = await fetchRawFile(path);
+        state.parsedRecall = parseRecallFromMarkdown(md);
+        renderRecallLobby(slug, path);
+      } catch (err) {
+        box.innerHTML = `<div class="callout trap"><div class="callout-title">Failed to load .md note</div><div>${err.message}</div></div>`;
+      }
+    }
+
+    function renderRecallLobby(slug, path) {
+      const box = document.getElementById("recallContent");
+      const { flashcards, inout, matching } = state.parsedRecall;
+      const total = flashcards.length + inout.length + matching.length;
+
+      let cardsHtml = "";
+      if (flashcards.length > 0) {
+        cardsHtml += `
+          <div class="card">
+            <span class="card-tag">FLASHCARDS</span>
+            <h3>30-Second Recall</h3>
+            <p>${flashcards.length} flip cards auto-parsed from <code>## Flashcards</code>.</p>
+            <button class="btn" onclick="startFlashcards('${slug}')">Play Flashcards</button>
+          </div>`;
+      }
+      if (inout.length > 0) {
+        cardsHtml += `
+          <div class="card">
+            <span class="card-tag">RAPID FIRE</span>
+            <h3>IN or OUT? Sorter</h3>
+            <p>${inout.length} classification items auto-parsed from <code>## IN or OUT</code>.</p>
+            <button class="btn" onclick="startInOut('${slug}')">Play IN or OUT</button>
+          </div>`;
+      }
+      if (matching.length > 0) {
+        cardsHtml += `
+          <div class="card">
+            <span class="card-tag">PAIRING</span>
+            <h3>Concept Matching</h3>
+            <p>${matching.length} pairs auto-parsed from <code>## Matching</code>.</p>
+            <button class="btn" onclick="startMatching('${slug}')">Play Matching</button>
+          </div>`;
+      }
+
+      if (total === 0) {
+        cardsHtml = `
+          <div class="empty-state" style="grid-column:1/-1;">
+            <h3>No Recall Tables Found in This Note</h3>
+            <p>Add <code>## Flashcards</code>, <code>## IN or OUT</code>, or <code>## Matching</code> Markdown tables to <code>${path}</code> and click Rescan.</p>
+          </div>`;
+      }
+
+      box.innerHTML = `
+        <div class="game-header">
+          <div>
+            <h2>${slugToTitle(slug)} — Recall Games</h2>
+            <div style="font-size:0.82rem; color:var(--text-muted);">Source: <code>${path}</code></div>
+          </div>
+          <button class="btn btn-outline btn-sm" onclick="openNoteFromRecall('${path}')">View Full Note</button>
         </div>
-        <div class="note-card-actions"><button class="pri" id="nop-${idx}">Open Note</button></div>
-      </div>`;
-    }).join('')}</div>`;
-    t.files.forEach((d,idx)=>on('nop-'+idx,()=>openSingleNote(d,home)));
-  }
+        <div class="cards-grid">${cardsHtml}</div>
+      `;
+    }
 
-  renderNotesList();
-  renderNotesMain();
-}
+    function openNoteFromRecall(path) {
+      state.notesSubj = state.recallSubj;
+      switchView("notes");
+      loadNoteFile(path);
+    }
 
-/* ---------- Note Viewer (Markdown + PDF + GoodNotes Toolbar) ---------- */
-async function openSingleNote(d,back){
-  app.className='wide';layers=[];padL=[];lastLayer=null;
-  const cleanTitle=prettyTopicName(d.name.replace(/\.(md|pdf)$/i,''));
-  app.innerHTML=`<div class="row" style="margin-bottom:8px;flex-wrap:wrap">
-      <div class="row">${btn('bk-note','← Back to Notes')}</div>
-      <span class="mute">${fx(cleanTitle)}</span>
-    </div>
-    ${tbHtml('')}
-    <div id="nc"><div class="card mute">Loading note…</div></div>`;
-  on('bk-note',back);
+    function logResult(topic, mode, score, total) {
+      state.history.unshift({
+        date: new Date().toLocaleDateString(),
+        topic: slugToTitle(topic),
+        mode,
+        score,
+        total
+      });
+      state.history = state.history.slice(0, 30);
+      localStorage.setItem("cyu_recall_history", JSON.stringify(state.history));
+    }
 
-  const nc=document.getElementById('nc');
-  try{
-    if(/\.pdf$/i.test(d.name)){
-      const lib=await loadPdfJs(),buf=await getBuf(d.p);
-      const pdf=await lib.getDocument({data:buf}).promise;nc.innerHTML='';
-      const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&!e.target._d){e.target._d=1;e.target._r()}}),{rootMargin:'800px'});
-      for(let n=1;n<=pdf.numPages;n++){
-        const pg=await pdf.getPage(n),v=pg.getViewport({scale:1}),w=document.createElement('div');w.className='pw';
-        w.innerHTML='<canvas class="pc"></canvas><canvas class="ik"></canvas>';
-        const pc=w.firstChild;pc.width=Math.round(v.width);pc.height=Math.round(v.height);nc.appendChild(w);
-        w._r=async()=>{const vp=pg.getViewport({scale:(pc.clientWidth/v.width)*Math.min(window.devicePixelRatio||1,2)});pc.width=vp.width;pc.height=vp.height;await pg.render({canvasContext:pc.getContext('2d'),viewport:vp}).promise};
-        inkLayer(w,w.lastChild,'n:'+d.p+'#'+n);io.observe(w);
+    // ---------- GAME 1: FLASHCARDS ----------
+    function startFlashcards(slug) {
+      const deck = [...state.parsedRecall.flashcards];
+      let idx = 0, flipped = false;
+      const box = document.getElementById("recallContent");
+
+      function render() {
+        const card = deck[idx];
+        box.innerHTML = `
+          <div class="game-header">
+            <h2>Flashcards — ${slugToTitle(slug)}</h2>
+            <button class="btn btn-outline btn-sm" onclick="renderRecallLobby('${slug}', '${state.activeRecallPath}')">Back</button>
+          </div>
+          <div class="flashcard-box" id="fcBox">
+            <div class="flashcard-label">${flipped ? "ANSWER" : "PROMPT"} · ${idx + 1} / ${deck.length}</div>
+            <div class="flashcard-text">${flipped ? card.back : card.front}</div>
+          </div>
+          <div class="game-controls">
+            <button class="btn btn-outline" id="fcPrev" ${idx === 0 ? "disabled" : ""}>Previous</button>
+            <button class="btn btn-outline" id="fcShuffle">Shuffle</button>
+            <button class="btn" id="fcNext">${idx === deck.length - 1 ? "Finish" : "Next"}</button>
+          </div>
+        `;
+        document.getElementById("fcBox").onclick = () => { flipped = !flipped; render(); };
+        document.getElementById("fcPrev").onclick = () => { if (idx > 0) { idx--; flipped = false; render(); } };
+        document.getElementById("fcShuffle").onclick = () => { deck.sort(() => Math.random() - 0.5); idx = 0; flipped = false; render(); };
+        document.getElementById("fcNext").onclick = () => {
+          if (idx < deck.length - 1) { idx++; flipped = false; render(); }
+          else { logResult(slug, "Flashcards", deck.length, deck.length); renderRecallLobby(slug, state.activeRecallPath); }
+        };
       }
-    }else{
-      const x=await get(d.p);
-      nc.innerHTML=`<div class="card"><div class="qa notes" id="nb">${md(x)}<canvas class="ik"></canvas></div></div>`;
-      inkLayer(document.getElementById('nb'),document.querySelector('#nb canvas'),'n:'+d.p);
+      render();
     }
-  }catch(e){
-    nc.innerHTML='<div class="card">Could not open this file. Check that it exists on GitHub and try again.</div>';
-  }
-  bindTools(true);
-}
 
-/* ---------- NEW RECALL (GAMES) SECTION ---------- */
-const STARTER_FLASHCARDS=[
-  {front:'Estate Tax Rate (TRAIN, Jan 1, 2018+)',back:'Flat 6% of the net taxable estate'},
-  {front:'Standard Deduction (RC / NRC / RA)',back:'₱5,000,000 (no substantiation needed)'},
-  {front:'Standard Deduction (NRA)',back:'₱500,000'},
-  {front:'Family Home Deduction Cap',back:'Lower of decedent’s interest (50% common, 100% exclusive) or ₱10,000,000'},
-  {front:'SOSS Formula',back:'50% × (Common Gross Estate − Common Ordinary Deductions)'},
-  {front:'Vanishing Deduction Rates (≤5 yrs)',back:'100% (≤1 yr) · 80% (1–2) · 60% (2–3) · 40% (3–4) · 20% (4–5)'},
-  {front:'Estate Tax Return Deadline (Form 1801)',back:'1 year from death (extension up to 30 days in meritorious cases)'},
-  {front:'CPA Statement Required When?',back:'Gross estate exceeds ₱5,000,000'},
-  {front:'Extension of Payment (Hardship)',back:'Up to 5 years (judicial) or 2 years (extrajudicial) — with interest, no surcharge'},
-  {front:'Cash Installment (Cash Insufficiency)',back:'Within 2 years from filing — no penalty and no interest'},
-  {front:'Valuation of Listed Shares',back:'Arithmetic mean: (Highest + Lowest quotation) ÷ 2'},
-  {front:'Bank Withdrawal Within 1 Year (No eCAR)',back:'Withdrawn amount excluded; bank withholds 6% final tax'},
-  {front:'Estate Tax Amnesty Status (2026)',back:'Window closed June 14, 2025; extension bills pending'}
-];
+    // ---------- GAME 2: IN OR OUT ----------
+    function startInOut(slug) {
+      const items = [...state.parsedRecall.inout].sort(() => Math.random() - 0.5);
+      let idx = 0, score = 0, answered = null;
+      const box = document.getElementById("recallContent");
 
-const STARTER_IN_OUT=[
-  {item:'House and lot in Syria (Resident Citizen)',ans:'IN',why:'RC is taxed on worldwide property.'},
-  {item:'Life insurance — wife as revocable beneficiary',ans:'IN',why:'Revocable designation is included.'},
-  {item:'Life insurance — children as irrevocable beneficiaries',ans:'OUT',why:'Irrevocable and not payable to the estate.'},
-  {item:'Life insurance — estate as irrevocable beneficiary',ans:'IN',why:'Estate as beneficiary overrides irrevocability.'},
-  {item:'SSS / GSIS death benefit',ans:'OUT',why:'Excluded under W2AVeS CUFFS.'},
-  {item:'Property under a special power of appointment',ans:'OUT',why:'Pass-through only; restricted class.'},
-  {item:'Property under a general power of appointment',ans:'IN',why:'Decedent could appoint himself.'},
-  {item:'Bequest to qualified charity (20% admin expense)',ans:'OUT',why:'Not more than 30% used for administration.'},
-  {item:'Land transferred to agrarian reform beneficiaries',ans:'OUT',why:'Excluded under agrarian reform.'},
-  {item:'Surviving spouse’s own paraphernal property',ans:'OUT',why:'Exclusive property of the surviving spouse.'}
-];
-
-function recallHub(){
-  V().innerHTML=`<div class="card">
-      <h2 style="margin:0 0 4px">Recall · Study Games</h2>
-      <div class="mute">Fast, active-recall drills built right into your reviewer. More decks will auto-load from your Markdown notes as we grow your library.</div>
-    </div>
-    <div class="cards sets">
-      <div class="card setc">
-        <div><span class="badge">FLASHCARDS</span><b style="margin-top:8px">30-Second Recall (Estate Tax)</b>
-          <div class="mute" style="margin-top:4px">${STARTER_FLASHCARDS.length} flip cards covering rates, deadlines, formulas &amp; updates.</div></div>
-        <div class="row"><button class="pri" id="rc-fc">Play Flashcards</button></div>
-      </div>
-      <div class="card setc">
-        <div><span class="badge">RAPID FIRE</span><b style="margin-top:8px">IN or OUT? Gross Estate Sorter</b>
-          <div class="mute" style="margin-top:4px">${STARTER_IN_OUT.length} items to drill resident-citizen gross estate inclusions vs exclusions.</div></div>
-        <div class="row"><button class="pri" id="rc-io">Play IN or OUT</button></div>
-      </div>
-    </div>`;
-  on('rc-fc',()=>playFlashcards(STARTER_FLASHCARDS,'30-Second Recall — Estate Tax'));
-  on('rc-io',()=>playInOut(STARTER_IN_OUT,'IN or OUT? — Gross Estate'));
-}
-
-function playFlashcards(deck,title){
-  let idx=0,flipped=false;
-  const render=()=>{
-    const c=deck[idx];
-    V().innerHTML=`<div class="fc-wrap">
-      <div class="row" style="margin-bottom:10px">${btn('fc-bk','← Back to Recall')}<span class="mute">${idx+1} / ${deck.length}</span></div>
-      <div class="fc-card" id="fc-box" role="button" tabindex="0" aria-label="Flip card">
-        <div class="fc-side">${flipped?'Answer':'Prompt (tap to flip)'}</div>
-        <div class="${flipped?'fc-ans':'fc-text'}">${fx(flipped?c.back:c.front)}</div>
-      </div>
-      <div class="row" style="margin-top:14px">
-        ${btn('fc-pv','← Prev')}
-        ${btn('fc-sh','Shuffle')}
-        ${btn('fc-nx','Next →','pri')}
-      </div>
-      <div class="mute" style="text-align:center;margin-top:8px">${fx(title)}</div>
-    </div>`;
-    on('fc-bk',recallHub);
-    on('fc-box',()=>{flipped=!flipped;render()});
-    on('fc-pv',()=>{idx=(idx-1+deck.length)%deck.length;flipped=false;render()});
-    on('fc-nx',()=>{idx=(idx+1)%deck.length;flipped=false;render()});
-    on('fc-sh',()=>{deck=shuffle(deck);idx=0;flipped=false;render()});
-  };
-  render();
-}
-
-function playInOut(deck,title){
-  let idx=0,score=0,picked=null;
-  deck=shuffle(deck);
-  const render=()=>{
-    if(idx>=deck.length){
-      V().innerHTML=`<div class="fc-wrap"><div class="card res-hero pass">
-        <div class="res-badge">DRILL COMPLETE</div><h2>${fx(title)}</h2>
-        <div class="res-score">${score} / ${deck.length}</div>
-        <div class="mute" style="color:var(--ink)">${Math.round(score/deck.length*100)}% accuracy</div>
-      </div><div class="row" style="margin-top:12px">${btn('io-bk','Back to Recall')}${btn('io-re','Play Again','pri')}</div></div>`;
-      on('io-bk',recallHub);on('io-re',()=>playInOut(deck,title));return;
+      function render() {
+        const cur = items[idx];
+        const done = idx >= items.length;
+        if (done) {
+          logResult(slug, "IN or OUT", score, items.length);
+          box.innerHTML = `
+            <div class="empty-state">
+              <h3>Finished! Score: ${score} / ${items.length}</h3>
+              <button class="btn" style="margin-top:14px;" onclick="renderRecallLobby('${slug}', '${state.activeRecallPath}')">Back to Topic</button>
+            </div>`;
+          return;
+        }
+        box.innerHTML = `
+          <div class="game-header">
+            <h2>IN or OUT — ${slugToTitle(slug)}</h2>
+            <span style="color:var(--text-secondary); font-size:0.88rem;">${idx + 1} / ${items.length} · Score: ${score}</span>
+          </div>
+          <div class="inout-card">
+            <div class="inout-item">${cur.item}</div>
+            <div class="inout-buttons">
+              <button class="inout-btn" id="btnIn" ${answered ? "disabled" : ""}>IN</button>
+              <button class="inout-btn" id="btnOut" ${answered ? "disabled" : ""}>OUT</button>
+            </div>
+            ${answered ? `
+              <div class="inout-feedback">
+                <strong>${answered === cur.answer ? "Correct!" : "Incorrect."} Answer: ${cur.answer}</strong>
+                ${cur.why ? `<p style="margin-top:6px; color:var(--text-secondary);">${cur.why}</p>` : ""}
+                <button class="btn btn-sm" style="margin-top:10px;" id="ioNext">${idx === items.length - 1 ? "See Score" : "Next Item"}</button>
+              </div>` : ""}
+          </div>
+        `;
+        if (!answered) {
+          document.getElementById("btnIn").onclick = () => { answered = "IN"; if (cur.answer === "IN") score++; render(); };
+          document.getElementById("btnOut").onclick = () => { answered = "OUT"; if (cur.answer === "OUT") score++; render(); };
+        } else {
+          document.getElementById("ioNext").onclick = () => { idx++; answered = null; render(); };
+        }
+      }
+      render();
     }
-    const c=deck[idx];
-    V().innerHTML=`<div class="fc-wrap">
-      <div class="row" style="margin-bottom:10px">${btn('io-bk','← Back to Recall')}<span class="mute">${idx+1} / ${deck.length} · Score ${score}</span></div>
-      <div class="card" style="text-align:center;padding:30px 20px">
-        <div class="fc-side">Resident Citizen · Gross Estate</div>
-        <div class="fc-text">${fx(c.item)}</div>
-      </div>
-      <div class="io-btns">
-        <button id="io-in" class="${picked==='IN'?(c.ans==='IN'?'ch ok':'ch bad'):''}" ${picked?'disabled':''}>IN</button>
-        <button id="io-out" class="${picked==='OUT'?(c.ans==='OUT'?'ch ok':'ch bad'):''}" ${picked?'disabled':''}>OUT</button>
-      </div>
-      ${picked?`<div class="callout ${picked===c.ans?'c-layman':'c-trap'}">
-        <div class="callout-title">${picked===c.ans?'Correct':'Not quite — it is '+c.ans}</div>
-        <div class="callout-body">${fx(c.why)}</div>
-      </div><div class="row" style="justify-content:flex-end">${btn('io-nx',idx+1===deck.length?'Finish':'Next →','pri')}</div>`:''}
-    </div>`;
-    on('io-bk',recallHub);
-    const choose=v=>{if(picked)return;picked=v;if(v===c.ans)score++;render()};
-    on('io-in',()=>choose('IN'));on('io-out',()=>choose('OUT'));
-    on('io-nx',()=>{idx++;picked=null;render()});
-  };
-  render();
-}
 
-/* ---------- Backup / Restore / Quiz Engine / Drawing / Analytics ---------- */
-function backup(silent=false){
-  let ex='',th='';try{ex=localStorage.getItem('cpale-exam')||'';th=localStorage.getItem('cpale-theme')||''}catch(e){}
-  const payload={app:'cpale-reviewer',version:'1.6',saved:new Date().toISOString(),exam:ex,theme:th,progress:P,attempts:ATTEMPTS,ink:INK,log:LOG,flags:FLAGS,sessions:SESSIONS,tools:{T,tool,touchDraw,straightLock}};
-  const blob=new Blob([JSON.stringify(payload,null,2)],{type:'application/json'});
-  const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='progress.json';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),5000);
-  try{localStorage.setItem('cpale-last-dl',new Date().toISOString().slice(0,10))}catch(e){}
-  if(!silent){note='Downloaded progress.json.';home()}
-}
-function restore(file){
-  const r=new FileReader();
-  r.onload=()=>{try{const d=JSON.parse(r.result);if(d.app!=='cpale-reviewer'||!d.progress||typeof d.progress!=='object')throw 0;const n=mergeProgressPayload(d,'file');note='Restored '+n+' records.'}catch(e){note='Invalid backup JSON file.'}home()};
-  r.readAsText(file);
-}
+    // ---------- GAME 3: MATCHING ----------
+    function startMatching(slug) {
+      const pool = [...state.parsedRecall.matching].sort(() => Math.random() - 0.5).slice(0, 8);
+      const rightOrder = [...pool].sort(() => Math.random() - 0.5);
+      let selTerm = null, matched = new Set(), wrongPair = null;
+      const box = document.getElementById("recallContent");
 
-const stmts=q=>q.statements?q.statements.map(s=>`<p class="stm">${s}</p>`).join(''):'';
-const fx=s=>inl(String(s==null?'':s));
-const paras=x=>[].concat(x||[]).filter(Boolean).map(t=>`<p>${fx(t)}</p>`).join('');
-const ul=a=>{a=[].concat(a||[]).filter(Boolean);return a.length?'<ul>'+a.map(t=>`<li>${fx(t)}</li>`).join('')+'</ul>':''};
-const exTable=(e,plain)=>e&&e.rows?`<div class="tw"><table class="ex">${e.title?`<caption>${fx(e.title)}</caption>`:''}${e.headers?`<tr>${e.headers.map((c,i)=>`<th${i&&!plain?' class="num"':''}>${fx(c)}</th>`).join('')}</tr>`:''}${e.rows.map(r=>`<tr>${r.map((c,i)=>`<td${i&&!plain?' class="num"':''}>${fx(c)}</td>`).join('')}</tr>`).join('')}</table></div>`:'';
-const stTable=s=>{if(!s||!s.rows)return'';const c=s.cols||['Item','Amount','How we got it'];
-  return`<div class="tw"><table class="stm">${s.title?`<caption>${fx(s.title)}</caption>`:''}<tr><th>${c[0]}</th><th class="num">${c[1]}</th><th>${c[2]}</th></tr>${s.rows.map(r=>r.kind==='head'?`<tr class="k-head"><td colspan="3">${fx(r.label)}</td></tr>`:`<tr class="k-${r.kind||'line'}"><td>${fx(r.label)}</td><td class="num">${r.amt==null?'':fx(r.amt)}</td><td class="how">${fx(r.how||'')}</td></tr>`).join('')}</table></div>`};
-const stepsHtml=st=>st&&st.length?'<ol class="stp">'+st.map(s=>typeof s==='string'?`<li>${fx(s)}</li>`:`<li><b>${fx(s.title||'')}</b>${s.text?`<div>${fx(s.text)}</div>`:''}${s.lines?`<div class="led">${s.lines.map(l=>`<div class="lr"><span class="op">${l.op||''}</span><span>${fx(l.label)}</span><span class="num">${fx(l.value)}</span></div>`).join('')}${s.result?`<div class="lr res"><span>=</span><span>${fx(s.result.label)}</span><span class="num">${fx(s.result.value)}</span></div>`:''}</div>`:''}</li>`).join('')+'</ol>':'';
-const sec=(t,b,open)=>b?`<details class="sx"${open?' open':''}><summary>${t}</summary><div class="sb">${b}</div></details>`:'';
-const whyHtml=q=>{const w=(q.solution&&q.solution.why)||{};return Object.keys(q.choices).filter(k=>k!==q.answer&&w[k]).map(k=>`<div class="why"><b>${k}</b> <span class="mute">${fx(q.choices[k])}</span><div>${fx(w[k])}</div></div>`).join('')};
-const qHtml=q=>{
-  const parentBlock=q.parent_q?`<div class="parent-ctx"><div class="parent-lbl">Shared Case / Reference Data</div>${q.parent_q.split('\n\n').map(p=>`<p style="margin:4px 0">${p}</p>`).join('')}</div>`:'';
-  const mainBody=q.q?q.q.split('\n\n').map(p=>`<p>${p}</p>`).join(''):'';
-  return parentBlock+mainBody+exTable(q.exhibit)+(q.adjustments&&q.adjustments.length?ul(q.adjustments):'')+stmts(q)+(q.ask?`<p><b>${fx(q.ask)}</b></p>`:'');
-};
-function solHtml(q,ok){
-  const s=q.solution||{steps:q.steps,layman:q.layman};
-  return`<div class="sol"><b>${ok?'Correct.':'Not quite. The answer is '+q.answer+'.'}</b>${q.flag?`<div class="flag">${fx(q.flag)}</div>`:''}`+
-    sec('Rationale and concepts',paras(s.rationale),true)+sec('Step-by-step solution',stTable(s.statement)+stepsHtml(s.steps),true)+sec('In simple terms',paras(s.layman),true)+
-    sec('Why the other choices fail',whyHtml(q))+sec('Board traps',ul(s.traps))+sec('Tips and tricks',ul(s.tips)+exTable(s.technique,true))+
-    sec('Calculator (AX-120ST)',(s.calc&&s.calc.length)?ul(s.calc)+'<p class="mute">Keystrokes are for Casio-style desktop calculators.</p>':'')+'</div>';
-}
+      function render() {
+        const done = matched.size === pool.length;
+        if (done) {
+          logResult(slug, "Matching", pool.length, pool.length);
+          box.innerHTML = `
+            <div class="empty-state">
+              <h3>All ${pool.length} Pairs Matched!</h3>
+              <button class="btn" style="margin-top:14px;" onclick="renderRecallLobby('${slug}', '${state.activeRecallPath}')">Back to Topic</button>
+            </div>`;
+          return;
+        }
+        box.innerHTML = `
+          <div class="game-header">
+            <h2>Concept Matching — ${slugToTitle(slug)}</h2>
+            <span style="color:var(--text-secondary); font-size:0.88rem;">Matched: ${matched.size} / ${pool.length}</span>
+          </div>
+          <div class="match-grid">
+            <div class="match-col" id="mLeft"></div>
+            <div class="match-col" id="mRight"></div>
+          </div>
+          <button class="btn btn-outline btn-sm" onclick="renderRecallLobby('${slug}', '${state.activeRecallPath}')">Back</button>
+        `;
 
-function renderQuizSummary(list,ansMap,sKey,sLabel,back){
-  const total=list.length,correct=list.filter(q=>ansMap[q.id]&&ansMap[q.id].ok).length,wrongList=list.filter(q=>!ansMap[q.id]||!ansMap[q.id].ok),pct=total?Math.round((correct/total)*100):0,passed=pct>=75,att=ATTEMPTS[sKey]||{count:1,bestPct:pct};
-  clearQuizInk(list.map(x=>x.id));clearQuizSession(sKey);app.className='narrow';
-  const breakdownHtml=wrongList.length?`<div class="card"><h2 style="margin:0 0 6px">Missed Questions (${wrongList.length})</h2><div class="res-list">${wrongList.map(q=>{const idx=list.indexOf(q)+1,picked=ansMap[q.id]?ansMap[q.id].picked:'Unanswered';return`<div class="res-row"><span><b>Q${idx}</b> · ${fx((q.ask||q.q||'').slice(0,85))}…</span><span class="badge bad">${picked} → ${q.answer}</span></div>`}).join('')}</div></div>`:`<div class="card" style="text-align:center"><b style="color:var(--ok)">Perfect score! No missed questions.</b></div>`;
-  app.innerHTML=`<div class="card res-hero ${passed?'pass':'fail'}"><div class="res-badge">${passed?'PASSED (≥ 75%)':'FAILED (< 75%)'}</div><h2 style="margin:0">${fx(sLabel)}</h2><div class="res-score">${pct}%</div><div class="mute" style="color:var(--ink)">${correct} correct out of ${total} · Attempt #${att.count}</div></div>
-    <div class="cards">${stat('Correct',correct)}${stat('Incorrect',wrongList.length)}${stat('Accuracy',pct+'%')}${stat('Attempt #',att.count)}${stat('Best Score',(att.bestPct??pct)+'%')}${stat('Target','75%')}</div>${breakdownHtml}
-    <div class="row" style="flex-wrap:wrap;margin-top:12px">${wrongList.length?btn('rt-miss','Retry Missed ('+wrongList.length+')'):''}${btn('rt-all','Retake Full Quiz')}${btn('h','Back to Study','pri')}</div>`;
-  on('h',back);on('rt-all',()=>{clearQuizInk(list.map(x=>x.id));quiz(list,back,sKey,sLabel)});
-  on('rt-miss',()=>{const mList=shuffle(wrongList);clearQuizInk(mList.map(x=>x.id));quiz(mList,back,sKey+':missed',sLabel+' — Missed Only')});
-}
+        const left = document.getElementById("mLeft");
+        const right = document.getElementById("mRight");
 
-const padIcon=`<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><line x1="8" y1="8" x2="16" y2="8"/><line x1="8" y1="12" x2="16" y2="12"/><line x1="8" y1="16" x2="12" y2="16"/></svg>`;
-const rulerIcon=`<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="20" x2="20" y2="4"/><circle cx="4" cy="20" r="1.5"/><circle cx="20" cy="4" r="1.5"/></svg>`;
-const tbHtml=extra=>`<div class="tb" id="tb"><button class="tbb${tool==='pen'?' on':''}" id="tpen">Pen</button><button class="tbb${tool==='hl'?' on':''}" id="thl">Highlighter</button><button class="tbb${tool==='er'?' on':''}" id="ter">Eraser</button>
-  <button class="tbb" id="tcol" aria-label="Color and thickness"><i class="dot" id="tdot"></i><span>Style</span></button><button class="tbb${straightLock?' on':''}" id="tstr">${rulerIcon}<span>Straight</span></button>
-  <span class="sep"></span><button class="tbb" id="tun">Undo</button><button class="tbb" id="tre">Redo</button><button class="tbb" id="tcl">Clear</button>
-  <span class="sep"></span><button class="tbb" id="tfg">Touch draw: off</button>${extra||''}<div class="pop" id="pop" hidden></div></div>`;
+        pool.forEach(item => {
+          const b = document.createElement("button");
+          b.className = "match-btn" + (matched.has(item.term) ? " matched" : "") + (selTerm === item.term ? " selected" : "") + (wrongPair && wrongPair.t === item.term ? " wrong" : "");
+          b.textContent = item.term;
+          b.disabled = matched.has(item.term);
+          b.onclick = () => { selTerm = item.term; wrongPair = null; render(); };
+          left.appendChild(b);
+        });
 
-function quiz(list,back,sessionKey='',sessionLabel='',i=0,score=0,ansMap={}){
-  if(!list.length){back();return}
-  const sKey=sessionKey||('quiz:'+(list[0].file||slugify(list[0].set||'quiz'))),sLabel=sessionLabel||list[0].set||'Practice Quiz';
-  if(i>=list.length){recordQuizAttempt(sKey,score,list.length);renderQuizSummary(list,ansMap,sKey,sLabel,back);return}
-  app.className=padOn?'wide':'narrow';layers=[];padL=[];lastLayer=null;
-  const sessObj={key:sKey,label:sLabel,ids:list.map(q=>q.id),i,score,ans:ansMap};SESSIONS[sKey]=sessObj;put('cpale-sessions',SESSIONS);
-  const q=list[i],shown=Date.now(),prevAns=ansMap[q.id];let answered=!!prevAns,selectedKey=prevAns?prevAns.picked:null;
-  const pRec=P[q.id]||{right:0,wrong:0},solvedCount=pRec.right+pRec.wrong,subLabel=(q.sub||'FAR').toUpperCase(),isFlagged=!!FLAGS[q.id],quizAtt=ATTEMPTS[sKey]||{count:0};
-  const jumpBtns=list.map((item,idx)=>{const st=ansMap[item.id],cls=['qnum',idx===i?'cur':'',st?(st.ok?'ok':'bad'):'',FLAGS[item.id]?'flg':''].filter(Boolean).join(' ');return`<button class="${cls}" id="qn-${idx}" aria-label="Jump to question ${idx+1}">${idx+1}</button>`}).join('');
-  const actionRowHtml=()=>answered?`<button id="pv"${i===0?' disabled':''}>← Previous</button><div class="right-acts"><button id="dc">Discard</button><button class="pri" id="nx">${i+1===list.length?'Finish':'Next →'}</button></div>`:`<button id="pv"${i===0?' disabled':''}>← Previous</button><div class="right-acts"><button id="dc">Discard</button><button class="pri" id="sub-ans"${selectedKey?'':' disabled'}>Submit Answer</button></div>`;
-  app.innerHTML=`<div class="card qhdr"><div class="qhdr-top"><div><div class="qhdr-badges"><span class="badge">${subLabel}</span><span class="badge">${fx(q.topic||'REVIEW')}</span><span class="badge">Tries: ${quizAtt.count||0}</span></div>
-    <h2 class="qhdr-title">${fx(sLabel)}</h2><div class="qhdr-sub">[${fx(q.id)}] ${fx(q.topicName||q.topic||'')}</div></div>${btn('sx','Save &amp; Close')}</div>
-    <div class="qgrid">${jumpBtns}</div><div class="qmeta"><div class="qmeta-left"><b>Question ${i+1} of ${list.length}</b><span class="mute">Solved ${solvedCount}× · ${pRec.right} ✓ ${pRec.wrong} ✗</span>
-    <button class="flgbtn${isFlagged?' on':''}" id="flgbtn">⚑ ${isFlagged?'Flagged':'Flag'}</button></div><b>Score: ${score}</b></div><div class="bar" style="margin-bottom:0"><i style="width:${((i+1)/list.length)*100}%"></i></div></div>
-    ${tbHtml(`<button class="tbb${padOn?' on':''}" id="pd">${padIcon}<span>${padOn?'Hide Notepad':'Show Notepad'}</span></button>`)}
-    <div class="qsplit${padOn?' padon':''}" id="sp"><div class="card"><div class="qa" id="qa">${qHtml(q)}<canvas class="ik"></canvas></div><div id="ch"></div><div class="sub-row" id="act-row">${actionRowHtml()}</div><div id="sol">${prevAns?solHtml(q,prevAns.ok):''}</div></div>
-    <div class="card pad"><div class="row" style="flex-wrap:wrap;gap:8px"><h2 style="margin:0;display:inline-flex;align-items:center;gap:6px">${padIcon}<span>Notepad</span></h2><div class="row" style="gap:8px"><span class="mute" id="pz-lbl" style="font-size:.82rem">100%</span>${btn('pcl','Clear','tab')}</div></div>
-    <div class="pad-vp" id="pvp"><div class="padbox" id="pb"><canvas class="ik"></canvas></div></div><div class="mute">Pinch with two fingers to zoom &amp; pan.</div></div></div>`;
-  const bindActionRow=()=>{
-    on('pv',()=>{if(i>0)quiz(list,back,sKey,sLabel,i-1,Object.values(ansMap).filter(x=>x.ok).length,ansMap)});
-    on('dc',()=>{clearQuizInk(list.map(x=>x.id));clearQuizSession(sKey);back()});
-    on('nx',()=>{clearQuizInk(q.id);const cs=Object.values(ansMap).filter(x=>x.ok).length;if(i+1>=list.length){recordQuizAttempt(sKey,cs,list.length);renderQuizSummary(list,ansMap,sKey,sLabel,back)}else quiz(list,back,sKey,sLabel,i+1,cs,ansMap)});
-    const subBtn=document.getElementById('sub-ans');
-    if(subBtn)subBtn.onclick=()=>{
-      if(answered||!selectedKey)return;answered=true;const k=selectedKey,ok=k===q.answer;
-      [...ch.children].forEach(c=>{c.classList.remove('sel');if(c.dataset.key===k)c.classList.add(ok?'ok':'bad');if(!ok&&c.dataset.key===q.answer)c.classList.add('ok')});
-      const p=P[q.id]||{right:0,wrong:0};ok?p.right++:p.wrong++;p.last=ok;P[q.id]=p;save();
-      ansMap[q.id]={picked:k,ok};SESSIONS[sKey]={...sessObj,score:Object.values(ansMap).filter(x=>x.ok).length,ans:ansMap};put('cpale-sessions',SESSIONS);
-      LOG.push({t:Date.now(),id:q.id,ok,ms:Math.min(Date.now()-shown,6e5)});if(LOG.length>5000)LOG.splice(0,LOG.length-5000);put('cpale-log',LOG);
-      document.getElementById('sol').innerHTML=solHtml(q,ok);const qnBtn=document.getElementById('qn-'+i);if(qnBtn)qnBtn.classList.add(ok?'ok':'bad');
-      document.getElementById('act-row').innerHTML=actionRowHtml();bindActionRow();
+        rightOrder.forEach(item => {
+          const b = document.createElement("button");
+          b.className = "match-btn" + (matched.has(item.term) ? " matched" : "") + (wrongPair && wrongPair.m === item.match ? " wrong" : "");
+          b.textContent = item.match;
+          b.disabled = matched.has(item.term);
+          b.onclick = () => {
+            if (!selTerm) return;
+            if (selTerm === item.term) {
+              matched.add(item.term);
+              selTerm = null;
+              wrongPair = null;
+              render();
+            } else {
+              wrongPair = { t: selTerm, m: item.match };
+              render();
+            }
+          };
+          right.appendChild(b);
+        });
+      }
+      render();
+    }
+
+    function renderAnalytics() {
+      const body = document.getElementById("analyticsBody");
+      if (!state.history.length) {
+        body.innerHTML = `<p style="color:var(--text-muted);">No sessions logged yet. Complete a Recall drill to see your history here.</p>`;
+        return;
+      }
+      body.innerHTML = `
+        <table style="width:100%; border-collapse:collapse; font-size:0.88rem;">
+          <thead>
+            <tr>
+              <th style="text-align:left; padding:8px; border-bottom:1px solid var(--border);">Date</th>
+              <th style="text-align:left; padding:8px; border-bottom:1px solid var(--border);">Topic</th>
+              <th style="text-align:left; padding:8px; border-bottom:1px solid var(--border);">Mode</th>
+              <th style="text-align:left; padding:8px; border-bottom:1px solid var(--border);">Score</th>
+            </tr>
+          </thead>
+          <tbody>
+            ${state.history.map(h => `
+              <tr>
+                <td style="padding:8px; border-bottom:1px solid var(--border);">${h.date}</td>
+                <td style="padding:8px; border-bottom:1px solid var(--border);">${h.topic}</td>
+                <td style="padding:8px; border-bottom:1px solid var(--border);">${h.mode}</td>
+                <td style="padding:8px; border-bottom:1px solid var(--border);">${h.score} / ${h.total}</td>
+              </tr>`).join("")}
+          </tbody>
+        </table>
+      `;
+    }
+
+    // ---------- NAVIGATION & THEME ----------
+    function switchView(viewId) {
+      state.activeView = viewId;
+      document.querySelectorAll(".view").forEach(v => v.classList.remove("active"));
+      document.getElementById(`view-${viewId}`).classList.add("active");
+      document.querySelectorAll(".nav-pill").forEach(b => {
+        b.classList.toggle("active", b.dataset.view === viewId);
+      });
+    }
+
+    document.querySelectorAll(".nav-pill").forEach(btn => {
+      btn.onclick = () => switchView(btn.dataset.view);
+    });
+
+    document.getElementById("themeBtn").onclick = () => {
+      const html = document.documentElement;
+      const isDark = html.getAttribute("data-theme") === "dark";
+      html.setAttribute("data-theme", isDark ? "light" : "dark");
+      document.getElementById("themeBtn").textContent = isDark ? "Dark Mode" : "Light Mode";
     };
-  };
-  const ch=document.getElementById('ch');
-  Object.entries(q.choices).forEach(([k,t])=>{
-    const b=document.createElement('button');b.className='ch';b.dataset.key=k;b.innerHTML=`<b>${k}.</b><span>${t}</span>`;
-    if(prevAns){if(k===prevAns.picked)b.classList.add(prevAns.ok?'ok':'bad');if(!prevAns.ok&&k===q.answer)b.classList.add('ok')}
-    b.onclick=()=>{if(answered)return;selectedKey=k;[...ch.children].forEach(c=>c.classList.toggle('sel',c.dataset.key===k));const sb=document.getElementById('sub-ans');if(sb)sb.disabled=false};
-    ch.appendChild(b);
-  });
-  bindActionRow();
-  list.forEach((_,idx)=>on('qn-'+idx,()=>quiz(list,back,sKey,sLabel,idx,Object.values(ansMap).filter(x=>x.ok).length,ansMap)));
-  on('flgbtn',function(){if(FLAGS[q.id])delete FLAGS[q.id];else FLAGS[q.id]=1;put('cpale-flags',FLAGS);const onNow=!!FLAGS[q.id];this.classList.toggle('on',onNow);this.textContent=onNow?'⚑ Flagged':'⚑ Flag';const qnBtn=document.getElementById('qn-'+i);if(qnBtn)qnBtn.classList.toggle('flg',onNow)});
-  on('sx',back);
-  const sp=document.getElementById('sp'),pvp=document.getElementById('pvp'),pb=document.getElementById('pb'),pzLbl=document.getElementById('pz-lbl');
-  let pz={scale:1,x:0,y:0},pDist=0,pMid=null,pStart=null;
-  const applyPz=()=>{const r=pvp.getBoundingClientRect();if(pz.scale<=1){pz.scale=1;pz.x=0;pz.y=0}else{pz.x=Math.min(0,Math.max(r.width*(1-pz.scale),pz.x));pz.y=Math.min(0,Math.max(r.height*(1-pz.scale),pz.y))}pb.style.transform=`translate(${pz.x}px,${pz.y}px) scale(${pz.scale})`;if(pzLbl)pzLbl.textContent=Math.round(pz.scale*100)+'%'};
-  pvp.addEventListener('touchstart',e=>{if(e.touches.length===2){const t1=e.touches[0],t2=e.touches[1];pDist=Math.hypot(t2.clientX-t1.clientX,t2.clientY-t1.clientY)||1;const r=pvp.getBoundingClientRect();pMid={x:(t1.clientX+t2.clientX)/2-r.left,y:(t1.clientY+t2.clientY)/2-r.top};pStart={scale:pz.scale,x:pz.x,y:pz.y}}},{passive:true});
-  pvp.addEventListener('touchmove',e=>{if(e.touches.length===2&&pStart&&pMid){e.preventDefault();const t1=e.touches[0],t2=e.touches[1],d=Math.hypot(t2.clientX-t1.clientX,t2.clientY-t1.clientY)||1,r=pvp.getBoundingClientRect(),mid={x:(t1.clientX+t2.clientX)/2-r.left,y:(t1.clientY+t2.clientY)/2-r.top},ns=Math.max(1,Math.min(4,pStart.scale*(d/pDist))),cx=(pMid.x-pStart.x)/pStart.scale,cy=(pMid.y-pStart.y)/pStart.scale;pz.scale=ns;pz.x=mid.x-cx*ns;pz.y=mid.y-cy*ns;applyPz()}},{passive:false});
-  pvp.addEventListener('touchend',e=>{if(e.touches.length<2){pStart=null;pMid=null}},{passive:true});
-  if(pzLbl)pzLbl.onclick=()=>{pz={scale:1,x:0,y:0};applyPz()};
-  on('pd',function(){padOn=!padOn;try{localStorage.setItem('cpale-padon',padOn?'1':'0')}catch(e){}sp.classList.toggle('padon',padOn);this.classList.toggle('on',padOn);this.querySelector('span').textContent=padOn?'Hide Notepad':'Show Notepad';app.className=padOn?'wide':'narrow'});
-  const pl=inkLayer(pb,document.querySelector('#pb canvas'),'p:'+q.id,{pad:true});on('pcl',()=>pl.clear());
-  inkLayer(document.getElementById('qa'),document.querySelector('#qa canvas'),q.id);bindTools(false);
-}
 
-const dist=(a,b)=>Math.hypot(a[0]-b[0],a[1]-b[1]);
-const sq=(a,b)=>{const dx=b[0]-a[0],dy=b[1]-a[1];if(Math.abs(dy)<.09*Math.abs(dx))return[b[0],a[1]];if(Math.abs(dx)<.09*Math.abs(dy))return[a[0],b[1]];return b};
-function recog(p){
-  const n=p.length;if(n<4)return null;let len=0;for(let i=1;i<n;i++)len+=dist(p[i-1],p[i]);if(len<.025)return null;
-  const xs=p.map(q=>q[0]),ys=p.map(q=>q[1]),x1=Math.min(...xs),x2=Math.max(...xs),y1=Math.min(...ys),y2=Math.max(...ys),diag=Math.hypot(x2-x1,y2-y1),a=p[0],b=p[n-1];
-  const dev=(q,u,v)=>{const L=dist(u,v)||1e-9;return Math.abs((v[0]-u[0])*(u[1]-q[1])-(u[0]-q[0])*(v[1]-u[1]))/L};
-  if(dist(a,b)<.22*len&&diag>.035){const cx=(x1+x2)/2,cy=(y1+y2)/2,rx=(x2-x1)/2,ry=(y2-y1)/2;if(rx>.008&&ry>.008){let ee=0,er=0;p.forEach(q=>{ee+=Math.abs(Math.hypot((q[0]-cx)/rx,(q[1]-cy)/ry)-1);er+=Math.min(Math.abs(q[0]-x1)/(2*rx),Math.abs(q[0]-x2)/(2*rx),Math.abs(q[1]-y1)/(2*ry),Math.abs(q[1]-y2)/(2*ry))});ee/=n;er/=n;if(er<.065&&er<ee)return{shape:'rect',p:[[x1,y1],[x2,y2]]};if(ee<.12&&ee<=er)return{shape:'ellipse',p:[[x1,y1],[x2,y2]]}}}
-  let k=0,md=0;p.forEach((q,i)=>{const d=dist(a,q);if(d>md){md=d;k=i}});
-  if(md>.045&&k>2&&k<n-3){const tip=p[k];let tail=0,ok=true,near=true;for(let i=k+1;i<n;i++)tail+=dist(p[i-1],p[i]);for(let i=0;i<=k;i++)if(dev(p[i],a,tip)>.1*md){ok=false;break}for(let i=k;i<n;i++)if(dist(p[i],tip)>.5*md){near=false;break}if(ok&&near&&tail>.18*md&&tail<1.35*md)return{shape:'arrow',p:[a,tip],h:Math.min(.28*md,.07)}}
-  if(dist(a,b)>.03){let mx=0;p.forEach(q=>{mx=Math.max(mx,dev(q,a,b))});if(mx<.12*dist(a,b))return{shape:'line',p:[a,sq(a,b)]}}
-  return null;
-}
-const dens=s=>{const out=[],seg=(u,v)=>{const n=Math.max(1,Math.ceil(dist(u,v)/.01));for(let i=0;i<=n;i++)out.push([u[0]+(v[0]-u[0])*i/n,u[1]+(v[1]-u[1])*i/n])},q=s.p;if(s.shape==='rect'){const[a,b]=q;seg([a[0],a[1]],[b[0],a[1]]);seg([b[0],a[1]],[b[0],b[1]]);seg([b[0],b[1]],[a[0],b[1]]);seg([a[0],b[1]],[a[0],a[1]])}else if(s.shape==='ellipse'){const[a,b]=q,cx=(a[0]+b[0])/2,cy=(a[1]+b[1])/2,rx=Math.abs(b[0]-a[0])/2,ry=Math.abs(b[1]-a[1])/2;for(let i=0;i<48;i++){const t=i/48*Math.PI*2;out.push([cx+rx*Math.cos(t),cy+ry*Math.sin(t)])}}else if(s.shape==='line'||s.shape==='arrow')seg(q[0],q[1]);else q.forEach((pp,i)=>i?seg(q[i-1],pp):out.push(pp));return out};
-const rgba=(c,al)=>{const m=/^#([0-9a-f]{6})$/i.exec(c);if(!m)return c;const v=parseInt(m[1],16);return`rgba(${v>>16},${v>>8&255},${v&255},${al})`};
+    document.getElementById("rescanBtn").onclick = () => fetchRepoTree(true);
 
-function inkLayer(box,cv,key,o={}){
-  const ctx=cv.getContext('2d');let strokes=INK[key]||[],cur=null,hist=[],fut=[],holdT=0,er=false,erSnap=false;
-  const W=()=>box.clientWidth||1;
-  const colour=s=>{let c=s.col||(s.c==='hl'?'#ffd60a':(o.pad?'ink':'#e5484d'));if(c==='ink')c=getComputedStyle(document.documentElement).getPropertyValue('--ink').trim()||'#000';return s.c==='hl'?rgba(c,.36):c};
-  const trace=(s,w,k)=>{const P=s.p.map(([x,y])=>[x*w*k,y*w*k]);ctx.beginPath();if(s.shape==='rect')ctx.rect(P[0][0],P[0][1],P[1][0]-P[0][0],P[1][1]-P[0][1]);else if(s.shape==='ellipse')ctx.ellipse((P[0][0]+P[1][0])/2,(P[0][1]+P[1][1])/2,Math.abs(P[1][0]-P[0][0])/2,Math.abs(P[1][1]-P[0][1])/2,0,0,Math.PI*2);else if(s.shape==='line'||s.shape==='arrow'){ctx.moveTo(P[0][0],P[0][1]);ctx.lineTo(P[1][0],P[1][1]);if(s.shape==='arrow'){const an=Math.atan2(P[1][1]-P[0][1],P[1][0]-P[0][0]),hh=s.h*w*k;[-.5,.5].forEach(d=>{ctx.moveTo(P[1][0],P[1][1]);ctx.lineTo(P[1][0]-hh*Math.cos(an+d),P[1][1]-hh*Math.sin(an+d))})}}else{P.forEach(([x,y],j)=>j?ctx.lineTo(x,y):ctx.moveTo(x,y));if(P.length===1)ctx.lineTo(P[0][0]+.1,P[0][1])}};
-  const draw=()=>{const w=W(),k=cv.width/w;ctx.clearRect(0,0,cv.width,cv.height);ctx.lineCap=tool==='hl'?'butt':'round';ctx.lineJoin='round';strokes.concat(cur?[cur]:[]).forEach(s=>{ctx.lineCap=s.c==='hl'?'butt':'round';ctx.strokeStyle=colour(s);ctx.lineWidth=(s.w||(s.c==='hl'?18:3))*k;trace(s,w,k);ctx.stroke()})};
-  const size=()=>{const lw=box.clientWidth||1,lh=box.clientHeight||1,d=window.devicePixelRatio||1;cv.width=Math.round(lw*d);cv.height=Math.round(lh*d);cv.style.width=lw+'px';cv.style.height=lh+'px';draw()};
-  const pt=e=>{const r=box.getBoundingClientRect(),scale=(r.width/(box.clientWidth||1))||1,w=W();return[Math.round(((e.clientX-r.left)/scale)/w*1e4)/1e4,Math.round(((e.clientY-r.top)/scale)/w*1e4)/1e4]};
-  const keep=()=>{strokes.length?INK[key]=strokes:delete INK[key];put('cpale-ink',INK)};
-  const snap=()=>{hist.push(strokes.slice());if(hist.length>60)hist.shift();fut=[]};
-  const hold=()=>{if(!cur||cur.snapped)return;const r=recog(cur.p);if(!r)return;Object.assign(cur,r,{snapped:true});draw()};
-  const erase=p=>{const erR=((T.er&&T.er.w)||24)/W()/2;const rest=strokes.filter(s=>!dens(s).some(q=>dist(q,p)<erR+(s.w||3)/W()/2));if(rest.length!==strokes.length){if(!erSnap){hist.push(strokes.slice());fut=[];erSnap=true}strokes=rest;keep();draw()}};
-  const step=p=>{if(er){erase(p);return}if(!cur)return;if(straightLock){cur.shape='line';cur.snapped=true;cur.p[1]=sq(cur.p[0],p);draw();return}if(cur.snapped){if(cur.shape==='line'){cur.p[1]=sq(cur.p[0],p);draw()}return}if(dist(p,cur.p[cur.p.length-1])<.002)return;cur.p.push(p);draw();clearTimeout(holdT);holdT=setTimeout(hold,350)};
-  const L={box,get n(){return strokes.length},canUndo:()=>hist.length>0,canRedo:()=>fut.length>0,undo(){if(!hist.length)return;fut.push(strokes);strokes=hist.pop();keep();draw()},redo(){if(!fut.length)return;hist.push(strokes);strokes=fut.pop();keep();draw()},clear(){if(!strokes.length)return;snap();strokes=[];keep();draw()},hit(x,y){const r=box.getBoundingClientRect();return r.width>0&&x>=r.left&&x<=r.right&&y>=r.top&&y<=r.bottom},down(e){const p=pt(e);if(tool==='er'){er=true;erSnap=false;erase(p);lastLayer=L;return}cur=straightLock?{c:tool,col:T[tool].col,w:T[tool].w,shape:'line',snapped:true,p:[p,p]}:{c:tool,col:T[tool].col,w:T[tool].w,p:[p]};draw()},move(e){const evs=e.getCoalescedEvents?e.getCoalescedEvents():[];(evs.length?evs:[e]).forEach(ev=>step(pt(ev)))},up(){clearTimeout(holdT);er=false;if(!cur)return;delete cur.snapped;snap();strokes.push(cur);cur=null;lastLayer=L;keep();draw()}};
-  (o.pad?padL:layers).push(L);size();if(window.ResizeObserver)new ResizeObserver(size).observe(box);return L;
-}
+    document.getElementById("saveRepoBtn").onclick = () => {
+      state.repo = document.getElementById("repoInput").value.trim();
+      state.branch = document.getElementById("branchInput").value.trim() || "main";
+      localStorage.setItem("cyu_repo", state.repo);
+      localStorage.setItem("cyu_branch", state.branch);
+      fetchRepoTree(true);
+    };
 
-let gest=null,gid=null;
-const canDraw=e=>e.pointerType==='pen'||(e.pointerType==='mouse'&&e.button===0)||(e.pointerType==='touch'&&touchDraw);
-document.addEventListener('pointerdown',e=>{if(gest||!canDraw(e))return;const tg=e.target;if(tg&&tg.closest&&tg.closest('button,input,textarea,a,select,.pop'))return;const L=layers.concat(padL).find(l=>l.hit(e.clientX,e.clientY));if(!L)return;gest=L;gid=e.pointerId;e.preventDefault();L.down(e)},true);
-document.addEventListener('pointermove',e=>{if(gest&&e.pointerId===gid)gest.move(e)},true);
-const fin=e=>{if(gest&&e.pointerId===gid){gest.up();gest=null}};
-document.addEventListener('pointerup',fin,true);document.addEventListener('pointercancel',fin,true);
-document.addEventListener('touchmove',e=>{if(gest&&e.cancelable)e.preventDefault()},{passive:false});
-
-function bindTools(ask){
-  const pop=document.getElementById('pop'),dot=document.getElementById('tdot');if(!pop)return;
-  const sv=()=>put('cpale-tools',{T,tool,touchDraw,straightLock});
-  const paint=()=>{['pen','hl','er'].forEach(k=>document.getElementById('t'+k).classList.toggle('on',tool===k));const c=tool==='er'?null:T[tool].col;dot.style.background=c?(c==='ink'?'var(--ink)':c):'transparent';const f=document.getElementById('tfg');f.classList.toggle('on',touchDraw);f.textContent='Touch draw: '+(touchDraw?'on':'off');const st=document.getElementById('tstr');if(st)st.classList.toggle('on',straightLock)};
-  const popup=()=>{const t=T[tool];if(tool==='er'){pop.innerHTML=`<div class="pop-lbl">Eraser Size</div><div class="szr">${SZ.er.map(w=>`<button class="sz${t.w===w?' on':''}" data-w="${w}"><i style="width:${Math.min(w/1.6,22)}px;height:${Math.min(w/1.6,22)}px"></i></button>`).join('')}</div>`;pop.hidden=false;pop.querySelectorAll('.sz').forEach(b=>b.onclick=()=>{t.w=+b.dataset.w;sv();popup()});return}
-    pop.innerHTML=`<div class="pop-lbl">${tool==='hl'?'Highlighter':'Pen'} Color</div><div class="swr">${SW.map(([c,n])=>`<button class="sw${t.col===c?' on':''}" data-c="${c}" aria-label="${n}" style="background:${c==='ink'?'var(--ink)':c}"></button>`).join('')}</div><div class="pop-lbl">Thickness</div><div class="szr">${SZ[tool].map(w=>`<button class="sz${t.w===w?' on':''}" data-w="${w}"><i style="width:${Math.min(w,22)}px;height:${Math.min(w,22)}px"></i></button>`).join('')}</div>`;
-    pop.hidden=false;pop.querySelectorAll('.sw').forEach(b=>b.onclick=()=>{t.col=b.dataset.c;sv();paint();popup()});pop.querySelectorAll('.sz').forEach(b=>b.onclick=()=>{t.w=+b.dataset.w;sv();popup()})};
-  const toggle=()=>{if(pop.hidden)popup();else pop.hidden=true};const pick=k=>{if(tool===k)toggle();else{tool=k;pop.hidden=true}sv();paint()};
-  on('tpen',()=>pick('pen'));on('thl',()=>pick('hl'));on('ter',()=>pick('er'));on('tcol',toggle);on('tstr',()=>{straightLock=!straightLock;sv();paint()});
-  const tgt=f=>lastLayer&&lastLayer[f]()?lastLayer:layers.concat(padL).find(x=>x[f]());
-  on('tun',()=>{const l=tgt('canUndo');if(l){l.undo();lastLayer=l}});on('tre',()=>{const l=tgt('canRedo');if(l){l.redo();lastLayer=l}});
-  on('tcl',function(){if(ask&&!this.dataset.sure){this.dataset.sure=1;this.textContent='Tap again to clear';return}layers.concat(padL).forEach(l=>l.clear());this.dataset.sure='';this.textContent='Clear'});
-  on('tfg',()=>{touchDraw=!touchDraw;sv();paint()});paint();
-}
-
-const getBuf=async p=>{const r=await fetch('data/'+p);if(!r.ok)throw new Error(p);return r.arrayBuffer()};
-let pdfP;
-const loadScript=src=>new Promise((res,rej)=>{const s=document.createElement('script');s.src=src;s.onload=res;s.onerror=rej;document.head.appendChild(s)});
-const loadPdfJs=()=>pdfP||(pdfP=(async()=>{try{await loadScript('pdf.min.js');pdfjsLib.GlobalWorkerOptions.workerSrc='pdf.worker.min.js';return pdfjsLib}catch(e){try{await loadScript('https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js');pdfjsLib.GlobalWorkerOptions.workerSrc='https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';return pdfjsLib}catch(e2){pdfP=null;throw new Error('pdfjs')}}})());
-
-const dayKey=t=>{const d=new Date(t);return d.getFullYear()+'-'+(d.getMonth()+1)+'-'+d.getDate()};
-async function buildIdx(){if(IDX)return IDX;const m={};let total=0;for(const s of C.subjects)for(const t of s.topics)for(const q of await loadQ(t,s.id)){m[q.id]={s,t,q};total++}return IDX={m,total}}
-const SECTIONS=[
- ['Overview',X=>`<div class="cards">${stat('Answered',X.all.a+' / '+X.total)}${stat('Accuracy',X.all.acc==null?'–':X.all.acc+'%')}${stat('To review',X.all.rev)}${stat('Study streak',X.streak+' day'+(X.streak===1?'':'s'))}${stat('Today',X.today.length+' q · '+X.mins+' min')}${stat('Avg time / question',X.avg==null?'–':X.avg+'s')}</div>`],
- ['Last 14 days',X=>{const a=[];for(let i=13;i>=0;i--){const d=new Date();d.setDate(d.getDate()-i);a.push([d.getDate(),X.days[dayKey(d.getTime())]||0])}const mx=Math.max(1,...a.map(v=>v[1]));return `<div class="bars">${a.map(([d,n])=>`<div title="${n} answered" style="height:${n/mx*100}%"></div>`).join('')}</div><div class="bars lab">${a.map(([d])=>`<span>${d}</span>`).join('')}</div>`}],
- ['By subject and topic',X=>C.subjects.map(s=>{const sid=X.ids.filter(id=>X.m[id].s===s);if(!sid.length)return'';const a=X.st(sid);return `<div style="margin-bottom:16px"><div class="row"><b>${s.name}</b><span class="mute">${a.a}/${a.n} answered · ${a.acc==null?'–':a.acc+'%'}</span></div><div class="bar"><i style="width:${a.acc||0}%"></i></div>`+s.topics.map(t=>{const b=X.st(sid.filter(id=>X.m[id].t===t));return `<div class="tr"><span>${t.name}</span><span class="mute">${b.a}/${b.n}</span><span>${b.acc==null?'–':b.acc+'%'}</span><span class="mute">${b.rev} to review</span></div>`}).join('')+'</div>'}).join('')||'<p class="mute">No questions loaded yet.</p>'],
- ['Score trend',X=>'<div id="trend2"></div>'],
- ['Weak spots',X=>{const w=X.ids.filter(id=>P[id]&&P[id].wrong>0).sort((a,b)=>P[b].wrong-P[a].wrong||P[a].right-P[b].right).slice(0,8);return w.length?w.map(id=>{const e=X.m[id];return `<div class="tr" style="grid-template-columns:1fr 90px"><span>${(e.q.q||e.q.ask||'').slice(0,90)}…<br><span class="mute">${e.s.id.toUpperCase()} · ${e.t.name}</span></span><span class="mute">✗ ${P[id].wrong} · ✓ ${P[id].right}</span></div>`}).join(''):'<p class="mute">Nothing yet.</p>'}],
- ['Exam readiness',X=>{const {n}=examInfo(),left=X.total-X.all.a;return `<p>${X.total?Math.round(X.all.a/X.total*100):0}% of your question bank answered at least once.</p><p class="mute">${n} days to the exam. ${left?`About ${Math.ceil(left/Math.max(n,1))} new question${Math.ceil(left/Math.max(n,1))===1?'':'s'} a day would cover the remaining ${left}.`:'Every question answered!'}</p>`}]
-];
-async function metrics(){
-  const {m,total}=await buildIdx(),ids=Object.keys(m);
-  const st=list=>{let a=0,r=0,w=0,rev=0;list.forEach(id=>{const p=P[id];if(p){a++;r+=p.right;w+=p.wrong;if(p.last===false)rev++}});return{a,n:list.length,acc:r+w?Math.round(r/(r+w)*100):null,rev}};
-  const days={};LOG.forEach(x=>{const k=dayKey(x.t);days[k]=(days[k]||0)+1});
-  const t0=new Date();t0.setHours(0,0,0,0);const today=LOG.filter(x=>x.t>=t0.getTime());
-  let streak=0;const d=new Date(t0);if(!days[dayKey(d.getTime())])d.setDate(d.getDate()-1);while(days[dayKey(d.getTime())]){streak++;d.setDate(d.getDate()-1)}
-  const ds=[...new Set(LOG.map(x=>{const q=new Date(x.t);q.setHours(0,0,0,0);return q.getTime()}))].sort((a,b)=>a-b);
-  let run=0,maxStreak=0,prev=null;ds.forEach(t=>{run=prev!==null&&Math.round((t-prev)/864e5)===1?run+1:1;maxStreak=Math.max(maxStreak,run);prev=t});
-  let r=0,bestRun=0;LOG.forEach(x=>{r=x.ok?r+1:0;bestRun=Math.max(bestRun,r)});
-  const sum=l=>l.reduce((a,x)=>a+(x.ms||0),0);
-  return{m,ids,st,all:st(ids),days,today,streak,maxStreak,bestRun,total,mins:Math.round(sum(today)/6e4),avg:LOG.length?Math.round(sum(LOG)/LOG.length/1000):null};
-}
-function drawTrend(el,X){
-  const chips=['all',...C.subjects.filter(s=>s.topics.length).map(s=>s.id)];
-  const byDay={};LOG.forEach(x=>{const e=X.m[x.id];if(!e||(trendSub!=='all'&&e.s.id!==trendSub))return;const d=new Date(x.t);d.setHours(0,0,0,0);(byDay[d.getTime()]=byDay[d.getTime()]||[0,0])[x.ok?0:1]++});
-  const pts=Object.entries(byDay).map(([k,[a,b]])=>[+k,Math.round(a/(a+b)*100),a+b]).sort((p,q)=>p[0]-q[0]).slice(-30);
-  const Wd=600,H=170,pl=34,pb=22,pr=10,pt=10;let svg='';
-  if(pts.length<2)svg='<p class="mute">Answer questions on at least two different days to see your trend.</p>';
-  else{const x0=pts[0][0],x1=pts[pts.length-1][0],sx=t=>pl+(x1===x0?0:(t-x0)/(x1-x0))*(Wd-pl-pr),sy=v=>pt+(100-v)/100*(H-pt-pb),fd=t=>new Date(t).toLocaleDateString('en-US',{month:'short',day:'numeric'});
-    svg=`<svg viewBox="0 0 ${Wd} ${H}" style="width:100%;height:auto" role="img" aria-label="Accuracy trend">`+[0,50,100].map(v=>`<line x1="${pl}" x2="${Wd-pr}" y1="${sy(v)}" y2="${sy(v)}" style="stroke:var(--line)"/><text x="${pl-6}" y="${sy(v)+4}" text-anchor="end" font-size="11" style="fill:var(--mute)">${v}</text>`).join('')+`<line x1="${pl}" x2="${Wd-pr}" y1="${sy(75)}" y2="${sy(75)}" stroke-dasharray="5 4" style="stroke:var(--ok)"/><text x="${Wd-pr}" y="${sy(75)-4}" text-anchor="end" font-size="11" style="fill:var(--ok)">75% target</text><polyline fill="none" stroke-width="2.5" style="stroke:var(--acc)" points="${pts.map(p=>sx(p[0])+','+sy(p[1])).join(' ')}"/>`+pts.map(p=>`<circle cx="${sx(p[0])}" cy="${sy(p[1])}" r="4" style="fill:var(--acc)"><title>${fd(p[0])}: ${p[1]}% (${p[2]} q)</title></circle>`).join('')+`<text x="${pl}" y="${H-4}" font-size="11" style="fill:var(--mute)">${fd(x0)}</text><text x="${Wd-pr}" y="${H-4}" text-anchor="end" font-size="11" style="fill:var(--mute)">${fd(x1)}</text></svg>`}
-  el.innerHTML=`<div class="tools">${chips.map(c=>btn('tc-'+c,c.toUpperCase(),'tab'+(c===trendSub?' on':''))).join('')}</div>`+svg;
-  chips.forEach(c=>on('tc-'+c,()=>{trendSub=c;drawTrend(el,X)}));
-}
-async function analytics(){
-  V().innerHTML='<div class="card mute">Crunching your numbers…</div>';
-  const X=await metrics();if(view!=='an')return;
-  V().innerHTML='<h2>Analytics</h2>'+SECTIONS.map(([t,f])=>`<div class="card"><h2>${t}</h2>${f(X)}</div>`).join('');
-  const e=document.getElementById('trend2');if(e)drawTrend(e,X);
-}
-
-if('serviceWorker' in navigator)navigator.serviceWorker.register('service-worker.js').catch(()=>{});
-init();
-</script></body></html>
+    // Init
+    document.getElementById("repoInput").value = state.repo;
+    document.getElementById("branchInput").value = state.branch;
+    renderAllSidebars();
+    fetchRepoTree(false);
+  </script>
+</body>
+</html>
