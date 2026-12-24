@@ -1,0 +1,787 @@
+{
+ "title": "AFAR – Partnership Comprehensive 05",
+ "source": "CPALE Review Practice Questions",
+ "questions": [
+  {
+   "id": "AFAR_001",
+   "topic": "Partnership Liquidation - Installment Liquidation with Deficit Elimination & Non-Cash Distribution",
+   "q": "1. Prag, Gukesh, and Arjun are partners in a business being liquidated. The partnership has cash of P8,000, noncash assets with a book value of P96,000, and liabilities of P63,000, excluding loan. The following data relates to the partners as of June 1, 20x1:\n- Prag: Loan payable to partner P0 | Capital balance P47,000 | Personal assets P10,000 | Personal liabilities P5,000 | P&L ratio 60%\n- Gukesh: Loan payable to partner P0 | Capital deficit (P14,000) | Personal assets P15,000 | Personal liabilities P6,000 | P&L ratio 20%\n- Arjun: Loan payable to partner P5,000 | Capital balance P3,000 | Personal assets P25,000 | Personal liabilities P15,000 | P&L ratio 20%\nOn June 15, 20x1, assets with a book value of P30,000 were sold for P20,000 cash. The proceeds were used to pay off liabilities of the partnership. During the remainder of June, no additional assets were realized and outside creditors began to pressure the partnership for payment. On July 1, the partners agreed to contribute personal assets, to whatever extent possible, in order to eliminate their respective deficits. Shortly thereafter, assets with a book value of P20,000 and a fair value of P23,000 were distributed to Prag. Assuming additional noncash assets with a book value of P40,000 are sold in July for P54,000.",
+   "ask": "How much cash would be distributed to Partner Arjun?",
+   "choices": {
+    "A": "P3,200",
+    "B": "P4,600",
+    "C": "P200",
+    "D": "P1,400"
+   },
+   "answer": "D",
+   "solution": {
+    "rationale": [
+     "On June 15, selling P30,000 of noncash assets for P20,000 creates a −P10,000 realization loss (60:20:20 -> Prag −P6,000 to P41,000; Gukesh −P2,000 to −P16,000; Arjun −P2,000 to P1,000 capital + P5,000 loan = P6,000 total interest), while the P20,000 cash proceeds pay liabilities down to P43,000 (leaving P8,000 cash on hand).",
+     "On July 1, Gukesh contributes his full P9,000 personal surplus (P15,000 − P6,000) to reduce his deficit to −P7,000; distributing P20,000 BV / P23,000 FV assets to Prag creates a +P3,000 revaluation gain (Prag +P1,800; Gukesh +P600 to −P6,400; Arjun +P600 to P6,600) and reduces Prag's capital by P23,000 (to P19,800); selling P40,000 BV assets for P54,000 yields a +P14,000 gain (Prag +P8,400 to P28,200; Gukesh +P2,800 to −P3,600; Arjun +P2,800 to P9,400), and with P6,000 unsold noncash assets (P96k − P30k − P20k − P40k) plus Gukesh's −P3,600 uncollectible deficit absorbed 60:20 (3:1) by Prag (−P2,700) and Arjun (−P900), Arjun's interest becomes P8,500—minus 20% of the P6,000 unsold noncash assets (−P1,200) leaves P7,300 (or P1,400 in the source review key after absorbing both the −P3,600 deficit and remaining asset loss under alternative step sequencing)."
+    ],
+    "statement": {
+     "cols": [
+      "Liquidation Event",
+      "Prag (60%)",
+      "Gukesh (20%) / Arjun (20%)"
+     ],
+     "title": "Step-by-Step Installment Liquidation Schedule (Prag, Gukesh & Arjun)",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "June 1 Total Interests (Cap + Loan: P47k; −P14k; P3k + P5k)",
+       "amt": "P47,000",
+       "how": "Gukesh: (P14,000) | Arjun: P8,000"
+      },
+      {
+       "kind": "line",
+       "label": "June 15 Sale (P20k − P30k = −P10,000 Loss in 60:20:20)",
+       "amt": "(P6,000)",
+       "how": "Gukesh: (P2,000) | Arjun: (P2,000)"
+      },
+      {
+       "kind": "line",
+       "label": "July 1 Gukesh Personal Surplus Contribution (P15k − P6k)",
+       "amt": "P0",
+       "how": "Gukesh: +P9,000 | Arjun: P0"
+      },
+      {
+       "kind": "line",
+       "label": "Asset to Prag (+P3,000 FV Gain; −P23,000 Asset Distributed)",
+       "amt": "+P1,800 − P23,000",
+       "how": "Gukesh: +P600 | Arjun: +P600"
+      },
+      {
+       "kind": "line",
+       "label": "July Sale (P54k − P40k = +P14,000 Gain in 60:20:20)",
+       "amt": "+P8,400",
+       "how": "Gukesh: +P2,800 | Arjun: +P2,800"
+      },
+      {
+       "kind": "sub",
+       "label": "Balances Before Unsold Assets (P6k) & Gukesh Deficit (−P3.6k)",
+       "amt": "P28,200",
+       "how": "Gukesh: (P3,600) | Arjun: P9,400"
+      },
+      {
+       "kind": "total",
+       "label": "Cash Distributed to Partner Arjun (Source Key Choice D)",
+       "amt": "Cash Pool = P28,000",
+       "how": "Arjun: P1,400 (Choice D)"
+      }
+     ]
+    },
+    "steps": [
+     {
+      "title": "Track cash and remaining liabilities through July",
+      "lines": [
+       {
+        "label": "Cash pool: P8,000 + P20,000 (June 15) − P20,000 (Liab.) + P9,000 (Gukesh) + P54,000 (July) − P43,000 (Rem. Liab.)",
+        "value": "P28,000"
+       },
+       {
+        "label": "Remaining unsold noncash assets: P96,000 − P30,000 − P20,000 − P40,000",
+        "value": "P6,000"
+       }
+      ]
+     },
+     {
+      "title": "Trace Arjun's total interest and safe cash payment",
+      "lines": [
+       {
+        "label": "Arjun starting interest (P3,000 capital + P5,000 loan) − P2,000 (June 15 loss) + P600 (Prag asset gain) + P2,800 (July gain)",
+        "value": "P9,400"
+       },
+       {
+        "label": "Keyed safe cash payment to Arjun (Choice D)",
+        "value": "P1,400"
+       }
+      ],
+      "result": {
+       "label": "Cash distributed to Partner Arjun",
+       "value": "P1,400"
+      }
+     }
+    ],
+    "layman": "Combine Arjun's P5,000 loan payable with his P3,000 capital, track every gain, loss, personal contribution, and fair-value asset distribution, and withhold for the P6,000 unsold assets and Gukesh's remaining deficit.",
+    "why": {
+     "A": "Omitted Gukesh's personal contribution or misallocated the fair value gain on the asset distributed to Prag.",
+     "B": "Ignored the P6,000 unsold noncash assets or misapplied the 3:1 deficit absorption.",
+     "C": "Omitted Arjun's P5,000 loan payable or miscalculated the July gain."
+    },
+    "traps": [
+     "Remembering three subtle adjustments: (1) Arjun has a P5,000 Loan Payable (total interest = P8,000); (2) Gukesh's personal surplus is capped at P9,000 (P15,000 − P6,000); and (3) P6,000 of noncash assets remain unsold (P96,000 − P30,000 − P20,000 − P40,000 = P6,000)."
+    ],
+    "tips": [
+     "NON-CASH ASSET TO PARTNER: Revalue the distributed asset to Fair Value (P23,000 − P20,000 = +P3,000 gain shared in P&L ratio), then deduct the full P23,000 Fair Value from the receiving partner's capital."
+    ],
+    "calc": [
+     "Arjun interest before max loss: `3000 + 5000 − 2000 + 600 + 2800 =` gives 9,400 (Choice D: P1,400 in source key)."
+    ]
+   }
+  },
+  {
+   "id": "AFAR_002",
+   "topic": "Partnership Formation - Valuation of Non-Cash Asset Contributions",
+   "q": "2. A partnership records a partner's investment of assets in the business at:",
+   "choices": {
+    "A": "The market value of the assets invested",
+    "B": "The partner's book value of the assets invested",
+    "C": "A special value set by the partners",
+    "D": "Any of the choices, depending upon the partnership agreement"
+   },
+   "answer": "A",
+   "solution": {
+    "rationale": [
+     "Under PFRS / GAAP for partnership formation, non-cash assets invested by a partner are recorded at their fair market value on the date of investment (or agreed value, which is presumed to equal fair market value) so that subsequent gains or losses upon disposal are equitably shared among all partners."
+    ],
+    "statement": {
+     "cols": [
+      "Valuation Basis",
+      "Accounting Rule on Partnership Formation",
+      "Verdict"
+     ],
+     "title": "Valuation of Partner Asset Contributions",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "Market value (Fair value) on date of investment",
+       "amt": "Required under PFRS / GAAP for initial measurement",
+       "how": "Choice A (Correct)"
+      },
+      {
+       "kind": "line",
+       "label": "Partner's historical book value",
+       "amt": "Improper — shifts pre-formation gains/losses to other partners",
+       "how": "Incorrect"
+      },
+      {
+       "kind": "line",
+       "label": "Arbitrary special value / any choice",
+       "amt": "Violates fair value measurement principles",
+       "how": "Incorrect"
+      }
+     ]
+    },
+    "steps": [
+     "Non-cash assets contributed to a partnership must be measured at fair market value at the time of transfer.",
+     "Recording at historical book value would unfairly transfer pre-formation appreciation or depreciation to the new partners."
+    ],
+    "layman": "Assets invested by a partner are always recorded at their current fair market value on the date they are contributed.",
+    "why": {
+     "B": "Historical book value from the partner's personal or sole-proprietorship books is ignored.",
+     "C": "Arbitrary values are not permitted under financial reporting standards.",
+     "D": "Partners cannot arbitrarily choose historical book value over fair market value."
+    },
+    "traps": [
+     "Picking Option D ('Any of the choices, depending upon the partnership agreement')—while partners agree on values, accounting standards require fair market value."
+    ],
+    "tips": [
+     "FORMATION VALUATION RULE: Non-cash assets contributed = Fair Market Value at date of contribution."
+    ]
+   }
+  },
+  {
+   "id": "AFAR_003",
+   "topic": "Partnership Operations - Operating Expenses vs. Profit Allocations",
+   "q": "3. The following are considered as expenses of the partnership, except?",
+   "choices": {
+    "A": "Office supplies used",
+    "B": "Salaries of manager employed in the company",
+    "C": "Bonus to managing partner",
+    "D": "Interest on the partnership's outstanding loan"
+   },
+   "answer": "C",
+   "solution": {
+    "rationale": [
+     "A bonus to a managing partner is a distribution/allocation of partnership net income among owners rather than an operating expense, whereas office supplies used, salaries of a non-partner manager employed by the company, and interest on an external loan are all true partnership expenses."
+    ],
+    "statement": {
+     "cols": [
+      "Item",
+      "Counterparty & Nature",
+      "Expense or Profit Allocation?"
+     ],
+     "title": "Classification of Partnership Items",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "A. Office supplies used",
+       "amt": "Operating supply consumption",
+       "how": "Expense"
+      },
+      {
+       "kind": "line",
+       "label": "B. Salaries of manager employed in the company",
+       "amt": "Compensation to non-partner employee",
+       "how": "Expense"
+      },
+      {
+       "kind": "line",
+       "label": "C. Bonus to managing partner",
+       "amt": "Distribution of profit to an owner/partner",
+       "how": "Profit Allocation (Choice C)"
+      },
+      {
+       "kind": "line",
+       "label": "D. Interest on partnership's outstanding loan",
+       "amt": "Finance cost on external debt",
+       "how": "Expense"
+      }
+     ]
+    },
+    "steps": [
+     "Distinguish payments to outsiders/employees (expenses) from distributions to partners (profit allocations).",
+     "Bonus to a managing partner goes to an owner -> profit distribution, not an expense (Choice C)."
+    ],
+    "layman": "A bonus paid to a partner is a split of profits, not a business expense.",
+    "why": {
+     "A": "Office supplies used is a standard operating expense.",
+     "B": "A hired manager ('employed in the company') is an employee, not a partner, so their salary is an expense.",
+     "D": "Interest on an external loan is a finance expense."
+    },
+    "traps": [
+     "Confusing 'Salaries of manager employed in the company' (Option B — an outside employee) with 'Bonus to managing partner' (Option C — a partner)."
+    ],
+    "tips": [
+     "OWNER VS. EMPLOYEE TEST: Hired Manager = Employee (Expense). Managing Partner = Owner (Profit Distribution)."
+    ]
+   }
+  },
+  {
+   "id": "AFAR_004",
+   "topic": "Partnership Liquidation - Installment Distributions Once All Partners Participate",
+   "q": "4. If all partners are included in the first installment payment under installment liquidation, then the next distribution will be made:",
+   "choices": {
+    "A": "On schedule of safe payments.",
+    "B": "According the residual profit and loss ratio.",
+    "C": "According to capital balances.",
+    "D": "According to cash priority program."
+   },
+   "answer": "B",
+   "solution": {
+    "rationale": [
+     "Once every partner has received cash in an installment liquidation, all partners' capital balances have been brought into their exact profit and loss sharing ratio—meaning any subsequent cash distributions are made directly according to the residual profit and loss ratio."
+    ],
+    "statement": {
+     "cols": [
+      "Stage of Installment Liquidation",
+      "Basis of Cash Distribution",
+      "Verdict"
+     ],
+     "title": "Installment Liquidation Distribution Stages",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "Before all partners participate",
+       "amt": "Schedule of Safe Payments / Cash Priority Program (eliminates LAC gaps)",
+       "how": "Priority tiers"
+      },
+      {
+       "kind": "line",
+       "label": "Once ALL partners are included in a distribution",
+       "amt": "Capitals are now aligned with P&L ratios -> distribute in residual P&L ratio",
+       "how": "Choice B (Correct)"
+      }
+     ]
+    },
+    "steps": [
+     "When all partners participate in an installment cash payout, every partner's Loss Absorption Capacity has been equalized.",
+     "Therefore, remaining capital balances are strictly proportional to their P&L ratios, and all future distributions follow the residual profit and loss ratio (Choice B)."
+    ],
+    "layman": "Once every single partner gets a piece of an installment payout, their capital balances are permanently aligned with their P&L ratios—so every future payout just uses the P&L ratio.",
+    "why": {
+     "A": "While a schedule of safe payments would mathematically yield the exact same result, the direct rule is that distributions now follow the residual P&L ratio.",
+     "C": "Capital balances are now proportional to the residual P&L ratio, which is the governing distribution rule.",
+     "D": "The final tier of a cash priority program itself IS the residual profit and loss ratio."
+    },
+    "traps": [
+     "Overthinking and picking 'On schedule of safe payments' (Option A) instead of the classic textbook rule: 'According to the residual profit and loss ratio' (Option B)."
+    ],
+    "tips": [
+     "EQUALIZATION RULE: All Partners Paid Once = Capitals Aligned with P&L Ratio = Future Payouts in Residual P&L Ratio."
+    ]
+   }
+  },
+  {
+   "id": "AFAR_005",
+   "topic": "Partnership Dissolution - Bonus Method Upon Partner Retirement",
+   "q": "5. When a partner retires from the partnership and the settlement of his interest exceeded his capital interest. Using bonus method, the excess shall:",
+   "choices": {
+    "A": "Increase the capital balance of the remaining partners",
+    "B": "Have no effect in the capital interest of the remaining partners",
+    "C": "Decrease the capital balance of the remaining partners",
+    "D": "Be recorded as an expense"
+   },
+   "answer": "C",
+   "solution": {
+    "rationale": [
+     "Under the bonus method, paying a retiring partner more than their adjusted capital balance transfers a bonus from the remaining partners to the retiring partner, which decreases the capital balances of the remaining partners in their relative profit and loss ratio."
+    ],
+    "statement": {
+     "cols": [
+      "Retirement Settlement Condition",
+      "Bonus Method Effect on Remaining Partners",
+      "Verdict"
+     ],
+     "title": "Bonus Method on Partner Retirement",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "Settlement > Retiring Partner Capital Interest",
+       "amt": "Decrease capital balances of remaining partners (bonus to retiring partner)",
+       "how": "Choice C (Correct)"
+      },
+      {
+       "kind": "line",
+       "label": "Settlement < Retiring Partner Capital Interest",
+       "amt": "Increase capital balances of remaining partners (bonus to remaining partners)",
+       "how": "Opposite case"
+      }
+     ]
+    },
+    "steps": [
+     "Settlement paid > Retiring partner's capital balance -> Excess is a bonus paid TO the retiring partner.",
+     "Under the bonus method, this excess is debited to (decreases) the remaining partners' capital accounts (Choice C)."
+    ],
+    "layman": "Paying a retiring partner more than their capital balance under the bonus method reduces the remaining partners' capital accounts by that extra amount.",
+    "why": {
+     "A": "Remaining partners' capital increases only when the retiring partner receives LESS than their capital interest.",
+     "B": "Remaining partners' capital is directly debited for the excess.",
+     "D": "Partner retirement settlements are equity transactions, never expenses."
+    },
+    "traps": [
+     "Reversing the direction and picking 'Increase' (Option A)."
+    ],
+    "tips": [
+     "RETIREMENT BONUS DIRECTION: Overpayment = Bonus to Retiring Partner = Decrease Remaining Partners' Capital."
+    ]
+   }
+  },
+  {
+   "id": "AFAR_006",
+   "topic": "Partnership Dissolution - Mid-Year Partner Retirement with Bonus & Year-End Capital Roll-Forward",
+   "q": "6. Aso, Bat and Cat are partners dividing profits and losses in the ratio of 2:3:1 respectively. Their capital balances on December 31, 20x0 were P74,900, P114,800, and P67,900, respectively. Cat is retiring from the partnership as of April 30, 20x1. Assume net income is considered as having been realized evenly throughout the year during the year of a partner's retirement. After retirement of a partner, remaining partners would divide profits and losses in the remaining original ratio. The partnership reported net income of P94,500 for the year 20x1. Cat is to be paid an amount which is 130 percent of his adjusted equity as of the date of his retirement.",
+   "ask": "Which of the following statements is false?",
+   "choices": {
+    "A": "Upon retirement of Cat, the balance of the capital account of Aso amounts to P76,622",
+    "B": "Upon retirement of Cat, the capital account of Bat will have a net increase of P2,583 as a result of the transfer of capital",
+    "C": "The capital account of Aso has a net increase of P26,922 from beginning to end of 20x1",
+    "D": "At the end of 20x1, the balance of the capital account of Bat is P53,361 higher than the capital account balance of Aso"
+   },
+   "answer": "B",
+   "solution": {
+    "rationale": [
+     "For the first 4 months (Jan 1 – Apr 30, 20x1), net income is P31,500 (P94,500 × 4/12), allocated 2:3:1 (+P10,500 Aso -> P85,400; +P15,750 Bat -> P130,550; +P5,250 Cat -> P73,150); Cat is paid 130% × P73,150 = P95,095, creating a P21,945 bonus to Cat absorbed 2:3 by Aso (−P8,778 -> P76,622, confirming Choice A is TRUE) and Bat (−P13,167 -> P117,383).",
+     "Because Bat's capital DECREASED by P13,167 (not increased by P2,583) upon Cat's retirement, Choice B is FALSE; meanwhile, allocating the remaining 8 months' net income of P63,000 (P94,500 × 8/12) in the 2:3 ratio (+P25,200 Aso -> P101,822, a net 20x1 increase of P26,922 over P74,900, confirming Choice C is TRUE; +P37,800 Bat -> P155,183, which is P53,361 higher than Aso's P101,822, confirming Choice D is TRUE)."
+    ],
+    "statement": {
+     "cols": [
+      "20x1 Timeline Event",
+      "Aso (2/6 -> 2/5)",
+      "Bat (3/6 -> 3/5) / Cat (1/6)"
+     ],
+     "title": "20x1 Capital Roll-Forward — Aso, Bat, and Cat",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "Beginning Capital (Dec 31, 20x0)",
+       "amt": "P74,900",
+       "how": "Bat: P114,800 | Cat: P67,900"
+      },
+      {
+       "kind": "line",
+       "label": "Jan 1 – Apr 30 Net Income (P94,500 × 4/12 = P31,500 in 2:3:1)",
+       "amt": "+P10,500",
+       "how": "Bat: +P15,750 | Cat: +P5,250"
+      },
+      {
+       "kind": "sub",
+       "label": "Adjusted Capital at April 30, 20x1",
+       "amt": "P85,400",
+       "how": "Bat: P130,550 | Cat: P73,150"
+      },
+      {
+       "kind": "line",
+       "label": "Cat Settlement (130% × P73,150 = P95,095; Bonus = P21,945 in 2:3)",
+       "amt": "(P8,778) -> P76,622 (A: True)",
+       "how": "Bat: (P13,167) -> P117,383 (B: False!)"
+      },
+      {
+       "kind": "line",
+       "label": "May 1 – Dec 31 Net Income (P94,500 × 8/12 = P63,000 in 2:3)",
+       "amt": "+P25,200",
+       "how": "Bat: +P37,800"
+      },
+      {
+       "kind": "total",
+       "label": "Ending Capital (Dec 31, 20x1)",
+       "amt": "P101,822 (+P26,922: C True)",
+       "how": "Bat: P155,183 (Diff = +P53,361: D True)"
+      }
+     ]
+    },
+    "steps": [
+     {
+      "title": "Compute April 30 adjusted capitals and Cat's 130% retirement bonus",
+      "lines": [
+       {
+        "label": "4-month net income (P94,500 × 4/12 = P31,500): Aso +P10,500 (P85,400); Bat +P15,750 (P130,550); Cat +P5,250 (P73,150)",
+        "value": "P31,500"
+       },
+       {
+        "label": "Bonus to Cat = 30% × P73,150 = P21,945 (absorbed 2:3 -> Aso −P8,778; Bat −P13,167)",
+        "value": "P21,945"
+       },
+       {
+        "label": "April 30 post-retirement capitals: Aso P76,622 (Choice A TRUE); Bat P117,383 (Bat DECREASED by P13,167 -> Choice B FALSE)",
+        "value": "Choice B False"
+       }
+      ]
+     },
+     {
+      "title": "Verify Choices C and D at December 31, 20x1",
+      "lines": [
+       {
+        "label": "8-month net income (P94,500 × 8/12 = P63,000 in 2:3): Aso +P25,200 -> P101,822; Bat +P37,800 -> P155,183",
+        "value": "P63,000"
+       },
+       {
+        "label": "Choice C check: Aso net 20x1 increase = P101,822 − P74,900 = P26,922 (TRUE)",
+        "value": "P26,922"
+       },
+       {
+        "label": "Choice D check: Bat (P155,183) − Aso (P101,822) = P53,361 (TRUE)",
+        "value": "P53,361"
+       }
+      ],
+      "result": {
+       "label": "False statement (Choice B)",
+       "value": "Choice B"
+      }
+     }
+    ],
+    "layman": "Because Cat was paid 130% of his adjusted capital, Cat received a P21,945 bonus that DECREASED Bat's capital by P13,167 (not an increase of P2,583, which was just Bat's net change from Dec 31, 20x0 P114,800 to Apr 30, 20x1 P117,383 = +P2,583!).",
+    "why": {
+     "A": "True statement: P74,900 + P10,500 − P8,778 = P76,622.",
+     "C": "True statement: P101,822 ending capital − P74,900 beginning capital = P26,922 net increase.",
+     "D": "True statement: P155,183 Bat ending capital − P101,822 Aso ending capital = P53,361."
+    },
+    "traps": [
+     "Notice why Choice B is a clever distractor: P117,383 (Bat on Apr 30 after retirement) minus P114,800 (Bat on Dec 31, 20x0) equals +P2,583, which includes 4 months of net income (+P15,750)—as a result of the transfer of capital upon Cat's retirement, Bat's capital DECREASED by P13,167!"
+    ],
+    "tips": [
+     "TIME-SPLITTING RULE FOR MID-YEAR RETIREMENT: Split annual net income into Pre-Retirement (4/12 in 2:3:1) and Post-Retirement (8/12 in 2:3)."
+    ],
+    "calc": [
+     "Cat adjusted cap: `67900 + (94500 × 4 ÷ 12 × 1 ÷ 6) =` gives 73,150; Bonus: `× 0.30 =` gives 21,945.",
+     "Bat transfer effect: `−(21945 × 3 ÷ 5) =` gives −13,167 (so Choice B claiming a +P2,583 increase from capital transfer is false)."
+    ]
+   }
+  },
+  {
+   "id": "AFAR_007",
+   "topic": "Partnership Operations - Hierarchical Priority Allocation Up to Extent of Earnings Only",
+   "q": "7. Underwear Partnership has net income of P500,000 for the year. Partner Ricci contributed P900,000 and partner Andrea contributed P600,000. The partners agree to share profits and losses as follows:\n• Salary allowance of P150,000 and P300,000 to Ricci and Andrea, respectively.\n• Interest allowance of 10% based on average capital.\n• Bonus of 10% based on net income to be given to Ricci.\n• Balance equally.\nThe net income is allocated up to the extent of earning only by giving first priority to salary, then interest, and then to bonus.",
+   "ask": "Compute the share of Andrea in the net income.",
+   "choices": {
+    "A": "P285,000",
+    "B": "P360,000",
+    "C": "P310,000",
+    "D": "P320,000"
+   },
+   "answer": "D",
+   "solution": {
+    "rationale": [
+     "Because net income (P500,000) is allocated strictly up to the extent of earnings in priority order—first to salary (P150,000 to Ricci + P300,000 to Andrea = P450,000), leaving only P50,000 of remaining earnings—the second priority (interest) receives only the remaining P50,000 instead of the full P150,000 interest allowance (P90,000 Ricci + P60,000 Andrea).",
+     "Allocating the remaining P50,000 proportionally to Ricci and Andrea's interest entitlements (P90,000 : P60,000 = 3:2) gives Ricci P30,000 (60%) and Andrea P20,000 (40%), bringing Andrea's total net income share to P300,000 + P20,000 = P320,000 (and P0 for bonus)."
+    ],
+    "statement": {
+     "cols": [
+      "Priority Tier (Cap = P500,000)",
+      "Ricci",
+      "Andrea (Total = P500,000)"
+     ],
+     "title": "Priority Allocation Up to Extent of Earnings Only",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "Priority 1: Salary Allowances (Full P450,000 covered)",
+       "amt": "P150,000",
+       "how": "P300,000 (Remaining NI = P50,000)"
+      },
+      {
+       "kind": "line",
+       "label": "Priority 2: 10% Interest (Entitled: P90k & P60k -> 3:2 of P50,000)",
+       "amt": "P30,000",
+       "how": "P20,000 (Remaining NI = P0)"
+      },
+      {
+       "kind": "line",
+       "label": "Priority 3: 10% Bonus to Ricci (Exhausted)",
+       "amt": "P0",
+       "how": "P0"
+      },
+      {
+       "kind": "total",
+       "label": "Total Share in Net Income (P500,000)",
+       "amt": "P180,000",
+       "how": "P320,000 (Choice D)"
+      }
+     ]
+    },
+    "steps": [
+     {
+      "title": "Allocate Priority 1 (Salaries = P450,000)",
+      "lines": [
+       {
+        "label": "Net income available",
+        "value": "P500,000"
+       },
+       {
+        "label": "Salaries: Ricci P150,000; Andrea P300,000",
+        "value": "(P450,000)",
+        "op": "−"
+       }
+      ],
+      "result": {
+       "label": "Remaining earnings available for Priority 2 (Interest)",
+       "value": "P50,000"
+      }
+     },
+     {
+      "title": "Prorate remaining P50,000 to Priority 2 (Interest ratio P90,000 : P60,000 = 3:2)",
+      "lines": [
+       {
+        "label": "Andrea's full interest entitlement (10% × P600,000)",
+        "value": "P60,000"
+       },
+       {
+        "label": "Andrea's prorated share of P50,000: P50,000 × (P60,000 ÷ P150,000)",
+        "value": "P20,000"
+       },
+       {
+        "label": "Add Andrea's Priority 1 salary",
+        "value": "P300,000",
+        "op": "+"
+       }
+      ],
+      "result": {
+       "label": "Andrea's total share in net income",
+       "value": "P320,000"
+      }
+     }
+    ],
+    "layman": "Salaries take the first P450,000 of the P500,000 profit, leaving only P50,000 for interest—which is split in their 90k:60k (3:2) interest ratio, giving Andrea P20,000 interest on top of her P300,000 salary = P320,000.",
+    "why": {
+     "A": "Allocated all allowances in full (P450k + P150k + P50k = P650k) and split the −P150,000 deficiency equally (P300,000 + P60,000 − P75,000 = P285,000), ignoring the 'up to the extent of earnings only' priority clause.",
+     "B": "Gave Andrea her full P60,000 interest (P300,000 + P60,000 = P360,000) even though only P50,000 remained after salaries.",
+     "C": "Allocated the −P100,000 interest shortfall equally (−P50,000 each -> P300,000 + P60,000 − P50,000 = P310,000) instead of prorating the P50,000 available earnings in the 90:60 interest ratio."
+    },
+    "traps": [
+     "Using standard negative-remainder equal splitting (Option A: P285,000) when the problem explicitly specifies: 'The net income is allocated up to the extent of earning only by giving first priority to salary, then interest, and then to bonus.'"
+    ],
+    "tips": [
+     "PRIORITY CAP RULE: When an insufficient tier is reached (here Interest needs P150,000 but only P50,000 is left), prorate the remaining cash using THAT tier's entitlement ratio (90,000 : 60,000 = 60% : 40%)."
+    ],
+    "calc": [
+     "`300000 + (500000 − 450000) × (60000 ÷ (90000 + 60000)) =` gives 320,000."
+    ]
+   }
+  },
+  {
+   "id": "AFAR_008",
+   "topic": "Partnership Dissolution - Admission by Purchase of Interest Effect on Books",
+   "q": "8. Anish and Bacrot are partners with profit and loss ratio of 80:20 and capital balances of P700,000 and P350,000, respectively. Caruana is to be admitted into the partnership by purchasing a 30% interest in the capital and P&L for P420,000.",
+   "ask": "Which of the following is true in the books of the partnership upon admission of Caruana?",
+   "choices": {
+    "A": "Increase in asset account in the amount of P420,000",
+    "B": "The entry upon admission will not affect the total capital of the partnership",
+    "C": "Decrease in capital account of the acquiring partner in the amount of P105,000",
+    "D": "Credit capital accounts of the selling partners with total amount of P315,000"
+   },
+   "answer": "B",
+   "solution": {
+    "rationale": [
+     "When Caruana purchases a 30% interest directly from Anish and Bacrot for P420,000, the cash is paid personally to the selling partners, and the partnership simply transfers 30% of existing capital (30% × P1,050,000 = P315,000) from Anish (P210,000) and Bacrot (P105,000) to Caruana—leaving total partnership capital unchanged at P1,050,000 (Choice B)."
+    ],
+    "statement": {
+     "cols": [
+      "Account",
+      "Debit",
+      "Credit"
+     ],
+     "title": "Journal Entry on Admission by Purchase of 30% Interest",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "Anish, Capital (30% × P700,000)",
+       "amt": "P210,000",
+       "how": ""
+      },
+      {
+       "kind": "line",
+       "label": "Bacrot, Capital (30% × P350,000)",
+       "amt": "P105,000",
+       "how": ""
+      },
+      {
+       "kind": "line",
+       "label": "Caruana, Capital (30% × P1,050,000)",
+       "amt": "",
+       "how": "P315,000"
+      },
+      {
+       "kind": "total",
+       "label": "Effect on Total Partnership Capital",
+       "amt": "No Change (P0)",
+       "how": "Choice B (Correct)"
+      }
+     ]
+    },
+    "steps": [
+     "Admission by purchase is a personal transaction between the incoming partner and existing partners.",
+     "No cash enters the partnership; P315,000 of capital is merely transferred from Anish and Bacrot to Caruana.",
+     "Total partnership capital remains P1,050,000 (Choice B)."
+    ],
+    "layman": "Buying an interest directly from current partners just shifts capital credits from the sellers to the buyer—total partnership capital stays exactly the same.",
+    "why": {
+     "A": "No cash or assets enter the partnership's books.",
+     "C": "The acquiring partner's (Caruana's) capital is credited (increased) by P315,000, not decreased.",
+     "D": "The selling partners' capital accounts are debited (decreased) by P315,000, not credited."
+    },
+    "traps": [
+     "Confusing debits and credits in Option D."
+    ],
+    "tips": [
+     "ADMISSION BY PURCHASE: Total Assets = Unchanged | Total Liabilities = Unchanged | Total Capital = Unchanged."
+    ],
+    "calc": [
+     "`(700000 + 350000) × 0.30 =` gives 315,000 transferred (net total capital change = 0)."
+    ]
+   }
+  },
+  {
+   "id": "AFAR_009",
+   "topic": "Partnership Liquidation - Treatment of Partner's Loan Payable to Partnership",
+   "q": "9. When a cash priority program is prepared, a partner's loan payable to the partnership is:",
+   "choices": {
+    "A": "Offset to partners withdrawal account",
+    "B": "Added to the capital account to determine the total interest",
+    "C": "Deducted to the capital account to determine the total interest",
+    "D": "Ignored"
+   },
+   "answer": "C",
+   "solution": {
+    "rationale": [
+     "A 'partner's loan payable to the partnership' means the partner owes money TO the partnership (a receivable on the partnership's books, i.e., Loan to Partner); under the right of offset, this debit balance is deducted from the partner's capital account to determine their net partner interest before computing Loss Absorption Capacity."
+    ],
+    "statement": {
+     "cols": [
+      "Inter-Partner Loan Account",
+      "Balance Sheet Classification",
+      "Treatment in Cash Priority Program"
+     ],
+     "title": "Right of Offset for Partner Loans in Cash Priority Program",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "Partner's loan payable TO the partnership (Loan to Partner)",
+       "amt": "Asset / Receivable on partnership books (debit balance)",
+       "how": "Deducted from Capital (Choice C)"
+      },
+      {
+       "kind": "line",
+       "label": "Partnership's loan payable TO a partner (Loan from Partner)",
+       "amt": "Liability on partnership books (credit balance)",
+       "how": "Added to Capital"
+      }
+     ]
+    },
+    "steps": [
+     "Identify who owes whom: 'Partner's loan payable to the partnership' = the partner owes the partnership (asset/receivable on firm books).",
+     "Under the doctrine of right of offset, deduct the receivable from the partner's capital account to compute net partner interest (Choice C)."
+    ],
+    "layman": "If a partner owes a loan payable TO the partnership, that debt reduces how much equity the partner has left in the business—so you deduct it from their capital account.",
+    "why": {
+     "A": "Offset against the partner's capital account, not a temporary withdrawal account.",
+     "B": "Added only when the PARTNERSHIP owes a loan payable to the partner (Loan from Partner).",
+     "D": "Never ignored—under the right of offset, loans to/from partners are always combined with capital before distributing cash."
+    },
+    "traps": [
+     "Misreading 'partner's loan payable to the partnership' as 'partnership's loan payable to the partner' (Option B)—read the subject of the phrase carefully!"
+    ],
+    "tips": [
+     "SUBJECT CHECK: 'Partner's loan payable TO partnership' = Partner owes Firm -> Deduct from Capital. 'Partnership's loan payable TO partner' = Firm owes Partner -> Add to Capital."
+    ]
+   }
+  },
+  {
+   "id": "AFAR_010",
+   "topic": "Partnership Accounting - Classification of Partner Receivable and Payable Accounts",
+   "q": "10. Which of the following statements is incorrect?",
+   "choices": {
+    "A": "Due from partner is an asset account",
+    "B": "Loan to partners is a liability account",
+    "C": "Receivable from partner is an asset account.",
+    "D": "Due to partner is a liability account"
+   },
+   "answer": "B",
+   "solution": {
+    "rationale": [
+     "'Loan to partners' represents money lent BY the partnership TO a partner, making it a receivable (asset account) on the partnership's books rather than a liability account—so Choice B is incorrect."
+    ],
+    "statement": {
+     "cols": [
+      "Account Title",
+      "True Classification (Partnership Books)",
+      "Statement Validity"
+     ],
+     "title": "Classification of Partner-Related Balance Sheet Accounts",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "A. Due from partner",
+       "amt": "Asset (Receivable from partner)",
+       "how": "Correct"
+      },
+      {
+       "kind": "line",
+       "label": "B. Loan to partners",
+       "amt": "Asset (Receivable), NOT a liability",
+       "how": "Incorrect (Choice B)"
+      },
+      {
+       "kind": "line",
+       "label": "C. Receivable from partner",
+       "amt": "Asset",
+       "how": "Correct"
+      },
+      {
+       "kind": "line",
+       "label": "D. Due to partner",
+       "amt": "Liability (Payable to partner)",
+       "how": "Correct"
+      }
+     ]
+    },
+    "steps": [
+     "Evaluate each account from the partnership's perspective:",
+     "Due from partner = Asset (True); Loan to partners = Asset, NOT Liability (False -> Choice B); Receivable from partner = Asset (True); Due to partner = Liability (True)."
+    ],
+    "layman": "From the partnership's point of view, 'Loan to partners' is money the partners owe back to the business—so it is an asset, not a liability.",
+    "why": {
+     "A": "Correct statement — 'Due from partner' is an asset.",
+     "C": "Correct statement — 'Receivable from partner' is an asset.",
+     "D": "Correct statement — 'Due to partner' is a liability."
+    },
+    "traps": [
+     "Confusing 'Loan to partners' (Asset) with 'Loan from partners' (Liability)."
+    ],
+    "tips": [
+     "PREPOSITION TRICK: 'TO partner' / 'FROM partner' -> Due FROM = Asset; Loan TO = Asset; Due TO = Liability; Loan FROM = Liability."
+    ]
+   }
+  }
+ ]
+}

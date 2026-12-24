@@ -1,0 +1,2655 @@
+{
+ "title": "RFBT – Contracts: General Provisions & Consent",
+ "source": "PhilCPA",
+ "questions": [
+  {
+   "id": "RFBT_001",
+   "topic": "Civil Code - Contracts: Definition and Concept",
+   "q": "1. A meeting of minds between two persons whereby one binds himself with respect to the other to give something or to render some service is known as:",
+   "choices": {
+    "A": "obligation",
+    "B": "consent",
+    "C": "contract",
+    "D": "stipulation"
+   },
+   "answer": "C",
+   "solution": {
+    "rationale": [
+     "Under Article 1305 of the Civil Code of the Philippines, a contract is explicitly defined as a meeting of minds between two persons whereby one binds himself, with respect to the other, to give something or to render some service.",
+     "A contract is the legal agreement itself that serves as one of the sources of obligations, whereas an obligation is the resulting juridical tie or duty to perform."
+    ],
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Option Analysis",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "obligation",
+       "amt": "Incorrect",
+       "how": "An obligation is a juridical necessity to give, to do, or not to do (Art. 1156)—an effect created by a contract, not the meeting of minds itself."
+      },
+      {
+       "kind": "line",
+       "label": "consent",
+       "amt": "Incorrect",
+       "how": "Consent is only one of the three essential elements of a contract (Art. 1318), not the agreement as a whole."
+      },
+      {
+       "kind": "line",
+       "label": "contract",
+       "amt": "Correct",
+       "how": "Article 1305 of the Civil Code defines a contract as a meeting of minds between two persons whereby one binds himself with respect to the other to give something or to render some service."
+      },
+      {
+       "kind": "line",
+       "label": "stipulation",
+       "amt": "Incorrect",
+       "how": "A stipulation refers to a specific term, clause, or condition agreed upon inside a contract."
+      }
+     ]
+    },
+    "steps": [
+     "Apply Article 1305 of the Civil Code of the Philippines: The exact statutory definition of a contract is 'a meeting of minds between two persons whereby one binds himself, with respect to the other, to give something or to render some service.'"
+    ],
+    "layman": "A contract is the mutual agreement itself where two parties commit to give something or perform a service; consent is merely saying yes, an obligation is the resulting legal duty, and a stipulation is a specific clause inside the deal.",
+    "why": {
+     "A": "Refers to the juridical necessity to give, to do, or not to do under Art. 1156.",
+     "B": "Refers to only one of the essential requisites of a contract under Art. 1318.",
+     "D": "Refers to an individual clause or provision within an agreement."
+    },
+    "traps": [
+     "Do not confuse the source (contract) with the resulting duty (obligation). The contract is the meeting of minds; the obligation is the legal tie created by it."
+    ],
+    "tips": [
+     "Art. 1305 = Contract definition. Art. 1156 = Obligation definition."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_002",
+   "topic": "Civil Code - Contracts: Stages of a Contract",
+   "q": "2. The stages of a contract according to the order of their occurrence are:",
+   "choices": {
+    "A": "birth, conception and consummation",
+    "B": "conception, consummation and birth",
+    "C": "conception, birth and consummation",
+    "D": "consummation, conception and birth"
+   },
+   "answer": "C",
+   "solution": {
+    "rationale": [
+     "Contracts pass chronologically through three distinct stages: (1) Conception or Preparation (negotiation and bargaining prior to agreement), (2) Birth or Perfection (the exact moment the parties arrive at a definite agreement on the essential elements), and (3) Consummation or Termination (fulfillment and performance of all terms, extinguishing the contract).",
+     "This sequence follows the natural progression from negotiation to legal creation and finally to performance."
+    ],
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Option Analysis",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "birth, conception and consummation",
+       "amt": "Incorrect",
+       "how": "Conception (negotiation) must occur before birth (perfection)."
+      },
+      {
+       "kind": "line",
+       "label": "conception, consummation and birth",
+       "amt": "Incorrect",
+       "how": "Consummation is the final performance and extinguishment phase, not the middle stage."
+      },
+      {
+       "kind": "line",
+       "label": "conception, birth and consummation",
+       "amt": "Correct",
+       "how": "Follows the exact chronological order: 1. Conception (Negotiation), 2. Birth (Perfection), and 3. Consummation (Performance/Termination)."
+      },
+      {
+       "kind": "line",
+       "label": "consummation, conception and birth",
+       "amt": "Incorrect",
+       "how": "Consummation cannot happen before a contract is negotiated or perfected."
+      }
+     ]
+    },
+    "steps": [
+     "Order the three stages of a contract chronologically: 1. Conception (Negotiation/Preparation) -> 2. Birth (Perfection) -> 3. Consummation (Performance/Termination)."
+    ],
+    "layman": "A contract progresses like a human lifecycle: first is Conception (negotiating and bargaining), next is Birth (reaching mutual agreement), and last is Consummation (performing the terms and finishing the deal).",
+    "why": {
+     "A": "Incorrectly places perfection before negotiation.",
+     "B": "Incorrectly places performance before perfection.",
+     "D": "Incorrectly places performance at the very beginning."
+    },
+    "traps": [
+     "Watch out for synonyms: Conception = Preparation; Birth = Perfection; Consummation = Termination."
+    ],
+    "tips": [
+     "Mnemonic: C-B-C (Conception -> Birth -> Consummation)."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_003",
+   "topic": "Civil Code - Contracts: Elements of Contracts",
+   "q": "3. The elements of a contract without which a contract would not exist are known as:",
+   "choices": {
+    "A": "accidental elements",
+    "B": "natural elements",
+    "C": "special elements",
+    "D": "essential elements"
+   },
+   "answer": "D",
+   "solution": {
+    "rationale": [
+     "Under Article 1318 of the Civil Code, essential elements (consent, object, and cause) are indispensable requisites without which no contract can legally exist.",
+     "In contrast, natural elements are presumed by law to exist unless suppressed by the parties, while accidental elements exist only when expressly stipulated."
+    ],
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Option Analysis",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "accidental elements",
+       "amt": "Incorrect",
+       "how": "Exist only if expressly agreed upon by the parties (e.g., interest rate or place of payment)."
+      },
+      {
+       "kind": "line",
+       "label": "natural elements",
+       "amt": "Incorrect",
+       "how": "Automatically accompany certain contracts by law unless suppressed by the parties (e.g., warranty against hidden defects)."
+      },
+      {
+       "kind": "line",
+       "label": "special elements",
+       "amt": "Incorrect",
+       "how": "Additional requisites required only for specific classes of contracts (e.g., delivery in real contracts)."
+      },
+      {
+       "kind": "line",
+       "label": "essential elements",
+       "amt": "Correct",
+       "how": "Indispensable requirements without which no contract can exist at all (Art. 1318)."
+      }
+     ]
+    },
+    "steps": [
+     "Classify contractual elements under Art. 1318: Essential elements are mandatory requisites whose absence prevents a contract from existing."
+    ],
+    "layman": "Essential elements (Consent, Object, and Cause) are the non-negotiable building blocks of any contract—without them, no contract exists, whereas natural elements are built-in legal defaults and accidental elements are optional custom clauses.",
+    "why": {
+     "A": "Optional custom terms that do not affect contract existence.",
+     "B": "Default legal provisions that can be waived by the parties.",
+     "C": "Specific requisites applicable only to particular contract types."
+    },
+    "traps": [
+     "Without essential elements, a contract is nonexistent/void. Without accidental elements, the contract remains valid."
+    ],
+    "tips": [
+     "Essential = Existence requirement. Natural = Presumed present. Accidental = Optional custom clause."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_004",
+   "topic": "Civil Code - Contracts: Consensual Contracts",
+   "q": "4. A consensual contract has the following essential elements:",
+   "choices": {
+    "A": "consent of the contracting parties, object certain and cause or consideration",
+    "B": "consent of the contracting parties, object certain, cause or consideration and delivery of the object",
+    "C": "consent of the contracting parties, object certain, cause or consideration and formalities required by law",
+    "D": "consent of the contracting parties, object certain, delivery of the object, and formalities required by law"
+   },
+   "answer": "A",
+   "solution": {
+    "rationale": [
+     "Under Article 1318 of the Civil Code, there is no contract unless the following requisites concur: (1) consent of the contracting parties, (2) object certain which is the subject matter of the contract, and (3) cause of the obligation which is established.",
+     "Consensual contracts are perfected by mere consent without requiring physical delivery or statutory formalities."
+    ],
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Option Analysis",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "consent of the contracting parties, object certain and cause or consideration",
+       "amt": "Correct",
+       "how": "Under Art. 1318, the three essential elements of a consensual contract are consent, object certain, and cause or consideration."
+      },
+      {
+       "kind": "line",
+       "label": "consent of the contracting parties, object certain, cause or consideration and delivery of the object",
+       "amt": "Incorrect",
+       "how": "Adding delivery of the object describes a real contract (Art. 1316), not a consensual contract."
+      },
+      {
+       "kind": "line",
+       "label": "consent of the contracting parties, object certain, cause or consideration and formalities required by law",
+       "amt": "Incorrect",
+       "how": "Adding statutory formalities describes a formal or solemn contract."
+      },
+      {
+       "kind": "line",
+       "label": "consent of the contracting parties, object certain, delivery of the object, and formalities required by law",
+       "amt": "Incorrect",
+       "how": "Combines elements of real and formal contracts while omitting cause."
+      }
+     ]
+    },
+    "steps": [
+     "Apply Article 1318 of the Civil Code: A consensual contract requires only Consent, Object certain, and Cause or consideration."
+    ],
+    "layman": "A consensual contract is perfected the instant both parties agree—it requires only three elements: Consent, Object, and Cause, without needing physical delivery or special formalities.",
+    "why": {
+     "B": "Describes a real contract, which requires delivery for perfection.",
+     "C": "Describes a solemn or formal contract, which requires statutory formalities.",
+     "D": "Omits cause/consideration and mixes real and formal contract requirements."
+    },
+    "traps": [
+     "Remember the general rule: Most contracts in Philippine law are consensual (perfected by consent alone)."
+    ],
+    "tips": [
+     "Consensual = C-O-C (Consent, Object, Cause)."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_005",
+   "topic": "Civil Code - Contracts: Real Contracts",
+   "q": "5. A real contract has the following essential elements:",
+   "choices": {
+    "A": "consent of the contracting parties, object certain and cause or consideration",
+    "B": "consent of the contracting parties, object certain, cause or consideration and delivery of the object",
+    "C": "consent of the contracting parties, object certain, cause or consideration and formalities required by law",
+    "D": "consent of the contracting parties, object certain, delivery of the object, and formalities required by law"
+   },
+   "answer": "B",
+   "solution": {
+    "rationale": [
+     "Under Article 1316 of the Civil Code, real contracts, such as deposit, pledge, and commodatum, are not perfected until the delivery of the object of the obligation.",
+     "Thus, a real contract requires the three common essential elements (consent, object, and cause) plus actual or constructive delivery of the object."
+    ],
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Option Analysis",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "consent of the contracting parties, object certain and cause or consideration",
+       "amt": "Incorrect",
+       "how": "Describes a consensual contract, which does not require delivery for perfection."
+      },
+      {
+       "kind": "line",
+       "label": "consent of the contracting parties, object certain, cause or consideration and delivery of the object",
+       "amt": "Correct",
+       "how": "Under Art. 1316, real contracts require consent, object, cause, AND delivery of the object for perfection."
+      },
+      {
+       "kind": "line",
+       "label": "consent of the contracting parties, object certain, cause or consideration and formalities required by law",
+       "amt": "Incorrect",
+       "how": "Describes a formal or solemn contract."
+      },
+      {
+       "kind": "line",
+       "label": "consent of the contracting parties, object certain, delivery of the object, and formalities required by law",
+       "amt": "Incorrect",
+       "how": "Omits cause/consideration."
+      }
+     ]
+    },
+    "steps": [
+     "Apply Article 1316 of the Civil Code: Real contracts require Consent, Object certain, Cause or consideration, and Delivery of the object."
+    ],
+    "layman": "A real contract (such as pledge, deposit, or commodatum) is not legally born until the item itself is actually handed over—requiring Consent, Object, Cause, plus Delivery.",
+    "why": {
+     "A": "Lacks delivery, which is essential to perfect a real contract.",
+     "C": "Substitutes statutory formalities in place of delivery.",
+     "D": "Omits cause/consideration."
+    },
+    "traps": [
+     "Delivery in real contracts is required for perfection (birth), not merely for execution."
+    ],
+    "tips": [
+     "Real Contract = C-O-C + Delivery."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_006",
+   "topic": "Civil Code - Contracts: Formal Contracts",
+   "q": "6. A solemn or formal contract has the following essential elements:",
+   "choices": {
+    "A": "consent of the contracting parties, object certain and cause or consideration",
+    "B": "consent of the contracting parties, object certain, cause or consideration and delivery of the object",
+    "C": "consent of the contracting parties, object certain, cause or consideration and formalities required by law",
+    "D": "consent of the contracting parties, object certain, delivery of the object, and formalities required by law"
+   },
+   "answer": "C",
+   "solution": {
+    "rationale": [
+     "Under Article 1356 of the Civil Code, when the law requires that a contract be in some form in order that it may be valid or enforceable, that requirement is absolute and indispensable.",
+     "Solemn or formal contracts (such as donation of real property under Art. 749) require consent, object, cause, and compliance with the specific formalities prescribed by law for validity."
+    ],
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Option Analysis",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "consent of the contracting parties, object certain and cause or consideration",
+       "amt": "Incorrect",
+       "how": "Describes a consensual contract."
+      },
+      {
+       "kind": "line",
+       "label": "consent of the contracting parties, object certain, cause or consideration and delivery of the object",
+       "amt": "Incorrect",
+       "how": "Describes a real contract."
+      },
+      {
+       "kind": "line",
+       "label": "consent of the contracting parties, object certain, cause or consideration and formalities required by law",
+       "amt": "Correct",
+       "how": "Formal/solemn contracts require consent, object, cause, AND specific legal formalities prescribed by law for validity."
+      },
+      {
+       "kind": "line",
+       "label": "consent of the contracting parties, object certain, delivery of the object, and formalities required by law",
+       "amt": "Incorrect",
+       "how": "Omits cause/consideration."
+      }
+     ]
+    },
+    "steps": [
+     "Apply Article 1356 of the Civil Code: A solemn or formal contract requires Consent, Object certain, Cause or consideration, and Formalities required by law."
+    ],
+    "layman": "A solemn or formal contract requires a strict legal form (such as a notarized public deed for donating land)—without that required form, the contract is void even if both parties agree.",
+    "why": {
+     "A": "Describes a consensual contract.",
+     "B": "Describes a real contract.",
+     "D": "Omits cause/consideration."
+    },
+    "traps": [
+     "Without the required formal writing, a solemn contract is void, not merely unenforceable."
+    ],
+    "tips": [
+     "Formal/Solemn Contract = C-O-C + Legal Formalities."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_007",
+   "topic": "Civil Code - Contracts: Natural Elements",
+   "q": "7. Elements that accompany certain contracts unless set aside or suppressed by the parties are known as:",
+   "choices": {
+    "A": "natural elements",
+    "B": "accidental elements",
+    "C": "essential elements",
+    "D": "original elements"
+   },
+   "answer": "A",
+   "solution": {
+    "rationale": [
+     "Natural elements are those derived from the very nature of the contract and ordinarily accompany the same by operation of law, even without express stipulation.",
+     "Because they are implied by law rather than mandatory for existence, contracting parties may validly set them aside or suppress them by express agreement."
+    ],
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Option Analysis",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "natural elements",
+       "amt": "Correct",
+       "how": "Natural elements exist automatically in certain contracts by law unless expressly excluded or suppressed by the parties."
+      },
+      {
+       "kind": "line",
+       "label": "accidental elements",
+       "amt": "Incorrect",
+       "how": "Do not accompany the contract automatically; they exist only when expressly stipulated."
+      },
+      {
+       "kind": "line",
+       "label": "essential elements",
+       "amt": "Incorrect",
+       "how": "Cannot be set aside or suppressed by the parties without rendering the contract nonexistent."
+      },
+      {
+       "kind": "line",
+       "label": "original elements",
+       "amt": "Incorrect",
+       "how": "Non-existent classification in contract law."
+      }
+     ]
+    },
+    "steps": [
+     "Identify the contract element classification: Natural elements are implied by law into specific contracts unless suppressed by the parties."
+    ],
+    "layman": "Natural elements act like factory default settings—the law automatically includes them in certain contracts unless the parties agree to remove or waive them.",
+    "why": {
+     "B": "Must be expressly added by the parties; they do not accompany the contract automatically.",
+     "C": "Mandatory for contract existence and can never be waived or suppressed.",
+     "D": "Fabricated distractor term."
+    },
+    "traps": [
+     "Don't confuse natural elements (which can be suppressed) with essential elements (which can never be suppressed)."
+    ],
+    "tips": [
+     "Natural elements = Default rules built in by law."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_008",
+   "topic": "Civil Code - Contracts: Natural Elements in Sale",
+   "q": "8. The warranty against hidden defects in a contract of sale is an example of:",
+   "choices": {
+    "A": "natural element",
+    "B": "accidental element",
+    "C": "original element",
+    "D": "stipulated element"
+   },
+   "answer": "A",
+   "solution": {
+    "rationale": [
+     "Under Article 1547(2) of the Civil Code, in a contract of sale, unless a contrary intention appears, there is an implied warranty that the thing shall be free from any hidden faults or defects.",
+     "Because this warranty is automatically attached by law to every contract of sale without requiring express agreement, it is a classic example of a natural element."
+    ],
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Option Analysis",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "natural element",
+       "amt": "Correct",
+       "how": "Warranties against hidden defects and eviction are natural elements automatically attached to sales contracts unless waived."
+      },
+      {
+       "kind": "line",
+       "label": "accidental element",
+       "amt": "Incorrect",
+       "how": "Accidental elements are custom clauses (such as interest rates or installment schedules) that exist only if stipulated."
+      },
+      {
+       "kind": "line",
+       "label": "original element",
+       "amt": "Incorrect",
+       "how": "Fabricated distractor term."
+      },
+      {
+       "kind": "line",
+       "label": "stipulated element",
+       "amt": "Incorrect",
+       "how": "The warranty against hidden defects is implied by law even when not expressly stipulated."
+      }
+     ]
+    },
+    "steps": [
+     "Apply Article 1547 of the Civil Code: The implied warranty against hidden defects automatically accompanies a contract of sale unless waived, making it a natural element."
+    ],
+    "layman": "Even if a seller never mentions a warranty, the law automatically protects the buyer against hidden defects in a sale—making it a built-in natural element.",
+    "why": {
+     "B": "Requires express agreement by the parties.",
+     "C": "Not a recognized legal category.",
+     "D": "Applies even in the absence of an express stipulation."
+    },
+    "traps": [
+     "Sellers are liable for hidden defects even if they were unaware of them, because this warranty is a natural element (Art. 1566)."
+    ],
+    "tips": [
+     "Warranties in Sales (Eviction/Hidden Defects) = Natural Elements."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_009",
+   "topic": "Civil Code - Contracts: Accidental Elements",
+   "q": "9. They refer to particular stipulations of the parties in a contract.",
+   "choices": {
+    "A": "Accidental elements",
+    "B": "Natural elements",
+    "C": "Inherent elements",
+    "D": "Essential elements"
+   },
+   "answer": "A",
+   "solution": {
+    "rationale": [
+     "Accidental elements are the particular stipulations, clauses, terms, or conditions established by the contracting parties in the exercise of their freedom of contract (Art. 1306).",
+     "They do not exist in a contract unless expressly agreed upon by the parties, and their absence does not affect the contract's validity."
+    ],
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Option Analysis",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "Accidental elements",
+       "amt": "Correct",
+       "how": "Accidental elements are particular stipulations, terms, or conditions added by the contracting parties."
+      },
+      {
+       "kind": "line",
+       "label": "Natural elements",
+       "amt": "Incorrect",
+       "how": "Implied by law rather than created by custom stipulation."
+      },
+      {
+       "kind": "line",
+       "label": "Inherent elements",
+       "amt": "Incorrect",
+       "how": "Refers to natural elements built into the nature of the contract."
+      },
+      {
+       "kind": "line",
+       "label": "Essential elements",
+       "amt": "Incorrect",
+       "how": "Mandatory legal requisites for contract existence (Consent, Object, Cause)."
+      }
+     ]
+    },
+    "steps": [
+     "Identify the contract element classification: Particular stipulations, conditions, and custom terms added by parties are accidental elements."
+    ],
+    "layman": "Accidental elements are optional custom add-ons that parties explicitly write into their contract—such as payment deadlines, interest rates, or penalty clauses.",
+    "why": {
+     "B": "Presumed by law rather than added by custom stipulation.",
+     "C": "Synonymous with natural elements.",
+     "D": "Indispensable requisites required for any contract to exist."
+    },
+    "traps": [
+     "Do not let the word 'accidental' fool you into thinking it means a mistake; it means 'incidental/customary by agreement'."
+    ],
+    "tips": [
+     "Accidental elements = Custom stipulations (terms, conditions, place of payment)."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_010",
+   "topic": "Civil Code - Contracts: Natural Elements in Sale",
+   "q": "10. One of the following is a natural element of the contract of sale.",
+   "choices": {
+    "A": "Terms of payment",
+    "B": "Rate of interest",
+    "C": "Place of delivery",
+    "D": "Warranty against eviction"
+   },
+   "answer": "D",
+   "solution": {
+    "rationale": [
+     "Under Articles 1547(1) and 1548 of the Civil Code, the warranty against eviction is an implied legal warranty in every contract of sale unless suppressed by the parties, making it a natural element.",
+     "By contrast, terms of payment, interest rates, and stipulated places of delivery are accidental elements that exist only when agreed upon."
+    ],
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Option Analysis",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "Terms of payment",
+       "amt": "Incorrect",
+       "how": "Accidental element established by party stipulation."
+      },
+      {
+       "kind": "line",
+       "label": "Rate of interest",
+       "amt": "Incorrect",
+       "how": "Accidental element that must be expressly stipulated in writing (Art. 1956)."
+      },
+      {
+       "kind": "line",
+       "label": "Place of delivery",
+       "amt": "Incorrect",
+       "how": "Accidental element when stipulated by the parties."
+      },
+      {
+       "kind": "line",
+       "label": "Warranty against eviction",
+       "amt": "Correct",
+       "how": "Implied by law in every contract of sale under Arts. 1547 and 1548 unless waived, making it a natural element."
+      }
+     ]
+    },
+    "steps": [
+     "Distinguish natural from accidental elements in a sale: Warranty against eviction is implied by law (natural element), whereas payment terms, interest rates, and custom delivery locations are accidental elements."
+    ],
+    "layman": "Warranty against eviction is the seller's automatic legal promise that the buyer won't be deprived of the purchased property by someone with a superior legal right—it is built into every sale by law as a natural element.",
+    "why": {
+     "A": "Accidental element.",
+     "B": "Accidental element.",
+     "C": "Accidental element."
+    },
+    "traps": [
+     "Remember: Eviction and Hidden Defects warranties are the classic natural elements in Sales."
+    ],
+    "tips": [
+     "Eviction warranty = Natural element in sale."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_011",
+   "topic": "Civil Code - Contracts: Classification of Contracts",
+   "q": "11. A contract that can stand by itself is known as:",
+   "choices": {
+    "A": "accessory contract",
+    "B": "principal contract",
+    "C": "commutative contract",
+    "D": "gratuitous contract"
+   },
+   "answer": "B",
+   "solution": {
+    "rationale": [
+     "According to dependence on another contract, a principal contract is one that can exist independently by itself without relying on any other contract (such as a contract of loan, sale, or lease).",
+     "An accessory contract, on the other hand, depends upon a principal contract for its existence and validity (such as pledge, mortgage, or guaranty)."
+    ],
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Option Analysis",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "accessory contract",
+       "amt": "Incorrect",
+       "how": "Depends upon a principal contract for its existence (e.g., mortgage, pledge, guaranty)."
+      },
+      {
+       "kind": "line",
+       "label": "principal contract",
+       "amt": "Correct",
+       "how": "Can stand independently on its own without relying on another contract (e.g., sale, loan, lease)."
+      },
+      {
+       "kind": "line",
+       "label": "commutative contract",
+       "amt": "Incorrect",
+       "how": "Classifies contracts by equivalence of value exchanged, not independence."
+      },
+      {
+       "kind": "line",
+       "label": "gratuitous contract",
+       "amt": "Incorrect",
+       "how": "Classifies contracts by cause/liberality, not independence."
+      }
+     ]
+    },
+    "steps": [
+     "Classify contracts according to dependence: Principal contracts exist independently; accessory contracts depend on a principal contract."
+    ],
+    "layman": "A principal contract stands on its own two feet (like a loan or sale), whereas an accessory contract (like a mortgage or guaranty) cannot exist without a principal contract to attach to.",
+    "why": {
+     "A": "Cannot exist without a valid principal contract.",
+     "C": "Refers to contracts where equivalent values are exchanged.",
+     "D": "Refers to contracts based on pure liberality."
+    },
+    "traps": [
+     "If a principal contract is void, its accessory contract also becomes void. But if an accessory contract is void, the principal contract remains valid."
+    ],
+    "tips": [
+     "Principal = Stand-alone. Accessory = Attached/Dependent."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_012",
+   "topic": "Civil Code - Contracts: Classification of Contracts",
+   "q": "12. A contract that does not have any special name under the law is known as:",
+   "choices": {
+    "A": "nominate contract",
+    "B": "innominate contract",
+    "C": "special contract",
+    "D": "nominal contract"
+   },
+   "answer": "B",
+   "solution": {
+    "rationale": [
+     "Under Article 1307 of the Civil Code, contracts without a specific name or designation under the law are called innominate contracts.",
+     "They are regulated by the stipulations of the parties, the general provisions on obligations and contracts, the rules governing the most analogous nominate contracts, and the customs of the place."
+    ],
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Option Analysis",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "nominate contract",
+       "amt": "Incorrect",
+       "how": "Has a specific name or designation under the law (e.g., Sale, Lease, Agency, Partnership)."
+      },
+      {
+       "kind": "line",
+       "label": "innominate contract",
+       "amt": "Correct",
+       "how": "Has no special name or designation under the law and is governed by Art. 1307."
+      },
+      {
+       "kind": "line",
+       "label": "special contract",
+       "amt": "Incorrect",
+       "how": "Refers to contracts governed by specific statutory provisions."
+      },
+      {
+       "kind": "line",
+       "label": "nominal contract",
+       "amt": "Incorrect",
+       "how": "Distractor term."
+      }
+     ]
+    },
+    "steps": [
+     "Apply Article 1307 of the Civil Code: Contracts lacking a specific statutory name are classified as innominate contracts."
+    ],
+    "layman": "Nominate contracts have official legal names (like Sale, Lease, or Loan), whereas innominate contracts are custom agreements without a specific legal title under the Civil Code.",
+    "why": {
+     "A": "Refers to contracts with specific legal names.",
+     "C": "Not the classification for unnamed contracts.",
+     "D": "Fabricated distractor term."
+    },
+    "traps": [
+     "Four types of innominate contracts: Do ut des (I give that you may give), Do ut facias (I give that you may do), Facio ut des (I do that you may give), Facio ut facias (I do that you may do)."
+    ],
+    "tips": [
+     "Nominate = Named. Innominate = Unnamed."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_013",
+   "topic": "Civil Code - Contracts: Classification of Contracts",
+   "q": "13. A contract where both parties are required to do or give something is known as a:",
+   "choices": {
+    "A": "bilateral contract",
+    "B": "unilateral contract",
+    "C": "gratuitous contract",
+    "D": "commutative contract"
+   },
+   "answer": "A",
+   "solution": {
+    "rationale": [
+     "According to the parties obligated, a bilateral contract is one where both contracting parties are bound to give or to do something, creating reciprocal obligations (such as a contract of sale or lease).",
+     "In contrast, a unilateral contract binds only one party to perform an obligation (such as commodatum or simple donation)."
+    ],
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Option Analysis",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "bilateral contract",
+       "amt": "Correct",
+       "how": "Both parties incur reciprocal obligations to give or to do something."
+      },
+      {
+       "kind": "line",
+       "label": "unilateral contract",
+       "amt": "Incorrect",
+       "how": "Only one party is obligated to perform (e.g., commodatum or donation)."
+      },
+      {
+       "kind": "line",
+       "label": "gratuitous contract",
+       "amt": "Incorrect",
+       "how": "Classifies contracts by cause (pure liberality without equivalent consideration)."
+      },
+      {
+       "kind": "line",
+       "label": "commutative contract",
+       "amt": "Incorrect",
+       "how": "Classifies contracts by certainty/equivalence of values exchanged."
+      }
+     ]
+    },
+    "steps": [
+     "Classify contracts by parties obligated: Bilateral contracts impose duties on both parties; unilateral contracts impose a duty on only one party."
+    ],
+    "layman": "A bilateral contract is a two-way street where both parties have obligations (like a sale where one delivers the item and the other pays), whereas a unilateral contract obligates only one party.",
+    "why": {
+     "B": "Obligates only one party.",
+     "C": "Refers to contracts without consideration (generosity).",
+     "D": "Refers to contracts with predetermined equivalent values."
+    },
+    "traps": [
+     "Sale is bilateral; Commodatum is unilateral."
+    ],
+    "tips": [
+     "Bilateral = Two parties obligated. Unilateral = One party obligated."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_014",
+   "topic": "Civil Code - Contracts: Classification of Contracts",
+   "q": "14. A contract where the parties contemplate a real fulfillment, hence, equivalent values are given is known as:",
+   "choices": {
+    "A": "commutative contract",
+    "B": "gratuitous contract",
+    "C": "onerous contract",
+    "D": "aleatory contract"
+   },
+   "answer": "A",
+   "solution": {
+    "rationale": [
+     "According to the risk of fulfillment, an onerous contract is classified as commutative when the parties contemplate a real fulfillment and give equivalent values that are predetermined at the time of perfection (such as sale or lease).",
+     "By contrast, an aleatory contract depends upon an uncertain event or chance (such as insurance under Art. 2010)."
+    ],
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Option Analysis",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "commutative contract",
+       "amt": "Correct",
+       "how": "Parties contemplate real fulfillment and exchange predetermined, equivalent values."
+      },
+      {
+       "kind": "line",
+       "label": "gratuitous contract",
+       "amt": "Incorrect",
+       "how": "One party receives a benefit without giving any equivalent value (liberality)."
+      },
+      {
+       "kind": "line",
+       "label": "onerous contract",
+       "amt": "Incorrect",
+       "how": "Broader category encompassing both commutative and aleatory contracts."
+      },
+      {
+       "kind": "line",
+       "label": "aleatory contract",
+       "amt": "Incorrect",
+       "how": "Fulfillment depends upon an uncertain event or chance (Art. 2010)."
+      }
+     ]
+    },
+    "steps": [
+     "Classify contracts by risk of fulfillment: Commutative contracts involve fixed, equivalent values; aleatory contracts depend on chance."
+    ],
+    "layman": "A commutative contract is a straightforward exchange of known, equivalent values (like paying cash for a car), whereas an aleatory contract depends on chance or risk (like an insurance policy).",
+    "why": {
+     "B": "Involves no equivalent exchange.",
+     "C": "General class that includes both commutative and aleatory contracts.",
+     "D": "Depends on luck, risk, or an uncertain event."
+    },
+    "traps": [
+     "Insurance is onerous and aleatory; Sale is onerous and commutative."
+    ],
+    "tips": [
+     "Commutative = Equal/Equivalent fixed values. Aleatory = Risk/Chance involved."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_015",
+   "topic": "Civil Code - Contracts: Autonomy of Contracts",
+   "q": "15. The contracting parties may establish such stipulations, clauses, terms and conditions as they may deem convenient provided they are not contrary to law, morals, good customs, public order or public policy. This is known as the principle of:",
+   "choices": {
+    "A": "liberty of contract",
+    "B": "mutuality of contracts",
+    "C": "relativity of contracts",
+    "D": "obligatory force of contracts"
+   },
+   "answer": "A",
+   "solution": {
+    "rationale": [
+     "Article 1306 of the Civil Code embodies the Principle of Autonomy or Liberty of Contract, allowing contracting parties to establish any stipulations, clauses, terms, and conditions they deem convenient, subject to five statutory limits: law, morals, good customs, public order, and public policy."
+    ],
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Option Analysis",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "liberty of contract",
+       "amt": "Correct",
+       "how": "Codified in Art. 1306 (Autonomy/Liberty of Contract)—freedom to stipulate any terms not contrary to law, morals, good customs, public order, or public policy."
+      },
+      {
+       "kind": "line",
+       "label": "mutuality of contracts",
+       "amt": "Incorrect",
+       "how": "Codified in Art. 1308—contracts must bind both parties and cannot be left to the will of one."
+      },
+      {
+       "kind": "line",
+       "label": "relativity of contracts",
+       "amt": "Incorrect",
+       "how": "Codified in Art. 1311—contracts take effect only between parties, assigns, and heirs."
+      },
+      {
+       "kind": "line",
+       "label": "obligatory force of contracts",
+       "amt": "Incorrect",
+       "how": "Codified in Arts. 1159 and 1315—contracts have the force of law between parties."
+      }
+     ]
+    },
+    "steps": [
+     "Match the statutory text to Article 1306 of the Civil Code: Liberty or Autonomy of Contract."
+    ],
+    "layman": "Liberty of contract means you are free to design your own contract terms however you like, as long as nothing violates the law, morals, good customs, public order, or public policy.",
+    "why": {
+     "B": "Prohibits unilateral determination of validity or compliance (Art. 1308).",
+     "C": "Limits contractual effects to parties, assigns, and heirs (Art. 1311).",
+     "D": "Requires good-faith compliance as law between the parties (Art. 1159)."
+    },
+    "traps": [
+     "5 Limitations on Liberty of Contract: Law, Morals, Good Customs, Public Order, Public Policy."
+    ],
+    "tips": [
+     "Liberty/Autonomy = Freedom to stipulate anything legal (Art. 1306)."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_016",
+   "topic": "Civil Code - Contracts: Mutuality of Contracts",
+   "q": "16. The contract must bind both contracting parties; its validity or compliance cannot be left to the will of one of them. This is known as the principle of:",
+   "choices": {
+    "A": "mutuality of contracts",
+    "B": "relativity of contracts",
+    "C": "consensuality of contracts",
+    "D": "freedom to contract"
+   },
+   "answer": "A",
+   "solution": {
+    "rationale": [
+     "Article 1308 of the Civil Code sets forth the Principle of Mutuality of Contracts: 'The contract must bind both contracting parties; its validity or compliance cannot be left to the will of one of them.'",
+     "This prevents one party from unilaterally altering terms, prices, or performance obligations at their sole discretion."
+    ],
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Option Analysis",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "mutuality of contracts",
+       "amt": "Correct",
+       "how": "Codified in Art. 1308—contracts must bind both parties mutually, and compliance cannot depend on one party's sole will."
+      },
+      {
+       "kind": "line",
+       "label": "relativity of contracts",
+       "amt": "Incorrect",
+       "how": "Codified in Art. 1311—defines who is bound by the contract."
+      },
+      {
+       "kind": "line",
+       "label": "consensuality of contracts",
+       "amt": "Incorrect",
+       "how": "Codified in Art. 1315—contracts are perfected by mere consent."
+      },
+      {
+       "kind": "line",
+       "label": "freedom to contract",
+       "amt": "Incorrect",
+       "how": "Codified in Art. 1306—freedom to establish stipulations."
+      }
+     ]
+    },
+    "steps": [
+     "Match the statutory text to Article 1308 of the Civil Code: Principle of Mutuality of Contracts."
+    ],
+    "layman": "Mutuality means both sides are equally locked into the agreement—neither party can unilaterally change the deal or decide on a whim whether to honor it.",
+    "why": {
+     "B": "Concerns privity of contract among parties, assigns, and heirs.",
+     "C": "Concerns perfection of contracts by mere consent.",
+     "D": "Concerns autonomy to stipulate terms."
+    },
+    "traps": [
+     "Determination of performance may be left to a third person (Art. 1309), but never to one of the contracting parties alone."
+    ],
+    "tips": [
+     "Mutuality = Binds BOTH parties equally (Art. 1308)."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_017",
+   "topic": "Civil Code - Contracts: Relativity of Contracts",
+   "q": "17. Contracts take effect only between the contracting parties, their assigns and heirs, except in cases where the obligations and rights arising from the contract are not transmissible by their nature, or by stipulation or provision of law. This principle of contract is known as:",
+   "choices": {
+    "A": "relativity of contracts",
+    "B": "mutuality of contracts",
+    "C": "obligatory force of contracts",
+    "D": "liberty of contracts"
+   },
+   "answer": "A",
+   "solution": {
+    "rationale": [
+     "Article 1311 (paragraph 1) of the Civil Code establishes the Principle of Relativity of Contracts, restricting contractual rights and obligations exclusively to the contracting parties, their assigns, and their heirs, unless intransmissible by nature, stipulation, or law."
+    ],
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Option Analysis",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "relativity of contracts",
+       "amt": "Correct",
+       "how": "Codified in Art. 1311—contracts take effect only between the contracting parties, their assigns, and heirs."
+      },
+      {
+       "kind": "line",
+       "label": "mutuality of contracts",
+       "amt": "Incorrect",
+       "how": "Codified in Art. 1308—requires dual binding force."
+      },
+      {
+       "kind": "line",
+       "label": "obligatory force of contracts",
+       "amt": "Incorrect",
+       "how": "Codified in Arts. 1159 and 1315—contracts have the force of law between parties."
+      },
+      {
+       "kind": "line",
+       "label": "liberty of contracts",
+       "amt": "Incorrect",
+       "how": "Codified in Art. 1306—freedom to stipulate clauses."
+      }
+     ]
+    },
+    "steps": [
+     "Match the statutory text to Article 1311 of the Civil Code: Principle of Relativity of Contracts."
+    ],
+    "layman": "Relativity means a contract is private to the people who made it (plus their heirs and assigns)—strangers outside the contract generally cannot be bound by it or enforce it.",
+    "why": {
+     "B": "Prevents one party from unilaterally controlling validity or compliance.",
+     "C": "Mandates good-faith fulfillment as law between parties.",
+     "D": "Grants freedom to establish legal stipulations."
+    },
+    "traps": [
+     "Heirs are liable ONLY up to the value of the property inherited from the decedent (Art. 1311)."
+    ],
+    "tips": [
+     "Relativity = Parties, Assigns, and Heirs only (Art. 1311)."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_018",
+   "topic": "Civil Code - Contracts: Transmissibility to Heirs",
+   "q": "18. D borrowed P500,000.00 from C. D died without having paid his loan obligation to C. He left S, his son and heir, properties worth P400,000.00.\nWhich of the following statements is correct regarding S's liability?",
+   "choices": {
+    "A": "S is liable to C for P500,000.00.",
+    "B": "S is liable to C for P400,000.00.",
+    "C": "S is liable to C for P100,000.00.",
+    "D": "S is not liable at all because he should not be made to shoulder the obligation of his father."
+   },
+   "answer": "B",
+   "solution": {
+    "rationale": [
+     "Under Article 1311 of the Civil Code, contractual obligations are transmissible to heirs, provided that 'the heir is not liable beyond the value of the property he received from the decedent.'",
+     "Because D's unpaid debt is P500,000.00 but S inherited properties worth only P400,000.00, S's liability to C is strictly capped at P400,000.00."
+    ],
+    "statement": {
+     "cols": [
+      "Item",
+      "Given",
+      "Adjustment",
+      "Correct Amount",
+      "Basis"
+     ],
+     "title": "Liability Computation",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "Total Debt of Deceased Father (D)",
+       "amt": "P500,000.00",
+       "how": "Art. 1311"
+      },
+      {
+       "kind": "line",
+       "label": "Total Inherited Estate / Properties",
+       "amt": "P400,000.00",
+       "how": "Art. 1311"
+      },
+      {
+       "kind": "total",
+       "label": "Maximum Heir Liability (S)",
+       "amt": "P400,000.00",
+       "how": "Capped at value of inheritance received"
+      }
+     ]
+    },
+    "steps": [
+     "Compare decedent D's unpaid debt (P500,000.00) against the value of properties inherited by S (P400,000.00).",
+     "Apply Article 1311 of the Civil Code: An heir is liable for transmitted contractual debts only up to the value of property received -> P400,000.00."
+    ],
+    "layman": "Heirs inherit their parents' unpaid debts only up to the value of the estate they inherit—since S inherited P400,000, S pays P400,000 and does not have to pay the remaining P100,000 out of his personal pocket.",
+    "why": {
+     "A": "Erroneously imposes personal liability beyond the P400,000.00 inheritance.",
+     "C": "Incorrectly subtracts inherited assets from the debt instead of capping liability at the estate value.",
+     "D": "Ignores Article 1311, under which monetary debts are transmissible to heirs up to the estate's value."
+    },
+    "traps": [
+     "Heirs pay debts using the inherited assets; personal assets of heirs cannot be touched."
+    ],
+    "tips": [
+     "Heir Liability = Limited to value of inheritance received (Art. 1311)."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_019",
+   "topic": "Civil Code - Contracts: Exceptions to Relativity",
+   "q": "19. A contract may be enforced by or against a third person, except:",
+   "choices": {
+    "A": "in the case of stipulation pour autrui",
+    "B": "in case of contracts intended to defraud creditors",
+    "C": "when a third person induces another to violate his contract",
+    "D": "when the benefit to the third person is merely incidental"
+   },
+   "answer": "D",
+   "solution": {
+    "rationale": [
+     "Under Article 1311 (paragraph 2) of the Civil Code, a third person may demand fulfillment of a stipulation in his favor (stipulation pour autrui) only if the contracting parties clearly and deliberately conferred a favor upon him, and NOT when the benefit is merely incidental.",
+     "The other options—stipulation pour autrui (Art. 1311), contracts in fraud of creditors (Art. 1313), and tortious interference (Art. 1314)—are recognized statutory exceptions to the Principle of Relativity."
+    ],
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Option Analysis",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "in the case of stipulation pour autrui",
+       "amt": "Incorrect",
+       "how": "Valid exception to relativity (Art. 1311 par. 2)—deliberately favored third party may demand fulfillment."
+      },
+      {
+       "kind": "line",
+       "label": "in case of contracts intended to defraud creditors",
+       "amt": "Incorrect",
+       "how": "Valid exception to relativity (Art. 1313 / Actio Pauliana)—defrauded third-party creditors may impugn/rescind the contract."
+      },
+      {
+       "kind": "line",
+       "label": "when a third person induces another to violate his contract",
+       "amt": "Incorrect",
+       "how": "Valid exception to relativity (Art. 1314)—third party becomes liable for damages for tortious interference."
+      },
+      {
+       "kind": "line",
+       "label": "when the benefit to the third person is merely incidental",
+       "amt": "Correct",
+       "how": "A mere incidental benefit gives a third person no legal standing or right to enforce the contract."
+      }
+     ]
+    },
+    "steps": [
+     "Evaluate exceptions to Relativity under Arts. 1311–1314: Stipulation pour autrui, contracts defrauding creditors, and tortious interference bind or empower third parties, whereas a merely incidental benefit confers no right of enforcement."
+    ],
+    "layman": "If two parties make a contract that happens to indirectly benefit you by coincidence (an incidental benefit), you cannot sue to enforce it—you only gain enforcement rights if the parties deliberately intended to confer that benefit on you.",
+    "why": {
+     "A": "Express exception under Art. 1311 par. 2.",
+     "B": "Express exception under Art. 1313.",
+     "C": "Express exception under Art. 1314."
+    },
+    "traps": [
+     "A third person can only enforce a contract if the stipulation in their favor was deliberately intended (stipulation pour autrui), not purely incidental."
+    ],
+    "tips": [
+     "Incidental benefit = NO right of action."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_020",
+   "topic": "Civil Code - Contracts: Consensual Contracts",
+   "q": "20. The principle that contracts are perfected by mere consent is known as:",
+   "choices": {
+    "A": "consistency of contracts",
+    "B": "consensuality of contracts",
+    "C": "consummation of contracts",
+    "D": "mutuality of contracts"
+   },
+   "answer": "B",
+   "solution": {
+    "rationale": [
+     "Article 1315 of the Civil Code establishes the Principle of Consensuality of Contracts: 'Contracts are perfected by mere consent, and from that moment the parties are bound not only to the fulfillment of what has been expressly stipulated but also to all the consequences which, according to their nature, may be in keeping with good faith, usage and law.'"
+    ],
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Option Analysis",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "consistency of contracts",
+       "amt": "Incorrect",
+       "how": "Fabricated distractor term."
+      },
+      {
+       "kind": "line",
+       "label": "consensuality of contracts",
+       "amt": "Correct",
+       "how": "Codified in Art. 1315—general rule that contracts are perfected by mere consent."
+      },
+      {
+       "kind": "line",
+       "label": "consummation of contracts",
+       "amt": "Incorrect",
+       "how": "Refers to the final performance and extinguishment stage of a contract."
+      },
+      {
+       "kind": "line",
+       "label": "mutuality of contracts",
+       "amt": "Incorrect",
+       "how": "Codified in Art. 1308—contracts must bind both parties."
+      }
+     ]
+    },
+    "steps": [
+     "Apply Article 1315 of the Civil Code: Perfection of contracts by mere consent is the Principle of Consensuality."
+    ],
+    "layman": "Consensuality means a contract is legally born the moment both parties agree, without waiting for physical delivery or written formalities (except in real and solemn contracts).",
+    "why": {
+     "A": "Not a principle of contract law.",
+     "C": "Refers to execution/performance rather than perfection.",
+     "D": "Concerns dual binding force rather than mode of perfection."
+    },
+    "traps": [
+     "Exceptions to consensuality are real contracts (require delivery under Art. 1316) and formal contracts (require specific form under Art. 1356)."
+    ],
+    "tips": [
+     "Consensuality = Perfected by mere consent (Art. 1315)."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_021",
+   "topic": "Civil Code - Contracts: Obligatory Force",
+   "q": "21. Obligations arising from contracts have the force of law between the contracting parties and should be complied with in good faith. From perfection, the parties are bound not only to the fulfillment of what has been expressly stipulated but also to all the consequences which, according to their nature, may be in keeping with good faith, usage and law. This is known as the principle of:",
+   "choices": {
+    "A": "consummation of contracts",
+    "B": "consensuality of contracts",
+    "C": "obligatory force of contracts and compliance in good faith",
+    "D": "mutuality of contracts"
+   },
+   "answer": "C",
+   "solution": {
+    "rationale": [
+     "Articles 1159 and 1315 of the Civil Code embody the Principle of Obligatory Force of Contracts and Compliance in Good Faith, establishing that valid contracts carry the binding force of law between the contracting parties and require good-faith fulfillment of both express stipulations and natural legal consequences."
+    ],
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Option Analysis",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "consummation of contracts",
+       "amt": "Incorrect",
+       "how": "Refers to the final execution stage of a contract."
+      },
+      {
+       "kind": "line",
+       "label": "consensuality of contracts",
+       "amt": "Incorrect",
+       "how": "Refers to perfection by mere consent (Art. 1315)."
+      },
+      {
+       "kind": "line",
+       "label": "obligatory force of contracts and compliance in good faith",
+       "amt": "Correct",
+       "how": "Codified in Arts. 1159 and 1315—contracts have the force of law between parties and must be complied with in good faith."
+      },
+      {
+       "kind": "line",
+       "label": "mutuality of contracts",
+       "amt": "Incorrect",
+       "how": "Refers to binding both parties equally (Art. 1308)."
+      }
+     ]
+    },
+    "steps": [
+     "Match the statutory rule in Articles 1159 and 1315 of the Civil Code: Obligatory force of contracts and compliance in good faith."
+    ],
+    "layman": "Once perfected, a valid contract acts like private law between the parties—neither side can break it, and both must carry it out honestly and in good faith.",
+    "why": {
+     "A": "Denotes the performance stage rather than the binding legal principle.",
+     "B": "Describes how contracts are perfected.",
+     "D": "Prohibits unilateral control over compliance."
+    },
+    "traps": [
+     "Contracts are subordinate to public statutes, but between the contracting parties themselves, valid stipulations have the binding force of law."
+    ],
+    "tips": [
+     "Obligatory Force = Force of law between parties (Art. 1159 & Art. 1315)."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_022",
+   "topic": "Civil Code - Contracts: Real Contracts Identification",
+   "q": "22. One of the following is not a real contract.",
+   "choices": {
+    "A": "Pledge",
+    "B": "Commodatum",
+    "C": "Deposit",
+    "D": "Sale"
+   },
+   "answer": "D",
+   "solution": {
+    "rationale": [
+     "Under Article 1316 of the Civil Code, real contracts—such as deposit, pledge, and commodatum (as well as mutuum)—are not perfected until delivery of the object.",
+     "By contrast, a contract of sale is a consensual contract under Article 1475, perfected at the moment there is a meeting of minds upon the thing and the price, even prior to delivery."
+    ],
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Option Analysis",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "Pledge",
+       "amt": "Incorrect",
+       "how": "Enumerated as a real contract under Art. 1316 (requires delivery of movable collateral)."
+      },
+      {
+       "kind": "line",
+       "label": "Commodatum",
+       "amt": "Incorrect",
+       "how": "Enumerated as a real contract under Art. 1316 (requires delivery of non-consumable thing loaned for use)."
+      },
+      {
+       "kind": "line",
+       "label": "Deposit",
+       "amt": "Incorrect",
+       "how": "Enumerated as a real contract under Art. 1316 (requires delivery of item for safekeeping)."
+      },
+      {
+       "kind": "line",
+       "label": "Sale",
+       "amt": "Correct",
+       "how": "Consensual contract under Art. 1475—perfected by mere consent, not by delivery."
+      }
+     ]
+    },
+    "steps": [
+     "Compare Article 1316 and Article 1475 of the Civil Code: Pledge, commodatum, and deposit are real contracts requiring delivery for perfection, whereas sale is a consensual contract."
+    ],
+    "layman": "A sale is perfected as soon as buyer and seller agree on the item and price (delivery only transfers ownership later), whereas pledge, deposit, and commodatum do not legally exist until physical delivery happens.",
+    "why": {
+     "A": "Real contract under Art. 1316.",
+     "B": "Real contract under Art. 1316.",
+     "C": "Real contract under Art. 1316."
+    },
+    "traps": [
+     "In Sale, delivery transfers ownership (Art. 1477), but delivery is NOT required to perfect (create) the contract (Art. 1475)."
+    ],
+    "tips": [
+     "Real contracts = Pledge, Deposit, Commodatum, Mutuum. Consensual = Sale, Lease."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_023",
+   "topic": "Civil Code - Contracts: Real Rights & Mortgages",
+   "q": "23. D borrowed P100,000.00 from C. The obligation is secured by a mortgage on D's land and building. C registered the mortgage with the Register of Deeds. Thereafter, D sold the land and building to X who was not personally aware of the existence of the mortgage at the time of sale since only the photocopy of the transfer certificate of title which did not yet contain the annotation of the mortgage was shown to him. It was only when he went to the Register of Deeds to register the sale of the land and building to him that he learned of the mortgage.\nWhich of the following statements is correct?",
+   "choices": {
+    "A": "C can collect from D and if D cannot pay, C can foreclose the mortgage although the land and building are now owned by X.",
+    "B": "C can collect from D, but if D cannot pay, C cannot foreclose the mortgage because X was not aware of the existence of the mortgage at the time he bought the land and building.",
+    "C": "C cannot collect from D. He can only go after the mortgage which was given as security.",
+    "D": "C cannot foreclose the mortgage because X was not a party thereto."
+   },
+   "answer": "A",
+   "solution": {
+    "rationale": [
+     "Under Article 1312 and Article 2126 of the Civil Code, a registered real estate mortgage creates a real right that directly and immediately subjects the property upon which it is imposed, whoever the possessor may be, to the fulfillment of the obligation for whose security it was constituted.",
+     "Registration with the Register of Deeds serves as constructive notice to the entire world (PD 1529), so X is bound by the annotated mortgage despite relying on an unannotated photocopy; meanwhile, C retains his personal action against principal debtor D and may foreclose the mortgage if D defaults."
+    ],
+    "statement": {
+     "cols": [
+      "Item",
+      "Given",
+      "Legal Effect",
+      "Correct Basis"
+     ],
+     "title": "Legal Rights Assessment",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "Registered Mortgage",
+       "amt": "Annotated with Registry of Deeds",
+       "how": "Constructive notice to the whole world (PD 1529)"
+      },
+      {
+       "kind": "line",
+       "label": "Primary Action",
+       "amt": "Borrower D owes P100,000.00",
+       "how": "C can collect directly from principal debtor D"
+      },
+      {
+       "kind": "total",
+       "label": "Subsidiary Security Action",
+       "amt": "D defaults on payment",
+       "how": "C can foreclose registered mortgage even if owned by X (Arts. 1312 & 2126)"
+      }
+     ]
+    },
+    "steps": [
+     "Evaluate C's personal right against borrower D: C may demand payment of the P100,000.00 principal loan directly from D.",
+     "Evaluate C's real right over the mortgaged property: Because the mortgage was registered with the Register of Deeds, X had constructive notice, allowing C to foreclose the property in X's hands if D defaults (Arts. 1312 & 2126)."
+    ],
+    "layman": "Registering a mortgage with the Register of Deeds puts the entire public on legal notice—even if buyer X only looked at an outdated photocopy, the mortgage follows the property, so C can collect from D or foreclose the property if D fails to pay.",
+    "why": {
+     "B": "Actual personal ignorance does not defeat constructive notice from public registration.",
+     "C": "A mortgage is merely an accessory security and does not extinguish the creditor's right to demand payment from the principal debtor.",
+     "D": "Registered real rights are an express statutory exception to the Principle of Relativity under Art. 1312."
+    },
+    "traps": [
+     "Registration creates legal constructive notice; actual physical knowledge by the buyer is not required."
+    ],
+    "tips": [
+     "Registered Mortgage = Real Right sticking to property regardless of subsequent buyer (Arts. 1312 & 2126)."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_024",
+   "topic": "Civil Code - Contracts: Definition of Consent",
+   "q": "24. It is the manifestation of the meeting of the offer and the acceptance upon the thing and the cause which are to constitute the contract.",
+   "choices": {
+    "A": "Consideration",
+    "B": "Contract",
+    "C": "Consent",
+    "D": "Cause"
+   },
+   "answer": "C",
+   "solution": {
+    "rationale": [
+     "Article 1319 (paragraph 1) of the Civil Code explicitly defines consent as follows: 'Consent is manifested by the meeting of the offer and the acceptance upon the thing and the cause which are to constitute the contract.'"
+    ],
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Option Analysis",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "Consideration",
+       "amt": "Incorrect",
+       "how": "Refers to the cause or essential reason for incurring the obligation."
+      },
+      {
+       "kind": "line",
+       "label": "Contract",
+       "amt": "Incorrect",
+       "how": "Defined under Art. 1305 as the entire meeting of minds creating obligations."
+      },
+      {
+       "kind": "line",
+       "label": "Consent",
+       "amt": "Correct",
+       "how": "Exact statutory definition of consent under Art. 1319 par. 1 of the Civil Code."
+      },
+      {
+       "kind": "line",
+       "label": "Cause",
+       "amt": "Incorrect",
+       "how": "Refers to the essential reason/purpose of the contract (Art. 1350)."
+      }
+     ]
+    },
+    "steps": [
+     "Match the exact wording to Article 1319 (paragraph 1) of the Civil Code: Definition of Consent."
+    ],
+    "layman": "Consent is the exact overlap where a definite offer meets an absolute acceptance regarding the item and price/cause of the contract.",
+    "why": {
+     "A": "Denotes cause/price rather than mutual assent.",
+     "B": "Denotes the juridical agreement itself under Art. 1305.",
+     "D": "Denotes the underlying motive/consideration under Art. 1350."
+    },
+    "traps": [
+     "Acceptance must be absolute and unqualified to create consent; a qualified acceptance is a counter-offer."
+    ],
+    "tips": [
+     "Art. 1319 = Consent (Meeting of Offer & Acceptance)."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_025",
+   "topic": "Civil Code - Contracts: Cognition Theory",
+   "q": "25. On June 1, 2023, S offered to sell his only car to B for P400,000.00. B accepted the offer by mailing his letter of acceptance on June 10, 2023. On June 12, 2023, B revoked his previous acceptance and mailed his letter of revocation on the same date. S received the letter of acceptance on June 14, 2023 and the letter of revocation on June 15, 2023.\nWhich of the following statements is correct?",
+   "choices": {
+    "A": "The contract was perfected on June 14, 2023 when S received B's letter of acceptance.",
+    "B": "The contract was not perfected because at the time the acceptance was received, the parties were no longer of one mind.",
+    "C": "The contract was perfected on June 10, 2023 when B sent his letter of acceptance.",
+    "D": "The perfection of the contract retroacts to June 1, 2023 when the offer was made."
+   },
+   "answer": "A",
+   "solution": {
+    "rationale": [
+     "Under Article 1319 (paragraph 2) of the Civil Code, Philippine law follows the Cognition Theory: 'Acceptance made by letter or telegram does not bind the offerer except from the time it came to his knowledge.'",
+     "Because S received B's letter of acceptance on June 14, 2023, the contract was perfected on that exact date; B's revocation letter received on June 15, 2023 arrived one day too late to prevent perfection."
+    ],
+    "statement": {
+     "cols": [
+      "Date",
+      "Event",
+      "Legal Consequence under Phil Law"
+     ],
+     "title": "Timeline of Events",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "June 1, 2023",
+       "amt": "S makes offer",
+       "how": "Offer becomes active"
+      },
+      {
+       "kind": "line",
+       "label": "June 10, 2023",
+       "amt": "B mails acceptance",
+       "how": "No perfection yet under Cognition Theory"
+      },
+      {
+       "kind": "line",
+       "label": "June 12, 2023",
+       "amt": "B mails revocation",
+       "how": "Revocation in transit"
+      },
+      {
+       "kind": "total",
+       "label": "June 14, 2023",
+       "amt": "S receives acceptance letter",
+       "how": "CONTRACT PERFECTED (S gains knowledge of acceptance)"
+      },
+      {
+       "kind": "line",
+       "label": "June 15, 2023",
+       "amt": "S receives revocation letter",
+       "how": "Ineffective; contract already perfected on June 14"
+      }
+     ]
+    },
+    "steps": [
+     "Apply the Cognition Theory under Art. 1319 par. 2: Acceptance by mail binds the offerer only from the moment it comes to his knowledge.",
+     "Determine perfection date: S received B's acceptance on June 14, 2023 (before the June 15 revocation), perfecting the contract on June 14, 2023."
+    ],
+    "layman": "Under Philippine law (Cognition Theory), a mailed acceptance creates a binding contract the exact moment the offerer receives and learns of it—here on June 14, making B's revocation arriving on June 15 one day too late.",
+    "why": {
+     "B": "Once S received the acceptance on June 14, a binding contract was already formed that could no longer be unilaterally revoked.",
+     "C": "Applies the US Mailbox Rule (Manifestation Theory) rather than Philippine Cognition Theory.",
+     "D": "Perfection does not retroact to the date of the offer."
+    },
+    "traps": [
+     "Do not use the US Mailbox rule (perfection on mailing). Philippine CPA exams strictly follow Cognition Theory (perfection upon offerer's knowledge/receipt)."
+    ],
+    "tips": [
+     "PH Law = Cognition Theory (Perfected when offerer RECEIVES/KNOWS acceptance — Art. 1319 par. 2)."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_026",
+   "topic": "Civil Code - Contracts: Ineffective Offer",
+   "q": "26. On May 1, 2023, S offered to sell a specific car to B for P500,000.00. B sent his letter of acceptance to S on May 8, 2023. On May 10, 2023, however, S died in a vehicular accident and his secretary received the letter of acceptance on May 12, 2023 unaware that S had already died.\nWhich of the following statements is correct?",
+   "choices": {
+    "A": "The contract was perfected on May 8, 2023 when B sent his letter of acceptance.",
+    "B": "The contract was perfected on May 12, 2023 when the secretary of S received the letter of acceptance.",
+    "C": "The contract was not perfected because the offer of S became ineffective when he died.",
+    "D": "The contract was perfected on May 1, 2023 because the acceptance made by B on May 8, 2023 retroacts to the date of the offer."
+   },
+   "answer": "C",
+   "solution": {
+    "rationale": [
+     "Under Article 1323 of the Civil Code, an offer becomes ineffective upon the death, civil interdiction, insanity, or insolvency of either party before acceptance is conveyed.",
+     "Because S died on May 10, 2023—two days before the letter of acceptance was received on May 12, 2023—the offer automatically lapsed upon S's death and no contract was perfected."
+    ],
+    "statement": {
+     "cols": [
+      "Date",
+      "Event",
+      "Legal Status"
+     ],
+     "title": "Analysis of Legal Capacity",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "May 1, 2023",
+       "amt": "Offer made by S",
+       "how": "Valid offer"
+      },
+      {
+       "kind": "line",
+       "label": "May 8, 2023",
+       "amt": "B mails acceptance",
+       "how": "Not yet perfected (Cognition Theory)"
+      },
+      {
+       "kind": "total",
+       "label": "May 10, 2023",
+       "amt": "S dies in accident",
+       "how": "OFFER BECOMES INEFFECTIVE AUTOMATICALLY (Art. 1323)"
+      },
+      {
+       "kind": "line",
+       "label": "May 12, 2023",
+       "amt": "Letter received by secretary",
+       "how": "No contract formed (offer already extinguished)"
+      }
+     ]
+    },
+    "steps": [
+     "Check timing of S's death relative to knowledge of acceptance: S died on May 10, before the acceptance letter arrived on May 12.",
+     "Apply Article 1323 of the Civil Code: Death of either party before acceptance is conveyed renders the offer ineffective -> No contract perfected."
+    ],
+    "layman": "If either party dies, becomes insane, becomes insolvent, or suffers civil interdiction before acceptance reaches the offerer, the offer instantly expires—so S's death on May 10 prevented any contract from forming on May 12.",
+    "why": {
+     "A": "Misapplies the Mailbox Rule.",
+     "B": "Ignores that S's death on May 10 extinguished the offer prior to receipt on May 12.",
+     "D": "Acceptance never retroacts to the offer date."
+    },
+    "traps": [
+     "Supervening death of EITHER party (offerer or offeree) before knowledge of acceptance extinguishes the offer (Art. 1323)."
+    ],
+    "tips": [
+     "Death / Insanity / Insolvency / Civil Interdiction BEFORE acceptance knowledge = Offer extinguished (Art. 1323)."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_027",
+   "topic": "Civil Code - Contracts: Ineffective Offer Exceptions",
+   "q": "27. Three of the following instances will render an offer ineffective before acceptance is conveyed. Which one will not?",
+   "choices": {
+    "A": "Civil interdiction of either party",
+    "B": "Insolvency of either party",
+    "C": "Insanity of either party",
+    "D": "Intoxication of either party"
+   },
+   "answer": "D",
+   "solution": {
+    "rationale": [
+     "Article 1323 of the Civil Code exclusively enumerates four events that render an offer ineffective before acceptance is conveyed: (1) death, (2) civil interdiction, (3) insanity, or (4) insolvency of either party.",
+     "Intoxication is not listed under Article 1323; rather, under Article 1328, a contract entered into during a state of drunkenness is merely voidable."
+    ],
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Option Analysis",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "Civil interdiction of either party",
+       "amt": "Incorrect",
+       "how": "Expressly renders an offer ineffective under Art. 1323."
+      },
+      {
+       "kind": "line",
+       "label": "Insolvency of either party",
+       "amt": "Incorrect",
+       "how": "Expressly renders an offer ineffective under Art. 1323."
+      },
+      {
+       "kind": "line",
+       "label": "Insanity of either party",
+       "amt": "Incorrect",
+       "how": "Expressly renders an offer ineffective under Art. 1323."
+      },
+      {
+       "kind": "line",
+       "label": "Intoxication of either party",
+       "amt": "Correct",
+       "how": "Not listed in Art. 1323; drunkenness makes a resulting contract voidable under Art. 1328, rather than extinguishing an open offer."
+      }
+     ]
+    },
+    "steps": [
+     "Compare the four statutory grounds under Article 1323 (Death, Civil Interdiction, Insanity, Insolvency) against the choices: Intoxication is excluded."
+    ],
+    "layman": "Article 1323 lists exactly four events that automatically cancel an open offer: Death, Insanity, Insolvency, and Civil Interdiction—intoxication is not on that list.",
+    "why": {
+     "A": "Statutory ground under Art. 1323.",
+     "B": "Statutory ground under Art. 1323.",
+     "C": "Statutory ground under Art. 1323."
+    },
+    "traps": [
+     "Remember the 4 Grounds under Art. 1323: Death, Insanity, Insolvency, Civil Interdiction."
+    ],
+    "tips": [
+     "Art. 1323 Grounds = D-I-I-C (Death, Insanity, Insolvency, Civil Interdiction)."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_028",
+   "topic": "Civil Code - Contracts: Qualified Acceptance",
+   "q": "28. S offers to sell his car to B for P125,000.00 cash. B accepts the offer but is willing to pay only P120,000.00 cash.\nWhich of the following statements is correct?",
+   "choices": {
+    "A": "The contract was perfected at the price of P125,000.00.",
+    "B": "The contract was perfected at the price of P120,000.00.",
+    "C": "The contract was perfected at the price of P122,500.00, the average price of the offer and the acceptance.",
+    "D": "The contract was not perfected because the acceptance by B was qualified and it constituted a counter-offer."
+   },
+   "answer": "D",
+   "solution": {
+    "rationale": [
+     "Under Article 1319 (paragraph 1) of the Civil Code, acceptance must be absolute and identical in all respects with the terms of the offer; a qualified acceptance constitutes a counter-offer.",
+     "Because B altered the price from P125,000.00 to P120,000.00, B's reply rejected S's original offer and became a new counter-offer requiring S's acceptance, leaving no contract perfected."
+    ],
+    "statement": {
+     "cols": [
+      "Party",
+      "Action",
+      "Legal Classification"
+     ],
+     "title": "Offer and Counter-Offer Evaluation",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "Seller S",
+       "amt": "Offers car for P125,000.00 cash",
+       "how": "Original Offer"
+      },
+      {
+       "kind": "line",
+       "label": "Buyer B",
+       "amt": "Agrees to buy but offers P120,000.00",
+       "how": "Qualified Acceptance = Counter-Offer (Rejects original offer)"
+      },
+      {
+       "kind": "total",
+       "label": "Outcome",
+       "amt": "No meeting of minds on price",
+       "how": "CONTRACT NOT PERFECTED (Art. 1319)"
+      }
+     ]
+    },
+    "steps": [
+     "Compare offer price (P125,000.00) and acceptance price (P120,000.00).",
+     "Apply Article 1319 of the Civil Code: A qualified acceptance constitutes a counter-offer, so no contract was perfected."
+    ],
+    "layman": "An acceptance must match the offer 100%—changing the price from P125,000 to P120,000 is not an acceptance but a counter-offer, so no contract exists unless the seller agrees to the new price.",
+    "why": {
+     "A": "B never agreed to pay P125,000.00.",
+     "B": "S never agreed to accept P120,000.00.",
+     "C": "Courts cannot impose an arbitrary midpoint price."
+    },
+    "traps": [
+     "Any change in price, terms, or payment method converts an acceptance into a counter-offer."
+    ],
+    "tips": [
+     "Qualified Acceptance = Counter-Offer = Rejection of Original Offer (Art. 1319)."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_029",
+   "topic": "Civil Code - Contracts: Acceptance Through Agent",
+   "q": "29. P appointed A as his agent to sell P's only Honda Civic car for P400,000.00 cash. On November 7, 2023, A, pursuant to the authority granted to him by P, offered to sell the car to B at the price of P400,000.00. B accepted the offer on November 8, 2023 by sending a letter of acceptance to A, which letter of acceptance was received by A on November 9, 2023. On November 10, 2023, A informed P that B had accepted the offer.\nWhich of the following statements is correct?",
+   "choices": {
+    "A": "The contract was perfected on November 8, 2023 when B sent his letter of acceptance.",
+    "B": "The contract was perfected on November 9, 2023 when A received the letter of acceptance.",
+    "C": "The contract was perfected on November 10, 2023 when A notified P, the true owner of the car, that B had accepted the offer.",
+    "D": "The contract was perfected on November 7, 2023, since the acceptance by B retroacts to the date of the offer."
+   },
+   "answer": "B",
+   "solution": {
+    "rationale": [
+     "Under Article 1322 of the Civil Code, 'An offer made through an agent is accepted from the time acceptance is communicated to him.'",
+     "Because A was duly authorized by principal P to sell the car, A's receipt of B's letter of acceptance on November 9, 2023 legally bound P and perfected the contract immediately on November 9, 2023, without needing to wait until A notified P on November 10."
+    ],
+    "statement": {
+     "cols": [
+      "Date",
+      "Event",
+      "Legal Consequence"
+     ],
+     "title": "Agency Rules Application",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "Nov 7, 2023",
+       "amt": "Agent A offers car to B",
+       "how": "Authorized offer on behalf of P"
+      },
+      {
+       "kind": "line",
+       "label": "Nov 8, 2023",
+       "amt": "B mails acceptance to A",
+       "how": "Not yet perfected"
+      },
+      {
+       "kind": "total",
+       "label": "Nov 9, 2023",
+       "amt": "Agent A receives acceptance letter",
+       "how": "CONTRACT PERFECTED (Art. 1322)"
+      },
+      {
+       "kind": "line",
+       "label": "Nov 10, 2023",
+       "amt": "A informs Principal P",
+       "how": "Internal report; contract already perfected on Nov 9"
+      }
+     ]
+    },
+    "steps": [
+     "Apply Article 1322 of the Civil Code: When an offer is made through an authorized agent, acceptance takes effect the moment it is communicated to the agent.",
+     "Identify perfection date: Agent A received B's acceptance on November 9, 2023 -> Contract perfected on November 9, 2023."
+    ],
+    "layman": "Under Article 1322, an authorized agent is the legal extension of the principal—the contract is perfected the exact moment the agent receives the acceptance letter (November 9), without waiting for the agent to report to the owner.",
+    "why": {
+     "A": "Misapplies the Mailbox Rule.",
+     "C": "Contradicts Art. 1322, which makes communication to the authorized agent sufficient for perfection.",
+     "D": "Acceptance does not retroact to the date of the offer."
+    },
+    "traps": [
+     "Receipt of acceptance by an authorized agent perfects the contract immediately; you do NOT wait for the agent to inform the principal."
+    ],
+    "tips": [
+     "Art. 1322 = Notice of acceptance to AGENT = Notice to PRINCIPAL."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_030",
+   "topic": "Civil Code - Contracts: Option Contract Without Consideration",
+   "q": "30. On July 1, 2023, Serrano offered to sell his only Mercedes Benz car for P1,000,000.00 to Benitez who was interested in buying the same. In his letter to Benitez, Serrano stated that he was giving Benitez up to July 31, 2023 to make up his mind whether to buy the car or not. On July 25, 2023, Serrano personally went to Benitez to inform him that he was no longer willing to sell the car unless the price was increased to P1,400,000.00 because another buyer was interested in buying the car for the said amount of P1,400,000.00.\nWhich of the following statements is correct?",
+   "choices": {
+    "A": "Benitez may compel Serrano to sell to him the car for P1,000,000.00.",
+    "B": "Serrano may validly withdraw his offer to Benitez because the option was not founded upon a consideration.",
+    "C": "Serrano may not withdraw his offer until after the lapse of the option period that he had given to Benitez.",
+    "D": "The increase in price made by Serrano was not valid because it was made within the option period."
+   },
+   "answer": "B",
+   "solution": {
+    "rationale": [
+     "Under Article 1324 of the Civil Code, when the offerer has allowed the offeree a certain period to accept, the offer may be withdrawn at any time before acceptance by communicating such withdrawal, except when the option is founded upon a consideration, as something paid or promised.",
+     "Because Benitez paid or promised no separate consideration (option money) to bind Serrano to the July 31 deadline, Serrano validly withdrew his P1,000,000.00 offer on July 25 prior to any acceptance."
+    ],
+    "statement": {
+     "cols": [
+      "Element",
+      "Fact in Case",
+      "Legal Effect under Art. 1324"
+     ],
+     "title": "Option Contract Evaluation",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "Option Period Given",
+       "amt": "July 1 to July 31, 2023",
+       "how": "Unilateral promise of time to decide"
+      },
+      {
+       "kind": "line",
+       "label": "Option Consideration Paid?",
+       "amt": "None",
+       "how": "Option promise is NOT binding on offerer"
+      },
+      {
+       "kind": "total",
+       "label": "Withdrawal on July 25",
+       "amt": "Communicated before acceptance",
+       "how": "Withdrawal is VALID and effective (Art. 1324)"
+      }
+     ]
+    },
+    "steps": [
+     "Check whether Benitez gave separate consideration (option money) for the option period up to July 31: None.",
+     "Apply Article 1324 of the Civil Code: An option unsupported by consideration may be withdrawn anytime before acceptance -> Serrano's withdrawal on July 25 is valid."
+    ],
+    "layman": "Giving someone time to think over an offer is legally binding only if they pay separate option money for that privilege—without option money, the seller can withdraw or raise the price anytime before the buyer accepts.",
+    "why": {
+     "A": "Benitez never accepted the P1,000,000.00 offer before it was withdrawn, and the option lacked consideration.",
+     "C": "An option period binds the offerer only when backed by separate consideration.",
+     "D": "Withdrawing the old offer and proposing P1,400,000.00 was valid because no binding option contract existed."
+    },
+    "traps": [
+     "Without separate consideration (option money), an option period is a mere unilateral promise that can be revoked anytime before acceptance."
+    ],
+    "tips": [
+     "Option Period without Consideration = Revocable anytime before acceptance (Art. 1324)."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_031",
+   "topic": "Civil Code - Contracts: Advertisements for Bidders",
+   "q": "31. Rockman and Company published an advertisement in the newspapers which reads as follows: 'INVITATION TO BID: Construction of the company's warehouse located at 123 Luzon Street, Sta. Quiteria, Quezon City.' The advertisement also included the specifications of the warehouse to be constructed. Three companies submitted their bids: ABC Company, with a bid price of P4,500,000.00; DEF Company, P4,750,000.00; and GHI Company, P5,000,000.00. After considering the financial capability, reputation and experience of the bidders, the kind and quality of materials to be used and other factors, Rockman and Company accepted the bid of DEF Company. ABC Company, the lowest bidder, now questions the award made by Rockman Company to DEF Company which submitted a higher bid.\nWhich of the following statements is correct?",
+   "choices": {
+    "A": "The award to DEF Company is voidable because it was only the second lowest bidder.",
+    "B": "ABC Company should be the winning bidder having submitted the lowest bid.",
+    "C": "The award to DEF Company is valid because Rockman Company was not bound to accept the lowest bidder.",
+    "D": "The award to DEF Company is void by reason of Rockman's violation of the terms of the invitation to bid."
+   },
+   "answer": "C",
+   "solution": {
+    "rationale": [
+     "Under Article 1326 of the Civil Code, 'Advertisements for bidders are simply invitations to make proposals, and the advertiser is not bound to accept the highest or lowest bidder, unless the contrary appears.'",
+     "Rockman and Company's newspaper notice was merely an invitation to make offers, while ABC, DEF, and GHI were the offerers; therefore, Rockman validly exercised its discretion in accepting DEF Company's proposal."
+    ],
+    "statement": {
+     "cols": [
+      "Entity",
+      "Action",
+      "Legal Role"
+     ],
+     "title": "Bidding Analysis under Art. 1326",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "Rockman and Company",
+       "amt": "Published Invitation to Bid",
+       "how": "Mere invitation to make proposals (Art. 1326)"
+      },
+      {
+       "kind": "line",
+       "label": "Bidders (ABC, DEF, GHI)",
+       "amt": "Submitted bid prices",
+       "how": "Offerers making proposals"
+      },
+      {
+       "kind": "total",
+       "label": "Award to DEF Company",
+       "amt": "P4,750,000.00 bid accepted",
+       "how": "VALID; advertiser is not bound to pick lowest bid"
+      }
+     ]
+    },
+    "steps": [
+     "Apply Article 1326 of the Civil Code: Advertisements for bidders are mere invitations to make proposals, and the advertiser is not bound to accept the lowest bidder unless stated otherwise."
+    ],
+    "layman": "In private bidding, an 'Invitation to Bid' is not an offer—the bidders are making offers to the company, so the company is completely free to pick the bidder with the best reputation or quality rather than the lowest price.",
+    "why": {
+     "A": "There is no legal defect in selecting the second-lowest bidder.",
+     "B": "Private advertisers are not required to award contracts to the lowest numeric bidder unless expressly promised.",
+     "D": "Selecting DEF Company violated no term of the invitation."
+    },
+    "traps": [
+     "In private biddings, advertisers are NOT bound to accept the lowest bid unless the ad explicitly stated 'will be awarded to lowest bidder'."
+    ],
+    "tips": [
+     "Art. 1326 = Advertisements for bidders are mere INVITATIONS to make proposals."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_032",
+   "topic": "Civil Code - Contracts: Incapacity to Consent",
+   "q": "32. One of the following is not incapable of giving his consent.",
+   "choices": {
+    "A": "Insane persons",
+    "B": "Deaf-mutes who do not know how to write",
+    "C": "Deaf-mutes who know how to read",
+    "D": "Unemancipated minors"
+   },
+   "answer": "C",
+   "solution": {
+    "rationale": [
+     "Under Article 1327 of the Civil Code, the following cannot give consent to a contract: (1) unemancipated minors, and (2) insane or demented persons, and deaf-mutes who do not know how to write.",
+     "By necessary implication and established jurisprudence, deaf-mutes who know how to read and write possess legal capacity to understand and give valid consent to a contract."
+    ],
+    "statement": {
+     "cols": [
+      "Person Category",
+      "Legal Status under Art. 1327",
+      "Capacity to Consent"
+     ],
+     "title": "Legal Capacity Evaluation under Art. 1327",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "Insane persons",
+       "amt": "Incapacitated",
+       "how": "Cannot give consent (Art. 1327 par. 2)"
+      },
+      {
+       "kind": "line",
+       "label": "Deaf-mutes who do not know how to write",
+       "amt": "Incapacitated",
+       "how": "Cannot give consent (Art. 1327 par. 2)"
+      },
+      {
+       "kind": "total",
+       "label": "Deaf-mutes who know how to read",
+       "amt": "Capacitated",
+       "how": "NOT incapable; can give valid consent"
+      },
+      {
+       "kind": "line",
+       "label": "Unemancipated minors",
+       "amt": "Incapacitated",
+       "how": "Cannot give consent (Art. 1327 par. 1)"
+      }
+     ]
+    },
+    "steps": [
+     "Review Article 1327 of the Civil Code: Unemancipated minors, insane/demented persons, and deaf-mutes who do not know how to write are incapacitated; literate deaf-mutes are capacitated."
+    ],
+    "layman": "Deaf-mutes are legally incapacitated only if they cannot read or write—if they know how to read and write, they have full legal capacity to enter into contracts.",
+    "why": {
+     "A": "Expressly incapacitated under Art. 1327(2).",
+     "B": "Expressly incapacitated under Art. 1327(2).",
+     "D": "Expressly incapacitated under Art. 1327(1)."
+    },
+    "traps": [
+     "Pay attention to the caveat for deaf-mutes: they are incapacitated ONLY if they do NOT know how to write."
+    ],
+    "tips": [
+     "Deaf-mutes who KNOW how to read/write = CAPACITATED (Art. 1327)."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_033",
+   "topic": "Civil Code - Contracts: Defective Contracts - Voidable",
+   "q": "33. A contract entered into by an incapacitated person is:",
+   "choices": {
+    "A": "void",
+    "B": "voidable",
+    "C": "rescissible",
+    "D": "unenforceable"
+   },
+   "answer": "B",
+   "solution": {
+    "rationale": [
+     "Under Article 1390 (paragraph 1) of the Civil Code, contracts where one of the parties is incapable of giving consent to a contract are voidable or annullable, even though there may have been no damage to the contracting parties.",
+     "Such contracts are valid and binding until annulled by a proper action in court, and are susceptible of ratification."
+    ],
+    "statement": {
+     "cols": [
+      "Incapacity Condition",
+      "Contract Status",
+      "Legal Basis"
+     ],
+     "title": "Incapacity Defect Hierarchy",
+     "rows": [
+      {
+       "kind": "total",
+       "label": "ONE party is incapacitated",
+       "amt": "Voidable",
+       "how": "Art. 1390 par. 1"
+      },
+      {
+       "kind": "line",
+       "label": "BOTH parties are incapacitated",
+       "amt": "Unenforceable",
+       "how": "Art. 1403 par. 3"
+      }
+     ]
+    },
+    "steps": [
+     "Apply Article 1390 (paragraph 1) of the Civil Code: When one party is incapable of giving consent, the contract is voidable."
+    ],
+    "layman": "When one party to a contract is legally incapacitated (such as a minor contracting with an adult), the contract is voidable—meaning it remains valid unless annulled in court.",
+    "why": {
+     "A": "Incapacity never renders a contract void ab initio.",
+     "C": "Rescissible contracts involve economic lesion or fraud against creditors (Art. 1381).",
+     "D": "Applies only when BOTH contracting parties are incapacitated (Art. 1403[3])."
+    },
+    "traps": [
+     "One incapacitated party = Voidable; Both incapacitated parties = Unenforceable."
+    ],
+    "tips": [
+     "1 Incapacitated Party = Voidable (Art. 1390). 2 Incapacitated Parties = Unenforceable (Art. 1403)."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_034",
+   "topic": "Civil Code - Contracts: Drunkenness and Hypnosis",
+   "q": "34. Contracts entered into in a state of drunkenness or during hypnotic spell are:",
+   "choices": {
+    "A": "valid",
+    "B": "voidable",
+    "C": "rescissible",
+    "D": "void"
+   },
+   "answer": "B",
+   "solution": {
+    "rationale": [
+     "Under Article 1328 (paragraph 2) of the Civil Code, 'Contracts entered into in a state of drunkenness or during a hypnotic spell are voidable.'",
+     "Extreme intoxication or hypnosis temporarily impairs a person's intelligence and free will, vitiating consent and rendering the agreement annullable."
+    ],
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Option Analysis",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "valid",
+       "amt": "Incorrect",
+       "how": "Consent is vitiated due to temporary loss of rational judgment."
+      },
+      {
+       "kind": "line",
+       "label": "voidable",
+       "amt": "Correct",
+       "how": "Expressly declared voidable under Art. 1328 par. 2 of the Civil Code."
+      },
+      {
+       "kind": "line",
+       "label": "rescissible",
+       "amt": "Incorrect",
+       "how": "Rescissible contracts are valid agreements causing economic lesion or fraud against creditors."
+      },
+      {
+       "kind": "line",
+       "label": "void",
+       "amt": "Incorrect",
+       "how": "Vitiated consent renders a contract voidable, not void."
+      }
+     ]
+    },
+    "steps": [
+     "Apply Article 1328 (paragraph 2) of the Civil Code: Contracts entered into in a state of drunkenness or during a hypnotic spell are voidable."
+    ],
+    "layman": "Being severely drunk or under hypnosis temporarily clouds a person's judgment, so the law treats any contract signed in that state as voidable (valid until cancelled in court).",
+    "why": {
+     "A": "Impaired mental faculties prevent fully valid consent.",
+     "C": "Not based on economic lesion or creditor fraud.",
+     "D": "All essential elements exist, though consent is defective."
+    },
+    "traps": [
+     "Drunkenness makes a contract voidable, NOT void."
+    ],
+    "tips": [
+     "Art. 1328 = Drunkenness / Hypnotic spell -> Voidable contract."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_035",
+   "topic": "Civil Code - Contracts: Lucid Intervals",
+   "q": "35. A contract entered into by an insane person during a lucid interval is:",
+   "choices": {
+    "A": "valid",
+    "B": "voidable",
+    "C": "rescissible",
+    "D": "void"
+   },
+   "answer": "A",
+   "solution": {
+    "rationale": [
+     "Under Article 1328 (paragraph 1) of the Civil Code, 'Contracts entered into during a lucid interval are valid.'",
+     "During a lucid interval, an insane person experiences a temporary restoration of full mental sanity and understanding, enabling valid legal consent."
+    ],
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Option Analysis",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "valid",
+       "amt": "Correct",
+       "how": "Expressly declared valid under Art. 1328 par. 1 of the Civil Code."
+      },
+      {
+       "kind": "line",
+       "label": "voidable",
+       "amt": "Incorrect",
+       "how": "Applies only when executed while actively insane, not during a lucid interval."
+      },
+      {
+       "kind": "line",
+       "label": "rescissible",
+       "amt": "Incorrect",
+       "how": "Unrelated to mental capacity."
+      },
+      {
+       "kind": "line",
+       "label": "void",
+       "amt": "Incorrect",
+       "how": "Contracts during a lucid interval are completely valid."
+      }
+     ]
+    },
+    "steps": [
+     "Apply Article 1328 (paragraph 1) of the Civil Code: Contracts entered into during a lucid interval are valid."
+    ],
+    "layman": "A lucid interval is a temporary period when an insane person's mind is completely clear—because they understand what they are doing at that moment, any contract signed during a lucid interval is valid.",
+    "why": {
+     "B": "Applies only when there is no lucid interval.",
+     "C": "Pertains to economic lesion or fraud against creditors.",
+     "D": "Directly contradicts Art. 1328 par. 1."
+    },
+    "traps": [
+     "Lucid interval = VALID contract. Active insanity period = VOIDABLE contract."
+    ],
+    "tips": [
+     "Insane person during Lucid Interval = VALID contract (Art. 1328)."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_036",
+   "topic": "Civil Code - Contracts: Vices of Consent",
+   "q": "36. Aside from fraud and undue influence, the following are the vices of consent, except:",
+   "choices": {
+    "A": "violence",
+    "B": "intimidation",
+    "C": "mistake",
+    "D": "dealer's talk"
+   },
+   "answer": "D",
+   "solution": {
+    "rationale": [
+     "Under Article 1330 of the Civil Code, a contract is voidable where consent is given through mistake, violence, intimidation, undue influence, or fraud.",
+     "Under Article 1340, 'The usual exaggerations in trade, when the other party had an opportunity to know the facts, are not in themselves fraudulent'—meaning dealer's talk (sales puffery) is not a vice of consent."
+    ],
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Vices of Consent Enumeration",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "violence",
+       "amt": "Incorrect",
+       "how": "Recognized vice of consent under Art. 1330 (physical coercion)."
+      },
+      {
+       "kind": "line",
+       "label": "intimidation",
+       "amt": "Incorrect",
+       "how": "Recognized vice of consent under Art. 1330 (moral coercion)."
+      },
+      {
+       "kind": "line",
+       "label": "mistake",
+       "amt": "Incorrect",
+       "how": "Recognized vice of consent under Art. 1330 (cognitive error)."
+      },
+      {
+       "kind": "line",
+       "label": "dealer's talk",
+       "amt": "Correct",
+       "how": "Usual exaggerations in trade under Art. 1340—not a vice of consent."
+      }
+     ]
+    },
+    "steps": [
+     "List the five vices of consent under Art. 1330: Mistake, Violence, Intimidation, Undue Influence, and Fraud (M-V-I-U-F).",
+     "Exclude dealer's talk under Art. 1340."
+    ],
+    "layman": "The five legal vices of consent are Mistake, Violence, Intimidation, Undue Influence, and Fraud—normal sales hype or 'dealer's talk' (like claiming a product is 'the best in the world') is not a vice of consent.",
+    "why": {
+     "A": "Enumerated in Art. 1330.",
+     "B": "Enumerated in Art. 1330.",
+     "C": "Enumerated in Art. 1330."
+    },
+    "traps": [
+     "Mnemonic for Vices of Consent: M-V-I-U-F (Mistake, Violence, Intimidation, Undue Influence, Fraud)."
+    ],
+    "tips": [
+     "Vices of Consent = M-V-I-U-F. Dealer's talk = Normal trade puffing (Valid under Art. 1340)."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_037",
+   "topic": "Civil Code - Contracts: Mistake Vitiating Consent",
+   "q": "37. Mistake in three of the following will make a contract voidable. Which one will not?",
+   "choices": {
+    "A": "Mistake as to the substance of the thing which is the object of the contract",
+    "B": "Mistake as to the principal conditions which principally moved one or both parties to enter into the contract",
+    "C": "Mistake as to the identity or qualifications of one of the parties, which identity or qualifications have been the principal cause of the contract",
+    "D": "Simple mistake of account"
+   },
+   "answer": "D",
+   "solution": {
+    "rationale": [
+     "Under Article 1331 of the Civil Code, mistake invalidates consent when it refers to the substance of the thing, the principal conditions that moved the parties to contract, or the identity/qualifications of a party when that was the principal cause.",
+     "However, Article 1331 (paragraph 3) explicitly provides that 'A simple mistake of account shall give rise to its correction,' leaving the contract valid rather than voidable."
+    ],
+    "statement": {
+     "cols": [
+      "Type of Mistake",
+      "Effect on Contract",
+      "Legal Consequence"
+     ],
+     "title": "Mistake Evaluation under Art. 1331",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "Substance of the thing",
+       "amt": "Vitiates consent",
+       "how": "Voidable contract (Art. 1331 par. 1)"
+      },
+      {
+       "kind": "line",
+       "label": "Principal conditions",
+       "amt": "Vitiates consent",
+       "how": "Voidable contract (Art. 1331 par. 1)"
+      },
+      {
+       "kind": "line",
+       "label": "Identity or qualifications (principal cause)",
+       "amt": "Vitiates consent",
+       "how": "Voidable contract (Art. 1331 par. 2)"
+      },
+      {
+       "kind": "total",
+       "label": "Simple mistake of account",
+       "amt": "Does NOT vitiate consent",
+       "how": "Gives rise only to correction (Art. 1331 par. 3)"
+      }
+     ]
+    },
+    "steps": [
+     "Apply Article 1331 (paragraph 3) of the Civil Code: A simple mistake of account (arithmetic/computational error) does not render a contract voidable; it merely requires correction."
+    ],
+    "layman": "A simple arithmetic or billing mistake ('mistake of account') does not cancel the contract—the parties simply correct the numbers while the contract remains valid.",
+    "why": {
+     "A": "Vitiates consent under Art. 1331 par. 1.",
+     "B": "Vitiates consent under Art. 1331 par. 1.",
+     "C": "Vitiates consent under Art. 1331 par. 2."
+    },
+    "traps": [
+     "Calculation errors give rise to CORRECTION, not annulment."
+    ],
+    "tips": [
+     "Simple mistake of account = Correction only (NOT voidable — Art. 1331 par. 3)."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_038",
+   "topic": "Civil Code - Contracts: Violence",
+   "q": "38. It involves the employment of serious or irresistible force to obtain consent.",
+   "choices": {
+    "A": "Intimidation",
+    "B": "Threat",
+    "C": "Violence",
+    "D": "Moral coercion"
+   },
+   "answer": "C",
+   "solution": {
+    "rationale": [
+     "Article 1335 (paragraph 1) of the Civil Code explicitly defines violence as follows: 'There is violence when in order to wrest consent, serious or irresistible force is employed.'",
+     "Violence involves actual physical coercion applied to the body of the contracting party, whereas intimidation involves moral or psychological fear."
+    ],
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Option Analysis",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "Intimidation",
+       "amt": "Incorrect",
+       "how": "Involves moral or psychological fear of imminent and grave evil (Art. 1335 par. 2)."
+      },
+      {
+       "kind": "line",
+       "label": "Threat",
+       "amt": "Incorrect",
+       "how": "Component of intimidation (moral coercion), not physical force."
+      },
+      {
+       "kind": "line",
+       "label": "Violence",
+       "amt": "Correct",
+       "how": "Exact definition under Art. 1335 par. 1—employment of serious or irresistible physical force to wrest consent."
+      },
+      {
+       "kind": "line",
+       "label": "Moral coercion",
+       "amt": "Incorrect",
+       "how": "Synonymous with intimidation rather than physical violence."
+      }
+     ]
+    },
+    "steps": [
+     "Match the statutory text to Article 1335 (paragraph 1) of the Civil Code: Definition of Violence."
+    ],
+    "layman": "Violence is physical force (such as twisting someone's arm or physically forcing their hand to sign), whereas intimidation is mental fear caused by threats.",
+    "why": {
+     "A": "Refers to internal fear of an imminent evil.",
+     "B": "Refers to intimidation.",
+     "D": "Refers to intimidation."
+    },
+    "traps": [
+     "Violence = Physical force; Intimidation = Moral threat/fear."
+    ],
+    "tips": [
+     "Violence = Irresistible PHYSICAL force (Art. 1335 par. 1)."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_039",
+   "topic": "Civil Code - Contracts: Intimidation",
+   "q": "39. It is present when one of the contracting parties is compelled by a reasonable and well-grounded fear of an imminent and grave evil upon his person or property, or upon the person or property of his spouse, descendants, and ascendants, to give his consent.",
+   "choices": {
+    "A": "Violence",
+    "B": "Physical coercion",
+    "C": "Intimidation",
+    "D": "Mistake"
+   },
+   "answer": "C",
+   "solution": {
+    "rationale": [
+     "Article 1335 (paragraph 2) of the Civil Code explicitly defines intimidation: 'There is intimidation when one of the contracting parties is compelled by a reasonable and well-grounded fear of an imminent and grave evil upon his person or property, or upon the person or property of his spouse, descendants or ascendants, to give his consent.'"
+    ],
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Option Analysis",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "Violence",
+       "amt": "Incorrect",
+       "how": "Involves actual serious or irresistible physical force (Art. 1335 par. 1)."
+      },
+      {
+       "kind": "line",
+       "label": "Physical coercion",
+       "amt": "Incorrect",
+       "how": "Synonymous with violence."
+      },
+      {
+       "kind": "line",
+       "label": "Intimidation",
+       "amt": "Correct",
+       "how": "Exact statutory definition of intimidation under Art. 1335 par. 2 of the Civil Code."
+      },
+      {
+       "kind": "line",
+       "label": "Mistake",
+       "amt": "Incorrect",
+       "how": "Involves cognitive error rather than coercion (Art. 1331)."
+      }
+     ]
+    },
+    "steps": [
+     "Match the statutory text to Article 1335 (paragraph 2) of the Civil Code: Definition of Intimidation."
+    ],
+    "layman": "Intimidation is moral coercion—forcing someone to sign a contract through reasonable fear of serious, immediate harm to them, their family (spouse, children, parents), or their property.",
+    "why": {
+     "A": "Requires direct physical force.",
+     "B": "Describes violence rather than psychological fear.",
+     "D": "Describes a false belief about facts."
+    },
+    "traps": [
+     "Intimidation covers threats to person OR property of self, spouse, ascendants (parents/grandparents), or descendants (children/grandchildren)."
+    ],
+    "tips": [
+     "Intimidation = Fear of imminent and grave evil (Art. 1335 par. 2)."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_040",
+   "topic": "Civil Code - Contracts: Legitimate Exercise of Right vs Intimidation",
+   "q": "40. One of the following contracts is not vitiated by intimidation or violence, and hence valid.",
+   "choices": {
+    "A": "A contract of sale which was signed by a party because his arm was being twisted by a third person.",
+    "B": "A contract of sale which was entered into because the other party was pointing a gun at his wife.",
+    "C": "A contract where a party was compelled to assign his property to the other to pay a just debt because the latter threatened to sue him in court if he does not pay his debt.",
+    "D": "A contract of donation of a parcel of land which a party signed because the other party threatened to burn his house."
+   },
+   "answer": "C",
+   "solution": {
+    "rationale": [
+     "Under Article 1335 (paragraph 4) of the Civil Code, 'A threat to enforce one's claim through competent authority, if the claim is just or legal, does not vitiate consent.'",
+     "Threatening to file a civil lawsuit to collect a valid, overdue debt is a lawful exercise of a creditor's right and does not constitute intimidation, leaving the resulting dacion en pago / assignment valid (whereas arm-twisting is violence, and threatening a wife with a gun or burning a house is intimidation)."
+    ],
+    "statement": {
+     "cols": [
+      "Option",
+      "Action",
+      "Legal Status"
+     ],
+     "title": "Vitiation Analysis",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "Option A (Arm twisted by third person)",
+       "amt": "Vitiated by Violence (Art. 1336)",
+       "how": "Voidable even if employed by a third person"
+      },
+      {
+       "kind": "line",
+       "label": "Option B (Gun pointed at wife)",
+       "amt": "Vitiated by Intimidation",
+       "how": "Voidable (imminent evil upon spouse's person)"
+      },
+      {
+       "kind": "total",
+       "label": "Option C (Threat to sue for just debt)",
+       "amt": "NOT vitiated (Art. 1335 par. 4)",
+       "how": "VALID (lawful enforcement of a just claim)"
+      },
+      {
+       "kind": "line",
+       "label": "Option D (Threat to burn house)",
+       "amt": "Vitiated by Intimidation",
+       "how": "Voidable (imminent evil upon property)"
+      }
+     ]
+    },
+    "steps": [
+     "Evaluate each scenario under Article 1335 of the Civil Code: Option A involves violence; Options B and D involve unlawful intimidation; Option C involves a threat to enforce a just claim through court, which Art. 1335 par. 4 declares valid."
+    ],
+    "layman": "Warning a debtor that you will take them to court to collect a legitimate, unpaid debt is exercising a legal right, not intimidation—so an agreement made to settle that just debt is completely valid.",
+    "why": {
+     "A": "Voidable due to physical violence (Art. 1336 makes violence/intimidation by a third person equally fatal).",
+     "B": "Voidable due to intimidation involving grave danger to a spouse.",
+     "D": "Voidable due to intimidation involving destruction of property."
+    },
+    "traps": [
+     "Threatening court suit for a JUST debt = Valid. Threatening court suit for an ILLEGAL/UNJUST claim = Intimidation."
+    ],
+    "tips": [
+     "Threat to sue for a JUST debt = VALID (Art. 1335 par. 4)."
+    ]
+   }
+  }
+ ]
+}

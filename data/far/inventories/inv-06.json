@@ -1,0 +1,1776 @@
+{
+ "title": "FAR Inventories – REO Drills 06",
+ "source": "REO CPA Review",
+ "questions": [
+  {
+   "id": "FAR_INV_001",
+   "topic": "Inventories",
+   "q": "CHINA CORP. reported ₱70,000 of inventory on December 31, 2015, based on physical count. Additional information was given as follows:",
+   "adjustments": [
+    "a. Included in the physical count were goods billed to a customer, FOB shipping point, on December 31, 2015. The goods had a cost of ₱3,000 and have been billed at ₱5,000. The shipment is ready for pick-up by the delivery contractor.",
+    "b. Goods were in transit from a vendor. The invoice cost was ₱8,000 and goods were shipped FOB shipping point on December 31, 2015.",
+    "c. Work in process costing ₱500 was sent to an outside processor for finishing on December 30, 2015.",
+    "d. Goods out on consignment amounted to ₱4,600 (sales price); shipping costs, ₱120 (markup is 15% on cost)."
+   ],
+   "ask": "The correct amount of inventory on December 31, 2015 is",
+   "choices": {
+    "A": "85,620",
+    "B": "82,500",
+    "C": "85,500",
+    "D": "82,620"
+   },
+   "answer": "D",
+   "solution": {
+    "rationale": [
+     "Under PAS 2, inventory includes all owned goods regardless of physical location, plus freight to a consignee. Under FOB shipping point, legal title passes only when goods are actually delivered to the carrier.",
+     "Keeping the ₱3,000 unpicked-up goods in the count and adding ₱8,000 goods in transit, ₱500 outside WIP, and ₱4,120 consigned goods at cost plus freight yields ₱82,620."
+    ],
+    "statement": {
+     "title": "Adjusted inventory on December 31, 2015",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "Unadjusted inventory per physical count",
+       "amt": "₱70,000",
+       "how": "Item (a) ₱3,000 ready for pick-up stays in count"
+      },
+      {
+       "kind": "line",
+       "label": "Add: Purchase in transit, FOB shipping point",
+       "amt": "₱8,000",
+       "how": "Title transferred upon shipment Dec. 31"
+      },
+      {
+       "kind": "line",
+       "label": "Add: WIP with outside processor",
+       "amt": "₱500",
+       "how": "Still owned while being finished"
+      },
+      {
+       "kind": "line",
+       "label": "Add: Goods out on consignment",
+       "amt": "₱4,120",
+       "how": "(₱4,600 ÷ 1.15) = ₱4,000 cost + ₱120 shipping"
+      },
+      {
+       "kind": "total",
+       "label": "Correct ending inventory",
+       "amt": "₱82,620",
+       "how": ""
+      }
+     ]
+    },
+    "steps": [
+     {
+      "title": "Evaluate Item (a): goods ready for pick-up",
+      "lines": [
+       {
+        "label": "Goods billed, FOB shipping point, not yet picked up",
+        "value": "₱0",
+        "note": "Remains inside the ₱70,000 physical count"
+       }
+      ],
+      "text": "Under FOB shipping point, title passes upon delivery to the carrier, not when packed or billed."
+     },
+     {
+      "title": "Item (d): goods out on consignment at cost",
+      "lines": [
+       {
+        "label": "Sales price of consigned goods",
+        "value": "₱4,600"
+       },
+       {
+        "label": "Markup is 15% on cost",
+        "value": "1.15",
+        "op": "÷"
+       },
+       {
+        "label": "Shipping cost to consignee",
+        "value": "₱120",
+        "op": "+"
+       }
+      ],
+      "result": {
+       "label": "Inventoriable consigned goods",
+       "value": "₱4,120",
+       "note": "₱4,000 cost + ₱120 shipping"
+      }
+     },
+     {
+      "title": "Reconcile December 31, 2015 inventory",
+      "lines": [
+       {
+        "label": "Unadjusted physical count",
+        "value": "₱70,000"
+       },
+       {
+        "label": "Item (b): FOB shipping point purchase in transit",
+        "value": "₱8,000",
+        "op": "+"
+       },
+       {
+        "label": "Item (c): WIP at outside processor",
+        "value": "₱500",
+        "op": "+"
+       },
+       {
+        "label": "Item (d): Goods out on consignment",
+        "value": "₱4,120",
+        "op": "+"
+       }
+      ],
+      "result": {
+       "label": "Correct ending inventory",
+       "value": "₱82,620"
+      }
+     }
+    ],
+    "layman": "Packing a box and calling the courier does not transfer ownership—the driver actually has to pick it up. Anything else that is still yours (on a truck coming to you under FOB shipping point, at an outside finisher, or sitting on a consignee's shelf at your cost plus shipping) goes into inventory.",
+    "why": {
+     "A": "Double-counted the ₱3,000 goods ready for pick-up that were already in the physical count.",
+     "B": "Omitted the ₱120 shipping cost to the consignee.",
+     "C": "Double-counted the ₱3,000 goods ready for pick-up and omitted the ₱120 shipping cost."
+    },
+    "traps": [
+     "Assuming \"ready for pick-up\" means shipped—goods must be handed over to the carrier for title to pass under FOB shipping point.",
+     "Forgetting to include the shipping cost to the consignee as part of consigned inventory cost."
+    ],
+    "tips": [
+     "Ready for pick-up ≠ shipped: seller still owns it",
+     "Consigned out: (Sales price ÷ 1.15) + shipping to consignee",
+     "WIP at outside processor: still ours"
+    ],
+    "calc": [
+     "Consigned cost: `4600 ÷ 1.15 + 120 =` gives 4,120.",
+     "Total: `70000 + 8000 + 500 + 4120 =` gives 82,620."
+    ],
+    "technique": {
+     "title": "Board technique: Physical Count & Consignment Cut-Off (PAS 2)",
+     "headers": [
+      "Step",
+      "What to do",
+      "Why it works"
+     ],
+     "rows": [
+      [
+       "1",
+       "Keep goods 'ready for pick-up' that have not yet been picked up by the carrier",
+       "Under FOB shipping point, title passes only when delivered to the carrier—not when packed"
+      ],
+      [
+       "2",
+       "Add purchases shipped FOB shipping point on or before Dec. 31",
+       "Title transferred to the buyer upon shipment on Dec. 31"
+      ],
+      [
+       "3",
+       "Add WIP out with an outside processor and goods out on consignment at cost + freight",
+       "Entity retains ownership; shipping cost to consignee is inventoriable under PAS 2"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "FAR_INV_002",
+   "topic": "Inventories",
+   "q": "CYPRUS CORP. started 2015 with ₱94,000 of merchandise inventory on hand. During 2015, ₱400,000 in merchandise was purchased on account with credit terms of 1/15, n/45. All discounts were taken. Purchases were all made f.o.b. shipping point. CYPRUS paid freight charges of ₱7,500. Merchandise with an invoice amount of ₱5,000 was returned for credit. Cost of goods sold for the year was ₱380,000. CYPRUS uses a perpetual inventory system.",
+   "ask": "What is ending inventory assuming Cyprus uses the gross method to record purchases?",
+   "choices": {
+    "A": "116,500",
+    "B": "112,490",
+    "C": "112,550",
+    "D": "120,300"
+   },
+   "answer": "C",
+   "solution": {
+    "rationale": [
+     "Under PAS 2 and a perpetual inventory system, purchase returns, purchase discounts taken, and freight-in are all recorded directly in the Merchandise Inventory account.",
+     "Net purchases of ₱398,550 plus ₱94,000 beginning inventory less ₱380,000 cost of goods sold gives ₱112,550."
+    ],
+    "statement": {
+     "title": "Ending inventory under perpetual system (gross method)",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "Beginning merchandise inventory",
+       "amt": "₱94,000",
+       "how": ""
+      },
+      {
+       "kind": "line",
+       "label": "Gross purchases on account",
+       "amt": "₱400,000",
+       "how": ""
+      },
+      {
+       "kind": "line",
+       "label": "Less: Purchase returns",
+       "amt": "(₱5,000)",
+       "how": "Leaves ₱395,000 subject to discount"
+      },
+      {
+       "kind": "line",
+       "label": "Less: Purchase discounts taken",
+       "amt": "(₱3,950)",
+       "how": "1% × ₱395,000"
+      },
+      {
+       "kind": "line",
+       "label": "Add: Freight-in (FOB shipping point)",
+       "amt": "₱7,500",
+       "how": ""
+      },
+      {
+       "kind": "sub",
+       "label": "Net purchases",
+       "amt": "₱398,550",
+       "how": ""
+      },
+      {
+       "kind": "sub",
+       "label": "Cost of goods available for sale",
+       "amt": "₱492,550",
+       "how": "₱94,000 + ₱398,550"
+      },
+      {
+       "kind": "line",
+       "label": "Less: Cost of goods sold",
+       "amt": "(₱380,000)",
+       "how": ""
+      },
+      {
+       "kind": "total",
+       "label": "Ending inventory",
+       "amt": "₱112,550",
+       "how": ""
+      }
+     ]
+    },
+    "steps": [
+     {
+      "title": "Net inventoriable purchases",
+      "lines": [
+       {
+        "label": "Gross purchases",
+        "value": "₱400,000"
+       },
+       {
+        "label": "Purchase returns",
+        "value": "(₱5,000)",
+        "op": "−"
+       },
+       {
+        "label": "Net invoice subject to discount",
+        "value": "₱395,000",
+        "op": "="
+       },
+       {
+        "label": "Purchase discount taken (1% × ₱395,000)",
+        "value": "(₱3,950)",
+        "op": "−"
+       },
+       {
+        "label": "Freight-in",
+        "value": "₱7,500",
+        "op": "+"
+       }
+      ],
+      "result": {
+       "label": "Net purchases",
+       "value": "₱398,550"
+      }
+     },
+     {
+      "title": "Ending merchandise inventory",
+      "lines": [
+       {
+        "label": "Beginning inventory",
+        "value": "₱94,000"
+       },
+       {
+        "label": "Net purchases",
+        "value": "₱398,550",
+        "op": "+"
+       },
+       {
+        "label": "Cost of goods sold",
+        "value": "(₱380,000)",
+        "op": "−"
+       }
+      ],
+      "result": {
+       "label": "Ending inventory",
+       "value": "₱112,550"
+      }
+     }
+    ],
+    "layman": "You only get a cash discount on the goods you actually keep. Subtract the ₱5,000 returned goods first, take 1% off the remaining ₱395,000, add shipping in, and then do opening stock plus net purchases minus cost of goods sold.",
+    "why": {
+     "A": "Ignored the ₱3,950 purchase discount taken.",
+     "B": "Computed the 1% discount on ₱400,000 gross instead of ₱395,000 after returns (and misadjusted by ₱10).",
+     "D": "Added an erroneous discount figure instead of deducting ₱3,950."
+    },
+    "traps": [
+     "Computing the 1% discount on ₱400,000 instead of ₱395,000 (after deducting purchase returns)."
+    ],
+    "tips": [
+     "Discount base = Gross purchases − Purchase returns",
+     "Perpetual system adjusts Merchandise Inventory directly for returns, discounts, and freight-in"
+    ],
+    "calc": [
+     "Net invoice: `400000 − 5000 =` gives 395,000.",
+     "After 1% discount: `× 1 % −` gives 391,050.",
+     "Ending inventory: `+ 7500 + 94000 − 380000 =` gives 112,550."
+    ],
+    "technique": {
+     "title": "Board technique: Perpetual Inventory & Purchase Discounts (PAS 2)",
+     "headers": [
+      "Step",
+      "What to do",
+      "Why it works"
+     ],
+     "rows": [
+      [
+       "1",
+       "Deduct purchase returns from gross purchases before computing the cash discount",
+       "Cash discounts apply only to the net invoice amount retained (₱400k − ₱5k = ₱395k)"
+      ],
+      [
+       "2",
+       "Deduct the 1% discount taken and add FOB shipping point freight-in",
+       "PAS 2 requires inventory cost to be net of discounts and inclusive of freight-in"
+      ],
+      [
+       "3",
+       "Add Beginning Inventory + Net Purchases − Cost of Goods Sold",
+       "Produces ending Merchandise Inventory under perpetual accounting"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "FAR_INV_003",
+   "topic": "Inventories",
+   "q": "An entity reported the December 31, 2018 inventory at ₱3,000,000. The entity revealed the following transaction:",
+   "adjustments": [
+    "Goods shipped to the entity FOB destination on December 26, 2018 were received on January 2, 2019. The invoice cost of ₱350,000 is included in the preliminary inventory balance.",
+    "At year-end, the entity held ₱250,000 of merchandise on consignment from another entity. This merchandise is included in the preliminary inventory balance.",
+    "On December 29, 2018 merchandise costing ₱250,000 was shipped to a customer FOB shipping point and arrived at the customer location on January 3, 2019. The merchandise is included in the preliminary inventory balance."
+   ],
+   "ask": "What amount should be reported as inventory on December 31, 2018?",
+   "choices": {
+    "A": "2,400,000",
+    "B": "2,150,000",
+    "C": "2,500,000",
+    "D": "2,750,000"
+   },
+   "answer": "B",
+   "solution": {
+    "rationale": [
+     "Under PAS 2, inventory includes only goods to which the entity holds legal title at year-end.",
+     "All three items belonged to other parties on December 31, 2018, reducing inventory by ₱850,000 to ₱2,150,000."
+    ],
+    "statement": {
+     "title": "Adjusted December 31, 2018 inventory",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "Preliminary inventory balance",
+       "amt": "₱3,000,000",
+       "how": ""
+      },
+      {
+       "kind": "line",
+       "label": "Less: Purchase in transit FOB destination (received Jan. 2)",
+       "amt": "(₱350,000)",
+       "how": "Seller still owned it on Dec. 31"
+      },
+      {
+       "kind": "line",
+       "label": "Less: Merchandise held on consignment",
+       "amt": "(₱250,000)",
+       "how": "Owned by consignor"
+      },
+      {
+       "kind": "line",
+       "label": "Less: Sale shipped Dec. 29 FOB shipping point",
+       "amt": "(₱250,000)",
+       "how": "Title passed to buyer on Dec. 29"
+      },
+      {
+       "kind": "total",
+       "label": "Adjusted ending inventory",
+       "amt": "₱2,150,000",
+       "how": ""
+      }
+     ]
+    },
+    "steps": [
+     {
+      "title": "Preliminary balance",
+      "lines": [
+       {
+        "label": "Reported inventory",
+        "value": "₱3,000,000"
+       }
+      ]
+     },
+     {
+      "title": "Deduct items owned by third parties",
+      "lines": [
+       {
+        "label": "Purchase in transit FOB destination",
+        "value": "(₱350,000)",
+        "op": "−"
+       },
+       {
+        "label": "Merchandise held on consignment",
+        "value": "(₱250,000)",
+        "op": "−"
+       },
+       {
+        "label": "Sale shipped Dec. 29 FOB shipping point",
+        "value": "(₱250,000)",
+        "op": "−"
+       }
+      ],
+      "result": {
+       "label": "Adjusted ending inventory",
+       "value": "₱2,150,000"
+      }
+     }
+    ],
+    "layman": "All three items belong to someone else at year-end: goods bought FOB destination that haven't arrived yet, goods you are merely holding on consignment for another company, and goods you already shipped FOB shipping point. Take all three out.",
+    "why": {
+     "A": "Deducted ₱350,000 and only one ₱250,000 item.",
+     "C": "Deducted both ₱250,000 items, omitting the ₱350,000 FOB destination purchase.",
+     "D": "Deducted only one ₱250,000 item."
+    },
+    "traps": [
+     "Keeping goods sold FOB shipping point just because they had not yet arrived at the customer's warehouse by December 31."
+    ],
+    "tips": [
+     "Purchase FOB destination in transit: exclude",
+     "Held on consignment: exclude",
+     "Sale FOB shipping point shipped by Dec. 31: exclude"
+    ],
+    "calc": [
+     "`3000000 − 350000 − 250000 − 250000 =` gives 2,150,000."
+    ],
+    "technique": {
+     "title": "Board technique: Year-End Cut-Off & Consignment Exclusions (PAS 2)",
+     "headers": [
+      "Step",
+      "What to do",
+      "Why it works"
+     ],
+     "rows": [
+      [
+       "1",
+       "Deduct purchases in transit shipped FOB destination if included in preliminary count",
+       "Title transfers only upon delivery (Jan. 2, 2019), so buyer did not own them on Dec. 31"
+      ],
+      [
+       "2",
+       "Deduct goods held on consignment from another entity",
+       "Consignee holds physical possession only; legal title stays with consignor"
+      ],
+      [
+       "3",
+       "Deduct sales shipped FOB shipping point on or before Dec. 31 if still included",
+       "Title passed to the customer upon shipment (Dec. 29, 2018)"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "FAR_INV_004",
+   "topic": "Inventories",
+   "q": "The following balances were presented on the balance sheet of GEORGIA CORP. for the year ended December 31, 2017.",
+   "exhibit": {
+    "title": "Unadjusted Year-End Balances",
+    "headers": [
+     "Account",
+     "Amount"
+    ],
+    "rows": [
+     [
+      "Merchandise Inventories",
+      "₱850,000"
+     ],
+     [
+      "Accounts Receivable",
+      "1,425,000"
+     ]
+    ]
+   },
+   "adjustments": [
+    "The merchandise inventory balance is based on the physical count conducted by the company on its warehouse on December 31.",
+    "Goods purchased costing ₱120,000 were in transit and shipped under FOB Shipping Point. The freight cost of ₱2,000 was paid by the buyer while insurance cost of ₱15,000 was paid by the seller.",
+    "There were two trucks siding on the company's warehouse on December 31. The first truck were goods to be shipped to the customer at a price of ₱150,000. The related sales is already recorded as of year-end.",
+    "There were goods to be shipped to customer A but still alongside the port at year-end. The shipping term is Free Along Side. The sales of ₱120,000 were already recorded as of December 31. The cost of loading these inventories were paid in advance by GEORGIA amounting to ₱3,500.",
+    "On December 31, 2017, goods purchased was still in transit to the company's premises costing ₱130,000. The shipping term is ex-ship. The cost of shipping was paid by GEORGIA amounting to ₱4,000.",
+    "Goods processed outside the company's premises due to insufficient capacity amounted to ₱120,000 and still incomplete as of December 31. Also the company sold goods to customer with agreement to repurchase the goods after 4 years. The selling price of the goods, which were already delivered and recorded on December 15 was ₱45,000. Assuming all the sales were made on credit and the gross profit rate is 40%."
+   ],
+   "ask": "What is the inventory balance to be presented on December 31, 2017?",
+   "choices": {
+    "A": "1,302,000",
+    "B": "1,108,000",
+    "C": "1,245,000",
+    "D": "1,209,000"
+   },
+   "answer": "D",
+   "solution": {
+    "rationale": [
+     "Inventory includes FOB shipping point purchases in transit (plus buyer-paid delivery costs), unshipped goods on warehouse trucks excluded from the floor count, goods with outside processors, and goods sold under a repurchase obligation (treated as a financing arrangement under PFRS 15).",
+     "Adding ₱359,000 across these four items to the ₱850,000 warehouse count gives ₱1,209,000."
+    ],
+    "statement": {
+     "title": "Adjusted merchandise inventory, December 31, 2017",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "Unadjusted inventory per warehouse count",
+       "amt": "₱850,000",
+       "how": ""
+      },
+      {
+       "kind": "line",
+       "label": "Add: FOB SP purchase in transit",
+       "amt": "₱122,000",
+       "how": "₱120,000 + ₱2,000 buyer-paid freight (exclude ₱15k seller insurance)"
+      },
+      {
+       "kind": "line",
+       "label": "Add: Unshipped truck goods at cost",
+       "amt": "₱90,000",
+       "how": "₱150,000 × 60% cost ratio"
+      },
+      {
+       "kind": "line",
+       "label": "Add: Goods processed outside premises",
+       "amt": "₱120,000",
+       "how": "Still owned while being processed"
+      },
+      {
+       "kind": "line",
+       "label": "Add: Repurchase agreement goods at cost",
+       "amt": "₱27,000",
+       "how": "₱45,000 × 60% cost ratio (PFRS 15 financing)"
+      },
+      {
+       "kind": "total",
+       "label": "Adjusted merchandise inventory",
+       "amt": "₱1,209,000",
+       "how": ""
+      },
+      {
+       "kind": "head",
+       "label": "Not added to inventory",
+       "amt": null,
+       "how": ""
+      },
+      {
+       "kind": "line",
+       "label": "FAS goods alongside port",
+       "amt": "₱0",
+       "how": "Title passed to buyer alongside the ship"
+      },
+      {
+       "kind": "line",
+       "label": "Ex-ship purchase in transit",
+       "amt": "₱0",
+       "how": "Title passes only when unloaded at destination port"
+      }
+     ]
+    },
+    "steps": [
+     {
+      "title": "FOB shipping point purchase in transit",
+      "lines": [
+       {
+        "label": "Purchase cost",
+        "value": "₱120,000"
+       },
+       {
+        "label": "Freight paid by buyer",
+        "value": "₱2,000",
+        "op": "+"
+       }
+      ],
+      "result": {
+       "label": "Inventoriable cost",
+       "value": "₱122,000",
+       "note": "Exclude ₱15,000 insurance paid by seller"
+      }
+     },
+     {
+      "title": "Unshipped warehouse truck goods (at cost)",
+      "lines": [
+       {
+        "label": "Selling price of unshipped goods",
+        "value": "₱150,000"
+       },
+       {
+        "label": "Cost ratio (100% − 40% gross profit)",
+        "value": "60%",
+        "op": "×"
+       }
+      ],
+      "result": {
+       "label": "Cost to add back",
+       "value": "₱90,000"
+      }
+     },
+     {
+      "title": "Goods processed outside and repurchase agreement",
+      "lines": [
+       {
+        "label": "Goods processed outside premises",
+        "value": "₱120,000"
+       },
+       {
+        "label": "Repurchase goods at cost (₱45,000 × 60%)",
+        "value": "₱27,000",
+        "op": "+"
+       }
+      ],
+      "result": {
+       "label": "Combined addition",
+       "value": "₱147,000"
+      }
+     },
+     {
+      "title": "Adjusted merchandise inventory",
+      "lines": [
+       {
+        "label": "Warehouse physical count",
+        "value": "₱850,000"
+       },
+       {
+        "label": "FOB SP purchase + buyer freight",
+        "value": "₱122,000",
+        "op": "+"
+       },
+       {
+        "label": "Unshipped truck goods at cost",
+        "value": "₱90,000",
+        "op": "+"
+       },
+       {
+        "label": "Outside processing + repurchase goods",
+        "value": "₱147,000",
+        "op": "+"
+       }
+      ],
+      "result": {
+       "label": "Adjusted merchandise inventory",
+       "value": "₱1,209,000"
+      }
+     }
+    ],
+    "layman": "Only count costs you actually paid for goods you actually own. Insurance paid by the seller is not your cost; goods sitting on a truck at your dock or sold with a promise to buy them back are still yours at 60% cost; FAS goods at the pier belong to the buyer; and ex-ship goods belong to the seller until unloaded.",
+    "why": {
+     "A": "Improperly included non-owned goods in transit or used selling prices.",
+     "B": "Omitted the ₱120,000 goods processed outside.",
+     "C": "Added back the ₱45,000 selling price of the repurchase agreement instead of ₱27,000 cost (and included seller-paid insurance)."
+    },
+    "traps": [
+     "Capitalizing the ₱15,000 insurance paid by the seller—only costs incurred or shouldered by the buyer are inventoriable.",
+     "Adding back the selling prices (₱150,000 and ₱45,000) instead of multiplying by 60% (100% − 40% GP rate) to get cost."
+    ],
+    "tips": [
+     "FAS (Free Alongside): title passes alongside the vessel",
+     "Ex-ship: title passes only when unloaded at destination",
+     "Repurchase obligation: financing arrangement (keep inventory at cost)",
+     "Gross profit 40% means Cost = Selling price × 60%"
+    ],
+    "calc": [
+     "Truck cost: `150000 × 60 % =` gives 90,000. Repurchase cost: `45000 × 60 % =` gives 27,000.",
+     "Total: `850000 + 122000 + 90000 + 120000 + 27000 =` gives 1,209,000."
+    ],
+    "technique": {
+     "title": "Board technique: Maritime Terms, Unshipped Trucks & Repurchase Agreements",
+     "headers": [
+      "Step",
+      "What to do",
+      "Why it works"
+     ],
+     "rows": [
+      [
+       "1",
+       "Include FOB SP purchases in transit plus buyer-incurred freight (exclude seller-paid insurance)",
+       "Title passed upon shipment; PAS 2 capitalizes only costs actually incurred by the buyer"
+      ],
+      [
+       "2",
+       "Add back COST (60% of selling price) of unshipped goods on warehouse trucks excluded from the floor count",
+       "Control has not transferred to the customer on Dec. 31, so the premature sale is reversed"
+      ],
+      [
+       "3",
+       "Exclude FAS (Free Alongside) goods already alongside the vessel; exclude Ex-Ship purchases in transit",
+       "FAS transfers title alongside the ship; Ex-Ship transfers title only upon unloading at destination"
+      ],
+      [
+       "4",
+       "Include goods processed outside and add back COST (60% of selling price) of financing repurchase sales",
+       "Under PFRS 15, a forward/call repurchase obligation is a financing arrangement, not a sale"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "FAR_INV_005",
+   "topic": "Inventories",
+   "q": "The following balances were presented on the balance sheet of GEORGIA CORP. for the year ended December 31, 2017.",
+   "exhibit": {
+    "title": "Unadjusted Year-End Balances",
+    "headers": [
+     "Account",
+     "Amount"
+    ],
+    "rows": [
+     [
+      "Merchandise Inventories",
+      "₱850,000"
+     ],
+     [
+      "Accounts Receivable",
+      "1,425,000"
+     ]
+    ]
+   },
+   "adjustments": [
+    "The merchandise inventory balance is based on the physical count conducted by the company on its warehouse on December 31.",
+    "Goods purchased costing ₱120,000 were in transit and shipped under FOB Shipping Point. The freight cost of ₱2,000 was paid by the buyer while insurance cost of ₱15,000 was paid by the seller.",
+    "There were two trucks siding on the company's warehouse on December 31. The first truck were goods to be shipped to the customer at a price of ₱150,000. The related sales is already recorded as of year-end.",
+    "There were goods to be shipped to customer A but still alongside the port at year-end. The shipping term is Free Along Side. The sales of ₱120,000 were already recorded as of December 31. The cost of loading these inventories were paid in advance by GEORGIA amounting to ₱3,500.",
+    "On December 31, 2017, goods purchased was still in transit to the company's premises costing ₱130,000. The shipping term is ex-ship. The cost of shipping was paid by GEORGIA amounting to ₱4,000.",
+    "Goods processed outside the company's premises due to insufficient capacity amounted to ₱120,000 and still incomplete as of December 31. Also the company sold goods to customer with agreement to repurchase the goods after 4 years. The selling price of the goods, which were already delivered and recorded on December 15 was ₱45,000. Assuming all the sales were made on credit and the gross profit rate is 40%."
+   ],
+   "ask": "The adjusted balance of accounts receivable is",
+   "choices": {
+    "A": "1,233,500",
+    "B": "1,287,500",
+    "C": "1,230,000",
+    "D": "None of the above."
+   },
+   "answer": "A",
+   "solution": {
+    "rationale": [
+     "Under PFRS 15, revenue and accounts receivable are recognized only when control transfers to the customer (not while goods sit on a truck at the seller's warehouse, and not on a repurchase financing arrangement).",
+     "Reversing the ₱150,000 unshipped truck sale and ₱45,000 repurchase sale while adding ₱3,500 reimbursable FAS loading costs gives ₱1,233,500."
+    ],
+    "statement": {
+     "title": "Adjusted accounts receivable, December 31, 2017",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "Unadjusted accounts receivable",
+       "amt": "₱1,425,000",
+       "how": ""
+      },
+      {
+       "kind": "line",
+       "label": "Less: Unshipped truck sale recorded prematurely",
+       "amt": "(₱150,000)",
+       "how": "Goods still at warehouse on Dec. 31"
+      },
+      {
+       "kind": "line",
+       "label": "Add: Loading cost paid for Customer A (FAS)",
+       "amt": "₱3,500",
+       "how": "Buyer bears loading onto vessel under FAS"
+      },
+      {
+       "kind": "line",
+       "label": "Less: Repurchase agreement recorded as sale",
+       "amt": "(₱45,000)",
+       "how": "PFRS 15 financing arrangement (reclassify to liability)"
+      },
+      {
+       "kind": "total",
+       "label": "Adjusted accounts receivable",
+       "amt": "₱1,233,500",
+       "how": "₱120,000 FAS sale remains valid"
+      }
+     ]
+    },
+    "steps": [
+     {
+      "title": "Unadjusted balance",
+      "lines": [
+       {
+        "label": "Accounts receivable per books",
+        "value": "₱1,425,000"
+       }
+      ]
+     },
+     {
+      "title": "Cut-off and reimbursement adjustments",
+      "lines": [
+       {
+        "label": "Premature warehouse truck sale",
+        "value": "(₱150,000)",
+        "op": "−"
+       },
+       {
+        "label": "Reimbursable FAS loading cost paid for buyer",
+        "value": "₱3,500",
+        "op": "+"
+       },
+       {
+        "label": "Repurchase agreement sale reversal",
+        "value": "(₱45,000)",
+        "op": "−"
+       }
+      ],
+      "result": {
+       "label": "Adjusted accounts receivable",
+       "value": "₱1,233,500"
+      }
+     }
+    ],
+    "layman": "You cannot bill a customer for goods still sitting on a truck in your own yard, or for a repurchase deal that is really a loan. On the other hand, once you drop FAS goods beside the ship at the port, your job is done—the ₱120,000 sale stands, and the buyer owes you back the ₱3,500 you fronted to load the ship.",
+    "why": {
+     "B": "Omitted one of the sales reversals or misapplied freight reimbursements.",
+     "C": "Reversed the ₱150,000 truck sale and ₱45,000 repurchase sale, but omitted the ₱3,500 FAS loading receivable.",
+     "D": "Distractor; ₱1,233,500 is exact."
+    },
+    "traps": [
+     "Reversing the ₱120,000 FAS sale—under Free Alongside (FAS), the seller's obligation ends once goods are placed alongside the vessel at the port, so both the sale and the loading advance are valid receivables."
+    ],
+    "tips": [
+     "FAS seller duty ends alongside the ship: loading onto vessel is buyer's expense",
+     "Unshipped truck at warehouse: reverse AR and Sales",
+     "Repurchase obligation: reverse AR and Sales"
+    ],
+    "calc": [
+     "`1425000 − 150000 + 3500 − 45000 =` gives 1,233,500."
+    ],
+    "technique": {
+     "title": "Board technique: Accounts Receivable Cut-Off & Reimbursements (PFRS 15)",
+     "headers": [
+      "Step",
+      "What to do",
+      "Why it works"
+     ],
+     "rows": [
+      [
+       "1",
+       "Reverse recorded credit sales where goods are still on a truck at the seller's warehouse",
+       "Control has not transferred to the customer on Dec. 31"
+      ],
+      [
+       "2",
+       "Keep FAS sales recorded, and charge buyer-shoulderable loading costs (₱3,500) to AR",
+       "Under Free Alongside Ship, the buyer bears loading costs onto the vessel"
+      ],
+      [
+       "3",
+       "Reverse repurchase sale (₱45,000) to a financing liability",
+       "Under PFRS 15, a repurchase obligation is a financing arrangement, not a sale"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "FAR_INV_006",
+   "topic": "Inventories",
+   "q": "INDIA CORP. is a wholesaler of office supplies. The activity for Model III calculators during August is shown below:",
+   "exhibit": {
+    "title": "August Inventory Activity — Model III Calculators",
+    "headers": [
+     "Date",
+     "Balance / Transaction",
+     "Units",
+     "Cost"
+    ],
+    "rows": [
+     [
+      "Aug. 1",
+      "Inventory",
+      "2,000",
+      "₱36.00"
+     ],
+     [
+      "7",
+      "Purchase",
+      "3,000",
+      "37.20"
+     ],
+     [
+      "12",
+      "Sales",
+      "3,600",
+      ""
+     ],
+     [
+      "21",
+      "Purchase",
+      "4,800",
+      "38.00"
+     ],
+     [
+      "22",
+      "Sales",
+      "3,800",
+      ""
+     ],
+     [
+      "29",
+      "Purchase",
+      "1,600",
+      "38.60"
+     ]
+    ]
+   },
+   "ask": "If INDIA CORP. uses a FIFO periodic inventory system, the ending inventory of Model III calculators at August 31 is reported as",
+   "choices": {
+    "A": "150,160",
+    "B": "150,080",
+    "C": "152,288",
+    "D": "152,960"
+   },
+   "answer": "D",
+   "solution": {
+    "rationale": [
+     "Under PAS 2, FIFO assumes the oldest inventory items are sold first, so ending inventory consists of the most recently purchased units.",
+     "Ending inventory is 4,000 units, priced from the August 29 and August 21 purchases at ₱152,960."
+    ],
+    "statement": {
+     "title": "August 31 ending inventory — FIFO periodic",
+     "rows": [
+      {
+       "kind": "head",
+       "label": "Units reconciliation",
+       "amt": null,
+       "how": ""
+      },
+      {
+       "kind": "line",
+       "label": "Total units available",
+       "amt": "11,400 units",
+       "how": "2,000 + 3,000 + 4,800 + 1,600"
+      },
+      {
+       "kind": "line",
+       "label": "Less: Total units sold",
+       "amt": "(7,400 units)",
+       "how": "3,600 + 3,800"
+      },
+      {
+       "kind": "sub",
+       "label": "Ending units on August 31",
+       "amt": "4,000 units",
+       "how": ""
+      },
+      {
+       "kind": "head",
+       "label": "Cost of ending units (latest layers)",
+       "amt": null,
+       "how": ""
+      },
+      {
+       "kind": "line",
+       "label": "Aug. 29 purchase (1,600 units × ₱38.60)",
+       "amt": "₱61,760",
+       "how": "Latest purchase layer"
+      },
+      {
+       "kind": "line",
+       "label": "Aug. 21 purchase (2,400 units × ₱38.00)",
+       "amt": "₱91,200",
+       "how": "Remaining 2,400 units needed (4,000 − 1,600)"
+      },
+      {
+       "kind": "total",
+       "label": "Ending inventory (FIFO periodic)",
+       "amt": "₱152,960",
+       "how": ""
+      }
+     ]
+    },
+    "steps": [
+     {
+      "title": "Ending inventory in units",
+      "lines": [
+       {
+        "label": "Units available (2,000 + 3,000 + 4,800 + 1,600)",
+        "value": "11,400"
+       },
+       {
+        "label": "Units sold (3,600 + 3,800)",
+        "value": "7,400",
+        "op": "−"
+       }
+      ],
+      "result": {
+       "label": "Ending units",
+       "value": "4,000"
+      }
+     },
+     {
+      "title": "Price 4,000 units from most recent purchases",
+      "lines": [
+       {
+        "label": "Aug. 29 layer: 1,600 units × ₱38.60",
+        "value": "₱61,760"
+       },
+       {
+        "label": "Aug. 21 layer: 2,400 units × ₱38.00",
+        "value": "₱91,200",
+        "op": "+"
+       }
+      ],
+      "result": {
+       "label": "August 31 ending inventory",
+       "value": "₱152,960"
+      }
+     }
+    ],
+    "layman": "First-in, first-out means the oldest stock went out the door first, so what is left on the shelf at month-end is the newest stock. Count the 4,000 leftover units and price them from the bottom of the purchase table working upward.",
+    "why": {
+     "A": "Valued ending units using oldest layers (LIFO periodic).",
+     "B": "Used LIFO perpetual valuation.",
+     "C": "Used weighted average periodic valuation instead of FIFO (4,000 × ₱38.072)."
+    },
+    "traps": [
+     "Pricing ending inventory from the top of the table (Aug. 1) instead of the bottom (Aug. 29)."
+    ],
+    "tips": [
+     "FIFO ending inventory: start from the bottom (newest purchase) and work up"
+    ],
+    "calc": [
+     "Ending units: `2000 + 3000 + 4800 + 1600 − 3600 − 3800 =` gives 4,000.",
+     "Cost: `1600 × 38.6 M+`, `2400 × 38 M+`, then `MRC` shows 152,960."
+    ],
+    "technique": {
+     "title": "Board technique: FIFO Periodic Ending Inventory (PAS 2)",
+     "headers": [
+      "Step",
+      "What to do",
+      "Why it works"
+     ],
+     "rows": [
+      [
+       "1",
+       "Sum total units available (Beg. Inv. + Purchases) and subtract total units sold",
+       "Finds total ending units on hand at month-end"
+      ],
+      [
+       "2",
+       "Assign costs starting from the LATEST purchase layer working backward",
+       "Under FIFO (First-In, First-Out), oldest units are sold first, leaving newest units in ending inventory"
+      ],
+      [
+       "3",
+       "Note that FIFO periodic and FIFO perpetual always yield the exact same ending inventory",
+       "Both systems peel off the earliest layers first"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "FAR_INV_007",
+   "topic": "Inventories",
+   "q": "INDIA CORP. is a wholesaler of office supplies. The activity for Model III calculators during August is shown below:",
+   "exhibit": {
+    "title": "August Inventory Activity — Model III Calculators",
+    "headers": [
+     "Date",
+     "Balance / Transaction",
+     "Units",
+     "Cost"
+    ],
+    "rows": [
+     [
+      "Aug. 1",
+      "Inventory",
+      "2,000",
+      "₱36.00"
+     ],
+     [
+      "7",
+      "Purchase",
+      "3,000",
+      "37.20"
+     ],
+     [
+      "12",
+      "Sales",
+      "3,600",
+      ""
+     ],
+     [
+      "21",
+      "Purchase",
+      "4,800",
+      "38.00"
+     ],
+     [
+      "22",
+      "Sales",
+      "3,800",
+      ""
+     ],
+     [
+      "29",
+      "Purchase",
+      "1,600",
+      "38.60"
+     ]
+    ]
+   },
+   "ask": "If INDIA CORP. uses a FIFO cost perpetual inventory system, the ending inventory of Model III calculators at August 31 is reported as",
+   "choices": {
+    "A": "150,160",
+    "B": "150,080",
+    "C": "152,232",
+    "D": "152,960"
+   },
+   "answer": "D",
+   "solution": {
+    "rationale": [
+     "Under PAS 2, FIFO perpetual and FIFO periodic always produce the exact same ending inventory and cost of goods sold because the earliest layers are always removed first.",
+     "After the August 12 and August 22 sales deplete the earlier layers, 2,400 units at ₱38.00 and 1,600 units at ₱38.60 remain, totaling ₱152,960."
+    ],
+    "statement": {
+     "title": "August 31 ending inventory — FIFO perpetual",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "Remaining from Aug. 21 purchase",
+       "amt": "₱91,200",
+       "how": "2,400 units × ₱38.00 (after Aug. 12 & 22 sales)"
+      },
+      {
+       "kind": "line",
+       "label": "Add: Aug. 29 purchase",
+       "amt": "₱61,760",
+       "how": "1,600 units × ₱38.60"
+      },
+      {
+       "kind": "total",
+       "label": "Ending inventory (4,000 units)",
+       "amt": "₱152,960",
+       "how": "Identical to FIFO periodic"
+      }
+     ]
+    },
+    "steps": [
+     {
+      "title": "Aug. 12 sale (3,600 units sold)",
+      "lines": [
+       {
+        "label": "Sold from Aug. 1 layer",
+        "value": "2,000 units @ ₱36.00"
+       },
+       {
+        "label": "Sold from Aug. 7 layer",
+        "value": "1,600 units @ ₱37.20"
+       }
+      ],
+      "result": {
+       "label": "Remaining balance",
+       "value": "1,400 units @ ₱37.20"
+      }
+     },
+     {
+      "title": "Aug. 22 sale (3,800 units sold)",
+      "lines": [
+       {
+        "label": "Sold remaining Aug. 7 layer",
+        "value": "1,400 units @ ₱37.20"
+       },
+       {
+        "label": "Sold from Aug. 21 layer",
+        "value": "2,400 units @ ₱38.00"
+       }
+      ],
+      "result": {
+       "label": "Remaining balance",
+       "value": "2,400 units @ ₱38.00"
+      }
+     },
+     {
+      "title": "Aug. 31 ending inventory",
+      "lines": [
+       {
+        "label": "Remaining Aug. 21 layer (2,400 × ₱38.00)",
+        "value": "₱91,200"
+       },
+       {
+        "label": "Aug. 29 purchase (1,600 × ₱38.60)",
+        "value": "₱61,760",
+        "op": "+"
+       }
+      ],
+      "result": {
+       "label": "Ending inventory",
+       "value": "₱152,960"
+      }
+     }
+    ],
+    "layman": "Whether you update your stock cards after every single sale (perpetual) or wait until month-end (periodic), FIFO always sells the oldest units first—so the answer is always the exact same.",
+    "why": {
+     "A": "LIFO periodic valuation.",
+     "B": "LIFO perpetual valuation.",
+     "C": "Moving average perpetual valuation."
+    },
+    "traps": [
+     "Spending extra time recalculating from scratch when you already solved FIFO periodic for the same dataset."
+    ],
+    "tips": [
+     "FIFO Periodic = FIFO Perpetual (always identical)"
+    ],
+    "calc": [
+     "`2400 × 38 M+`, `1600 × 38.6 M+`, then `MRC` gives 152,960."
+    ],
+    "technique": {
+     "title": "Board technique: FIFO Perpetual vs. FIFO Periodic Rule (PAS 2)",
+     "headers": [
+      "Step",
+      "What to do",
+      "Why it works"
+     ],
+     "rows": [
+      [
+       "1",
+       "Track remaining layers after each sale chronologically",
+       "Perpetual FIFO depletes the earliest available layer at each sale date"
+      ],
+      [
+       "2",
+       "Verify that perpetual FIFO yields the exact same result as periodic FIFO",
+       "Whether tracked after every sale or at month-end, the earliest 7,400 units are sold first"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "FAR_INV_008",
+   "topic": "Inventories",
+   "q": "INDONESIA COMPANY is a wholesaler of photography equipment. The entity used the periodic average cost method to account for inventory. The activity for the inventory of cameras during July is shown below:",
+   "exhibit": {
+    "title": "July Inventory Activity — Cameras",
+    "headers": [
+     "Date",
+     "Transaction",
+     "Units",
+     "Unit cost"
+    ],
+    "rows": [
+     [
+      "July 1",
+      "Inventory",
+      "20,000",
+      "₱36.00"
+     ],
+     [
+      "7",
+      "Purchase",
+      "30,000",
+      "37.00"
+     ],
+     [
+      "12",
+      "Sale",
+      "36,000",
+      ""
+     ],
+     [
+      "21",
+      "Purchase",
+      "50,000",
+      "37.88"
+     ],
+     [
+      "22",
+      "Sale",
+      "38,000",
+      ""
+     ],
+     [
+      "29",
+      "Purchase",
+      "16,000",
+      "38.11"
+     ]
+    ]
+   },
+   "ask": "What is the ending inventory on July 31?",
+   "choices": {
+    "A": "1,587,360",
+    "B": "1,594,640",
+    "C": "1,534,000",
+    "D": "1,569,120"
+   },
+   "answer": "D",
+   "solution": {
+    "rationale": [
+     "Under PAS 2, the periodic weighted average cost formula divides total cost of goods available for sale for the period by total units available for sale.",
+     "Total cost of ₱4,333,760 divided by 116,000 units gives ₱37.36 per unit, and 42,000 ending units equal ₱1,569,120."
+    ],
+    "statement": {
+     "title": "July 31 ending inventory — periodic weighted average",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "July 1 beginning inventory",
+       "amt": "₱720,000",
+       "how": "20,000 units × ₱36.00"
+      },
+      {
+       "kind": "line",
+       "label": "July 7 purchase",
+       "amt": "₱1,110,000",
+       "how": "30,000 units × ₱37.00"
+      },
+      {
+       "kind": "line",
+       "label": "July 21 purchase",
+       "amt": "₱1,894,000",
+       "how": "50,000 units × ₱37.88"
+      },
+      {
+       "kind": "line",
+       "label": "July 29 purchase",
+       "amt": "₱609,760",
+       "how": "16,000 units × ₱38.11"
+      },
+      {
+       "kind": "sub",
+       "label": "Cost of goods available for sale (116,000 units)",
+       "amt": "₱4,333,760",
+       "how": "Average cost = ₱4,333,760 ÷ 116,000 = ₱37.36"
+      },
+      {
+       "kind": "total",
+       "label": "Ending inventory (42,000 units × ₱37.36)",
+       "amt": "₱1,569,120",
+       "how": "116,000 available − 74,000 sold"
+      }
+     ]
+    },
+    "steps": [
+     {
+      "title": "Total cost and units available",
+      "lines": [
+       {
+        "label": "July 1 (20,000 × ₱36.00)",
+        "value": "₱720,000"
+       },
+       {
+        "label": "July 7 (30,000 × ₱37.00)",
+        "value": "₱1,110,000",
+        "op": "+"
+       },
+       {
+        "label": "July 21 (50,000 × ₱37.88)",
+        "value": "₱1,894,000",
+        "op": "+"
+       },
+       {
+        "label": "July 29 (16,000 × ₱38.11)",
+        "value": "₱609,760",
+        "op": "+"
+       }
+      ],
+      "result": {
+       "label": "Cost of goods available for sale",
+       "value": "₱4,333,760",
+       "note": "116,000 total units"
+      }
+     },
+     {
+      "title": "Weighted average unit cost",
+      "lines": [
+       {
+        "label": "Total cost available",
+        "value": "₱4,333,760"
+       },
+       {
+        "label": "Total units available",
+        "value": "116,000",
+        "op": "÷"
+       }
+      ],
+      "result": {
+       "label": "Weighted average unit cost",
+       "value": "₱37.36"
+      }
+     },
+     {
+      "title": "Ending inventory",
+      "lines": [
+       {
+        "label": "Ending units (116,000 − 36,000 − 38,000)",
+        "value": "42,000"
+       },
+       {
+        "label": "Weighted average unit cost",
+        "value": "₱37.36",
+        "op": "×"
+       }
+      ],
+      "result": {
+       "label": "July 31 ending inventory",
+       "value": "₱1,569,120"
+      }
+     }
+    ],
+    "layman": "Put every single camera and every single peso spent during July into one big pool, divide total pesos by total cameras to get one average price per camera, and multiply that price by the 42,000 cameras still on the shelf.",
+    "why": {
+     "A": "Used an unweighted average of unit costs or miscomputed total cost available.",
+     "B": "Used FIFO ending inventory valuation (₱1,594,640).",
+     "C": "Used LIFO periodic valuation (₱1,534,000)."
+    },
+    "traps": [
+     "Averaging the four unit prices directly instead of weighting each layer by its number of units."
+    ],
+    "tips": [
+     "Weighted average unit cost = Total cost available ÷ Total units available"
+    ],
+    "calc": [
+     "Total cost: `20000 × 36 M+`, `30000 × 37 M+`, `50000 × 37.88 M+`, `16000 × 38.11 M+`, then `MRC` shows 4,333,760.",
+     "Unit cost & ending: `÷ 116000 =` gives 37.36, then `× 42000 =` gives 1,569,120."
+    ],
+    "technique": {
+     "title": "Board technique: Periodic Weighted Average Cost (PAS 2)",
+     "headers": [
+      "Step",
+      "What to do",
+      "Why it works"
+     ],
+     "rows": [
+      [
+       "1",
+       "Sum Total Cost of Goods Available for Sale (COGAS) and Total Units Available",
+       "Periodic average pools all purchases for the entire period regardless of sale dates"
+      ],
+      [
+       "2",
+       "Divide Total COGAS by Total Units Available to get the single weighted average unit cost",
+       "PAS 2 requires a weighted average across the period"
+      ],
+      [
+       "3",
+       "Multiply Ending Units (Available − Sold) by the weighted average unit cost",
+       "Values ending inventory at the period's average cost"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "FAR_INV_009",
+   "topic": "Inventories",
+   "q": "The trial balance of IRAN INC. showed inventories of ₱164,000. The inventories include some goods that have a production cost of ₱18,000. These goods have a manufacturing defect that will cost ₱6,000 to correct. The normal selling price for these goods would be ₱25,000, but after the remedial work they will be sold through an agent as refurbished goods at a discount of 20% on the normal selling price. The agent will receive a commission of 10% of the reduced selling price.",
+   "ask": "In relation to the defective goods, the company will recognize a loss on inventory write down of",
+   "choices": {
+    "A": "1,000",
+    "B": "4,000",
+    "C": "6,000",
+    "D": "0"
+   },
+   "answer": "C",
+   "solution": {
+    "rationale": [
+     "Under PAS 2, inventories are measured at the lower of cost and net realizable value (NRV), where NRV equals estimated selling price less estimated costs of completion and estimated selling costs.",
+     "Refurbished selling price of ₱20,000 less ₱6,000 repair cost and ₱2,000 agent commission gives an NRV of ₱12,000, resulting in a ₱6,000 write-down loss against the ₱18,000 cost."
+    ],
+    "statement": {
+     "title": "Loss on inventory write-down (defective goods)",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "Normal selling price",
+       "amt": "₱25,000",
+       "how": ""
+      },
+      {
+       "kind": "line",
+       "label": "Less: 20% refurbishment discount",
+       "amt": "(₱5,000)",
+       "how": ""
+      },
+      {
+       "kind": "sub",
+       "label": "Reduced selling price",
+       "amt": "₱20,000",
+       "how": "₱25,000 × 80%"
+      },
+      {
+       "kind": "line",
+       "label": "Less: Cost to correct manufacturing defect",
+       "amt": "(₱6,000)",
+       "how": "Cost of completion"
+      },
+      {
+       "kind": "line",
+       "label": "Less: Agent sales commission",
+       "amt": "(₱2,000)",
+       "how": "10% × ₱20,000 reduced price"
+      },
+      {
+       "kind": "sub",
+       "label": "Net realizable value (NRV)",
+       "amt": "₱12,000",
+       "how": ""
+      },
+      {
+       "kind": "line",
+       "label": "Production cost",
+       "amt": "₱18,000",
+       "how": ""
+      },
+      {
+       "kind": "total",
+       "label": "Loss on inventory write-down",
+       "amt": "₱6,000",
+       "how": "₱18,000 cost − ₱12,000 NRV"
+      }
+     ]
+    },
+    "steps": [
+     {
+      "title": "Reduced selling price",
+      "lines": [
+       {
+        "label": "Normal selling price",
+        "value": "₱25,000"
+       },
+       {
+        "label": "Refurbishment discount (20%)",
+        "value": "(₱5,000)",
+        "op": "−"
+       }
+      ],
+      "result": {
+       "label": "Reduced selling price",
+       "value": "₱20,000"
+      }
+     },
+     {
+      "title": "Net realizable value (NRV)",
+      "lines": [
+       {
+        "label": "Reduced selling price",
+        "value": "₱20,000"
+       },
+       {
+        "label": "Remedial repair cost",
+        "value": "(₱6,000)",
+        "op": "−"
+       },
+       {
+        "label": "Agent commission (10% × ₱20,000)",
+        "value": "(₱2,000)",
+        "op": "−"
+       }
+      ],
+      "result": {
+       "label": "Net realizable value",
+       "value": "₱12,000"
+      }
+     },
+     {
+      "title": "Loss on inventory write-down",
+      "lines": [
+       {
+        "label": "Production cost",
+        "value": "₱18,000"
+       },
+       {
+        "label": "Net realizable value",
+        "value": "(₱12,000)",
+        "op": "−"
+       }
+      ],
+      "result": {
+       "label": "Write-down loss",
+       "value": "₱6,000"
+      }
+     }
+    ],
+    "layman": "After fixing the defect, the item sells for ₱20,000, but you still have to pay ₱6,000 for the repair and ₱2,000 to the sales agent—leaving ₱12,000 net cash in your pocket. Since it cost ₱18,000 to make, you lost ₱6,000.",
+    "why": {
+     "A": "Used the ₱25,000 normal price less ₱6,000 repair (₱19,000 vs. ₱18,000 cost) or misapplied percentages.",
+     "B": "Forgot to deduct the ₱2,000 agent commission.",
+     "D": "Used the ₱25,000 normal selling price instead of the ₱20,000 refurbished price."
+    },
+    "traps": [
+     "Computing the 10% agent commission on the ₱25,000 normal price instead of the ₱20,000 reduced selling price."
+    ],
+    "tips": [
+     "NRV = Reduced selling price − Repair/completion cost − Selling commission"
+    ],
+    "calc": [
+     "Reduced price: `25000 × 20 % −` gives 20,000.",
+     "NRV: `− 6000 − 2000 =` gives 12,000. Write-down: `18000 − 12000 =` gives 6,000."
+    ],
+    "technique": {
+     "title": "Board technique: Net Realizable Value & Write-Down Loss (PAS 2)",
+     "headers": [
+      "Step",
+      "What to do",
+      "Why it works"
+     ],
+     "rows": [
+      [
+       "1",
+       "Compute estimated selling price after any refurbishment discount",
+       "PAS 2 defines NRV using estimated selling price in the ordinary course of business"
+      ],
+      [
+       "2",
+       "Deduct estimated costs of completion (remedial work) AND estimated selling costs (agent commission)",
+       "Both completion costs and selling commissions reduce net cash realizable from the goods"
+      ],
+      [
+       "3",
+       "Compare Cost vs. NRV; if Cost > NRV, recognize a write-down loss for the excess",
+       "PAS 2 requires inventory to be measured at the lower of cost and NRV"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "FAR_INV_010",
+   "topic": "Inventories",
+   "q": "With LIFO, cost of goods sold is ₱195,000, and ending inventory is ₱45,000.",
+   "ask": "If FIFO ending inventory is ₱65,000, how much is FIFO cost of goods sold?",
+   "choices": {
+    "A": "215,000",
+    "B": "65,000",
+    "C": "195,000",
+    "D": "175,000"
+   },
+   "answer": "D",
+   "solution": {
+    "rationale": [
+     "Cost of goods available for sale (COGS + Ending Inventory) depends solely on actual purchases and beginning inventory, so it is identical under every cost flow assumption.",
+     "Total goods available of ₱240,000 less ₱65,000 FIFO ending inventory gives ₱175,000 FIFO cost of goods sold."
+    ],
+    "statement": {
+     "title": "FIFO cost of goods sold via COGAS identity",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "LIFO cost of goods sold",
+       "amt": "₱195,000",
+       "how": ""
+      },
+      {
+       "kind": "line",
+       "label": "Add: LIFO ending inventory",
+       "amt": "₱45,000",
+       "how": ""
+      },
+      {
+       "kind": "sub",
+       "label": "Cost of goods available for sale",
+       "amt": "₱240,000",
+       "how": "Same under both LIFO and FIFO"
+      },
+      {
+       "kind": "line",
+       "label": "Less: FIFO ending inventory",
+       "amt": "(₱65,000)",
+       "how": ""
+      },
+      {
+       "kind": "total",
+       "label": "FIFO cost of goods sold",
+       "amt": "₱175,000",
+       "how": ""
+      }
+     ]
+    },
+    "steps": [
+     {
+      "title": "Cost of goods available for sale",
+      "lines": [
+       {
+        "label": "LIFO cost of goods sold",
+        "value": "₱195,000"
+       },
+       {
+        "label": "LIFO ending inventory",
+        "value": "₱45,000",
+        "op": "+"
+       }
+      ],
+      "result": {
+       "label": "Cost of goods available for sale",
+       "value": "₱240,000"
+      }
+     },
+     {
+      "title": "FIFO cost of goods sold",
+      "lines": [
+       {
+        "label": "Cost of goods available for sale",
+        "value": "₱240,000"
+       },
+       {
+        "label": "FIFO ending inventory",
+        "value": "(₱65,000)",
+        "op": "−"
+       }
+      ],
+      "result": {
+       "label": "FIFO cost of goods sold",
+       "value": "₱175,000"
+      }
+     }
+    ],
+    "layman": "Changing from LIFO to FIFO does not change how much total stock you had available to sell—it just splits the ₱240,000 pie differently between what is still on the shelf and what was sold. If ₱65,000 is left on the shelf, the other ₱175,000 was sold.",
+    "why": {
+     "A": "Added the ₱20,000 increase in ending inventory to cost of goods sold instead of subtracting it.",
+     "B": "Repeated FIFO ending inventory.",
+     "C": "Repeated LIFO cost of goods sold."
+    },
+    "traps": [
+     "Thinking higher ending inventory causes higher COGS—ending inventory and COGS move in opposite directions for a fixed pool of goods available."
+    ],
+    "tips": [
+     "LIFO COGS + LIFO Ending Inventory = FIFO COGS + FIFO Ending Inventory"
+    ],
+    "calc": [
+     "`195000 + 45000 − 65000 =` gives 175,000."
+    ],
+    "technique": {
+     "title": "Board technique: Cost of Goods Available for Sale (COGAS) Identity",
+     "headers": [
+      "Step",
+      "What to do",
+      "Why it works"
+     ],
+     "rows": [
+      [
+       "1",
+       "Sum LIFO Cost of Goods Sold + LIFO Ending Inventory",
+       "Gives total Cost of Goods Available for Sale (COGAS) for the period"
+      ],
+      [
+       "2",
+       "Subtract FIFO Ending Inventory from the exact same COGAS",
+       "The choice of cost flow formula (FIFO vs. LIFO) only splits COGAS differently; total COGAS is unchanged"
+      ]
+     ]
+    }
+   }
+  }
+ ]
+}
