@@ -2,11 +2,17 @@
 
 A personal, installable study app for the CPALE (Philippines). It runs in Safari on iPad and iPhone, works offline with silent background pre-caching, and needs no server: it is a static site hosted on GitHub Pages, with all content stored as simple JSON, Markdown and PDF files in this repository.
 
-Last updated: December 18, 2026 (version 1.5).
+Last updated: December 24, 2026 (version 1.6).
 
 ---
 
 ## Changelog
+
+**1.6 (December 24, 2026)**
+- **Composite Question IDs (`file::id`):** `loadQ()` now scopes every question ID to its file path (`${f}::${q.id}`) while keeping `rawId` for display. Quizzes can now reuse simple sequential IDs (`1`, `2`, `3`...) across files without colliding in progress, flags, annotations, logs, or the Wrong-Answer Bank.
+- **Recall Parser Fixes:** Updated `parseRecallFromMd()` to properly handle 4-column Markdown tables (`# | Item | Answer | Reason`) without shifting columns, and expanded heading matching so existing sections like `## 7.5 30-SECOND RECALL`, `## 7.1 ALL THE HOOKS ON ONE PAGE`, and `## 6.1 DRILL: IN OR OUT` automatically unlock all 3 Recall games.
+- **Slate-Blue PWA Manifest:** Updated `manifest.json` `background_color` and `theme_color` from `#12372a` to `#1B3C53` to match the app theme.
+- **Service Worker Cache:** Bumped cache version to `cpale-v8`.
 
 **1.5 (December 18, 2026)**
 - **Inline Quiz Navigation:** Moved `← Previous`, `Discard`, and `Submit Answer` directly under the choices; once you submit an answer, `Submit Answer` automatically becomes **`Next →`** (or **`Finish`** on the last question) so you never have to scroll to the bottom.
