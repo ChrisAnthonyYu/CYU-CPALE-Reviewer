@@ -10,9 +10,6 @@
 
 ---
 
-## START HERE: ESTATE TAX IN 60 SECONDS
-
-`[ Start here | Read this page first ]`
 
 ```text
 A PERSON DIES (the decedent)
