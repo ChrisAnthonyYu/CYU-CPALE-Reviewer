@@ -1,0 +1,823 @@
+{
+  "title": "AT – Code of Ethics 01",
+  "source": "Code of Ethics for Professional Accountants in the Philippines",
+  "questions": [
+    {
+      "id": "at-coe01-q01",
+      "topic": "Adoption of the Code of Ethics in the Philippines",
+      "q": "The Code of Ethics for Professional Accountants in the Philippines is approved by __________ and recommended for adoption by the __________.",
+      "choices": {
+        "A": "BOA, PICPA",
+        "B": "SEC, BOA",
+        "C": "BOA, President of the Philippines",
+        "D": "PICPA, BOA"
+      },
+      "answer": "A",
+      "solution": {
+        "rationale": [
+          "PICPA is a member of IFAC and is required to adhere to IFAC/IESBA standards, so PICPA recommends adoption of the Code of Ethics to the Board of Accountancy (BOA).",
+          "The BOA is the regulatory body with the legal power and function to approve and adopt the code of conduct for the Philippine accountancy profession."
+        ],
+        "layman": "PICPA suggests it; BOA signs off on it.",
+        "steps": [
+          "PICPA becomes an IFAC member and adopts the mandate to observe IESBA standards.",
+          "PICPA recommends adoption of the Code to the BOA.",
+          "BOA approves and adopts the Code for Philippine CPAs."
+        ],
+        "traps": [
+          "Reversing the order (Option D: PICPA, BOA)."
+        ],
+        "tips": [
+          "Approved by BOA, recommended by PICPA."
+        ],
+        "why": {
+          "B": "SEC regulates corporations, not the adoption of the accountancy Code of Ethics.",
+          "C": "The President of the Philippines does not recommend the Code of Ethics to BOA.",
+          "D": "Reverses the roles of PICPA (recommending body) and BOA (approving body)."
+        }
+      }
+    },
+    {
+      "id": "at-coe01-q02",
+      "topic": "Underlying reason for a code of conduct",
+      "q": "The underlying reason for a code of professional conduct for any profession is:",
+      "choices": {
+        "A": "That it is required by Congress",
+        "B": "The need for public confidence in the quality of the service of the profession",
+        "C": "That it provides a safeguard to keep unscrupulous people out",
+        "D": "That it allows the Professional Regulation Commission to have a yardstick to measure deficient performance"
+      },
+      "answer": "B",
+      "solution": {
+        "rationale": [
+          "A profession's ability to serve society rests on public trust. Because clients and the public generally lack specialized knowledge to judge technical work directly, a code of conduct assures them that members adhere to high ethical and competence standards."
+        ],
+        "layman": "People can't always tell if a CPA did a good job on their own, so the Code exists so the public can trust the profession.",
+        "steps": [
+          "Identify the ultimate objective (public confidence) vs. regulatory mechanisms (enforcement/yardsticks)."
+        ],
+        "traps": [
+          "Confusing disciplinary enforcement or licensing rules with the underlying philosophical purpose."
+        ],
+        "tips": [
+          "Underlying reason for any Code of Ethics = public confidence."
+        ],
+        "why": {
+          "A": "Codes are primarily established by regulatory boards, not mandated directly by Congress.",
+          "C": "Screening out bad actors is a mechanism, not the ultimate underlying reason.",
+          "D": "Measuring deficient performance is an enforcement tool, a means to maintaining public trust."
+        }
+      }
+    },
+    {
+      "id": "at-coe01-q03",
+      "topic": "Nature of a profession",
+      "q": "CPAs are considered professional persons because they:",
+      "choices": {
+        "A": "Hold a license from a government agency",
+        "B": "Pass the CPA examination and have qualifying practical experience",
+        "C": "Serve the interests of the public in general and clients in particular",
+        "D": "Are members of the PICPA"
+      },
+      "answer": "C",
+      "solution": {
+        "rationale": [
+          "A defining hallmark of a true profession (as distinct from a mere trade or business) is a primary commitment to serving the public interest, with public interest paramount when conflicts arise."
+        ],
+        "layman": "What makes a CPA a true professional isn't just the exam or license—it's the duty to put the public interest first.",
+        "steps": [
+          "Distinguish legal/technical prerequisites (license, exam, membership) from the core hallmark of professionalism (serving the public interest)."
+        ],
+        "traps": [
+          "Picking licensure (A) or passing the CPA exam (B)."
+        ],
+        "tips": [
+          "Public interest = the defining mark of a profession."
+        ],
+        "why": {
+          "A": "Grants legal authority to practice, not the philosophical basis of professionalism.",
+          "B": "Establishes technical competence and eligibility for licensure.",
+          "D": "Supports professional development and representation, not the essence of being a professional."
+        }
+      }
+    },
+    {
+      "id": "at-coe01-q04",
+      "topic": "Characteristics of a profession",
+      "q": "A profession is distinguished by all of the following characteristics, except:",
+      "choices": {
+        "A": "Services are offered in exchange for monetary compensation",
+        "B": "Mastery of a particular intellectual skill, acquired by training and education",
+        "C": "Acceptance of a duty to society as a whole (usually in return for restrictions in use of a title or in the granting of a qualification)",
+        "D": "Adherence by its members to a common code of values and conduct established by its administrating body, including maintaining an essentially objective outlook"
+      },
+      "answer": "A",
+      "solution": {
+        "rationale": [
+          "A profession has three general characteristics: (1) mastery of an intellectual skill acquired through training and education, (2) acceptance of a duty to society as a whole, and (3) adherence to a common code of values and conduct including maintaining an objective outlook. Working for pay does not distinguish a profession from any other job."
+        ],
+        "layman": "Anyone can work for money—even non-professionals. The three real hallmarks are specialized skill, duty to society, and a code of conduct.",
+        "steps": [
+          "Eliminate the three classic characteristics of a profession (B, C, D).",
+          "Select monetary compensation (A) as the exception."
+        ],
+        "traps": [
+          "Overlooking the word \"except\"."
+        ],
+        "tips": [
+          "3 characteristics of a profession: Skill, Duty to society, Common code of conduct."
+        ],
+        "why": {
+          "B": "Core characteristic #1.",
+          "C": "Core characteristic #2.",
+          "D": "Core characteristic #3."
+        }
+      }
+    },
+    {
+      "id": "at-coe01-q05",
+      "topic": "Compliance & scope of the Code",
+      "q": "Which statement is correct regarding the Code of Ethics for Professional Accountants in the Philippines?",
+      "choices": {
+        "A": "Professional accountants refer to persons who are Certified Public Accountants (CPA) in public practice and who hold a valid certificate issued by the Board of Accountancy.",
+        "B": "It is practical to establish ethical requirements which apply to all situations and circumstances that professional accountants may encounter.",
+        "C": "Professional accountants should consider the ethical requirements as the ideal principles which they should follow in performing their work.",
+        "D": "All CPAs are expected to comply with the ethical requirements of the Code and other ethical requirements that may be adopted and approved by IFAC. Apparent failure to do so may result in an investigation into the CPA's conduct."
+      },
+      "answer": "D",
+      "solution": {
+        "rationale": [
+          "All CPAs—whether in public practice, business, government, or academe—are expected to comply with the Code, and apparent failure may trigger an investigation into the CPA's conduct."
+        ],
+        "layman": "The Code applies to every CPA in every sector, not just auditors—and breaking it can get you investigated.",
+        "steps": [
+          "Verify the error in A (\"in public practice\" only), B (\"practical\" vs impractical), and C (\"ideal\" vs basic principles)."
+        ],
+        "traps": [
+          "Thinking the Code applies only to CPAs in public practice."
+        ],
+        "tips": [
+          "Professional accountants = CPAs in ANY sector."
+        ],
+        "why": {
+          "A": "Incorrect—covers CPAs in any sector, not just public practice.",
+          "B": "Incorrect—it is impractical to establish rules for every possible situation.",
+          "C": "Incorrect—ethical requirements are basic principles and guidelines, not merely \"ideal\" principles."
+        }
+      }
+    },
+    {
+      "id": "at-coe01-q06",
+      "topic": "Structure of the Code (Parts 1, 2, 3)",
+      "q": "Which of the following statements is incorrect?",
+      "choices": {
+        "A": "Part 1, which includes the fundamental principles and the conceptual framework, applies to all professional accountants.",
+        "B": "Part 2 sets out additional material that applies to professional accountants in business when performing professional activities.",
+        "C": "Part 2 shall not apply to individuals who are professional accountants in public practice when performing professional activities pursuant to their relationship with the firm, whether as a contractor, employee or owner.",
+        "D": "Part 3 sets out additional material that applies to professional accountants in public practice when providing professional services."
+      },
+      "answer": "C",
+      "solution": {
+        "rationale": [
+          "Part 2 (Professional Accountants in Business) ALSO applies to individuals who are professional accountants in public practice when performing professional activities pursuant to their relationship with their firm (e.g., as a contractor, employee, or owner)."
+        ],
+        "layman": "Even an auditor in a firm has to follow Part 2 when dealing with internal firm matters (like being an employee or partner of the firm).",
+        "steps": [
+          "Recall scope of Parts 1, 2, and 3.",
+          "Option C falsely says Part 2 \"shall not apply\" to practitioners' relationship with their firm."
+        ],
+        "traps": [
+          "Assuming Part 2 never applies to CPAs in public practice."
+        ],
+        "tips": [
+          "Part 1 = All. Part 2 = Business (+ firm relationships). Part 3 = Public Practice."
+        ],
+        "why": {
+          "A": "True statement.",
+          "B": "True statement.",
+          "D": "True statement."
+        }
+      }
+    },
+    {
+      "id": "at-coe01-q07",
+      "topic": "Public interest & conflict with law",
+      "q": "Which of the following statements is/are correct?\nStatement 1: A professional accountant's responsibility is not exclusively to satisfy the needs of an individual client or employing organization.\nStatement 2: There might be circumstances where laws or regulations preclude an accountant from complying with certain parts of the Code. In such circumstances, the accountant shall still comply with the requirements of the Code.",
+      "choices": {
+        "A": "I only",
+        "B": "II only",
+        "C": "Both I and II",
+        "D": "Neither I nor II"
+      },
+      "answer": "A",
+      "solution": {
+        "rationale": [
+          "Statement 1 is true: CPAs have a broader responsibility to act in the public interest, not exclusively for the client or employer.",
+          "Statement 2 is false: When laws or regulations conflict with or preclude compliance with parts of the Code, the laws and regulations prevail."
+        ],
+        "layman": "Your duty is to the public, not just your client. And if the law and the Code clash, you follow the law.",
+        "steps": [
+          "Statement 1: True (public interest comes first).",
+          "Statement 2: False (laws and regulations prevail over the Code)."
+        ],
+        "traps": [
+          "Thinking the Code overrides national laws."
+        ],
+        "tips": [
+          "Conflict between Code and Law → Law prevails."
+        ],
+        "why": {
+          "B": "Statement 2 is false.",
+          "C": "Statement 2 is false.",
+          "D": "Statement 1 is true."
+        }
+      }
+    },
+    {
+      "id": "at-coe01-q08",
+      "topic": "Five fundamental principles",
+      "q": "To achieve the objectives of the accountancy profession, professional accountants have to observe several prerequisites or fundamental principles. The fundamental principles include the following, except:",
+      "choices": {
+        "A": "Objectivity",
+        "B": "Professional Competence and Due Care",
+        "C": "Professional Behavior",
+        "D": "Confidence"
+      },
+      "answer": "D",
+      "solution": {
+        "rationale": [
+          "The five fundamental principles are: (1) Integrity, (2) Objectivity, (3) Professional Competence and Due Care, (4) Confidentiality, and (5) Professional Behavior. \"Confidence\" is not one of them."
+        ],
+        "layman": "It's **Confidentiality**, not **Confidence**.",
+        "steps": [
+          "List the 5 fundamental principles (I-O-P-C-P).",
+          "Spot the look-alike word \"Confidence\"."
+        ],
+        "traps": [
+          "Misreading \"Confidence\" as \"Confidentiality\"."
+        ],
+        "tips": [
+          "5 principles: Integrity, Objectivity, Professional Competence & Due Care, Confidentiality, Professional Behavior."
+        ],
+        "why": {
+          "A": "One of the five fundamental principles.",
+          "B": "One of the five fundamental principles.",
+          "C": "One of the five fundamental principles."
+        }
+      }
+    },
+    {
+      "id": "at-coe01-q09",
+      "topic": "Integrity (association with misleading info)",
+      "q": "A professional accountant shall not knowingly be associated with reports, returns, communications, or other information where the accountant believes that the information (select the exception):",
+      "choices": {
+        "A": "Contains statements that are truthfully presented",
+        "B": "Contains a materially false or misleading statement",
+        "C": "Contains statements or information provided recklessly",
+        "D": "Omits or obscures required information where such omission or obscurity would be misleading"
+      },
+      "answer": "A",
+      "solution": {
+        "rationale": [
+          "Integrity forbids a CPA from being knowingly associated with false/misleading, reckless, or misleadingly omitted information. Information that is truthfully presented is acceptable and proper."
+        ],
+        "layman": "You CAN put your name on truthful information—everything else violates integrity.",
+        "steps": [
+          "Identify the three prohibited conditions (B, C, D) under the Integrity principle.",
+          "Select A as the exception."
+        ],
+        "traps": [
+          "Skipping the phrase \"(select the exception)\"."
+        ],
+        "tips": [
+          "Integrity red flags: False/misleading, Reckless, Omitted/obscured."
+        ],
+        "why": {
+          "B": "Prohibited under Integrity.",
+          "C": "Prohibited under Integrity.",
+          "D": "Prohibited under Integrity."
+        }
+      }
+    },
+    {
+      "id": "at-coe01-q10",
+      "topic": "Integrity, objectivity, and gifts",
+      "q": "Which of the following is incorrect regarding integrity and objectivity?",
+      "choices": {
+        "A": "Integrity implies not merely honesty but fair dealing and truthfulness.",
+        "B": "Professional accountants should neither accept nor offer any gifts or entertainment.",
+        "C": "The principle of objectivity imposes the obligation on all professional accountants to be fair, intellectually honest and free of conflicts of interest.",
+        "D": "Professional accountants serve in many different capacities and should demonstrate their objectivity in varying circumstances."
+      },
+      "answer": "B",
+      "solution": {
+        "rationale": [
+          "The Code does NOT impose a blanket prohibition on gifts or hospitality. Gifts whose value is trivial and inconsequential (clearly insignificant) and that do not affect judgment may be accepted."
+        ],
+        "layman": "You can accept a small, trivial token (like a cheap pen or coffee)—it's not a total zero-gift ban.",
+        "steps": [
+          "Check each statement for absolutes.",
+          "Option B overstates the rule as a total ban on \"any gifts or entertainment\"."
+        ],
+        "traps": [
+          "Assuming any gift at all is automatically forbidden."
+        ],
+        "tips": [
+          "Trivial and inconsequential gifts are allowed if they don't impair judgment."
+        ],
+        "why": {
+          "A": "True statement.",
+          "C": "True statement.",
+          "D": "True statement."
+        }
+      }
+    },
+    {
+      "id": "at-coe01-q11",
+      "topic": "Due care principle",
+      "q": "The essence of the due care principle is that the auditor should not be guilty of:",
+      "choices": {
+        "A": "Bias",
+        "B": "Fraud",
+        "C": "Negligence",
+        "D": "Errors in judgment"
+      },
+      "answer": "C",
+      "solution": {
+        "rationale": [
+          "Due care requires acting diligently and in accordance with applicable technical and professional standards. Failing to exercise the care expected of a reasonably prudent auditor constitutes negligence."
+        ],
+        "layman": "Due care means don't be sloppy or careless—in legal terms, don't be guilty of **negligence**.",
+        "steps": [
+          "Map each choice to its principle: Bias → Objectivity; Fraud → Integrity; Negligence → Due Care."
+        ],
+        "traps": [
+          "Picking \"Errors in judgment\" — due care requires diligence, not infallibility."
+        ],
+        "tips": [
+          "Due Care = absence of negligence (not perfection)."
+        ],
+        "why": {
+          "A": "Relates to Objectivity.",
+          "B": "Relates to Integrity.",
+          "D": "Honest judgment errors can still occur even when full due care is exercised."
+        }
+      }
+    },
+    {
+      "id": "at-coe01-q12",
+      "topic": "Sources of technical & professional standards",
+      "q": "The sources of technical and professional standards in the Philippines include all of the following, except:",
+      "choices": {
+        "A": "Board of Accountancy (BOA)/Professional Regulation Commission (PRC)",
+        "B": "Securities and Exchange Commission (SEC)",
+        "C": "Relevant legislation",
+        "D": "Textbooks and other technical publications"
+      },
+      "answer": "D",
+      "solution": {
+        "rationale": [
+          "Authoritative standards are promulgated by authorized standard-setting bodies and regulators (PRC/BOA, SEC, legislation). Textbooks and technical publications are written by individuals or organizations and are not authoritative sources of standards."
+        ],
+        "layman": "Review books and textbooks help you study, but they aren't the law or official standards.",
+        "steps": [
+          "Distinguish official standard-setters/regulators (A, B, C) from unofficial reference materials (D)."
+        ],
+        "traps": [
+          "None—straightforward distinction."
+        ],
+        "tips": [
+          "Official sources = BOA/PRC, SEC, legislation, AASC/FRSC."
+        ],
+        "why": {
+          "A": "Authoritative regulatory body.",
+          "B": "Authoritative regulator.",
+          "C": "Authoritative legal source."
+        }
+      }
+    },
+    {
+      "id": "at-coe01-q13",
+      "topic": "Confidentiality exceptions",
+      "q": "The Code of Professional Ethics states that a CPA shall not disclose any confidential information obtained in the course of a professional engagement except with the consent of his or her client. In which of the situations that follow would disclosure by a CPA violate the Code?",
+      "choices": {
+        "A": "Disclosing confidential information to properly discharge the CPA's responsibilities in accordance with the profession's standards.",
+        "B": "Disclosing confidential information in compliance with a subpoena issued by a court.",
+        "C": "Disclosing confidential information to another accountant interested in purchasing the CPA's practice.",
+        "D": "Disclosing confidential information in a review of the CPA's professional practice by a peer review team."
+      },
+      "answer": "C",
+      "solution": {
+        "rationale": [
+          "A prospective buyer of a CPA's practice does NOT qualify for an automatic exception to confidentiality. Identifiable client files may only be shared with prior client consent (or anonymized)."
+        ],
+        "layman": "You can't show your clients' private files to someone thinking about buying your firm unless the clients say yes first.",
+        "steps": [
+          "Identify valid exceptions: professional duty/standards (A), legal subpoena (B), quality/peer review (D).",
+          "Select prospective buyer (C) as the violation."
+        ],
+        "traps": [
+          "Assuming a prospective buyer is covered under \"peer review\"."
+        ],
+        "tips": [
+          "Confidentiality exceptions: Law/subpoena, Client consent, Professional duty/peer review."
+        ],
+        "why": {
+          "A": "Permitted exception under confidentiality.",
+          "B": "Permitted legal requirement exception.",
+          "D": "Permitted quality/peer review exception."
+        }
+      }
+    },
+    {
+      "id": "at-coe01-q14",
+      "topic": "Client acceptance & fundamental principles",
+      "q": "Which of the following fundamental principles would least likely be threatened when a professional accountant accepts a new engagement?",
+      "choices": {
+        "A": "Integrity",
+        "B": "Confidentiality",
+        "C": "Professional competence and due care",
+        "D": "Professional behavior"
+      },
+      "answer": "B",
+      "solution": {
+        "rationale": [
+          "Before accepting an engagement, the CPA has not yet obtained confidential information about the prospective client, so Confidentiality is least likely to be threatened."
+        ],
+        "layman": "You can't spill a client's secrets before you even have them!",
+        "steps": [
+          "Assess each principle at acceptance: Integrity (client honesty), Competence (can we do the job?), Behavior (reputation risk) are all immediately relevant; Confidentiality is least threatened."
+        ],
+        "traps": [
+          "Picking Integrity or Competence, which are the top two risks in client acceptance."
+        ],
+        "tips": [
+          "Acceptance threats are mainly Integrity, Competence, and Professional Behavior."
+        ],
+        "why": {
+          "A": "Directly threatened if the client has poor integrity.",
+          "C": "Directly threatened if the team lacks skills/resources.",
+          "D": "Directly threatened if accepting a questionable client discredits the profession."
+        }
+      }
+    },
+    {
+      "id": "at-coe01-q15",
+      "topic": "Conceptual framework procedures",
+      "q": "Which of the following is not among the specified procedures in the conceptual framework in Part A of the Code of Ethics for Professional Accountants?",
+      "choices": {
+        "A": "Identify threats to compliance with the fundamental principles",
+        "B": "Evaluate the threats identified",
+        "C": "Use the third-party test",
+        "D": "Address the threats by eliminating or reducing them to an acceptable level"
+      },
+      "answer": "C",
+      "solution": {
+        "rationale": [
+          "The conceptual framework specifies three steps: (1) Identify threats, (2) Evaluate the threats identified, and (3) Address the threats by eliminating or reducing them to an acceptable level. Using the reasonable and informed third-party test is a tool/criterion used within evaluating threats, not listed as a separate standalone procedure."
+        ],
+        "layman": "The 3 steps are **Identify → Evaluate → Address**. The third-party test is just how you define \"acceptable level.\"",
+        "steps": [
+          "Recall the 3-step conceptual framework: Identify, Evaluate, Address."
+        ],
+        "traps": [
+          "Thinking the third-party test is its own separate step alongside the three main procedures."
+        ],
+        "tips": [
+          "Conceptual framework = I-E-A (Identify, Evaluate, Address)."
+        ],
+        "why": {
+          "A": "Step 1 of the conceptual framework.",
+          "B": "Step 2 of the conceptual framework.",
+          "D": "Step 3 of the conceptual framework."
+        }
+      }
+    },
+    {
+      "id": "at-coe01-q16",
+      "topic": "Acceptable level & third-party test",
+      "q": "Which of the following is/are true?\nStatement 1: When the professional accountant identifies a threat to compliance with the fundamental principles, the accountant shall evaluate whether such a threat is at an acceptable level.\nStatement 2: An acceptable level is a level at which a professional accountant using the reasonable and informed third party test would likely conclude that the accountant complies with the fundamental principles.",
+      "choices": {
+        "A": "I only",
+        "B": "II only",
+        "C": "Both I and II",
+        "D": "Neither I nor II"
+      },
+      "answer": "C",
+      "solution": {
+        "rationale": [
+          "Both statements accurately quote the Code's conceptual framework: identified threats must be evaluated against the acceptable level, which is defined using the reasonable and informed third-party test."
+        ],
+        "layman": "Both statements are textbook definitions straight out of the Code.",
+        "steps": [
+          "Statement 1: True.",
+          "Statement 2: True."
+        ],
+        "traps": [
+          "Second-guessing exact Code definitions."
+        ],
+        "tips": [
+          "Acceptable level = passes the reasonable and informed third-party test."
+        ],
+        "why": {
+          "A": "Statement 2 is also true.",
+          "B": "Statement 1 is also true.",
+          "D": "Both are true."
+        }
+      }
+    },
+    {
+      "id": "at-coe01-q17",
+      "topic": "Self-review threat definition",
+      "q": "Occurs when any product or judgment of a previous assurance engagement or non-assurance engagement needs to be re-evaluated in reaching conclusions on the assurance engagement or when a member of the assurance team was previously a director or officer of the assurance client, or was an employee in a position to exert direct and significant influence over the subject matter of the assurance engagement.",
+      "choices": {
+        "A": "Self-interest threat",
+        "B": "Self-review threat",
+        "C": "Advocacy threat",
+        "D": "Familiarity threat"
+      },
+      "answer": "B",
+      "solution": {
+        "rationale": [
+          "Re-evaluating a previous judgment/work product or auditing work done while previously employed as a director/officer/key employee of the client is the classic definition of a self-review threat."
+        ],
+        "layman": "Checking your own homework (or your old job's homework) = **self-review threat**.",
+        "steps": [
+          "Match \"re-evaluated\" and \"previously a director or officer\" → Self-review threat."
+        ],
+        "traps": [
+          "Confusing with familiarity threat (long/close relationships)."
+        ],
+        "tips": [
+          "Grading your own work = Self-review."
+        ],
+        "why": {
+          "A": "Involves financial or other personal interests.",
+          "C": "Involves promoting a client's position.",
+          "D": "Involves becoming too sympathetic due to long/close relationships."
+        }
+      }
+    },
+    {
+      "id": "at-coe01-q18",
+      "topic": "Self-interest vs. self-review threats",
+      "q": "Examples of circumstances that may create self-interest threat include all of the following, except:",
+      "choices": {
+        "A": "A direct financial interest or material indirect financial interest in an assurance client",
+        "B": "A loan or guarantee to or from an assurance client or any of its directors or officers",
+        "C": "Undue dependence on total fees from an assurance client",
+        "D": "Performing services for an assurance client that directly affect the subject matter of the assurance engagement"
+      },
+      "answer": "D",
+      "solution": {
+        "rationale": [
+          "Performing services that directly affect the subject matter of the assurance engagement creates a **self-review threat** (you end up auditing your own work), not a self-interest threat."
+        ],
+        "layman": "Financial interest, loans, and fee dependence are all about money (self-interest). Affecting the subject matter you're about to audit is **self-review**.",
+        "steps": [
+          "Group A, B, C as money/financial self-interest threats.",
+          "Identify D as a self-review threat."
+        ],
+        "traps": [
+          "None—clear distinction between money/incentives and reviewing own work."
+        ],
+        "tips": [
+          "Money/fees/loans = Self-interest. Affecting subject matter = Self-review."
+        ],
+        "why": {
+          "A": "Classic self-interest threat.",
+          "B": "Classic self-interest threat.",
+          "C": "Classic self-interest threat."
+        }
+      }
+    },
+    {
+      "id": "at-coe01-q19",
+      "topic": "Former team member joining client",
+      "q": "A director, an officer or an employee of the assurance client in a position to exert direct and significant influence over the subject matter of the assurance engagement has been a member of the assurance team or partner of the firm. This situation least likely creates:",
+      "choices": {
+        "A": "Self-interest threat",
+        "B": "Intimidation threat",
+        "C": "Advocacy threat",
+        "D": "Familiarity threat"
+      },
+      "answer": "C",
+      "solution": {
+        "rationale": [
+          "An advocacy threat occurs when an accountant promotes a client's position or opinion (e.g., promoting client shares or acting as a legal advocate). A former partner/team member joining the client does not automatically cause the firm to advocate for the client."
+        ],
+        "layman": "An ex-auditor working at the client creates familiarity, self-interest, or intimidation—not advocacy (promoting the client).",
+        "steps": [
+          "Assess each threat: Familiarity (close ties), Self-interest (potential job offers), Intimidation (ex-boss pressure) are plausible.",
+          "Advocacy is least likely."
+        ],
+        "traps": [
+          "Confusing familiarity with advocacy."
+        ],
+        "tips": [
+          "Advocacy = promoting/defending the client's position."
+        ],
+        "why": {
+          "A": "Can create self-interest (e.g., remaining ties/financial interests).",
+          "B": "Can create intimidation (former senior partner pressuring junior team).",
+          "D": "Directly creates familiarity threat."
+        }
+      }
+    },
+    {
+      "id": "at-coe01-q20",
+      "topic": "Familiarity vs. advocacy threats",
+      "q": "Examples of circumstances that may create familiarity threat least likely include:",
+      "choices": {
+        "A": "A member of the assurance team having an immediate family member or close family member who is a director or officer of the assurance client.",
+        "B": "A member of the assurance team having an immediate family member or close family member who, as an employee of the assurance client, is in a position to exert direct and significant influence over the subject matter of the assurance engagement.",
+        "C": "A former partner of the firm being a director, officer of the assurance client, or an employee in a position to exert direct and significant influence over the subject matter of the assurance engagement.",
+        "D": "Dealing in, or being a promoter of, shares or other securities in an assurance client."
+      },
+      "answer": "D",
+      "solution": {
+        "rationale": [
+          "Dealing in or promoting a client's shares or securities creates an **advocacy threat**, not a familiarity threat."
+        ],
+        "layman": "Family ties and ex-partners are about being too close (familiarity). Promoting the client's stock is **advocacy**.",
+        "steps": [
+          "A, B, C all involve family/former colleague relationships → Familiarity.",
+          "D involves promoting shares → Advocacy."
+        ],
+        "traps": [
+          "None—classic textbook pairing."
+        ],
+        "tips": [
+          "Promoting shares = Advocacy threat."
+        ],
+        "why": {
+          "A": "Classic familiarity threat.",
+          "B": "Classic familiarity threat.",
+          "C": "Classic familiarity threat."
+        }
+      }
+    },
+    {
+      "id": "at-coe01-q21",
+      "topic": "Intimidation threat",
+      "q": "Which of the following circumstances will most likely create an intimidation threat?",
+      "choices": {
+        "A": "A professional accountant being offered a gift or special treatment from a supplier of the employing organization.",
+        "B": "A professional accountant determining the appropriate accounting treatment for a business combination after performing the feasibility study supporting the purchase decision.",
+        "C": "A professional accountant being responsible for the financial reporting of the employing organization when an immediate or close family member employed by the organization makes decisions that affect the financial reporting of the organization.",
+        "D": "An individual attempting to influence the decision-making process of the professional accountant, for example with regard to the awarding of contracts or the application of an accounting principle."
+      },
+      "answer": "D",
+      "solution": {
+        "rationale": [
+          "An intimidation threat occurs when a CPA is deterred from acting objectively because of actual or perceived pressures, including attempts to exert undue influence over decision-making."
+        ],
+        "layman": "Someone pressuring or bullying you to change your accounting call = **intimidation threat**.",
+        "steps": [
+          "Match each scenario: A = Self-interest; B = Self-review; C = Familiarity; D = Intimidation."
+        ],
+        "traps": [
+          "Confusing intimidation with self-interest."
+        ],
+        "tips": [
+          "Pressure/undue influence = Intimidation threat."
+        ],
+        "why": {
+          "A": "Creates a self-interest threat.",
+          "B": "Creates a self-review threat.",
+          "C": "Creates a familiarity threat."
+        }
+      }
+    },
+    {
+      "id": "at-coe01-q22",
+      "topic": "Direct vs. indirect financial interest",
+      "q": "The primary factor that distinguishes a direct from an indirect financial interest is the:",
+      "choices": {
+        "A": "Materiality of the amount involved.",
+        "B": "Control over the investment decisions.",
+        "C": "Risk associated with such investment.",
+        "D": "Relationship between the investor and investee."
+      },
+      "answer": "B",
+      "solution": {
+        "rationale": [
+          "Under the Code, a direct financial interest is owned directly OR beneficially through an intermediary over which the individual/entity has **control** (or ability to influence investment decisions). An indirect financial interest is held through an intermediary (like a mutual fund) over which there is **no control**."
+        ],
+        "layman": "Can you pick what gets bought or sold? If yes = **direct**. If someone else controls the fund = **indirect**.",
+        "steps": [
+          "Recall the Code's distinguishing factor: Control over investment decisions."
+        ],
+        "traps": [
+          "Picking materiality (A) — materiality matters for evaluating indirect interests, not defining direct vs. indirect."
+        ],
+        "tips": [
+          "Direct vs. Indirect = Control over investment decisions."
+        ],
+        "why": {
+          "A": "Does not define whether an interest is direct or indirect.",
+          "C": "Unrelated to the classification.",
+          "D": "Not the defining criterion under the Code."
+        }
+      }
+    },
+    {
+      "id": "at-coe01-q23",
+      "topic": "Confirmation bias",
+      "q": "Which of the following pertains to confirmation bias?",
+      "choices": {
+        "A": "A tendency to use an initial piece of information as an anchor against which subsequent information is inadequately assessed",
+        "B": "A tendency to favor output generated from automated systems, even when human reasoning or contradictory information raises questions as to whether such output is reliable or fit for purpose",
+        "C": "A tendency to place more weight on events or experiences that immediately come to mind or are readily available than on those that are not",
+        "D": "A tendency to place more weight on information that corroborates an existing belief than information that contradicts or casts doubt on that belief"
+      },
+      "answer": "D",
+      "solution": {
+        "rationale": [
+          "Confirmation bias is the tendency to give more weight to evidence that confirms or corroborates an existing belief while discounting evidence that contradicts it."
+        ],
+        "layman": "Only listening to info that proves you right = **confirmation bias**.",
+        "steps": [
+          "Match each bias: A = Anchoring; B = Automation; C = Availability; D = Confirmation."
+        ],
+        "traps": [
+          "Mixing up the four common IESBA cognitive biases."
+        ],
+        "tips": [
+          "Corroborates existing belief = Confirmation bias."
+        ],
+        "why": {
+          "A": "Describes anchoring bias.",
+          "B": "Describes automation bias.",
+          "C": "Describes availability bias."
+        }
+      }
+    },
+    {
+      "id": "at-coe01-q24",
+      "topic": "Responding to materially misleading FS",
+      "q": "A CPA employed as the chief accountant of a manufacturing company discovers that management intentionally excluded certain liabilities from the financial statements to improve the company's reported financial position. The CFO instructs the CPA to proceed with the financial statements, arguing that the omission will be corrected in the following reporting period. The CPA believes that the omission is material. Which of the following is the most appropriate action for the CPA?",
+      "choices": {
+        "A": "Proceed with the financial statements but disclose the matter privately to the company's shareholders.",
+        "B": "Accept management's position provided that the omitted liabilities are recognized in the subsequent reporting period.",
+        "C": "Follow management's instructions because the CFO has ultimate responsibility for the preparation of financial statements.",
+        "D": "Refuse to be knowingly associated with financial information that contains a materially false or misleading statement and take appropriate steps to address the matter."
+      },
+      "answer": "D",
+      "solution": {
+        "rationale": [
+          "Integrity strictly prohibits a CPA from knowingly being associated with financial information that contains a materially false or misleading statement or omits required information. Following a boss's instructions does not excuse violating integrity."
+        ],
+        "layman": "Even if the CFO tells you to do it, you can't sign off on fake or incomplete financials—refuse and escalate appropriately.",
+        "steps": [
+          "Recognize material omission → materially misleading FS.",
+          "Apply Integrity principle: refuse association and take appropriate steps to address."
+        ],
+        "traps": [
+          "Deferring to the CFO's authority (C) or waiting until next period (B)."
+        ],
+        "tips": [
+          "Material omission ≠ okay to fix next year."
+        ],
+        "why": {
+          "A": "Still knowingly associates with misleading financial statements.",
+          "B": "Does not excuse materially misstating the current period.",
+          "C": "Authority of the CFO does not override the CPA's ethical duty."
+        }
+      }
+    },
+    {
+      "id": "at-coe01-q25",
+      "topic": "Professional competence & due care",
+      "q": "A CPA is assigned by his employer to prepare a complex valuation of a financial instrument involving sophisticated derivative arrangements. The CPA has extensive experience in financial accounting but has never handled derivative valuations. Despite having access to specialists within the organization, the CPA decides to prepare the valuation independently without obtaining additional training or assistance. The resulting valuation contains significant errors. Which statement best describes the CPA's failure?",
+      "choices": {
+        "A": "The CPA violated integrity because he knowingly prepared financial information containing significant errors.",
+        "B": "The CPA violated objectivity because his lack of experience necessarily compromised his professional judgment.",
+        "C": "The CPA violated confidentiality because he failed to consult another professional before completing the assignment.",
+        "D": "The CPA violated professional competence and due care because he failed to maintain the necessary professional knowledge and skill and did not act diligently in performing the assignment."
+      },
+      "answer": "D",
+      "solution": {
+        "rationale": [
+          "Professional competence and due care requires CPAs to recognize the limits of their expertise, maintain necessary knowledge and skill, and obtain training, consultation, or specialist assistance when needed. Performing a complex derivative valuation without training or assistance violates this principle."
+        ],
+        "layman": "You don't have to know everything—but if you're out of your depth and don't ask a specialist for help, that's a breach of **professional competence and due care**.",
+        "steps": [
+          "Identify lack of expertise + failure to consult available specialists → significant errors.",
+          "Match to Professional Competence and Due Care."
+        ],
+        "traps": [
+          "Picking Integrity (no intent to deceive is stated)."
+        ],
+        "tips": [
+          "Know your limits—consult specialists when needed."
+        ],
+        "why": {
+          "A": "No evidence of intentional deceit or dishonesty.",
+          "B": "No bias, conflict of interest, or undue influence occurred.",
+          "C": "Confidentiality involves unauthorized disclosure, not failure to consult."
+        }
+      }
+    }
+  ]
+}

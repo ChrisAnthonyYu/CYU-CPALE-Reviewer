@@ -1,0 +1,4151 @@
+{
+ "title": "RFBT – Obligations: General Provisions & Extinguishment",
+ "source": "PhilCPA",
+ "questions": [
+  {
+   "id": "RFBT_081",
+   "topic": "Payment by Cession - Extinguishment Extent",
+   "q": "81. In payment by cession, the obligation is extinguished:",
+   "choices": {
+    "A": "to the extent of the value of the properties ceded.",
+    "B": "to the extent of the net proceeds of the sale of the properties ceded.",
+    "C": "totally, regardless of the net proceeds of the sale.",
+    "D": "to the extent agreed upon by the parties."
+   },
+   "answer": "B",
+   "solution": {
+    "rationale": [
+     "Under Article 1255 of the Civil Code, payment by cession (assignment of property) only releases the debtor from responsibility up to the net proceeds of the thing assigned, unless there is a stipulation to the contrary.",
+     "Turning over assets to creditors for auction does not automatically discharge the entire debt; only the actual net cash realized after selling the properties reduces the obligation."
+    ],
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Options",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "to the extent of the value of the properties ceded.",
+       "amt": "Incorrect",
+       "how": "Debt is not extinguished by estimated property value, but by actual net cash recovered after sale."
+      },
+      {
+       "kind": "line",
+       "label": "to the extent of the net proceeds of the sale of the properties ceded.",
+       "amt": "Correct",
+       "how": "Art. 1255 explicit rule: Cession releases the debtor only up to the net proceeds from selling the assets."
+      },
+      {
+       "kind": "line",
+       "label": "totally, regardless of the net proceeds of the sale.",
+       "amt": "Incorrect",
+       "how": "This describes dacion en pago, not payment by cession."
+      },
+      {
+       "kind": "line",
+       "label": "to the extent agreed upon by the parties.",
+       "amt": "Incorrect",
+       "how": "The default statutory rule under Art. 1255 is the net proceeds of sale unless otherwise stipulated."
+      }
+     ]
+    },
+    "steps": [
+     "Apply Civil Code Art. 1255: Payment by cession releases the debtor from responsibility only to the extent of the net proceeds of the properties assigned, absent contrary stipulation."
+    ],
+    "layman": "Payment by cession wipes out your debt only up to the actual net cash generated from selling the surrendered properties, leaving any unpaid balance still owed.",
+    "why": {
+     "A": "Appraised or estimated value of ceded property is irrelevant if the auction yields less.",
+     "C": "Total extinguishment of debt via direct property transfer characterizes dacion en pago, not cession.",
+     "D": "While parties may stipulate otherwise, the default legal rule under Art. 1255 is the net proceeds of the sale."
+    },
+    "traps": [
+     "Do not confuse Dacion en Pago (full payment via direct transfer of ownership) with Payment by Cession (partial discharge up to net auction sale proceeds)."
+    ],
+    "tips": [
+     "Cession = Extinguishes debt UP TO NET SALE PROCEEDS ONLY (Art. 1255).",
+     "Dacion en Pago = Extinguishes debt FULLY (unless stipulated otherwise)."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_082",
+   "topic": "Dacion en Pago vs Payment by Cession",
+   "q": "82. Which of the following is a distinction between dacion en pago and payment by cession?",
+   "choices": {
+    "A": "In dacion en pago, there is a plurality of creditors; in payment by cession, there is only one creditor.",
+    "B": "In dacion en pago, the debtor must be insolvent; in payment by cession, insolvency of the debtor is not required.",
+    "C": "In dacion en pago, the creditors become owners of the property; in payment by cession, the creditors do not become owners.",
+    "D": "In dacion en pago, all properties of the debtor are affected; in payment by cession, specific property is affected."
+   },
+   "answer": "C",
+   "solution": {
+    "rationale": [
+     "In dacion en pago (Art. 1245), the debtor alienates and transfers ownership of a specific property to a creditor as an accepted equivalent of monetary performance, governed by the Law on Sales.",
+     "In payment by cession (Art. 1255), an insolvent debtor assigns all non-exempt properties to multiple creditors so they may sell the assets and apply the proceeds to their credits; creditors do NOT acquire ownership, only authority to sell."
+    ],
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Options",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "In dacion en pago, there is a plurality of creditors; in payment by cession, there is only one creditor.",
+       "amt": "Incorrect",
+       "how": "Reversed: Payment by cession requires plurality of creditors; dacion en pago requires only one creditor."
+      },
+      {
+       "kind": "line",
+       "label": "In dacion en pago, the debtor must be insolvent; in payment by cession, insolvency of the debtor is not required.",
+       "amt": "Incorrect",
+       "how": "Reversed: Payment by cession requires insolvency of the debtor; dacion en pago does not."
+      },
+      {
+       "kind": "line",
+       "label": "In dacion en pago, the creditors become owners of the property; in payment by cession, the creditors do not become owners.",
+       "amt": "Correct",
+       "how": "True distinction: Dacion en pago transfers title/ownership to the creditor; cession grants only the mandate/authority to sell."
+      },
+      {
+       "kind": "line",
+       "label": "In dacion en pago, all properties of the debtor are affected; in payment by cession, specific property is affected.",
+       "amt": "Incorrect",
+       "how": "Reversed: Cession affects all non-exempt properties of the debtor; dacion affects specific property."
+      }
+     ]
+    },
+    "steps": [
+     "Compare dacion en pago (Art. 1245) and payment by cession (Art. 1255) across number of creditors, solvency requirement, property scope, and transfer of ownership."
+    ],
+    "layman": "In dacion en pago, the creditor becomes the new owner of the property; in payment by cession, creditors only act like liquidators with authority to sell your assets.",
+    "why": {
+     "A": "States the creditor count backwards—cession involves multiple creditors while dacion involves one creditor.",
+     "B": "States the insolvency requirement backwards—insolvency is mandatory for cession, not dacion.",
+     "D": "States the property coverage backwards—cession covers all non-exempt assets while dacion involves a specific item."
+    },
+    "traps": [
+     "Always check who gets ownership: Dacion = Ownership transferred; Cession = Power to sell only."
+    ],
+    "tips": [
+     "Dacion: 1 Creditor, Solvent/Insolvent, Specific item, Transfers OWNERSHIP.",
+     "Cession: Multiple Creditors, Insolvent, All non-exempt items, Power to SELL only."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_083",
+   "topic": "Solutio Indebiti - Requisites",
+   "q": "83. Which of the following is not a requisite of solutio indebiti?",
+   "choices": {
+    "A": "There is no right to receive the thing delivered.",
+    "B": "The delivery was made through mistake.",
+    "C": "The obligation is subject to a suspensive condition.",
+    "D": "Something has been received when there was no right to demand it."
+   },
+   "answer": "C",
+   "solution": {
+    "rationale": [
+     "Under Article 2154 of the Civil Code, the quasi-contract of solutio indebiti (undue payment) requires two essential elements: (1) something is received when there was no right to demand it, and (2) the thing was unduly delivered through mistake.",
+     "Solutio indebiti presupposes the complete absence of a legal tie or right to demand; obligations subject to a suspensive condition are governed by conditional obligation rules (Art. 1188), not solutio indebiti."
+    ],
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Options",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "There is no right to receive the thing delivered.",
+       "amt": "Incorrect",
+       "how": "Essential requisite of solutio indebiti under Art. 2154."
+      },
+      {
+       "kind": "line",
+       "label": "The delivery was made through mistake.",
+       "amt": "Incorrect",
+       "how": "Essential requisite of solutio indebiti under Art. 2154."
+      },
+      {
+       "kind": "line",
+       "label": "The obligation is subject to a suspensive condition.",
+       "amt": "Correct",
+       "how": "NOT a requisite: Solutio indebiti requires NO existing legal obligation at all, not a conditional obligation."
+      },
+      {
+       "kind": "line",
+       "label": "Something has been received when there was no right to demand it.",
+       "amt": "Incorrect",
+       "how": "Essential requisite of solutio indebiti under Art. 2154."
+      }
+     ]
+    },
+    "steps": [
+     "Verify the two statutory requisites of solutio indebiti under Civil Code Art. 2154: receipt without right to demand and delivery by mistake.",
+     "Eliminate the three statutory elements to identify that a suspensive condition is not a requisite."
+    ],
+    "layman": "Solutio indebiti is simply payment made by mistake when no debt exists at all—it does not require a conditional contract.",
+    "why": {
+     "A": "Lack of right to receive is an essential element under Art. 2154.",
+     "B": "Delivery made through mistake is an essential element under Art. 2154.",
+     "D": "Receiving something when there was no right to demand it is an essential element under Art. 2154."
+    },
+    "traps": [
+     "Payment made before a suspensive condition happens (with knowledge of the condition) is governed by Art. 1188, not solutio indebiti."
+    ],
+    "tips": [
+     "Solutio Indebiti elements: 1. No right to receive/demand, 2. Delivery by MISTAKE (Art. 2154)."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_084",
+   "topic": "Alternative Obligations - Loss of All Things (Debtor Choice)",
+   "q": "84. D is obliged to give C a specific ring, a specific watch, or a specific bracelet. The choice belongs to D. Before D could communicate his choice to C, all three items were lost through D's fault in the following order: watch, ring, bracelet.\nWhich of the following statements is correct?",
+   "choices": {
+    "A": "The obligation of D is extinguished because all objects were lost.",
+    "B": "C may demand the value of the watch plus damages.",
+    "C": "C may demand the value of the bracelet plus damages.",
+    "D": "C may demand the value of any of the three items plus damages."
+   },
+   "answer": "C",
+   "solution": {
+    "rationale": [
+     "Under Article 1204 of the Civil Code, when the right of choice belongs to the debtor and all the things which are alternatively the object of the obligation have been lost through the debtor's fault, the creditor has a right to indemnity for damages.",
+     "The indemnity shall be fixed taking as a basis the value of the last thing which disappeared (here, the bracelet), plus damages, because once the watch and ring were lost, the bracelet became the sole remaining prestation due."
+    ],
+    "statement": {
+     "cols": [
+      "Item Lost",
+      "Order of Loss",
+      "Effect on Obligation (Art. 1204)"
+     ],
+     "title": "Debtor Choice Alternative Loss Sequence",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "Watch",
+       "amt": "1st",
+       "how": "D can still fulfill via ring or bracelet."
+      },
+      {
+       "kind": "line",
+       "label": "Ring",
+       "amt": "2nd",
+       "how": "D can still fulfill via bracelet (obligation narrowed to simple)."
+      },
+      {
+       "kind": "total",
+       "label": "Bracelet",
+       "amt": "3rd (LAST)",
+       "how": "All objects destroyed; indemnity based on LAST item lost + damages."
+      }
+     ]
+    },
+    "steps": [
+     "Identify who holds the right of choice: Debtor (D).",
+     "Track the chronological order of loss through D's fault: 1st Watch, 2nd Ring, 3rd (Last) Bracelet.",
+     "Apply Civil Code Art. 1204: Indemnity is based on the value of the LAST item lost (bracelet) plus damages."
+    ],
+    "layman": "When the debtor holds the choice and destroys all options by fault, damages are based on the last item standing before performance became impossible.",
+    "why": {
+     "A": "Loss through the debtor's fault creates liability for indemnity and damages rather than extinguishing the obligation.",
+     "B": "The watch was the first item lost, not the last item lost.",
+     "D": "Demanding the value of any lost item applies only when the right of choice was granted to the creditor (Art. 1205)."
+    },
+    "traps": [
+     "Debtor Choice + All Lost by Fault = Value of LAST item lost + damages (Art. 1204).",
+     "Creditor Choice + Lost by Fault = Value of ANY item creditor chooses + damages (Art. 1205)."
+    ],
+    "tips": [
+     "Debtor Choice & all lost by fault: Basis of damages = LAST item lost."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_085",
+   "topic": "Novation - Real / Objective Novation",
+   "q": "85. Novation may take place by changing the object or principal conditions. This novation is known as:",
+   "choices": {
+    "A": "personal novation.",
+    "B": "real novation.",
+    "C": "mixed novation.",
+    "D": "legal novation."
+   },
+   "answer": "B",
+   "solution": {
+    "rationale": [
+     "Under Article 1291 of the Civil Code, obligations may be modified by: (1) changing their object or principal conditions, (2) substituting the person of the debtor, or (3) subrogating a third person in the rights of the creditor.",
+     "Modifying the object (prestation) or principal conditions of an obligation is legally termed real or objective novation."
+    ],
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Options",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "personal novation.",
+       "amt": "Incorrect",
+       "how": "Refers to substituting the debtor or subrogating a new creditor."
+      },
+      {
+       "kind": "line",
+       "label": "real novation.",
+       "amt": "Correct",
+       "how": "Statutory classification for objective novation (changing object or principal conditions under Art. 1291[1])."
+      },
+      {
+       "kind": "line",
+       "label": "mixed novation.",
+       "amt": "Incorrect",
+       "how": "Refers to changing both the object/principal conditions AND the parties."
+      },
+      {
+       "kind": "line",
+       "label": "legal novation.",
+       "amt": "Incorrect",
+       "how": "Refers to novation taking place by operation of law rather than agreement."
+      }
+     ]
+    },
+    "steps": [
+     "Classify novation under Civil Code Art. 1291(1): Changing the object or principal conditions is real (objective) novation."
+    ],
+    "layman": "Real (objective) novation changes the 'thing' (object) or main terms of the obligation rather than the people involved.",
+    "why": {
+     "A": "Personal novation involves changing the debtor (expromision/delegacion) or creditor (subrogation).",
+     "C": "Mixed novation combines both real and personal changes simultaneously.",
+     "D": "Legal novation classifies novation by its origin (operation of law), not by what element was changed."
+    },
+    "traps": [
+     "Real = Object/Thing changed (from Latin res).",
+     "Personal = People/Parties changed."
+    ],
+    "tips": [
+     "Real (Objective) Novation = Changing the OBJECT or principal conditions."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_086",
+   "topic": "Novation - Requisites of Implied Novation",
+   "q": "86. In order that an obligation may be impliedly novated, it is necessary that:",
+   "choices": {
+    "A": "The old and new obligations be incompatible with each other on every point.",
+    "B": "The parties expressly declare that they are novating the old obligation.",
+    "C": "The new obligation be lighter than the old obligation.",
+    "D": "The old obligation be voidable."
+   },
+   "answer": "A",
+   "solution": {
+    "rationale": [
+     "Under Article 1292 of the Civil Code, in order that an obligation may be extinguished by another which substitutes the same, it is imperative that it be so declared in unequivocal terms (express novation), or that the old and the new obligations be on every point incompatible with each other (implied novation).",
+     "Because novation is never presumed, implied novation requires absolute incompatibility so that the old and new obligations cannot stand together."
+    ],
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Options",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "The old and new obligations be incompatible with each other on every point.",
+       "amt": "Correct",
+       "how": "Art. 1292: Implied novation requires total incompatibility between old and new contracts."
+      },
+      {
+       "kind": "line",
+       "label": "The parties expressly declare that they are novating the old obligation.",
+       "amt": "Incorrect",
+       "how": "This describes express novation, not implied novation."
+      },
+      {
+       "kind": "line",
+       "label": "The new obligation be lighter than the old obligation.",
+       "amt": "Incorrect",
+       "how": "Making terms lighter (e.g., extending maturity or lowering interest) is mere modification, not novation."
+      },
+      {
+       "kind": "line",
+       "label": "The old obligation be voidable.",
+       "amt": "Incorrect",
+       "how": "Irrelevant to the requisite of implied novation."
+      }
+     ]
+    },
+    "steps": [
+     "Apply Civil Code Art. 1292: Implied novation occurs only when the old and new obligations are incompatible with each other on every point."
+    ],
+    "layman": "Without an explicit cancellation clause, a new agreement cancels an old one only if the two deals cannot possibly coexist together.",
+    "why": {
+     "B": "Unequivocal declaration defines express novation rather than implied novation.",
+     "C": "Reducing the burden or extending payment terms merely modifies the existing obligation without extinguishing it.",
+     "D": "A voidable obligation can be novated, but voidability is not a requirement for implied novation."
+    },
+    "traps": [
+     "Slight modifications in payment dates, installment schedules, or amounts do NOT create implied novation; total incompatibility on every point is mandatory."
+    ],
+    "tips": [
+     "Implied novation requirement: Total incompatibility on every point (Art. 1292)."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_087",
+   "topic": "Transmissibility of Loan Obligations",
+   "q": "87. D borrowed P100,000.00 from C payable in 12 monthly installments. Before paying any installment, D died.\nWhich of the following statements is correct?",
+   "choices": {
+    "A": "The obligation to pay the loan is extinguished because D's death terminated his personal liability.",
+    "B": "C can collect the loan from the estate of D.",
+    "C": "C can collect the loan directly from the heirs of D using their own personal money.",
+    "D": "C can no longer collect because debt dies with the debtor."
+   },
+   "answer": "B",
+   "solution": {
+    "rationale": [
+     "Under Articles 1178 and 1311 of the Civil Code, monetary obligations arising from loans are not purely personal (intuitu personae) and are transmissible; they are not extinguished by the debtor's death.",
+     "Upon the debtor's death, monetary claims are satisfied out of the deceased debtor's estate prior to the distribution of net inheritance to heirs, and heirs are never personally liable beyond the value of the property they inherit."
+    ],
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Options",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "The obligation to pay the loan is extinguished because D's death terminated his personal liability.",
+       "amt": "Incorrect",
+       "how": "Monetary debts are transmissible property liabilities; death does not extinguish debt."
+      },
+      {
+       "kind": "line",
+       "label": "C can collect the loan from the estate of D.",
+       "amt": "Correct",
+       "how": "Art. 1178, 1311 & Rules of Court: Monetary debts of the deceased are paid out of estate assets before distribution to heirs."
+      },
+      {
+       "kind": "line",
+       "label": "C can collect the loan directly from the heirs of D using their own personal money.",
+       "amt": "Incorrect",
+       "how": "Heirs are NOT personally liable beyond the value of inherited estate assets (Art. 1311)."
+      },
+      {
+       "kind": "line",
+       "label": "C can no longer collect because debt dies with the debtor.",
+       "amt": "Incorrect",
+       "how": "False legal principle; monetary debt survives the debtor and attaches to the estate."
+      }
+     ]
+    },
+    "steps": [
+     "Apply Civil Code Art. 1178 and 1311: A monetary loan is transmissible upon death and is collectible as a claim against the deceased debtor's estate."
+    ],
+    "layman": "Debts do not die with the debtor, but creditors must collect from the deceased's estate—heirs do not pay out of their own personal pockets.",
+    "why": {
+     "A": "Only purely personal obligations (intuitu personae) are extinguished by death, not ordinary monetary loans.",
+     "C": "Heirs' liability for decedent's debts is strictly limited to the value of the inheritance received.",
+     "D": "Contradicts the transmissibility rule under Art. 1178 and 1311."
+    },
+    "traps": [
+     "Heirs inherit net assets, not personal liability for excess debts. Claims must be filed against the ESTATE first."
+    ],
+    "tips": [
+     "Debtor dies = Monetary debt collected from ESTATE (not heirs' personal pockets)."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_088",
+   "topic": "Legal Compensation - Past vs Future Support",
+   "q": "88. A owes B P10,000.00 representing past arrears in support. B owes A P10,000.00 representing a business loan. Both debts are due.\nWhich of the following statements is correct?",
+   "choices": {
+    "A": "Legal compensation takes place and both debts are extinguished.",
+    "B": "Legal compensation cannot take place because support can never be compensated.",
+    "C": "Only A can claim compensation.",
+    "D": "Only B can claim compensation."
+   },
+   "answer": "A",
+   "solution": {
+    "rationale": [
+     "Under Article 1287 of the Civil Code, compensation cannot be set up against a creditor who has a claim for future support due by gratuitous title, because future support is essential for daily subsistence.",
+     "However, support in arrears (past due support) has already accrued into an ordinary monetary obligation; thus, legal compensation operates automatically under Article 1290 to extinguish both due debts."
+    ],
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Options",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "Legal compensation takes place and both debts are extinguished.",
+       "amt": "Correct",
+       "how": "Art. 1287 bars compensation of FUTURE support; PAST arrears in support are ordinary monetary debts and CAN be legally compensated."
+      },
+      {
+       "kind": "line",
+       "label": "Legal compensation cannot take place because support can never be compensated.",
+       "amt": "Incorrect",
+       "how": "The statutory prohibition applies strictly to FUTURE support, not past arrears."
+      },
+      {
+       "kind": "line",
+       "label": "Only A can claim compensation.",
+       "amt": "Incorrect",
+       "how": "Legal compensation operates automatically by operation of law under Art. 1290 without needing either party's claim."
+      },
+      {
+       "kind": "line",
+       "label": "Only B can claim compensation.",
+       "amt": "Incorrect",
+       "how": "Legal compensation takes effect automatically by operation of law for both parties."
+      }
+     ]
+    },
+    "steps": [
+     "Distinguish future support (non-compensable under Art. 1287) from past arrears in support (ordinary due monetary debt).",
+     "Apply Art. 1290: Because both debts are due, liquidated, and compensable, legal compensation extinguishes both debts automatically."
+    ],
+    "layman": "Future support cannot be offset because a person needs it to live, but past unpaid support is just an ordinary money debt that can be automatically offset against a loan.",
+    "why": {
+     "B": "Overstates the prohibition in Art. 1287, which protects only future support.",
+     "C": "Legal compensation takes place ipso jure (by operation of law) rather than at the sole option of one party.",
+     "D": "Legal compensation takes place ipso jure without requiring B to invoke it."
+    },
+    "traps": [
+     "FUTURE support = Compensation PROHIBITED (Art. 1287).",
+     "PAST support (arrears) = Compensation ALLOWED!"
+    ],
+    "tips": [
+     "Future support = No legal compensation.",
+     "Past support (arrears) = Legal compensation ALLOWED."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_089",
+   "topic": "Pure vs Conditional - Immediate Demandability",
+   "q": "89. The following obligations are demandable at once, except:",
+   "choices": {
+    "A": "pure obligation.",
+    "B": "obligation with a resolutory condition.",
+    "C": "obligation with a resolutory period.",
+    "D": "obligation with a suspensive condition."
+   },
+   "answer": "D",
+   "solution": {
+    "rationale": [
+     "Under Articles 1179 and 1193 of the Civil Code, pure obligations, obligations with a resolutory condition, and obligations with a resolutory period (in diem) are immediately demandable upon creation.",
+     "An obligation with a suspensive condition (Art. 1181) is NOT immediately demandable because the acquisition of rights and demandability are suspended until the future and uncertain event occurs."
+    ],
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Options",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "pure obligation.",
+       "amt": "Incorrect",
+       "how": "Demandable at once under Art. 1179."
+      },
+      {
+       "kind": "line",
+       "label": "obligation with a resolutory condition.",
+       "amt": "Incorrect",
+       "how": "Demandable at once under Art. 1179."
+      },
+      {
+       "kind": "line",
+       "label": "obligation with a resolutory period.",
+       "amt": "Incorrect",
+       "how": "Demandable at once under Art. 1193."
+      },
+      {
+       "kind": "line",
+       "label": "obligation with a suspensive condition.",
+       "amt": "Correct",
+       "how": "NOT demandable at once; demandability is suspended until the condition occurs (Art. 1181)."
+      }
+     ]
+    },
+    "steps": [
+     "Apply Civil Code Art. 1179, 1181, and 1193 to separate immediately demandable obligations (pure, resolutory condition, resolutory period) from suspended obligations (suspensive condition)."
+    ],
+    "layman": "Suspensive means put on hold—an obligation with a suspensive condition cannot be demanded until the condition actually happens.",
+    "why": {
+     "A": "Pure obligations have no condition or term and are demandable at once (Art. 1179).",
+     "B": "Obligations with a resolutory condition are demandable at once, subject to extinguishment upon happening of the condition (Art. 1179).",
+     "C": "Obligations with a resolutory period (in diem) are demandable at once until the period expires (Art. 1193)."
+    },
+    "traps": [
+     "Resolutory = Demandable NOW (ends later).",
+     "Suspensive = NOT demandable now (starts later)."
+    ],
+    "tips": [
+     "Demandable AT ONCE: Pure, Resolutory Condition, Resolutory Period.",
+     "NOT demandable at once: Suspensive Condition, Suspensive Period."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_090",
+   "topic": "Application of Payments - Silence of Both Parties",
+   "q": "90. D owes C P10,000.00 due on July 1 (unsecured); P10,000.00 due on July 5 (secured by a mortgage); P10,000.00 due on July 10 (bearing 12% interest); and P10,000.00 due on July 15 (secured by a pledge). On July 20, D pays C P10,000.00 without designating which debt is being paid, and C issues a receipt without making any application.\nThe payment of P10,000.00 shall be applied to:",
+   "choices": {
+    "A": "the debt due on July 1 because it is the oldest debt.",
+    "B": "the debt due on July 5 because it is secured by a mortgage.",
+    "C": "the debt due on July 10 because it is interest-bearing.",
+    "D": "proportionately to all four debts at P2,500.00 each."
+   },
+   "answer": "D",
+   "solution": {
+    "rationale": [
+     "Under Article 1254 of the Civil Code, when payment cannot be applied by debtor designation or creditor receipt, it is applied to the debt which is most onerous to the debtor among those due; if the debts due are of the same nature and burden, the payment shall be applied to all of them proportionately.",
+     "Secured debts (mortgage/pledge) and interest-bearing debts are treated as equally onerous under standard CPALE jurisprudence when comparing burdens without stated interest/penalty differentials; hence, the P10,000.00 payment is applied proportionately across all four debts (P10,000 ÷ 4 = P2,500.00 each)."
+    ],
+    "statement": {
+     "cols": [
+      "Debt Due Date",
+      "Burden / Feature",
+      "Application of P10,000"
+     ],
+     "title": "Application of Payment Analysis (Art. 1254)",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "July 1 (P10,000)",
+       "amt": "Unsecured",
+       "how": "P2,500.00"
+      },
+      {
+       "kind": "line",
+       "label": "July 5 (P10,000)",
+       "amt": "Secured by mortgage",
+       "how": "P2,500.00"
+      },
+      {
+       "kind": "line",
+       "label": "July 10 (P10,000)",
+       "amt": "12% interest-bearing",
+       "how": "P2,500.00"
+      },
+      {
+       "kind": "line",
+       "label": "July 15 (P10,000)",
+       "amt": "Secured by pledge",
+       "how": "P2,500.00"
+      },
+      {
+       "kind": "total",
+       "label": "Total Applied Proportionately",
+       "amt": "Equal P10,000 principal shares",
+       "how": "P10,000.00"
+      }
+     ]
+    },
+    "steps": [
+     {
+      "title": "Compute proportionate application across the four debts",
+      "lines": [
+       {
+        "label": "Total payment made by D",
+        "value": "P10,000"
+       },
+       {
+        "label": "Divide equally among 4 due debts of P10,000 each",
+        "value": "4",
+        "op": "÷"
+       }
+      ],
+      "result": {
+       "label": "Amount applied to each debt",
+       "value": "P2,500.00"
+      }
+     }
+    ],
+    "layman": "When neither party chooses which debt to pay and the due debts are treated as having equal burden, the law splits the payment proportionately across all of them.",
+    "why": {
+     "A": "Maturity date priority does not govern application of payments when debts are already due.",
+     "B": "Prioritizes mortgage over pledge and interest-bearing debts instead of applying proportionately under Art. 1254.",
+     "C": "Prioritizes interest-bearing debt over secured debts instead of applying proportionately under Art. 1254."
+    },
+    "traps": [
+     "When debts due are of the same nature and burden and neither party designated application, apply PROPORTIONATELY under Art. 1254."
+    ],
+    "tips": [
+     "Debts of equal burden + No application by parties = PROPORTIONATE application (Art. 1254)."
+    ],
+    "calc": [
+     "`10000 ÷ 4 =` gives 2,500."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_091",
+   "topic": "Legal Compensation - Commodatum Exception",
+   "q": "91. D borrowed a specific diamond ring from C for use in a party (commodatum). Later, C borrowed P20,000.00 from D. On due date of the loan, D refused to return the ring claiming legal compensation against C's loan.\nWhich of the following statements is correct?",
+   "choices": {
+    "A": "Legal compensation takes place, so D may keep the ring.",
+    "B": "Legal compensation cannot take place because one of the obligations arises from a commodatum.",
+    "C": "D may keep the ring until C pays the loan.",
+    "D": "C may claim legal compensation but not D."
+   },
+   "answer": "B",
+   "solution": {
+    "rationale": [
+     "Under Article 1287 of the Civil Code, compensation shall not be proper when one of the debts arises from a depositum or from the obligations of a depositary or of a bailee in commodatum.",
+     "Additionally, a bailee in commodatum cannot retain the thing loaned on the ground that the bailor owes him something (Art. 1944); D must return the diamond ring."
+    ],
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Options",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "Legal compensation takes place, so D may keep the ring.",
+       "amt": "Incorrect",
+       "how": "Prohibited under Art. 1287 (and the objects are not fungible/same kind)."
+      },
+      {
+       "kind": "line",
+       "label": "Legal compensation cannot take place because one of the obligations arises from a commodatum.",
+       "amt": "Correct",
+       "how": "Art. 1287 explicitly bars legal compensation when one debt arises from commodatum."
+      },
+      {
+       "kind": "line",
+       "label": "D may keep the ring until C pays the loan.",
+       "amt": "Incorrect",
+       "how": "Under Art. 1944, a bailee in commodatum has no right of retention for ordinary debts."
+      },
+      {
+       "kind": "line",
+       "label": "C may claim legal compensation but not D.",
+       "amt": "Incorrect",
+       "how": "Neither party can invoke legal compensation here (and a specific ring cannot compensate money)."
+      }
+     ]
+    },
+    "steps": [
+     "Apply Civil Code Art. 1287: Compensation is improper when one of the obligations arises from the duties of a bailee in commodatum."
+    ],
+    "layman": "You cannot hold a borrowed item (commodatum) hostage to offset a money loan—the law strictly prohibits legal compensation in commodatum.",
+    "why": {
+     "A": "Violates the express prohibition in Art. 1287 and lacks the requisite of fungible things of the same kind (Art. 1279[2]).",
+     "C": "Retention of a thing in commodatum for unpaid loans is prohibited under Art. 1944.",
+     "D": "C cannot invoke legal compensation either because a specific diamond ring and money are not fungible things of the same kind."
+    },
+    "traps": [
+     "Commodatum and Depositum obligations CANNOT be set off by legal compensation (Art. 1287)."
+    ],
+    "tips": [
+     "Commodatum / Depositum = Legal compensation PROHIBITED (Art. 1287)."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_092",
+   "topic": "Merger in Joint vs Solidary Debts",
+   "q": "92. These statements are presented to you for evaluation:\nStatement I - Merger which takes place in the person of the principal debtor or creditor benefits the guarantors.\nStatement II - Confusion in one of the joint debtors extinguishes the entire joint obligation.",
+   "choices": {
+    "A": "Both statements are true.",
+    "B": "Both statements are false.",
+    "C": "Only Statement I is true.",
+    "D": "Only Statement II is true."
+   },
+   "answer": "C",
+   "solution": {
+    "rationale": [
+     "Under Article 1276 of the Civil Code, merger which takes place in the person of the principal debtor or creditor benefits the guarantors, because extinguishing the principal obligation extinguishes the accessory guaranty. Statement I is true.",
+     "Under Article 1277 of the Civil Code, confusion does not extinguish a joint obligation except as regards the share corresponding to the creditor or debtor in whom the two characters concur. Statement II is false."
+    ],
+    "statement": {
+     "cols": [
+      "Statement",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Statements",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "Statement I",
+       "amt": "True",
+       "how": "Art. 1276: Merger in the principal debtor or creditor extinguishes the accessory guaranty."
+      },
+      {
+       "kind": "line",
+       "label": "Statement II",
+       "amt": "False",
+       "how": "Art. 1277: Confusion in a joint debtor extinguishes ONLY his proportionate share, not the entire joint obligation."
+      }
+     ]
+    },
+    "steps": [
+     "Evaluate Statement I under Civil Code Art. 1276: Merger in the principal debtor or creditor benefits the guarantors (True).",
+     "Evaluate Statement II under Civil Code Art. 1277: Confusion in a joint debtor extinguishes only that debtor's proportionate share (False)."
+    ],
+    "layman": "Merger in the principal debt frees the guarantors, but merger in one joint debtor wipes out only that specific debtor's share, leaving co-debtors still liable.",
+    "why": {
+     "A": "Statement II is false under Article 1277.",
+     "B": "Statement I is true under Article 1276.",
+     "D": "Statement I is true while Statement II is false."
+    },
+    "traps": [
+     "Joint merger = Extinguishes ONLY the share of that person (Art. 1277).",
+     "Solidary merger = Extinguishes the entire obligation (subject to internal reimbursement)."
+    ],
+    "tips": [
+     "Merger in Joint Debt = Extinguishes ONLY THAT DEBTOR'S SHARE (Art. 1277).",
+     "Merger in Principal = Releases Guarantors (Art. 1276)."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_093",
+   "topic": "Consignation - Doubtful Creditor Title",
+   "q": "93. D owes C P50,000.00. On due date, X claims that C had assigned the credit to him. C denies making any assignment. D is in doubt as to who is entitled to receive payment.\nWhat is the proper remedy of D?",
+   "choices": {
+    "A": "Pay C because C is the original creditor.",
+    "B": "Pay X to avoid a lawsuit.",
+    "C": "Deposit the payment in court by way of consignation.",
+    "D": "Withhold payment until C and X agree."
+   },
+   "answer": "C",
+   "solution": {
+    "rationale": [
+     "Under Article 1256(3) of the Civil Code, consignation alone shall produce the effect of payment when two or more persons claim the same right to collect.",
+     "Depositing the P50,000.00 in court via consignation protects D from paying the wrong claimant (and risking double payment) while preventing D from incurring legal delay."
+    ],
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Options",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "Pay C because C is the original creditor.",
+       "amt": "Incorrect",
+       "how": "Exposes D to risk of paying the wrong party if the assignment to X was valid."
+      },
+      {
+       "kind": "line",
+       "label": "Pay X to avoid a lawsuit.",
+       "amt": "Incorrect",
+       "how": "Exposes D to risk of double payment if X's claim is invalid."
+      },
+      {
+       "kind": "line",
+       "label": "Deposit the payment in court by way of consignation.",
+       "amt": "Correct",
+       "how": "Art. 1256(3): When two or more persons claim the same right to collect, consignation alone produces the effect of payment."
+      },
+      {
+       "kind": "line",
+       "label": "Withhold payment until C and X agree.",
+       "amt": "Incorrect",
+       "how": "Leaves the debt unpaid and exposes D to mora solvendi and interest."
+      }
+     ]
+    },
+    "steps": [
+     "Apply Civil Code Art. 1256(3): When two or more persons claim the same right to collect, the debtor should deposit the sum due in court by way of consignation."
+    ],
+    "layman": "When two people both claim the right to collect your debt, deposit the money in court (consignation) so you are safely discharged while they settle their dispute.",
+    "why": {
+     "A": "Paying C directly risks double liability if X proves a valid assignment.",
+     "B": "Paying X directly risks double liability if C never assigned the credit.",
+     "D": "Simply withholding payment without consignation does not discharge D from the matured obligation."
+    },
+    "traps": [
+     "Two or more claimants to the same debt = Consignation alone is valid without prior tender of payment (Art. 1256[3])."
+    ],
+    "tips": [
+     "2 or more claimants to same debt = Deposit in court via CONSIGNATION (Art. 1256[3])."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_094",
+   "topic": "Period Benefit - Prepayment Rules",
+   "q": "94. D owes C P20,000.00 payable on December 31, 2024. On June 30, 2024, D tenders payment of P20,000.00 to C.\nWhich of the following statements is correct?",
+   "choices": {
+    "A": "C must accept the payment because the debt is being paid in full.",
+    "B": "C may refuse the payment because the period is presumed for the benefit of both parties.",
+    "C": "D may compel C to accept payment if D pays additional interest.",
+    "D": "C's refusal to accept payment puts C in mora accipiendi."
+   },
+   "answer": "B",
+   "solution": {
+    "rationale": [
+     "Under Article 1196 of the Civil Code, whenever in an obligation a period is designated, it shall be presumed to have been established for the benefit of both the creditor and the debtor, unless from the tenor of the same or other circumstances it appears that the period was established in favor of one or the other.",
+     "Because the period benefits both parties, the debtor cannot compel the creditor to accept premature payment before December 31, 2024, and C's refusal is legally justified."
+    ],
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Options",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "C must accept the payment because the debt is being paid in full.",
+       "amt": "Incorrect",
+       "how": "Creditor cannot be compelled to accept early payment when the period also benefits him."
+      },
+      {
+       "kind": "line",
+       "label": "C may refuse the payment because the period is presumed for the benefit of both parties.",
+       "amt": "Correct",
+       "how": "Art. 1196: Period is presumed for the mutual benefit of BOTH debtor and creditor."
+      },
+      {
+       "kind": "line",
+       "label": "D may compel C to accept payment if D pays additional interest.",
+       "amt": "Incorrect",
+       "how": "Creditor is not obligated to accept early performance even with interest unless stipulated."
+      },
+      {
+       "kind": "line",
+       "label": "C's refusal to accept payment puts C in mora accipiendi.",
+       "amt": "Incorrect",
+       "how": "Mora accipiendi requires refusal without just cause; refusing premature tender is justified under Art. 1196."
+      }
+     ]
+    },
+    "steps": [
+     "Apply Civil Code Art. 1196: Because a designated period is presumed established for both parties' benefit, C may lawfully refuse D's early tender on June 30, 2024."
+    ],
+    "layman": "Because a due date is presumed to benefit both borrower and lender, the lender can legally refuse early payment.",
+    "why": {
+     "A": "Full tender before maturity does not override the creditor's right to the benefit of the period.",
+     "C": "Offering extra interest does not compel acceptance unless the creditor agrees.",
+     "D": "C's refusal is legally valid and therefore does not constitute mora accipiendi."
+    },
+    "traps": [
+     "Debtor CANNOT force early payment if the period is presumed for the mutual benefit of both parties (Art. 1196)."
+    ],
+    "tips": [
+     "Period presumed for BOTH parties -> Creditor CAN REFUSE early payment (Art. 1196)."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_095",
+   "topic": "Legal Compensation - Unliquidated Claims",
+   "q": "95. D owes C P50,000.00 due on demand. C owes D an unliquidated amount of damages arising from a breach of contract.\nCan legal compensation take place between D and C?",
+   "choices": {
+    "A": "Yes, because both debts arise from contracts.",
+    "B": "Yes, because both parties are mutual debtors and creditors.",
+    "C": "No, because one of the debts is unliquidated.",
+    "D": "No, because the debts are not equal in amount."
+   },
+   "answer": "C",
+   "solution": {
+    "rationale": [
+     "Under Article 1279(4) of the Civil Code, one of the mandatory requisites for legal compensation is that both debts be liquidated and demandable.",
+     "A claim is liquidated only when its exact amount is fixed, known, or determinable by simple arithmetic; because C's liability for damages is unliquidated, legal compensation cannot take place."
+    ],
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Options",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "Yes, because both debts arise from contracts.",
+       "amt": "Incorrect",
+       "how": "Contractual origin does not waive the statutory requirement that both debts be liquidated."
+      },
+      {
+       "kind": "line",
+       "label": "Yes, because both parties are mutual debtors and creditors.",
+       "amt": "Incorrect",
+       "how": "Mutuality alone is insufficient unless all five requisites of Art. 1279 are met."
+      },
+      {
+       "kind": "line",
+       "label": "No, because one of the debts is unliquidated.",
+       "amt": "Correct",
+       "how": "Art. 1279(4) requires that both debts be LIQUIDATED (determined in amount) for legal compensation to operate."
+      },
+      {
+       "kind": "line",
+       "label": "No, because the debts are not equal in amount.",
+       "amt": "Incorrect",
+       "how": "Unequal liquidated debts still compensate up to the concurrent amount (Art. 1281)."
+      }
+     ]
+    },
+    "steps": [
+     "Check the five requisites of legal compensation under Civil Code Art. 1279.",
+     "Apply Art. 1279(4): Both debts must be liquidated and demandable; because D's claim for damages is unliquidated, legal compensation cannot occur."
+    ],
+    "layman": "You cannot automatically offset a fixed P50,000 debt against an unliquidated damage claim whose exact peso amount has not yet been determined.",
+    "why": {
+     "A": "Common contractual origin does not substitute for liquidity.",
+     "B": "Being mutual debtors and creditors is only one of the five requisites under Art. 1279.",
+     "D": "Compensation can be partial (up to the concurrent amount) when both debts are liquidated."
+    },
+    "traps": [
+     "Unliquidated claims for damages CANNOT be set off via legal compensation until fixed by agreement or final court judgment."
+    ],
+    "tips": [
+     "Legal compensation REQUIRES both debts to be LIQUIDATED (Art. 1279[4])."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_096",
+   "topic": "Right to Fruits - Suspensive Condition Retroactivity",
+   "q": "96. On January 1, 2024, D promised to give C a specific cow if C passes the May 2024 CPA Board Exam. On March 1, 2024, the cow gave birth to a calf. C passed the CPA Board Exam in May 2024.\nWho is entitled to the calf born on March 1, 2024?",
+   "choices": {
+    "A": "D, because he was the owner of the cow when the calf was born.",
+    "B": "C, because the effects of the fulfillment of a suspensive condition retroact to the day of the constitution of the obligation.",
+    "C": "D and C equally.",
+    "D": "D, because fruits born pending the condition belong to the debtor in unilateral obligations to give."
+   },
+   "answer": "D",
+   "solution": {
+    "rationale": [
+     "Under Article 1187 of the Civil Code, although the effects of a conditional obligation to give retroact to the day of its constitution once the condition is fulfilled, in unilateral obligations the debtor shall appropriate the fruits and interests received pending the condition, unless a contrary intention is inferred.",
+     "Because D's promise to give C a cow upon passing the exam is a unilateral obligation (gratuitous/without reciprocal prestation from C), D is entitled to keep the calf born on March 1, 2024."
+    ],
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Options",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "D, because he was the owner of the cow when the calf was born.",
+       "amt": "Incorrect",
+       "how": "States the wrong legal basis; D gets the calf specifically by mandate of Art. 1187 governing unilateral conditional obligations."
+      },
+      {
+       "kind": "line",
+       "label": "C, because the effects of the fulfillment of a suspensive condition retroact to the day of the constitution of the obligation.",
+       "amt": "Incorrect",
+       "how": "Retroactivity under Art. 1187 is subject to the explicit rule awarding pending fruits in unilateral obligations to the debtor."
+      },
+      {
+       "kind": "line",
+       "label": "D and C equally.",
+       "amt": "Incorrect",
+       "how": "No equal sharing rule applies to fruits pending a suspensive condition."
+      },
+      {
+       "kind": "line",
+       "label": "D, because fruits born pending the condition belong to the debtor in unilateral obligations to give.",
+       "amt": "Correct",
+       "how": "Art. 1187 rule: In unilateral conditional obligations to give, the debtor appropriates the fruits produced pending the condition."
+      }
+     ]
+    },
+    "steps": [
+     "Classify the obligation as unilateral (only D is bound to give the cow if C passes the exam).",
+     "Apply Civil Code Art. 1187: In unilateral obligations to give, the debtor appropriates the fruits and interests received pending the suspensive condition."
+    ],
+    "layman": "In a one-sided (unilateral) conditional promise, the giver gets to keep any natural fruits (like a newborn calf) produced while waiting for the condition to happen.",
+    "why": {
+     "A": "While D gets the calf, the precise statutory rule in Art. 1187 hinges on the obligation being unilateral rather than mere prior ownership.",
+     "B": "Overlooks the express statutory exception in Art. 1187 regarding fruits in unilateral obligations.",
+     "C": "Art. 1187 awards the fruits entirely to the debtor in unilateral obligations."
+    },
+    "traps": [
+     "Reciprocal conditional obligations = Fruits and interests mutually compensated (Art. 1187).",
+     "Unilateral conditional obligations = Debtor KEEPS the fruits pending condition (Art. 1187)."
+    ],
+    "tips": [
+     "Fruits pending suspensive condition in UNILATERAL obligation = Belong to DEBTOR (Art. 1187)."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_097",
+   "topic": "Personal Right vs Real Right over Fruits",
+   "q": "97. On January 1, 2024, D sold his land to C for P1,000,000.00, delivery and payment to be made on January 30, 2024. On January 15, 2024, harvest of mangoes was gathered from the land by D.\nWhich of the following statements is correct regarding the harvested mangoes?",
+   "choices": {
+    "A": "C is entitled to the mangoes because the creditor has a right to the fruits of the thing from the time the obligation to deliver it arises.",
+    "B": "D is entitled to the mangoes because the obligation to deliver the land arises only on January 30, 2024.",
+    "C": "C acquires a real right over the mangoes on January 1, 2024.",
+    "D": "The mangoes must be divided equally between D and C."
+   },
+   "answer": "B",
+   "solution": {
+    "rationale": [
+     "Under Article 1164 of the Civil Code, the creditor has a right to the fruits of the thing from the time the obligation to deliver it arises, and acquires no real right over it until the same has been delivered to him.",
+     "When a suspensive period is fixed (January 30, 2024), the obligation to deliver arises upon arrival of that due date; therefore, mangoes harvested on January 15, 2024 belong to seller D."
+    ],
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Options",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "C is entitled to the mangoes because the creditor has a right to the fruits of the thing from the time the obligation to deliver it arises.",
+       "amt": "Incorrect",
+       "how": "The obligation to deliver arises on January 30, 2024 (arrival of the period), not on January 1."
+      },
+      {
+       "kind": "line",
+       "label": "D is entitled to the mangoes because the obligation to deliver the land arises only on January 30, 2024.",
+       "amt": "Correct",
+       "how": "Art. 1164: Creditor gets fruits only from the time the obligation to deliver arises (Jan 30); fruits gathered before Jan 30 belong to seller D."
+      },
+      {
+       "kind": "line",
+       "label": "C acquires a real right over the mangoes on January 1, 2024.",
+       "amt": "Incorrect",
+       "how": "A real right is acquired only upon actual or constructive delivery (Art. 1164)."
+      },
+      {
+       "kind": "line",
+       "label": "The mangoes must be divided equally between D and C.",
+       "amt": "Incorrect",
+       "how": "No equal division rule applies."
+      }
+     ]
+    },
+    "steps": [
+     "Determine when the obligation to deliver arises: January 30, 2024 (the agreed delivery date).",
+     "Apply Civil Code Art. 1164: Fruits gathered before the obligation to deliver arises (January 15) belong to the seller (D)."
+    ],
+    "layman": "A buyer's right to fruits begins only when the obligation to deliver arises on the agreed due date—crops harvested before that date belong to the seller.",
+    "why": {
+     "A": "Misapplies the start date of the obligation to deliver when a suspensive period is stipulated.",
+     "C": "Real rights over property and its fruits arise only upon delivery, not upon contract perfection.",
+     "D": "Civil Code Art. 1164 awards pre-delivery fruits solely to the seller."
+    },
+    "traps": [
+     "Right to fruits starts when the obligation to deliver arises (upon perfection if pure, upon fulfillment if conditional, or upon arrival of the due date if subject to a period)."
+    ],
+    "tips": [
+     "Right to fruits starts WHEN obligation to deliver arises (Art. 1164). If subject to period -> Arises on DUE DATE."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_098",
+   "topic": "Natural vs Industrial vs Civil Fruits",
+   "q": "98. Rents of buildings, price of leases of lands, and the amount of perpetual or life annuities are classified as:",
+   "choices": {
+    "A": "natural fruits.",
+    "B": "industrial fruits.",
+    "C": "civil fruits.",
+    "D": "legal fruits."
+   },
+   "answer": "C",
+   "solution": {
+    "rationale": [
+     "Article 442 of the Civil Code classifies fruits into three categories: (1) Natural fruits (spontaneous products of the soil and young/products of animals), (2) Industrial fruits (produced by lands through cultivation or labor), and (3) Civil fruits (rents of buildings, price of leases of lands, and amount of perpetual or life annuities).",
+     "The prompt reproduces the exact statutory definition of civil fruits under Article 442."
+    ],
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Options",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "natural fruits.",
+       "amt": "Incorrect",
+       "how": "Spontaneous products of the soil and young/products of animals (Art. 442)."
+      },
+      {
+       "kind": "line",
+       "label": "industrial fruits.",
+       "amt": "Incorrect",
+       "how": "Produced by lands of any kind through cultivation or labor (Art. 442)."
+      },
+      {
+       "kind": "line",
+       "label": "civil fruits.",
+       "amt": "Correct",
+       "how": "Exact statutory definition under Art. 442 (income derived from juridical relations such as rents and annuities)."
+      },
+      {
+       "kind": "line",
+       "label": "legal fruits.",
+       "amt": "Incorrect",
+       "how": "Not a recognized Civil Code classification of fruits."
+      }
+     ]
+    },
+    "steps": [
+     "Match 'rents of buildings, price of leases of lands, and the amount of perpetual or life annuities' to Civil Code Art. 442 (civil fruits)."
+    ],
+    "layman": "Rental payments, lease income, and annuities are financial income generated through legal contracts, which the law classifies as civil fruits.",
+    "why": {
+     "A": "Natural fruits arise spontaneously from nature or animals without human labor.",
+     "B": "Industrial fruits require agricultural cultivation or human labor on land.",
+     "D": "'Legal fruits' is not a statutory category under Article 442."
+    },
+    "traps": [
+     "Rent and lease income are always CIVIL fruits, never natural or industrial."
+    ],
+    "tips": [
+     "Rent & Lease Income = CIVIL FRUITS (Art. 442)."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_099",
+   "topic": "Remedies - Obligation to Deliver Generic Thing",
+   "q": "99. D obliged himself to deliver 50 sacks of rice to C on June 30, 2024. On due date, D failed to deliver despite C's demand.\nWhich of the following remedies is not available to C?",
+   "choices": {
+    "A": "Ask that the obligation be complied with at the expense of D.",
+    "B": "Compel D to make the delivery.",
+    "C": "Recover damages from D for breach of contract.",
+    "D": "Compel D to personally execute the obligation under pain of imprisonment."
+   },
+   "answer": "D",
+   "solution": {
+    "rationale": [
+     "Under Article 1165(2) of the Civil Code, if the thing is indeterminate or generic, the creditor may ask that the obligation be complied with at the expense of the debtor, compel delivery (specific performance), and recover damages under Article 1170.",
+     "Compelling performance under pain of imprisonment is unavailable because Article III, Section 20 of the 1987 Philippine Constitution prohibits imprisonment for non-payment of debt."
+    ],
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Options",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "Ask that the obligation be complied with at the expense of D.",
+       "amt": "Incorrect",
+       "how": "Valid remedy expressly granted under Art. 1165(2)."
+      },
+      {
+       "kind": "line",
+       "label": "Compel D to make the delivery.",
+       "amt": "Incorrect",
+       "how": "Valid remedy (specific performance for generic things)."
+      },
+      {
+       "kind": "line",
+       "label": "Recover damages from D for breach of contract.",
+       "amt": "Incorrect",
+       "how": "Valid remedy under Art. 1170."
+      },
+      {
+       "kind": "line",
+       "label": "Compel D to personally execute the obligation under pain of imprisonment.",
+       "amt": "Correct",
+       "how": "NOT available: Imprisonment for non-payment of debt or civil breach is barred by Art. III, Sec. 20 of the 1987 Constitution."
+      }
+     ]
+    },
+    "steps": [
+     "Review remedies in generic obligations to give under Civil Code Art. 1165(2) and 1170.",
+     "Eliminate specific performance, substitute performance at debtor's expense, and damages, leaving imprisonment (constitutionally prohibited)."
+    ],
+    "layman": "You can sue for damages or buy the rice elsewhere at the seller's expense, but you cannot put someone in jail for breaching a civil delivery contract.",
+    "why": {
+     "A": "Substitute performance at the debtor's expense is explicitly authorized under Art. 1165(2).",
+     "B": "Compelling delivery (specific performance) is available for obligations to give.",
+     "C": "Damages for delay or contravention are available under Art. 1170."
+    },
+    "traps": [
+     "Civil debt breach = Monetary damages, specific performance, or substitute performance—NEVER imprisonment."
+    ],
+    "tips": [
+     "Generic delivery breach remedies: 1. Substitute performance at debtor expense, 2. Specific performance, 3. Damages. NO imprisonment!"
+    ]
+   }
+  },
+  {
+   "id": "RFBT_100",
+   "topic": "Remedies - Breach of Obligation NOT to Do",
+   "q": "100. D obliged himself not to construct a fence between his land and C's land. In violation of the agreement, D constructed a fence 2 meters high.\nWhat is the remedy of C?",
+   "choices": {
+    "A": "Ask that the fence be undone at the expense of D, plus damages.",
+    "B": "Compel D to pay criminal fines.",
+    "C": "Confiscate D's land.",
+    "D": "There is no remedy because the fence is already built."
+   },
+   "answer": "A",
+   "solution": {
+    "rationale": [
+     "Under Article 1168 of the Civil Code, when the obligation consists in not doing, and the obligor does what has been forbidden him, it shall also be undone at his expense.",
+     "In addition to having the forbidden fence demolished at D's expense, C may recover damages under Article 1170."
+    ],
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Options",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "Ask that the fence be undone at the expense of D, plus damages.",
+       "amt": "Correct",
+       "how": "Art. 1168: When the obligor does what has been forbidden him in an obligation not to do, it shall be undone at his expense, plus damages."
+      },
+      {
+       "kind": "line",
+       "label": "Compel D to pay criminal fines.",
+       "amt": "Incorrect",
+       "how": "Breach of a negative civil obligation is a civil breach, not a criminal offense."
+      },
+      {
+       "kind": "line",
+       "label": "Confiscate D's land.",
+       "amt": "Incorrect",
+       "how": "Confiscation of property is not a civil remedy for contract breach."
+      },
+      {
+       "kind": "line",
+       "label": "There is no remedy because the fence is already built.",
+       "amt": "Incorrect",
+       "how": "Directly contradicts Article 1168."
+      }
+     ]
+    },
+    "steps": [
+     "Apply Civil Code Art. 1168: In an obligation not to do, doing the forbidden act entitles the creditor to have it undone at the debtor's expense, plus damages."
+    ],
+    "layman": "If someone builds a fence they promised not to build, the law lets you have the fence torn down at their expense plus collect damages.",
+    "why": {
+     "B": "Criminal fines apply only to penal offenses, not private contractual breaches.",
+     "C": "Private creditors cannot confiscate a debtor's land as a remedy.",
+     "D": "Article 1168 expressly provides the remedy of undoing the forbidden structure."
+    },
+    "traps": [
+     "Doing a forbidden act in an obligation NOT to do = Undone at DEBTOR'S EXPENSE + Damages (Art. 1168)."
+    ],
+    "tips": [
+     "Obligation NOT to do breached -> UNDONE at debtor's expense + Damages (Art. 1168)."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_101",
+   "topic": "Mercantile Documents - Check Payment",
+   "q": "101. D paid C a manager's check amounting to P100,000.00 to settle his loan obligation. C accepted the check but did not encash it. After 6 months, the bank became insolvent.\nWhich of the following statements is correct?",
+   "choices": {
+    "A": "The obligation of D is extinguished because a manager's check is legal tender.",
+    "B": "The obligation of D is extinguished because the check was impaired through the fault of the creditor.",
+    "C": "The obligation of D is not extinguished because a check is not legal tender.",
+    "D": "D must give a new check to C."
+   },
+   "answer": "B",
+   "solution": {
+    "rationale": [
+     "Under Article 1249 of the Civil Code, the delivery of promissory notes payable to order, or bills of exchange or other mercantile documents (including checks) shall produce the effect of payment only when they have been cashed, or when through the fault of the creditor they have been impaired.",
+     "Although a manager's check is not legal tender, C's unreasonable delay of 6 months in encashing the check allowed it to become stale and impaired when the bank subsequently became insolvent; thus, D's obligation is extinguished."
+    ],
+    "statement": {
+     "cols": [
+      "Fact / Event",
+      "Legal Classification",
+      "Effect on Debt (Art. 1249)"
+     ],
+     "title": "Check Impairment Evaluation",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "Manager's check delivered",
+       "amt": "Mercantile instrument (not legal tender)",
+       "how": "Does not immediately extinguish debt upon mere delivery."
+      },
+      {
+       "kind": "line",
+       "label": "Creditor held check 6 months without encashing",
+       "amt": "Creditor fault / negligence",
+       "how": "Check became stale (over 180 days)."
+      },
+      {
+       "kind": "total",
+       "label": "Bank became insolvent after 6 months",
+       "amt": "Impairment through creditor's fault",
+       "how": "Debt EXTINGUISHED under Art. 1249."
+      }
+     ]
+    },
+    "steps": [
+     "Note that checks (even manager's checks) are mercantile documents, not legal tender.",
+     "Apply Civil Code Art. 1249: Delivery of a check produces the effect of payment when it has been cashed OR when through the creditor's fault (holding it for 6 months until bank insolvency) it has been impaired."
+    ],
+    "layman": "Checks aren't cash, so payment happens only when cashed—unless the creditor sits on the check for 6 months and lets it go bad due to bank insolvency, in which case the debt is wiped out.",
+    "why": {
+     "A": "A manager's check is not legal tender under Philippine law (only BSP notes and coins are legal tender).",
+     "C": "Ignores the second clause of Art. 1249, which treats impairment through creditor fault as equivalent to payment.",
+     "D": "D is discharged by C's fault and cannot be forced to issue a replacement check."
+    },
+    "traps": [
+     "Check delivered -> NOT payment yet UNTIL cashed OR IMPAIRED through creditor's fault (Art. 1249)."
+    ],
+    "tips": [
+     "Check produces payment when: 1. Cashed, OR 2. Impaired through creditor's fault (Art. 1249)."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_102",
+   "topic": "Legal Delay - Reciprocal Obligations",
+   "q": "102. In a contract of sale of a car, no date was fixed for delivery of the car and payment of the price.\nWhen does delay begin for either party?",
+   "choices": {
+    "A": "From the moment one party fulfills his obligation, delay by the other begins.",
+    "B": "From the moment the contract is signed.",
+    "C": "Only after judicial demand is filed in court.",
+    "D": "After 30 days from contract execution."
+   },
+   "answer": "A",
+   "solution": {
+    "rationale": [
+     "Under Article 1169(3) of the Civil Code, in reciprocal obligations, neither party incurs in delay if the other does not comply or is not ready to comply in a proper manner with what is incumbent upon him.",
+     "From the moment one of the parties fulfills his obligation, delay by the other begins automatically without need of prior demand."
+    ],
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Options",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "From the moment one party fulfills his obligation, delay by the other begins.",
+       "amt": "Correct",
+       "how": "Art. 1169(3): In reciprocal obligations, delay by one party begins the moment the other fulfills his obligation."
+      },
+      {
+       "kind": "line",
+       "label": "From the moment the contract is signed.",
+       "amt": "Incorrect",
+       "how": "Neither party is in delay while both have yet to perform (compensatio morae)."
+      },
+      {
+       "kind": "line",
+       "label": "Only after judicial demand is filed in court.",
+       "amt": "Incorrect",
+       "how": "Demand is unnecessary in reciprocal obligations once one party performs."
+      },
+      {
+       "kind": "line",
+       "label": "After 30 days from contract execution.",
+       "amt": "Incorrect",
+       "how": "No 30-day statutory grace period exists."
+      }
+     ]
+    },
+    "steps": [
+     "Classify the contract of sale as a reciprocal obligation and apply Civil Code Art. 1169(3): Delay by one party begins from the moment the other party fulfills his obligation."
+    ],
+    "layman": "In a two-way deal like a sale, neither side is in delay until one side performs—the instant one party pays or delivers, the other party is immediately in delay if they don't perform.",
+    "why": {
+     "B": "Mere contract perfection does not place either party in default.",
+     "C": "Formal demand is dispensed with in reciprocal obligations upon performance by one party.",
+     "D": "Arbitrary timeframe not found in the Civil Code."
+    },
+    "traps": [
+     "Reciprocal obligations: Performance by Party A = INSTANT LEGAL DELAY for Party B (no demand needed)."
+    ],
+    "tips": [
+     "Reciprocal obligations delay rule: Party A performs -> Party B is INSTANTLY in delay (Art. 1169[3])."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_103",
+   "topic": "Dacion en Pago - Law Governing",
+   "q": "103. Dation in payment (dacion en pago) shall be governed by the law on:",
+   "choices": {
+    "A": "sales.",
+    "B": "partnership.",
+    "C": "agency.",
+    "D": "donations."
+   },
+   "answer": "A",
+   "solution": {
+    "rationale": [
+     "Article 1245 of the Civil Code expressly provides: 'Dation in payment, whereby property is alienated to the creditor in satisfaction of a debt in money, shall be governed by the law of sales.'",
+     "In dacion en pago, the debtor acts as vendor, the creditor as vendee, and the extinguished money debt serves as the purchase price."
+    ],
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Options",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "sales.",
+       "amt": "Correct",
+       "how": "Art. 1245 explicit mandate: Dation in payment shall be governed by the law of sales."
+      },
+      {
+       "kind": "line",
+       "label": "partnership.",
+       "amt": "Incorrect",
+       "how": "Governs associations of persons contributing money, property, or industry to a common fund."
+      },
+      {
+       "kind": "line",
+       "label": "agency.",
+       "amt": "Incorrect",
+       "how": "Governs representation (analogous to payment by cession, not dacion en pago)."
+      },
+      {
+       "kind": "line",
+       "label": "donations.",
+       "amt": "Incorrect",
+       "how": "Governs gratuitous transfers (analogous to condonation/remission under Art. 1270)."
+      }
+     ]
+    },
+    "steps": [
+     "Recall the literal mandate of Civil Code Art. 1245: Dation in payment is governed by the law of sales."
+    ],
+    "layman": "Dacion en pago is legally treated as a sale where the property is sold to the creditor and the unpaid debt acts as the purchase price.",
+    "why": {
+     "B": "Partnership law does not govern alienation of property to satisfy a debt.",
+     "C": "Agency principles apply to payment by cession where creditors sell assigned property on behalf of the debtor.",
+     "D": "Donation rules govern condonation/remission, which is gratuitous."
+    },
+    "traps": [
+     "Dacion en pago = LAW ON SALES (Art. 1245).",
+     "Condonation = LAW ON DONATIONS (Art. 1270)."
+    ],
+    "tips": [
+     "Dacion en Pago -> Governed by LAW ON SALES (Art. 1245)."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_104",
+   "topic": "Dacion en Pago vs Eviction Warranty",
+   "q": "104. D gave his land to C by way of dacion en pago to satisfy his P1,000,000.00 debt. Later, C was evicted from the land by a court judgment showing that X was the true owner of the land.\nWhat is the legal effect of C's eviction from the land?",
+   "choices": {
+    "A": "The original debt of P1,000,000.00 is revived, and D must pay C.",
+    "B": "The debt remains extinguished; C bears the loss.",
+    "C": "D must give another land of equal value.",
+    "D": "The original obligation is void."
+   },
+   "answer": "A",
+   "solution": {
+    "rationale": [
+     "Because dacion en pago is governed by the Law on Sales (Art. 1245), the debtor (as seller) warrants ownership and peaceful possession against eviction (Art. 1548).",
+     "When the creditor is evicted from the property by a third person with a better right, the alienation fails and the original P1,000,000.00 monetary obligation is revived."
+    ],
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Options",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "The original debt of P1,000,000.00 is revived, and D must pay C.",
+       "amt": "Correct",
+       "how": "Because dacion is governed by Sales law, eviction breaches the seller's warranty of title and revives the original monetary debt."
+      },
+      {
+       "kind": "line",
+       "label": "The debt remains extinguished; C bears the loss.",
+       "amt": "Incorrect",
+       "how": "Violates warranty against eviction under Sales law."
+      },
+      {
+       "kind": "line",
+       "label": "D must give another land of equal value.",
+       "amt": "Incorrect",
+       "how": "Creditor is entitled to enforce the revived monetary obligation."
+      },
+      {
+       "kind": "line",
+       "label": "The original obligation is void.",
+       "amt": "Incorrect",
+       "how": "The original P1,000,000.00 loan remains valid and is revived."
+      }
+     ]
+    },
+    "steps": [
+     "Connect Civil Code Art. 1245 (dacion en pago is governed by Sales) with Art. 1548 (warranty against eviction).",
+     "Conclude that eviction nullifies the dacion satisfaction and revives the original P1,000,000.00 debt."
+    ],
+    "layman": "If a creditor gets kicked off land received in dacion en pago because someone else was the true owner, the dacion fails and the original debt comes back to life.",
+    "why": {
+     "B": "The debtor warrants title in dacion en pago, so the creditor does not bear the loss of defective title.",
+     "C": "The original prestation was money (P1,000,000.00), which is what revives upon eviction.",
+     "D": "Eviction affects the dacion transfer, not the validity of the underlying loan."
+    },
+    "traps": [
+     "Eviction in Dacion en Pago = REVIVES original debt!"
+    ],
+    "tips": [
+     "Eviction from dacion property -> Original debt REVIVES."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_105",
+   "topic": "Solutio Indebiti - Good Faith Transferee",
+   "q": "105. By mistake, D delivered a specific painting to C believing he owed it to C. C, in good faith, sold the painting to B for P20,000.00.\nWhat is the obligation of C to D under solutio indebiti?",
+   "choices": {
+    "A": "Return the price of P20,000.00 received from B or assign his action to collect it.",
+    "B": "Pay D the actual value of the painting if it exceeds P20,000.00.",
+    "C": "Repurchase the painting from B and return it to D.",
+    "D": "Pay D damages for selling the painting."
+   },
+   "answer": "A",
+   "solution": {
+    "rationale": [
+     "Under Article 2160 of the Civil Code, a person who in good faith accepts an undue payment of a thing certain and determinate is responsible only insofar as he has been benefited; if he has alienated it, he shall restore the price or assign the action to collect the sum.",
+     "Because C acted in good faith when selling the painting to B for P20,000.00, C's sole obligation is to return the P20,000.00 price received (or assign the right to collect it)."
+    ],
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Options",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "Return the price of P20,000.00 received from B or assign his action to collect it.",
+       "amt": "Correct",
+       "how": "Art. 2160: A good-faith recipient who alienates the property must restore the price received or assign the action to collect it."
+      },
+      {
+       "kind": "line",
+       "label": "Pay D the actual value of the painting if it exceeds P20,000.00.",
+       "amt": "Incorrect",
+       "how": "Liability for actual value plus damages applies to a BAD-FAITH recipient under Art. 2159."
+      },
+      {
+       "kind": "line",
+       "label": "Repurchase the painting from B and return it to D.",
+       "amt": "Incorrect",
+       "how": "Art. 2160 does not require repurchasing the alienated property."
+      },
+      {
+       "kind": "line",
+       "label": "Pay D damages for selling the painting.",
+       "amt": "Incorrect",
+       "how": "A good-faith recipient is not liable for damages."
+      }
+     ]
+    },
+    "steps": [
+     "Verify C's status: Good-faith recipient in solutio indebiti who sold the specific item.",
+     "Apply Civil Code Art. 2160: C must restore the P20,000.00 price received or assign the action to collect it."
+    ],
+    "layman": "If you receive an item by mistake in good faith and sell it, you simply turn over the sale price you received—no extra damages or buyback required.",
+    "why": {
+     "B": "Confuses good-faith liability (Art. 2160) with bad-faith liability (Art. 2159).",
+     "C": "Imposes an unrequired obligation to buy back the item from an innocent third-party buyer.",
+     "D": "Damages are imposed only when the recipient acted in bad faith."
+    },
+    "traps": [
+     "Good Faith Recipient who sold item = Returns SALE PRICE only (Art. 2160).",
+     "Bad Faith Recipient who sold item = Pays ACTUAL VALUE + Damages (Art. 2159)."
+    ],
+    "tips": [
+     "Solutio Indebiti Good Faith sale -> Return SALE PRICE received (Art. 2160)."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_106",
+   "topic": "Breach of Contract - Fraud in Performance (Dolo Incidente)",
+   "q": "106. Fraud committed in the performance of an obligation already existing is known as:",
+   "choices": {
+    "A": "dolo causante.",
+    "B": "dolo incidente.",
+    "C": "culpa aquiliana.",
+    "D": "mora solvendi."
+   },
+   "answer": "B",
+   "solution": {
+    "rationale": [
+     "Dolo incidente (incidental fraud under Articles 1170 and 1344) is fraud committed during the performance or fulfillment of an already existing obligation, rendering the guilty party liable for damages while the contract remains valid.",
+     "By contrast, dolo causante (causal fraud under Article 1338) is fraud employed prior to or at the perfection of a contract to induce consent, which renders the contract voidable."
+    ],
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Options",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "dolo causante.",
+       "amt": "Incorrect",
+       "how": "Causal fraud employed at contract execution to induce consent (Art. 1338); makes the contract voidable."
+      },
+      {
+       "kind": "line",
+       "label": "dolo incidente.",
+       "amt": "Correct",
+       "how": "Incidental fraud committed during performance of an existing obligation (Art. 1170 & 1344); gives rise to damages."
+      },
+      {
+       "kind": "line",
+       "label": "culpa aquiliana.",
+       "amt": "Incorrect",
+       "how": "Refers to quasi-delict or tortious negligence without pre-existing contract (Art. 2176)."
+      },
+      {
+       "kind": "line",
+       "label": "mora solvendi.",
+       "amt": "Incorrect",
+       "how": "Refers to legal delay on the part of the debtor (Art. 1169)."
+      }
+     ]
+    },
+    "steps": [
+     "Distinguish fraud in obtaining consent (dolo causante, Art. 1338) from fraud in performing an existing obligation (dolo incidente, Art. 1170/1344)."
+    ],
+    "layman": "Dolo incidente is cheating while carrying out an already valid contract—it makes you liable for damages without voiding the contract.",
+    "why": {
+     "A": "Dolo causante induces a party to enter into the contract in the first place.",
+     "C": "Culpa aquiliana is negligence (quasi-delict), not intentional fraud in contract performance.",
+     "D": "Mora solvendi is default/delay in performance, not fraud."
+    },
+    "traps": [
+     "Fraud during PERFORMANCE = Dolo Incidente -> Damages only (Contract VALID).",
+     "Fraud during CONSENT = Dolo Causante -> Annulment of contract (Voidable)."
+    ],
+    "tips": [
+     "Fraud in PERFORMANCE = Dolo Incidente -> Liability for DAMAGES (Art. 1170)."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_107",
+   "topic": "Waiver of Future Fraud - Validity",
+   "q": "107. D and C entered into a contract where D explicitly waived his right to sue C for any fraud that C might commit in the performance of the obligation in the future.\nWhat is the status of this waiver?",
+   "choices": {
+    "A": "Valid, because parties are free to establish any stipulations.",
+    "B": "Void, because responsibility arising from fraud is demandable in all obligations and waiver of future fraud is void.",
+    "C": "Voidable, subject to ratification.",
+    "D": "Valid, but applies only to light fraud."
+   },
+   "answer": "B",
+   "solution": {
+    "rationale": [
+     "Article 1171 of the Civil Code explicitly provides: 'Responsibility arising from fraud is demandable in all obligations. Any waiver of an action for future fraud is void.'",
+     "Allowing a waiver of future fraud would encourage dishonesty and defeat the binding force of obligations; however, a waiver of past fraud is valid as an act of condonation."
+    ],
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Options",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "Valid, because parties are free to establish any stipulations.",
+       "amt": "Incorrect",
+       "how": "Freedom of contract under Art. 1306 cannot contravene mandatory prohibitions of law and public policy."
+      },
+      {
+       "kind": "line",
+       "label": "Void, because responsibility arising from fraud is demandable in all obligations and waiver of future fraud is void.",
+       "amt": "Correct",
+       "how": "Art. 1171 explicit rule: Any waiver of an action for FUTURE fraud is VOID."
+      },
+      {
+       "kind": "line",
+       "label": "Voidable, subject to ratification.",
+       "amt": "Incorrect",
+       "how": "A void stipulation is inexistent from the beginning and cannot be ratified (Art. 1409)."
+      },
+      {
+       "kind": "line",
+       "label": "Valid, but applies only to light fraud.",
+       "amt": "Incorrect",
+       "how": "Article 1171 makes no distinction; all waivers of future fraud are void."
+      }
+     ]
+    },
+    "steps": [
+     "Apply Civil Code Art. 1171 verbatim: Any waiver of an action for future fraud is void."
+    ],
+    "layman": "You cannot sign away your right to sue for future fraud—any waiver of future fraud is automatically void, though you may forgive past fraud.",
+    "why": {
+     "A": "Stipulations contrary to law (Art. 1171) are void under Art. 1306.",
+     "C": "The waiver is void ab initio, not merely voidable.",
+     "D": "There is no exception for 'light fraud' in Article 1171."
+    },
+    "traps": [
+     "Waiver of FUTURE fraud = VOID (Art. 1171).",
+     "Waiver of PAST fraud = VALID (Remission/Forgiveness)."
+    ],
+    "tips": [
+     "Waiver of FUTURE fraud = VOID.",
+     "Waiver of PAST fraud = VALID."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_108",
+   "topic": "Novation - Effect on Accessory Obligations",
+   "q": "108. D owes C P50,000.00 secured by a pledge of D's ring. Later, D and C agreed to novate the obligation into an obligation to deliver 50 sacks of rice. No stipulation was made regarding the pledge.\nWhat happens to the accessory pledge obligation?",
+   "choices": {
+    "A": "The pledge is extinguished because the principal obligation was novated.",
+    "B": "The pledge subsists and secures the new obligation.",
+    "C": "The pledge is converted into a mortgage.",
+    "D": "The ring is forfeited in favor of C."
+   },
+   "answer": "A",
+   "solution": {
+    "rationale": [
+     "Under Article 1296 of the Civil Code, when the principal obligation is extinguished in consequence of a novation, accessory obligations may subsist only insofar as they may benefit third persons who did not give their consent.",
+     "Following the maxim accessorium sequitur naturam sui principalis, extinguishing the P50,000.00 principal loan by objective novation automatically extinguishes the accessory pledge unless expressly retained."
+    ],
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Options",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "The pledge is extinguished because the principal obligation was novated.",
+       "amt": "Correct",
+       "how": "Art. 1296: Extinguishment of the principal obligation by novation extinguishes accessory obligations (accessory follows principal)."
+      },
+      {
+       "kind": "line",
+       "label": "The pledge subsists and secures the new obligation.",
+       "amt": "Incorrect",
+       "how": "Accessory security does not automatically carry over to a novated obligation without stipulation."
+      },
+      {
+       "kind": "line",
+       "label": "The pledge is converted into a mortgage.",
+       "amt": "Incorrect",
+       "how": "No automatic conversion from pledge to mortgage exists in law."
+      },
+      {
+       "kind": "line",
+       "label": "The ring is forfeited in favor of C.",
+       "amt": "Incorrect",
+       "how": "Automatic forfeiture of pledged items violates the prohibition against pactum commissorium (Art. 2088)."
+      }
+     ]
+    },
+    "steps": [
+     "Apply Civil Code Art. 1296: Novation extinguishes the principal loan of P50,000.00, carrying with it the extinguishment of the accessory pledge."
+    ],
+    "layman": "Accessories follow the principal—when the original loan is extinguished by novation, the pledge securing it is also extinguished.",
+    "why": {
+     "B": "Because the original obligation was extinguished, its accessory pledge cannot survive unless expressly carried over or benefiting a non-consenting third party.",
+     "C": "A pledge over movable property (a ring) does not convert into a mortgage.",
+     "D": "C must return the ring upon extinguishment of the pledge; automatic appropriation is void."
+    },
+    "traps": [
+     "Novation of principal obligation = Accessory obligations EXTINGUISHED (General Rule under Art. 1296)."
+    ],
+    "tips": [
+     "Principal novated -> Accessory obligation EXTINGUISHED (Art. 1296)."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_109",
+   "topic": "Alternative vs Facultative Obligations - Choice Rights",
+   "q": "109. The right of choice in facultative obligations belongs to:",
+   "choices": {
+    "A": "the debtor only.",
+    "B": "the creditor only.",
+    "C": "both debtor and creditor.",
+    "D": "third persons."
+   },
+   "answer": "A",
+   "solution": {
+    "rationale": [
+     "Under Article 1206 of the Civil Code, when only one prestation has been agreed upon, but the obligor may render another in substitution, the obligation is called facultative.",
+     "By statutory definition, the right to make the substitution in a facultative obligation belongs exclusively to the debtor; it can never belong to the creditor."
+    ],
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Options",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "the debtor only.",
+       "amt": "Correct",
+       "how": "Art. 1206: In facultative obligations, the right of substitution strictly belongs to the DEBTOR only."
+      },
+      {
+       "kind": "line",
+       "label": "the creditor only.",
+       "amt": "Incorrect",
+       "how": "The creditor can never hold the right of choice/substitution in a facultative obligation."
+      },
+      {
+       "kind": "line",
+       "label": "both debtor and creditor.",
+       "amt": "Incorrect",
+       "how": "Only alternative obligations allow the right of choice to be expressly granted to the creditor (Art. 1200)."
+      },
+      {
+       "kind": "line",
+       "label": "third persons.",
+       "amt": "Incorrect",
+       "how": "Not applicable to facultative obligations."
+      }
+     ]
+    },
+    "steps": [
+     "Apply Civil Code Art. 1206: In a facultative obligation, only the obligor (debtor) has the right to render another prestation in substitution."
+    ],
+    "layman": "In a facultative obligation, only the debtor has the option to substitute another item—the creditor can never demand the substitute.",
+    "why": {
+     "B": "If the creditor could choose between prestations, the obligation would be alternative, not facultative.",
+     "C": "Facultative substitution is strictly a unilateral privilege of the debtor.",
+     "D": "Third persons cannot exercise substitution in a facultative obligation."
+    },
+    "traps": [
+     "Alternative obligation = Choice belongs to debtor, unless expressly granted to creditor (Art. 1200).",
+     "Facultative obligation = Choice belongs ONLY to the DEBTOR (never creditor)."
+    ],
+    "tips": [
+     "Facultative obligation choice = DEBTOR ONLY (Art. 1206)."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_110",
+   "topic": "Consignation - Prior Notice Requirement",
+   "q": "110. In order that consignation may produce the effect of payment, notice of consignation must be given to the interested parties:",
+   "choices": {
+    "A": "before consignation only.",
+    "B": "after consignation only.",
+    "C": "both before and after consignation.",
+    "D": "neither before nor after consignation."
+   },
+   "answer": "C",
+   "solution": {
+    "rationale": [
+     "Under Article 1257 of the Civil Code, in order that the consignation of the thing due may release the obligor, it must first be announced to the persons interested in the fulfillment of the obligation (first notice before deposit).",
+     "Under Article 1258, once the consignation has been made, the interested parties shall also be notified thereof (second notice after deposit); failure to give both notices renders the consignation void."
+    ],
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Options",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "before consignation only.",
+       "amt": "Incorrect",
+       "how": "Incomplete; post-consignation notice is also mandatory under Art. 1258."
+      },
+      {
+       "kind": "line",
+       "label": "after consignation only.",
+       "amt": "Incorrect",
+       "how": "Incomplete; prior notice of intent to consign is mandatory under Art. 1257."
+      },
+      {
+       "kind": "line",
+       "label": "both before and after consignation.",
+       "amt": "Correct",
+       "how": "Art. 1257 & 1258 require TWO notices: 1st notice BEFORE consignation and 2nd notice AFTER consignation."
+      },
+      {
+       "kind": "line",
+       "label": "neither before nor after consignation.",
+       "amt": "Incorrect",
+       "how": "Lack of notice renders consignation ineffective as payment."
+      }
+     ]
+    },
+    "steps": [
+     "Verify the dual-notice requirement under Civil Code Art. 1257 (notice before consignation) and Art. 1258 (notice after consignation)."
+    ],
+    "layman": "Valid consignation requires notifying interested parties twice: once before depositing the payment in court, and a second time after the deposit is made.",
+    "why": {
+     "A": "Omits the mandatory second notice under Art. 1258.",
+     "B": "Omits the mandatory first notice under Art. 1257.",
+     "D": "Both notices are essential statutory requisites for valid consignation."
+    },
+    "traps": [
+     "Consignation requires TWO NOTICES (Before AND After!). Missing either notice makes consignation VOID."
+    ],
+    "tips": [
+     "Consignation notices required: 2 NOTICES (1. Before deposit, 2. After deposit)."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_111",
+   "topic": "Condonation - Express vs Implied Form",
+   "q": "111. C voluntarily delivered the original private promissory note evidencing D's P10,000.00 debt to D without receiving any payment.\nWhat is the legal presumption created by C's act?",
+   "choices": {
+    "A": "Presumption of implied condonation / remission of the debt.",
+    "B": "Presumption of payment by cession.",
+    "C": "Presumption of novation.",
+    "D": "Presumption of legal compensation."
+   },
+   "answer": "A",
+   "solution": {
+    "rationale": [
+     "Under Article 1271 of the Civil Code, the delivery of a private document evidencing a credit, made voluntarily by the creditor to the debtor, implies the renunciation of the action which the former had against the latter.",
+     "This voluntary surrender creates a disputable legal presumption of implied condonation or remission of the debt."
+    ],
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Options",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "Presumption of implied condonation / remission of the debt.",
+       "amt": "Correct",
+       "how": "Art. 1271: Voluntary delivery of a private document evidencing a credit by creditor to debtor implies renunciation/condonation."
+      },
+      {
+       "kind": "line",
+       "label": "Presumption of payment by cession.",
+       "amt": "Incorrect",
+       "how": "Cession requires insolvency and assignment of all non-exempt assets to multiple creditors."
+      },
+      {
+       "kind": "line",
+       "label": "Presumption of novation.",
+       "amt": "Incorrect",
+       "how": "Novation is never presumed (Art. 1292)."
+      },
+      {
+       "kind": "line",
+       "label": "Presumption of legal compensation.",
+       "amt": "Incorrect",
+       "how": "Legal compensation requires mutual liquidated debts between the parties."
+      }
+     ]
+    },
+    "steps": [
+     "Apply Civil Code Art. 1271: Voluntary delivery of a private promissory note by the creditor to the debtor implies renunciation (condonation/remission) of the debt."
+    ],
+    "layman": "When a creditor voluntarily hands back the original private IOU note without collecting payment, the law presumes the debt has been forgiven (implied condonation).",
+    "why": {
+     "B": "Payment by cession involves assigning property to creditors for sale, not returning a promissory note.",
+     "C": "Novation must be declared in unequivocal terms or shown by total incompatibility.",
+     "D": "There is no counter-debt owed by C to D in the facts."
+    },
+    "traps": [
+     "Voluntary surrender of a PRIVATE document of credit = Presumption of CONDONATION (Art. 1271), which prevails over presumption of payment unless shown to be inofficious."
+    ],
+    "tips": [
+     "Voluntary delivery of private IOU to debtor = Presumption of CONDONATION (Art. 1271)."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_112",
+   "topic": "Subrogation - Conventional vs Legal Subrogation",
+   "q": "112. Subrogation of a third person in the rights of the creditor requires the consent of the original debtor, the creditor, and the third person in:",
+   "choices": {
+    "A": "legal subrogation.",
+    "B": "conventional subrogation.",
+    "C": "implied subrogation.",
+    "D": "judicial subrogation."
+   },
+   "answer": "B",
+   "solution": {
+    "rationale": [
+     "Under Article 1301 of the Civil Code, conventional subrogation of a third person requires the consent of the original parties (the debtor and the original creditor) and of the third person (the new creditor).",
+     "By contrast, legal subrogation (Art. 1302) takes place by operation of law without requiring the agreement of the parties."
+    ],
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Options",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "legal subrogation.",
+       "amt": "Incorrect",
+       "how": "Takes place by operation of law without needing tripartite consent (Art. 1302)."
+      },
+      {
+       "kind": "line",
+       "label": "conventional subrogation.",
+       "amt": "Correct",
+       "how": "Art. 1301 explicit rule: Conventional subrogation requires the consent of the original parties and of the third person."
+      },
+      {
+       "kind": "line",
+       "label": "implied subrogation.",
+       "amt": "Incorrect",
+       "how": "Subrogation is never presumed except in cases expressly mentioned in the Code (Art. 1300)."
+      },
+      {
+       "kind": "line",
+       "label": "judicial subrogation.",
+       "amt": "Incorrect",
+       "how": "Not a statutory category under Article 1300."
+      }
+     ]
+    },
+    "steps": [
+     "Apply Civil Code Art. 1301: Conventional subrogation requires the tripartite consent of the original debtor, the original creditor, and the new third-party creditor."
+    ],
+    "layman": "Conventional subrogation is a three-way agreement requiring the consent of the debtor, old creditor, and new creditor.",
+    "why": {
+     "A": "Legal subrogation occurs automatically by law in specified instances under Art. 1302.",
+     "C": "Art. 1300 states that subrogation is never presumed outside legal subrogation.",
+     "D": "Art. 1300 classifies subrogation strictly as either legal or conventional."
+    },
+    "traps": [
+     "Assignment of credit requires only notice to the debtor (not consent), whereas Conventional Subrogation requires the CONSENT of all three parties (Art. 1301)."
+    ],
+    "tips": [
+     "Conventional Subrogation = Consent of ALL 3 parties required (Art. 1301).",
+     "Legal Subrogation = Takes place by OPERATION OF LAW (Art. 1302)."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_113",
+   "topic": "Diligence Required - Stipulation vs Law",
+   "q": "113. A security agency contracted to guard a bank warehouse. The contract stipulated that the agency shall observe 'extraordinary diligence' in guarding the property.\nWhat degree of diligence must the security agency observe?",
+   "choices": {
+    "A": "Diligence of a good father of a family, because that is the general law.",
+    "B": "Extraordinary diligence, because the stipulation of the parties prevails.",
+    "C": "Reasonable diligence only.",
+    "D": "No diligence is required unless paid extra."
+   },
+   "answer": "B",
+   "solution": {
+    "rationale": [
+     "Under Article 1163 of the Civil Code, every person obliged to give something is also obliged to take care of it with the proper diligence of a good father of a family, unless the law or the stipulation of the parties requires another standard of care.",
+     "Because the contract expressly stipulated extraordinary diligence, that higher contractual standard governs and overrides the default ordinary diligence rule."
+    ],
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Options",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "Diligence of a good father of a family, because that is the general law.",
+       "amt": "Incorrect",
+       "how": "Ordinary diligence applies only as a default when law and contract are silent."
+      },
+      {
+       "kind": "line",
+       "label": "Extraordinary diligence, because the stipulation of the parties prevails.",
+       "amt": "Correct",
+       "how": "Art. 1163: Contractual stipulation requiring another standard of care overrides the default rule."
+      },
+      {
+       "kind": "line",
+       "label": "Reasonable diligence only.",
+       "amt": "Incorrect",
+       "how": "Ignores the binding contractual stipulation for extraordinary diligence."
+      },
+      {
+       "kind": "line",
+       "label": "No diligence is required unless paid extra.",
+       "amt": "Incorrect",
+       "how": "Contradicts both Article 1163 and the executed contract."
+      }
+     ]
+    },
+    "steps": [
+     "Apply Civil Code Art. 1163: Check whether the law or contract specifies a standard of care; since the contract stipulates extraordinary diligence, that standard prevails."
+    ],
+    "layman": "Ordinary diligence is only the default rule—if a contract explicitly requires extraordinary diligence, that higher standard is legally binding.",
+    "why": {
+     "A": "Default ordinary diligence yields to an express contractual stipulation under Art. 1163.",
+     "C": "Reasonable/ordinary diligence was superseded by the parties' agreement.",
+     "D": "Obligations arising from contracts have the force of law between the parties (Art. 1159)."
+    },
+    "traps": [
+     "Contract stipulations can validly raise the required standard of care above ordinary diligence (Art. 1163)."
+    ],
+    "tips": [
+     "Standard of care hierarchy: 1. Law requirement, 2. Contract stipulation, 3. Default (Diligence of a good father of a family)."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_114",
+   "topic": "Application of Payments - Interest First Rule",
+   "q": "114. D owes C P100,000.00 principal bearing 12% interest (P12,000.00 interest due). D tenders P50,000.00 to C and demands that it be applied entirely to the principal debt.\nCan D compel C to apply the P50,000.00 payment to the principal first?",
+   "choices": {
+    "A": "Yes, because the debtor has the primary right to apply payments under Art. 1252.",
+    "B": "No, because payment must first be applied to the interest before the principal under Art. 1253.",
+    "C": "Yes, provided D pays the remaining principal later.",
+    "D": "No, unless C is in default."
+   },
+   "answer": "B",
+   "solution": {
+    "rationale": [
+     "Under Article 1253 of the Civil Code, if the debt produces interest, payment of the principal shall not be deemed to have been made until the interests have been covered.",
+     "This mandatory rule limits the debtor's right of designation under Article 1252; D cannot compel C to apply the P50,000.00 payment to the P100,000.00 principal before satisfying the P12,000.00 accrued interest."
+    ],
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Options",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "Yes, because the debtor has the primary right to apply payments under Art. 1252.",
+       "amt": "Incorrect",
+       "how": "The debtor's right of application under Art. 1252 is restricted by the mandatory Interest-First Rule of Art. 1253."
+      },
+      {
+       "kind": "line",
+       "label": "No, because payment must first be applied to the interest before the principal under Art. 1253.",
+       "amt": "Correct",
+       "how": "Art. 1253 explicit rule: Payment of the principal shall not be deemed made until the interests have been covered."
+      },
+      {
+       "kind": "line",
+       "label": "Yes, provided D pays the remaining principal later.",
+       "amt": "Incorrect",
+       "how": "Violates Article 1253."
+      },
+      {
+       "kind": "line",
+       "label": "No, unless C is in default.",
+       "amt": "Incorrect",
+       "how": "Creditor default does not waive the statutory interest-first rule."
+      }
+     ]
+    },
+    "steps": [
+     "Apply Civil Code Art. 1253: When a debt produces interest, partial payment (P50,000.00) must first cover accrued interest (P12,000.00) before reducing the principal (remaining P38,000.00)."
+    ],
+    "layman": "You cannot force a lender to apply your partial payment to the loan principal first—by law, payments must wipe out accrued interest before reducing principal.",
+    "why": {
+     "A": "Art. 1252 applies to choosing among multiple distinct debts, whereas Art. 1253 governs interest versus principal within a debt.",
+     "C": "Art. 1253 is mandatory unless the creditor waives it.",
+     "D": "Default by C is irrelevant to the application priority under Art. 1253."
+    },
+    "traps": [
+     "Debtor's right to designate payment (Art. 1252) CANNOT override the Interest-First Rule (Art. 1253)."
+    ],
+    "tips": [
+     "Interest-First Rule (Art. 1253): Partial payment covers INTEREST FIRST, remaining balance reduces PRINCIPAL."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_115",
+   "topic": "Consignation - Expense Responsibility",
+   "q": "115. D validly consigned his P50,000.00 debt in court after C unjustifiably refused tender of payment. Expenses of consignation amounted to P3,000.00.\nWho shall bear the expenses of consignation?",
+   "choices": {
+    "A": "D, because he filed the action in court.",
+    "B": "C, because consignation was properly made due to C's fault.",
+    "C": "D and C equally.",
+    "D": "The court."
+   },
+   "answer": "B",
+   "solution": {
+    "rationale": [
+     "Article 1259 of the Civil Code expressly states: 'The expenses of consignation, when properly made, shall be charged against the creditor.'",
+     "Because C unjustifiably refused valid tender and forced D to resort to judicial consignation, C bears the P3,000.00 consignation expenses."
+    ],
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Options",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "D, because he filed the action in court.",
+       "amt": "Incorrect",
+       "how": "Debtor bears expenses only if consignation is improperly made."
+      },
+      {
+       "kind": "line",
+       "label": "C, because consignation was properly made due to C's fault.",
+       "amt": "Correct",
+       "how": "Art. 1259: The expenses of consignation, when properly made, shall be charged against the creditor."
+      },
+      {
+       "kind": "line",
+       "label": "D and C equally.",
+       "amt": "Incorrect",
+       "how": "Art. 1259 assigns the entire expense to the creditor when properly made."
+      },
+      {
+       "kind": "line",
+       "label": "The court.",
+       "amt": "Incorrect",
+       "how": "Courts do not shoulder litigants' consignation expenses."
+      }
+     ]
+    },
+    "steps": [
+     "Apply Civil Code Art. 1259: When consignation is properly made, its expenses are charged against the creditor (C)."
+    ],
+    "layman": "When a creditor unreasonably refuses payment and forces you to deposit the money in court, the creditor must pay the court expenses of consignation.",
+    "why": {
+     "A": "Filing the consignation petition does not make D liable for costs caused by C's unjustified refusal.",
+     "C": "No equal-sharing rule applies under Art. 1259.",
+     "D": "Litigation and consignation costs are borne by the party at fault, not the court."
+    },
+    "traps": [
+     "Proper Consignation Expenses = Charged to CREDITOR (Art. 1259); Improper Consignation = Charged to DEBTOR."
+    ],
+    "tips": [
+     "Properly made consignation expenses -> Charged against CREDITOR (Art. 1259)."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_116",
+   "topic": "Joint Obligations - Presumption of Equal Shares",
+   "q": "116. A, B and C are joint debtors of X for P90,000.00. The contract contains no stipulation as to the proportion of their shares.\nHow much can X collect from A?",
+   "choices": {
+    "A": "P90,000.00.",
+    "B": "P30,000.00.",
+    "C": "P45,000.00.",
+    "D": "P60,000.00."
+   },
+   "answer": "B",
+   "solution": {
+    "rationale": [
+     "Under Article 1208 of the Civil Code, if from the law, or the nature or the wording of the obligations the contrary does not appear, the credit or debt shall be presumed to be divided into as many equal shares as there are creditors or debtors.",
+     "Because A, B, and C are 3 joint debtors sharing a P90,000.00 obligation with no stipulation on proportions, the debt is divided into 3 equal shares of P30,000.00 each (P90,000 ÷ 3 = P30,000.00)."
+    ],
+    "statement": {
+     "cols": [
+      "Element",
+      "Details",
+      "Amount"
+     ],
+     "title": "Computation of Joint Debtor Share (Art. 1208)",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "Total Joint Debt",
+       "amt": "P90,000.00 total obligation",
+       "how": "P90,000.00"
+      },
+      {
+       "kind": "line",
+       "label": "Number of Joint Debtors",
+       "amt": "3 debtors (A, B, C)",
+       "how": "3"
+      },
+      {
+       "kind": "total",
+       "label": "Equal Share Collectable from A",
+       "amt": "P90,000.00 ÷ 3 equal shares",
+       "how": "P30,000.00"
+      }
+     ]
+    },
+    "steps": [
+     {
+      "title": "Compute A's proportionate share under Civil Code Art. 1208",
+      "lines": [
+       {
+        "label": "Total joint debt",
+        "value": "P90,000.00"
+       },
+       {
+        "label": "Divide by 3 joint debtors (A, B, C)",
+        "value": "3",
+        "op": "÷"
+       }
+      ],
+      "result": {
+       "label": "Amount X can collect from A",
+       "value": "P30,000.00"
+      }
+     }
+    ],
+    "layman": "When a joint debt does not specify each debtor's share, the law divides the total debt equally among all debtors.",
+    "why": {
+     "A": "Treats the obligation as solidary instead of joint.",
+     "C": "Divides P90,000.00 by 2 debtors instead of 3.",
+     "D": "Represents the combined shares of two debtors rather than A's individual share."
+    },
+    "traps": [
+     "Default presumption when multiple debtors exist is JOINT and EQUAL shares unless solidarity or unequal shares are expressly stipulated."
+    ],
+    "tips": [
+     "Joint debtors + Silent contract = EQUAL split (Total Debt / Number of Debtors)."
+    ],
+    "calc": [
+     "`90000 ÷ 3 =` gives 30,000."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_117",
+   "topic": "Culpa Contractual vs Culpa Aquiliana",
+   "q": "117. A passenger bus driver fell asleep at the wheel, causing the bus to crash into a tree and injuring passenger P.\nWhat is the primary source of the bus company's liability to passenger P?",
+   "choices": {
+    "A": "Culpa contractual (breach of contract of carriage).",
+    "B": "Culpa aquiliana (quasi-delict).",
+    "C": "Delict (crime).",
+    "D": "Quasi-contract."
+   },
+   "answer": "A",
+   "solution": {
+    "rationale": [
+     "Culpa contractual (Articles 1170 and 1755) is fault or negligence incident to the performance of an already existing contractual obligation, such as a contract of carriage between a common carrier and a paying passenger.",
+     "Because passenger P had a pre-existing contract of carriage with the bus company, the company's primary civil liability arises from culpa contractual."
+    ],
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Options",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "Culpa contractual (breach of contract of carriage).",
+       "amt": "Correct",
+       "how": "Pre-existing contract of carriage exists between passenger P and the bus company (Art. 1170 & 1755)."
+      },
+      {
+       "kind": "line",
+       "label": "Culpa aquiliana (quasi-delict).",
+       "amt": "Incorrect",
+       "how": "Applies where there is NO pre-existing contractual relation between the parties (Art. 2176)."
+      },
+      {
+       "kind": "line",
+       "label": "Delict (crime).",
+       "amt": "Incorrect",
+       "how": "Governs the driver's criminal prosecution (reckless imprudence), not the carrier's primary contractual liability."
+      },
+      {
+       "kind": "line",
+       "label": "Quasi-contract.",
+       "amt": "Incorrect",
+       "how": "Arises from lawful, voluntary, and unilateral acts preventing unjust enrichment (Art. 2142)."
+      }
+     ]
+    },
+    "steps": [
+     "Identify the pre-existing juridical tie between passenger P and the bus company (contract of carriage).",
+     "Classify the negligence during performance of that contract as culpa contractual."
+    ],
+    "layman": "Because a passenger has a contract of carriage with the bus company, injury caused by the driver's negligence is a breach of contract (culpa contractual).",
+    "why": {
+     "B": "Culpa aquiliana (quasi-delict) applies to third persons without a contract, such as a pedestrian struck by the bus.",
+     "C": "Criminal liability attaches personally to the negligent driver, whereas the bus company is directly liable on the contract of carriage.",
+     "D": "Quasi-contracts do not involve negligent acts or carriage contracts."
+    },
+    "traps": [
+     "Passenger injured in public transit = Culpa Contractual.",
+     "Pedestrian hit on the street = Culpa Aquiliana (Quasi-delict)."
+    ],
+    "tips": [
+     "Pre-existing contract exists -> Culpa Contractual.",
+     "No contract exists -> Culpa Aquiliana (Quasi-delict)."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_118",
+   "topic": "Potestative Condition - Resolutory on Debtor's Will",
+   "q": "118. D agreed to allow C to occupy D's house as tenant until D needs the house for his own use.\nWhat is the status of this obligation?",
+   "choices": {
+    "A": "Void, because fulfillment depends upon the sole will of the debtor.",
+    "B": "Valid, because it is subject to a resolutory condition dependent on the debtor's will.",
+    "C": "Void, because it lacks a period.",
+    "D": "Unenforceable under the Statute of Frauds."
+   },
+   "answer": "B",
+   "solution": {
+    "rationale": [
+     "Under Article 1182 of the Civil Code, when the fulfillment of the condition depends upon the sole will of the debtor, the conditional obligation is void only if the condition is suspensive.",
+     "When the condition is resolutory (the obligation takes effect immediately and is extinguished upon the happening of the condition, such as when D needs the house for his own use), it is valid even if dependent upon the debtor's sole will."
+    ],
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Options",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "Void, because fulfillment depends upon the sole will of the debtor.",
+       "amt": "Incorrect",
+       "how": "Invalidity under Art. 1182 applies ONLY to SUSPENSIVE conditions dependent on the debtor's sole will."
+      },
+      {
+       "kind": "line",
+       "label": "Valid, because it is subject to a resolutory condition dependent on the debtor's will.",
+       "amt": "Correct",
+       "how": "Art. 1182: A potestative condition dependent on the debtor's will is VALID when it is RESOLUTORY."
+      },
+      {
+       "kind": "line",
+       "label": "Void, because it lacks a period.",
+       "amt": "Incorrect",
+       "how": "A lease subject to a resolutory condition is valid without a fixed calendar period."
+      },
+      {
+       "kind": "line",
+       "label": "Unenforceable under the Statute of Frauds.",
+       "amt": "Incorrect",
+       "how": "Nothing in the facts shows a lease for more than one year violated writing requirements."
+      }
+     ]
+    },
+    "steps": [
+     "Classify the condition 'until D needs the house for his own use': The occupancy starts immediately and terminates upon D's need, making it a resolutory condition.",
+     "Apply Civil Code Art. 1182: A resolutory condition dependent on the debtor's sole will is valid."
+    ],
+    "layman": "A condition solely up to the debtor is void only if it delays the start of the obligation (suspensive)—if the deal starts immediately and ends at the debtor's option (resolutory), it is valid.",
+    "why": {
+     "A": "Confuses suspensive potestative conditions (void) with resolutory potestative conditions (valid).",
+     "C": "Obligations may be subject to a resolutory condition instead of a period.",
+     "D": "Statute of Frauds applies only to executory contracts enumerated under Art. 1403(2)."
+    },
+    "traps": [
+     "Debtor Potestative SUSPENSIVE = VOID (Art. 1182).",
+     "Debtor Potestative RESOLUTORY = VALID!"
+    ],
+    "tips": [
+     "Potestative Debtor Condition: Suspensive = VOID; Resolutory = VALID (Art. 1182)."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_119",
+   "topic": "Loss of Security - Fortuitous Event Exception",
+   "q": "119. D borrowed P100,000.00 from C payable on December 31, 2024, secured by a pledge of D's watch. On June 1, 2024, the watch was destroyed by a typhoon without D's fault.\nWhat is the effect on the period of the loan?",
+   "choices": {
+    "A": "D loses the right to make use of the period unless he immediately gives another satisfactory security.",
+    "B": "The loan obligation is extinguished.",
+    "C": "The loan maturity remains December 31, 2024 without needing any new security.",
+    "D": "D must pay interest only."
+   },
+   "answer": "A",
+   "solution": {
+    "rationale": [
+     "Under Article 1198(3) of the Civil Code, the debtor shall lose every right to make use of the period when, by a fortuitous event, the guaranties or securities after their establishment disappear, unless he immediately gives new ones equally satisfactory.",
+     "Although the watch was destroyed by a typhoon without D's fault, the disappearance of the collateral accelerates the P100,000.00 loan immediately unless D replaces the security."
+    ],
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Options",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "D loses the right to make use of the period unless he immediately gives another satisfactory security.",
+       "amt": "Correct",
+       "how": "Art. 1198(3): Debtor forfeits the period when security disappears even by fortuitous event, unless new equally satisfactory security is given."
+      },
+      {
+       "kind": "line",
+       "label": "The loan obligation is extinguished.",
+       "amt": "Incorrect",
+       "how": "Loss of the pledged accessory object does not extinguish the principal generic monetary loan."
+      },
+      {
+       "kind": "line",
+       "label": "The loan maturity remains December 31, 2024 without needing any new security.",
+       "amt": "Incorrect",
+       "how": "Directly violates the acceleration rule under Art. 1198(3)."
+      },
+      {
+       "kind": "line",
+       "label": "D must pay interest only.",
+       "amt": "Incorrect",
+       "how": "The entire principal loan becomes immediately demandable."
+      }
+     ]
+    },
+    "steps": [
+     "Apply Civil Code Art. 1198(3): When security disappears by a fortuitous event (typhoon), the debtor loses the benefit of the period unless he immediately furnishes new, equally satisfactory security."
+    ],
+    "layman": "Even if a typhoon destroys collateral without the borrower's fault, the loan becomes immediately due unless the borrower promptly provides replacement collateral.",
+    "why": {
+     "B": "Only the accessory pledge is extinguished by loss of the watch; the principal money debt survives.",
+     "C": "Art. 1198(3) accelerates maturity when security disappears by fortuitous event (contrast with mere impairment, which requires debtor fault).",
+     "D": "Principal demandability is accelerated, not waived."
+    },
+    "traps": [
+     "Security IMPAIRED = Debtor loses period only if caused by his own acts (Art. 1198[3]).",
+     "Security DISAPPEARS = Debtor loses period even if caused by FORTUITOUS EVENT, unless replaced immediately (Art. 1198[3])."
+    ],
+    "tips": [
+     "Pledged/Mortgaged item lost by fortuitous event -> Debt accelerates UNLESS new security given (Art. 1198[3])."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_120",
+   "topic": "Alternative Obligations - Impossibility of Performance",
+   "q": "120. D is obliged to give C a specific horse, a specific cow, or a specific vessel. Before delivery, the horse and cow die of disease without D's fault. The vessel remains available. The choice belongs to D.\nWhat is the status of the obligation?",
+   "choices": {
+    "A": "The obligation is extinguished because 2 out of 3 items were lost.",
+    "B": "The obligation is converted into a simple obligation to deliver the vessel.",
+    "C": "D may choose to pay cash instead of the vessel.",
+    "D": "C may demand damages for the lost horse and cow."
+   },
+   "answer": "B",
+   "solution": {
+    "rationale": [
+     "Under Article 1202 of the Civil Code, the debtor shall lose the right of choice when among the prestations whereby he is alternatively bound, only one is practicable.",
+     "Because the horse and cow died without D's fault, only the vessel remains practicable; hence, the alternative obligation automatically converts into a simple obligation to deliver the vessel."
+    ],
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Options",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "The obligation is extinguished because 2 out of 3 items were lost.",
+       "amt": "Incorrect",
+       "how": "An alternative obligation is extinguished by fortuitous event only when ALL prestations are lost."
+      },
+      {
+       "kind": "line",
+       "label": "The obligation is converted into a simple obligation to deliver the vessel.",
+       "amt": "Correct",
+       "how": "Art. 1202: When only one prestation remains practicable, the debtor loses the right of choice and the obligation becomes simple."
+      },
+      {
+       "kind": "line",
+       "label": "D may choose to pay cash instead of the vessel.",
+       "amt": "Incorrect",
+       "how": "Cash was not one of the agreed alternative prestations."
+      },
+      {
+       "kind": "line",
+       "label": "C may demand damages for the lost horse and cow.",
+       "amt": "Incorrect",
+       "how": "The horse and cow died without D's fault, so no damages are recoverable."
+      }
+     ]
+    },
+    "steps": [
+     "Count remaining practicable prestations: Out of 3 (horse, cow, vessel), 2 died without D's fault, leaving only 1 (vessel).",
+     "Apply Civil Code Art. 1202: The alternative obligation converts into a simple obligation to deliver the vessel."
+    ],
+    "layman": "When two of three alternative options perish without fault, you lose your right to choose and the contract becomes a simple obligation to deliver the one remaining item.",
+    "why": {
+     "A": "Extinguishment occurs only if every alternative prestation becomes impossible without fault.",
+     "C": "A debtor cannot unilaterally substitute cash for a specific vessel unless the creditor agrees.",
+     "D": "Damages require debtor fault or delay (Art. 1170)."
+    },
+    "traps": [
+     "Only 1 alternative item remaining = Converts to SIMPLE obligation (Art. 1202)."
+    ],
+    "tips": [
+     "Alternative obligation where only 1 item remains practicable = SIMPLE obligation (Art. 1202)."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_121",
+   "topic": "Quasi-Contracts - Negotiorum Gestio Reimbursement",
+   "q": "121. During a typhoon, while O was vacationing abroad, his neighbor M spent P10,000.00 of his own money to repair O's damaged roof to prevent total destruction of O's house.\nIs O obligated to reimburse M for the P10,000.00 repair expense?",
+   "choices": {
+    "A": "Yes, under the quasi-contract of negotiorum gestio.",
+    "B": "No, because M acted voluntarily without O's consent.",
+    "C": "No, unless O ratifies M's acts in writing.",
+    "D": "Yes, but only up to P5,000.00."
+   },
+   "answer": "A",
+   "solution": {
+    "rationale": [
+     "Under Article 2144 of the Civil Code, whoever voluntarily takes charge of the agency or management of the business or property of another, without any power from the latter, is obliged to continue the same until the termination of the affair and its incidents (negotiorum gestio).",
+     "Under Article 2150, although the officious management may not have been expressly ratified, the owner of property who enjoys the advantages of the same shall be liable for obligations contracted in his interest and shall reimburse the gestor for necessary and useful expenses."
+    ],
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Options",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "Yes, under the quasi-contract of negotiorum gestio.",
+       "amt": "Correct",
+       "how": "Art. 2144 & 2150: Owner must reimburse the officious manager for necessary and useful expenses incurred in negotiorum gestio."
+      },
+      {
+       "kind": "line",
+       "label": "No, because M acted voluntarily without O's consent.",
+       "amt": "Incorrect",
+       "how": "Voluntary management without the owner's consent is the exact defining feature of negotiorum gestio."
+      },
+      {
+       "kind": "line",
+       "label": "No, unless O ratifies M's acts in writing.",
+       "amt": "Incorrect",
+       "how": "Art. 2150 mandates reimbursement even without express ratification when the owner enjoys the advantages."
+      },
+      {
+       "kind": "line",
+       "label": "Yes, but only up to P5,000.00.",
+       "amt": "Incorrect",
+       "how": "Reimbursement covers the full P10,000.00 necessary repair expense."
+      }
+     ]
+    },
+    "steps": [
+     "Identify the elements of negotiorum gestio (Art. 2144): Voluntary management of O's neglected/endangered property without O's authority.",
+     "Apply Civil Code Art. 2150: O must reimburse M for the full P10,000.00 necessary expense."
+    ],
+    "layman": "Under negotiorum gestio, if a neighbor spends necessary money to save your endangered property while you are away, you must reimburse those necessary expenses even without prior consent.",
+    "why": {
+     "B": "If O had consented, it would be an agency contract rather than negotiorum gestio.",
+     "C": "Written ratification is not required for reimbursement of necessary expenses under Art. 2150.",
+     "D": "No 50% cap exists under Article 2150."
+    },
+    "traps": [
+     "Negotiorum Gestio = Owner MUST reimburse necessary and useful expenses even without express ratification (Art. 2150)."
+    ],
+    "tips": [
+     "Officious manager saves abandoned property -> Owner MUST REIMBURSE necessary expenses (Negotiorum Gestio)."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_122",
+   "topic": "Accessions and Accessories Inclusion",
+   "q": "122. D promised to deliver his specific car to C. The contract contains no mention of the car's spare tire, jack, or air conditioning unit.\nIs D obliged to deliver the car's spare tire, jack, and air conditioning unit to C?",
+   "choices": {
+    "A": "Yes, because the obligation to give a determinate thing includes that of delivering all its accessions and accessories even though they may not have been mentioned.",
+    "B": "No, because items not mentioned in the contract are excluded.",
+    "C": "Yes, but C must pay extra for them.",
+    "D": "No, accessories belong to the seller."
+   },
+   "answer": "A",
+   "solution": {
+    "rationale": [
+     "Article 1166 of the Civil Code expressly mandates: 'The obligation to give a determinate thing includes that of delivering all its accessions and accessories, even though they may not have been mentioned.'",
+     "Because the spare tire, jack, and air conditioning unit are accessories/accessions attached or destined for the use and perfection of the specific car, D must deliver them together with the car unless expressly excluded by stipulation."
+    ],
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Options",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "Yes, because the obligation to give a determinate thing includes that of delivering all its accessions and accessories even though they may not have been mentioned.",
+       "amt": "Correct",
+       "how": "Art. 1166 explicit rule: Delivery of a determinate thing includes all its accessions and accessories even if unmentioned."
+      },
+      {
+       "kind": "line",
+       "label": "No, because items not mentioned in the contract are excluded.",
+       "amt": "Incorrect",
+       "how": "Directly contradicts Article 1166."
+      },
+      {
+       "kind": "line",
+       "label": "Yes, but C must pay extra for them.",
+       "amt": "Incorrect",
+       "how": "Accessions and accessories are legally included without extra charge unless stipulated otherwise."
+      },
+      {
+       "kind": "line",
+       "label": "No, accessories belong to the seller.",
+       "amt": "Incorrect",
+       "how": "Violates Article 1166 and the principle that the accessory follows the principal."
+      }
+     ]
+    },
+    "steps": [
+     "Apply Civil Code Art. 1166: An obligation to deliver a determinate thing automatically includes all its accessions and accessories even when not mentioned in the agreement."
+    ],
+    "layman": "Delivering a specific item automatically includes all its standard accessories and attachments (like a car's spare tire, jack, and AC) even if the contract never listed them.",
+    "why": {
+     "B": "Silence in the contract includes accessories under Art. 1166; an express exclusion is needed to leave them out.",
+     "C": "No additional payment is required for included accessories.",
+     "D": "Accessories pass with the principal thing upon delivery."
+    },
+    "traps": [
+     "Obligation to give a specific thing = INCLUDES accessions and accessories EVEN IF NOT MENTIONED (Art. 1166)."
+    ],
+    "tips": [
+     "Determinate thing delivery INCLUDES accessions & accessories even if unstated (Art. 1166)."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_123",
+   "topic": "Legal Compensation - Bank Loan vs Savings Deposit",
+   "q": "123. Debtor D has a savings deposit of P100,000.00 with Bank B. D also owes Bank B a past-due loan of P80,000.00. Without prior notice to D, Bank B applied P80,000.00 from D's savings deposit to fully settle D's loan.\nIs the action of Bank B legally valid?",
+   "choices": {
+    "A": "Yes, because legal compensation takes place by operation of law between a bank deposit and a past-due loan.",
+    "B": "No, because a bank deposit is a depositum which cannot be compensated.",
+    "C": "No, because bank offset requires prior court approval.",
+    "D": "Yes, but Bank B must pay damages for lack of notice."
+   },
+   "answer": "A",
+   "solution": {
+    "rationale": [
+     "Under Article 1980 of the Civil Code, fixed, savings, and current deposits of money in banks and similar institutions shall be governed by the provisions concerning simple loan (mutuum).",
+     "Because the bank is the debtor of the depositor for the P100,000.00 deposit and the creditor for the past-due P80,000.00 loan, legal compensation takes place automatically by operation of law under Articles 1278 and 1290 without need of prior notice or court order."
+    ],
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Options",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "Yes, because legal compensation takes place by operation of law between a bank deposit and a past-due loan.",
+       "amt": "Correct",
+       "how": "Art. 1980 treats bank deposits as simple loans (mutuum), allowing automatic legal compensation under Art. 1278 & 1290."
+      },
+      {
+       "kind": "line",
+       "label": "No, because a bank deposit is a depositum which cannot be compensated.",
+       "amt": "Incorrect",
+       "how": "Despite the name 'deposit,' bank deposits are legally simple loans (mutuum), not depositum."
+      },
+      {
+       "kind": "line",
+       "label": "No, because bank offset requires prior court approval.",
+       "amt": "Incorrect",
+       "how": "Legal compensation operates ipso jure (by operation of law) without judicial intervention."
+      },
+      {
+       "kind": "line",
+       "label": "Yes, but Bank B must pay damages for lack of notice.",
+       "amt": "Incorrect",
+       "how": "Legal compensation takes effect automatically even though the creditors and debtors are not aware of it (Art. 1290)."
+      }
+     ]
+    },
+    "steps": [
+     "Classify the savings deposit under Civil Code Art. 1980 as a simple loan (mutuum).",
+     "Apply Art. 1278 and 1290: Legal compensation automatically offsets the P80,000.00 past-due loan against the P100,000.00 deposit without prior notice or court order."
+    ],
+    "layman": "A bank deposit is legally a loan you made to the bank, so the bank can automatically offset your overdue bank loan against your savings balance without a court order.",
+    "why": {
+     "B": "Mischaracterizes a bank deposit as a contract of depositum (Art. 1962) instead of mutuum (Art. 1980).",
+     "C": "Judicial order is required only for judicial compensation (Art. 1283), not legal compensation.",
+     "D": "Lawful exercise of legal compensation does not give rise to damages."
+    },
+    "traps": [
+     "Bank set-off against customer deposit = VALID LEGAL COMPENSATION (a bank deposit is a simple loan/mutuum under Art. 1980, NOT depositum!)."
+    ],
+    "tips": [
+     "Bank Deposit = Mutuum (Loan) -> Automatic Legal Compensation against overdue bank loans (Art. 1278/1980)."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_124",
+   "topic": "Indivisible Obligations - Joint Indivisible Debt",
+   "q": "124. A and B are joint debtors of X for the delivery of a specific live carabao valued at P30,000.00. On due date, A was ready to deliver his share, but B refused to deliver.\nWhat is the legal effect of B's refusal on the obligation?",
+   "choices": {
+    "A": "The obligation is converted into an indemnity for damages; A pays P15,000.00 (his share of value) while B pays P15,000.00 plus damages.",
+    "B": "A must deliver the whole carabao and sue B for reimbursement.",
+    "C": "X can compel A to pay P30,000.00 cash.",
+    "D": "The obligation is extinguished by reason of breach."
+   },
+   "answer": "A",
+   "solution": {
+    "rationale": [
+     "Under Article 1224 of the Civil Code, a joint indivisible obligation gives rise to indemnity for damages from the time anyone of the debtors does not comply with his undertaking.",
+     "The debtors who may have been ready to fulfill their promises shall not contribute to the indemnity beyond the corresponding portion of the price of the thing (A pays only P15,000.00), while the defaulting debtor (B) pays his P15,000.00 share plus all damages."
+    ],
+    "statement": {
+     "cols": [
+      "Debtor",
+      "Status / Action",
+      "Liability under Art. 1224"
+     ],
+     "title": "Joint Indivisible Breach Liability Breakdown",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "Debtor A (Ready to comply)",
+       "amt": "P30,000 ÷ 2 = P15,000",
+       "how": "Pays P15,000.00 (his share of the price only; NO damages)."
+      },
+      {
+       "kind": "line",
+       "label": "Debtor B (Refused to comply)",
+       "amt": "P30,000 ÷ 2 + Damages",
+       "how": "Pays P15,000.00 (his share of the price) PLUS all damages."
+      },
+      {
+       "kind": "total",
+       "label": "Total Indemnity",
+       "amt": "P30,000.00 + Damages",
+       "how": "Converted into cash indemnity."
+      }
+     ]
+    },
+    "steps": [
+     {
+      "title": "Compute each joint debtor's liability under Civil Code Art. 1224",
+      "lines": [
+       {
+        "label": "Value of indivisible carabao",
+        "value": "P30,000.00"
+       },
+       {
+        "label": "Divide by 2 joint debtors (A and B)",
+        "value": "2",
+        "op": "÷"
+       },
+       {
+        "label": "Share of compliant debtor A (no damages)",
+        "value": "P15,000.00"
+       }
+      ],
+      "result": {
+       "label": "Liability of breaching debtor B",
+       "value": "P15,000.00 + Damages"
+      }
+     }
+    ],
+    "layman": "If one joint debtor refuses to cooperate in delivering an indivisible item, the debt converts into cash—the willing debtor pays only his share of the price, while the refusing debtor pays his share plus all damages.",
+    "why": {
+     "B": "A cannot deliver the whole carabao without B's joint participation and is not solidarily bound.",
+     "C": "Because the tie is joint, A cannot be compelled to pay B's P15,000.00 share.",
+     "D": "Breach converts the obligation into cash indemnity rather than extinguishing it."
+    },
+    "traps": [
+     "Breach of Joint Indivisible Obligation = Converts to CASH INDEMNITY. Innocent debtor pays ONLY his price share; guilty debtor pays price share + ALL damages (Art. 1224)."
+    ],
+    "tips": [
+     "Joint Indivisible breach -> Converts to CASH. Innocent debtor = Price share only; Guilty debtor = Price share + Damages (Art. 1224)."
+    ],
+    "calc": [
+     "`30000 ÷ 2 =` gives 15,000 per debtor."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_125",
+   "topic": "Consignation - Right to Withdraw Deposit",
+   "q": "125. D consigned P50,000.00 in court after C refused payment. Before C accepted the consignation and before the judge declared the consignation properly made, D wanted to withdraw the money.\nCan D withdraw the consigned amount from court?",
+   "choices": {
+    "A": "Yes, as a matter of right, and the obligation remains in force.",
+    "B": "No, because money deposited in court belongs to the creditor.",
+    "C": "Yes, but the obligation is extinguished.",
+    "D": "No, unless C gives written permission."
+   },
+   "answer": "A",
+   "solution": {
+    "rationale": [
+     "Under Article 1260(2) of the Civil Code, before the creditor has accepted the consignation, or before a judicial declaration that the consignation has been properly made, the debtor may withdraw the thing or the sum deposited, allowing the obligation to remain in force.",
+     "Until creditor acceptance or judicial approval occurs, the debtor retains control over the consigned deposit and may withdraw it unilaterally."
+    ],
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Options",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "Yes, as a matter of right, and the obligation remains in force.",
+       "amt": "Correct",
+       "how": "Art. 1260(2): Before creditor acceptance or judicial approval, the debtor may withdraw the deposit and the obligation remains in force."
+      },
+      {
+       "kind": "line",
+       "label": "No, because money deposited in court belongs to the creditor.",
+       "amt": "Incorrect",
+       "how": "Ownership/right over the deposit passes only upon acceptance or judicial declaration."
+      },
+      {
+       "kind": "line",
+       "label": "Yes, but the obligation is extinguished.",
+       "amt": "Incorrect",
+       "how": "Withdrawing the deposit cancels the payment effect, leaving the debt active."
+      },
+      {
+       "kind": "line",
+       "label": "No, unless C gives written permission.",
+       "amt": "Incorrect",
+       "how": "Creditor authorization is required only AFTER acceptance or judicial declaration (Art. 1261)."
+      }
+     ]
+    },
+    "steps": [
+     "Check the timing of withdrawal: Before C's acceptance and before judicial declaration of proper consignation.",
+     "Apply Civil Code Art. 1260(2): D may withdraw the P50,000.00 as a matter of right, and the obligation remains in force."
+    ],
+    "layman": "Before the creditor accepts the court deposit or the judge approves it, the debtor can freely take the money back, which keeps the original debt alive.",
+    "why": {
+     "B": "Title does not vest in the creditor prior to acceptance or judicial confirmation.",
+     "C": "A debtor cannot retrieve the money and simultaneously treat the debt as paid.",
+     "D": "Confuses withdrawal before approval (Art. 1260) with withdrawal after approval (Art. 1261)."
+    },
+    "traps": [
+     "BEFORE acceptance/approval -> Debtor can withdraw as a matter of right (Debt stays ACTIVE, guarantors remain bound).",
+     "AFTER acceptance/approval -> Debtor CANNOT withdraw without creditor consent (Guarantors/co-debtors released under Art. 1261)."
+    ],
+    "tips": [
+     "Withdrawal of consignation BEFORE acceptance/approval = Allowed as matter of right; Debt REMAINS ACTIVE (Art. 1260)."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_126",
+   "topic": "Alternative Obligations - Creditor Choice Loss Rules",
+   "q": "126. D is obliged to give C Object 1, Object 2, or Object 3. Right of choice was explicitly given to C. Object 1 was lost by fortuitous event. Object 2 was lost through D's fault. Object 3 remains available.\nWhat are the legal rights of C under Article 1205?",
+   "choices": {
+    "A": "C may choose Object 3, or demand the price of Object 2 plus damages.",
+    "B": "C must accept Object 3 because it is the only remaining item.",
+    "C": "C may demand the price of Object 1.",
+    "D": "The obligation is extinguished."
+   },
+   "answer": "A",
+   "solution": {
+    "rationale": [
+     "Under Article 1205(1) and (2) of the Civil Code, when the right of choice has been expressly given to the creditor: (1) if one of the things is lost through a fortuitous event, the debtor performs by delivering what the creditor chooses among the remainder; and (2) if the loss of one of the things occurs through the fault of the debtor, the creditor may claim any of those subsisting, or the price of that which disappeared through the debtor's fault, with a right to damages.",
+     "Since Object 1 was lost by fortuitous event (no liability) and Object 2 was lost by D's fault, C may choose subsisting Object 3 OR the price of Object 2 plus damages."
+    ],
+    "statement": {
+     "cols": [
+      "Object",
+      "Status / Cause of Loss",
+      "Creditor's Remedy (Art. 1205)"
+     ],
+     "title": "Creditor Choice Loss Rules Evaluation",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "Object 1",
+       "amt": "Lost by fortuitous event",
+       "how": "No liability for Object 1 (Art. 1205[1])."
+      },
+      {
+       "kind": "line",
+       "label": "Object 2",
+       "amt": "Lost by debtor's fault",
+       "how": "C may claim price of Object 2 + damages (Art. 1205[2])."
+      },
+      {
+       "kind": "total",
+       "label": "Object 3",
+       "amt": "Subsisting / Available",
+       "how": "C may choose delivery of Object 3 (Art. 1205[2])."
+      }
+     ]
+    },
+    "steps": [
+     "Identify who holds the right of choice: Creditor (C).",
+     "Apply Civil Code Art. 1205(2): Because Object 2 was lost through D's fault while Object 3 remains, C may choose Object 3 or demand the price of Object 2 plus damages."
+    ],
+    "layman": "When the creditor holds the right of choice and the debtor destroys one of the options by fault, the creditor can pick a surviving item or demand the price of the destroyed item plus damages.",
+    "why": {
+     "B": "Forcing the creditor to accept the sole surviving item applies when choice belongs to the debtor (Art. 1204), not the creditor.",
+     "C": "Object 1 was lost through a fortuitous event without D's fault, so its value cannot be demanded.",
+     "D": "Object 3 remains available, so the obligation is not extinguished."
+    },
+    "traps": [
+     "Creditor Choice + Debtor at fault for 1 item = Creditor can choose remaining item OR value of fault-destroyed item + damages (Art. 1205)."
+    ],
+    "tips": [
+     "Creditor Choice + Debtor fault for item = Creditor chooses remaining item OR value of fault-destroyed item + damages."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_127",
+   "topic": "Alternative vs Facultative - Loss of Substitute",
+   "q": "127. D is obliged to give C a specific horse (principal). By agreement, D may deliver a specific cow as substitute. Before substitution is made, the cow is lost through D's fault.\nIs D liable for damages for the loss of the cow?",
+   "choices": {
+    "A": "No, because the loss of the substitute before substitution produces no liability.",
+    "B": "Yes, because the cow was lost through D's fault.",
+    "C": "Yes, D must pay the price of the cow.",
+    "D": "The contract is void."
+   },
+   "answer": "A",
+   "solution": {
+    "rationale": [
+     "Under Article 1206 of the Civil Code, in a facultative obligation, the loss or deterioration of the thing intended as a substitute, through the negligence of the obligor, does not render him liable once the substitution has not yet been made.",
+     "Prior to substitution, only the principal prestation (the specific horse) is due; therefore, the loss of the substitute (the cow) even through D's fault creates no liability."
+    ],
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Options",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "No, because the loss of the substitute before substitution produces no liability.",
+       "amt": "Correct",
+       "how": "Art. 1206: Loss of the substitute in a facultative obligation BEFORE substitution does not render the debtor liable."
+      },
+      {
+       "kind": "line",
+       "label": "Yes, because the cow was lost through D's fault.",
+       "amt": "Incorrect",
+       "how": "Debtor fault regarding the substitute is legally irrelevant before substitution is communicated."
+      },
+      {
+       "kind": "line",
+       "label": "Yes, D must pay the price of the cow.",
+       "amt": "Incorrect",
+       "how": "The cow was never due because substitution had not occurred."
+      },
+      {
+       "kind": "line",
+       "label": "The contract is void.",
+       "amt": "Incorrect",
+       "how": "The principal obligation to deliver the specific horse remains completely valid."
+      }
+     ]
+    },
+    "steps": [
+     "Classify the obligation as facultative (principal: specific horse; substitute: specific cow).",
+     "Apply Civil Code Art. 1206: Before substitution is made, loss of the substitute through the debtor's fault produces no liability."
+    ],
+    "layman": "In a facultative obligation, only the main item is owed until you choose to substitute—losing the substitute beforehand (even by fault) creates zero liability.",
+    "why": {
+     "B": "Fault matters for the substitute only AFTER substitution has been communicated to the creditor.",
+     "C": "D still owes the principal horse, not the price of the substitute cow.",
+     "D": "Loss of a substitute never invalidates the principal obligation."
+    },
+    "traps": [
+     "Facultative Obligation: Loss of substitute BEFORE substitution = NO LIABILITY (even if by fault!)."
+    ],
+    "tips": [
+     "Facultative obligation: Substitute lost BEFORE substitution = NO liability (Art. 1206)."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_128",
+   "topic": "Civil Liability from Crimes - Extinguishment",
+   "q": "128. D stole C's watch (Delict). D was convicted by a court and ordered to return the watch or pay its value of P10,000.00.\nIf the watch is lost by a fortuitous event while in D's possession after conviction, is D's obligation to pay P10,000.00 extinguished?",
+   "choices": {
+    "A": "No, because an obligor whose debt arises from a criminal offense is not exempted from paying the price regardless of cause of loss.",
+    "B": "Yes, because fortuitous events extinguish obligations to give specific things.",
+    "C": "Yes, provided D was not in delay.",
+    "D": "No, but D pays only half value."
+   },
+   "answer": "A",
+   "solution": {
+    "rationale": [
+     "Article 1268 of the Civil Code expressly mandates: 'When the debt of a thing certain and determinate proceeds from a criminal offense, the debtor shall not be exempted from the payment of its price, whatever may be the cause for the loss, unless the thing having been offered by him to the person who should receive it, the latter refused without justification to accept it.'",
+     "Because D's obligation to return the watch arose from theft (a delict), D must pay the P10,000.00 value despite the fortuitous loss."
+    ],
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Options",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "No, because an obligor whose debt arises from a criminal offense is not exempted from paying the price regardless of cause of loss.",
+       "amt": "Correct",
+       "how": "Art. 1268 explicit rule: Criminal origin strips the debtor of the fortuitous event defense."
+      },
+      {
+       "kind": "line",
+       "label": "Yes, because fortuitous events extinguish obligations to give specific things.",
+       "amt": "Incorrect",
+       "how": "Art. 1268 is a statutory exception to the general rule in Art. 1262."
+      },
+      {
+       "kind": "line",
+       "label": "Yes, provided D was not in delay.",
+       "amt": "Incorrect",
+       "how": "Criminal origin alone triggers liability regardless of delay (unless creditor incurred mora accipiendi)."
+      },
+      {
+       "kind": "line",
+       "label": "No, but D pays only half value.",
+       "amt": "Incorrect",
+       "how": "The debtor must pay the full P10,000.00 price."
+      }
+     ]
+    },
+    "steps": [
+     "Identify the source of the obligation: Theft (criminal offense / delict).",
+     "Apply Civil Code Art. 1268: Because C did not refuse an unjustified tender, D is not exempted from paying the P10,000.00 price despite loss by fortuitous event."
+    ],
+    "layman": "A thief cannot use a fortuitous event as an excuse—if a stolen specific item is destroyed by force majeure, the thief must still pay its full price.",
+    "why": {
+     "B": "Ignores the express statutory exception for criminal debts under Art. 1268.",
+     "C": "Art. 1268 applies irrespective of delay; the sole exception is unjustified refusal by the offended party to accept the returned item.",
+     "D": "Full indemnity for the price of the stolen thing is required."
+    },
+    "traps": [
+     "Specific thing stolen and lost by Fortuitous Event = Criminal MUST STILL PAY THE PRICE (Art. 1268), unless the victim unjustifiably refused to accept its return."
+    ],
+    "tips": [
+     "Specific thing stolen lost by fortuitous event -> Criminal MUST STILL PAY THE PRICE (Art. 1268)."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_129",
+   "topic": "Remedies in Obligations to Do - Poor Performance",
+   "q": "129. D contracted to paint C's house using blue paint. D painted the house using green paint and left sloppy runs across the walls.\nWhat are the legal remedies of C under Article 1167?",
+   "choices": {
+    "A": "C may have the poor work undone and repainted properly at D's expense, plus damages.",
+    "B": "C must accept the work since painting was completed.",
+    "C": "C can jail D for breach of contract.",
+    "D": "C must pay D half price."
+   },
+   "answer": "A",
+   "solution": {
+    "rationale": [
+     "Under Article 1167 of the Civil Code, if a person obliged to do something fails to do it, the same shall be executed at his cost; this same rule shall be observed if he does it in contravention of the tenor of the obligation, and furthermore, it may be decreed that what has been poorly done be undone.",
+     "Because D painted in contravention of the contract (green instead of blue) and executed the work poorly, C may have the work undone and repainted properly at D's expense, plus recover damages under Article 1170."
+    ],
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Options",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "C may have the poor work undone and repainted properly at D's expense, plus damages.",
+       "amt": "Correct",
+       "how": "Art. 1167 & 1170: Work done poorly or in contravention of the obligation's tenor may be undone and re-executed at the debtor's expense, plus damages."
+      },
+      {
+       "kind": "line",
+       "label": "C must accept the work since painting was completed.",
+       "amt": "Incorrect",
+       "how": "Defective and non-conforming work does not constitute valid fulfillment."
+      },
+      {
+       "kind": "line",
+       "label": "C can jail D for breach of contract.",
+       "amt": "Incorrect",
+       "how": "Imprisonment for civil breach is constitutionally prohibited."
+      },
+      {
+       "kind": "line",
+       "label": "C must pay D half price.",
+       "amt": "Incorrect",
+       "how": "A breaching contractor who contravenes specifications cannot compel partial payment."
+      }
+     ]
+    },
+    "steps": [
+     "Apply Civil Code Art. 1167 and 1170: Painting the wrong color poorly contravenes the tenor of the obligation, entitling C to have it undone and re-executed at D's expense, plus damages."
+    ],
+    "layman": "If a contractor performs poorly or violates the agreed specifications, you can have the defective work undone and redone properly at the contractor's expense, plus damages.",
+    "why": {
+     "B": "Substantial contravention (wrong color) and poor execution bar acceptance.",
+     "C": "Remedies under Art. 1167 are purely civil (undoing, substitute performance, and damages).",
+     "D": "C owes nothing for non-conforming, defective work and is instead entitled to reimbursement for re-execution."
+    },
+    "traps": [
+     "Obligation to do poorly done or contravening tenor = UNDONE and re-executed at DEBTOR'S EXPENSE + Damages (Art. 1167)."
+    ],
+    "tips": [
+     "Poorly done obligation to DO -> UNDONE & re-executed at debtor's expense (Art. 1167)."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_130",
+   "topic": "Legal Compensation - Penal Offense Exception",
+   "q": "130. D owes C P20,000.00 arising from a civil loan. Later, C stole P20,000.00 cash from D's house (Delict).\nCan C set up legal compensation between his loan claim and his civil liability arising from theft?",
+   "choices": {
+    "A": "No, C (the thief) cannot claim legal compensation, but D (the victim) may claim facultative compensation.",
+    "B": "Yes, legal compensation applies automatically because both are monetary debts.",
+    "C": "Yes, both debts are extinguished automatically.",
+    "D": "Neither party can ever compensate civil liability from crimes."
+   },
+   "answer": "A",
+   "solution": {
+    "rationale": [
+     "Under Article 1288 of the Civil Code, compensation shall not be proper when one of the debts consists in civil liability arising from a penal offense.",
+     "This prohibition protects the offended party (victim); consequently, the offender (C) cannot invoke legal compensation to extinguish his criminal restitution liability, whereas the victim (D) may invoke facultative compensation."
+    ],
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Options",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "No, C (the thief) cannot claim legal compensation, but D (the victim) may claim facultative compensation.",
+       "amt": "Correct",
+       "how": "Art. 1288: Offender C is barred from claiming compensation, while victim D may claim facultative compensation."
+      },
+      {
+       "kind": "line",
+       "label": "Yes, legal compensation applies automatically because both are monetary debts.",
+       "amt": "Incorrect",
+       "how": "Automatic legal compensation is prohibited under Art. 1288."
+      },
+      {
+       "kind": "line",
+       "label": "Yes, both debts are extinguished automatically.",
+       "amt": "Incorrect",
+       "how": "Directly violates Article 1288."
+      },
+      {
+       "kind": "line",
+       "label": "Neither party can ever compensate civil liability from crimes.",
+       "amt": "Incorrect",
+       "how": "The victim (D) is allowed to set up facultative compensation because the prohibition is for his benefit."
+      }
+     ]
+    },
+    "steps": [
+     "Identify that C's P20,000.00 liability arises from a penal offense (theft).",
+     "Apply Civil Code Art. 1288: Offender C cannot invoke legal compensation, but victim D may invoke facultative compensation."
+    ],
+    "layman": "A thief cannot offset stolen money against a loan owed by the victim, though the victim has the one-sided option to offset them (facultative compensation).",
+    "why": {
+     "B": "Allowing automatic compensation would reward self-help theft by creditors.",
+     "C": "Art. 1288 expressly blocks automatic extinguishment by legal compensation.",
+     "D": "Overstates the rule—the offended party may waive the protection and claim facultative compensation."
+    },
+    "traps": [
+     "Crime Civil Liability: OFFENDER cannot claim compensation; VICTIM CAN claim facultative compensation (Art. 1288)."
+    ],
+    "tips": [
+     "Civil liability from crime: Offender CANNOT compensate; Victim CAN compensate (Art. 1288)."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_131",
+   "topic": "Suspensive vs Resolutory Period",
+   "q": "131. D agreed to pay C an allowance of P5,000.00 monthly starting today until C finishes his college degree.\nWhat kind of condition or period governs the termination of payment?",
+   "choices": {
+    "A": "Resolutory condition.",
+    "B": "Suspensive condition.",
+    "C": "Ex die period.",
+    "D": "Pure condition."
+   },
+   "answer": "A",
+   "solution": {
+    "rationale": [
+     "Under Article 1181 of the Civil Code, a resolutory condition (condition subsequent) is a future and uncertain event upon the happening of which an already demandable obligation is extinguished.",
+     "Because finishing a college degree is a future and uncertain event (not guaranteed to happen) that terminates D's existing monthly allowance obligation, it is a resolutory condition."
+    ],
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Options",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "Resolutory condition.",
+       "amt": "Correct",
+       "how": "Finishing a college degree is a future and UNCERTAIN event that TERMINATES an active obligation (Art. 1181)."
+      },
+      {
+       "kind": "line",
+       "label": "Suspensive condition.",
+       "amt": "Incorrect",
+       "how": "Suspensive conditions postpone the start of an obligation rather than terminating an active one."
+      },
+      {
+       "kind": "line",
+       "label": "Ex die period.",
+       "amt": "Incorrect",
+       "how": "An ex die period is a suspensive term based on a certain future event."
+      },
+      {
+       "kind": "line",
+       "label": "Pure condition.",
+       "amt": "Incorrect",
+       "how": "Not a recognized legal classification (pure obligations have no conditions)."
+      }
+     ]
+    },
+    "steps": [
+     "Determine whether finishing college is certain or uncertain: Uncertain -> Condition.",
+     "Determine whether it starts or ends the obligation: Ends the active monthly allowance -> Resolutory condition (Art. 1181)."
+    ],
+    "layman": "Because graduating college is uncertain and its occurrence ends an already active monthly allowance, it is a resolutory condition.",
+    "why": {
+     "B": "The allowance starts today rather than waiting for graduation.",
+     "C": "Graduating is uncertain (a condition, not a period) and terminates rather than initiates the duty.",
+     "D": "Contradictory term; pure obligations are unconditional."
+    },
+    "traps": [
+     "Starts NOW, ends upon uncertain event = RESOLUTORY CONDITION (Art. 1181)."
+    ],
+    "tips": [
+     "Effective IMMEDIATELY, ends on uncertain event = RESOLUTORY CONDITION."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_132",
+   "topic": "Compensation - Assignment of Credit WITHOUT Knowledge",
+   "q": "132. D owes C P30,000.00 due on December 1. C owes D P20,000.00 due on November 1. On November 15, C assigned his P30,000.00 credit to T without D's knowledge. D learned of the assignment on December 1 when T demanded payment.\nHow much can T collect from D?",
+   "choices": {
+    "A": "P10,000.00.",
+    "B": "P30,000.00.",
+    "C": "P20,000.00.",
+    "D": "Nothing."
+   },
+   "answer": "A",
+   "solution": {
+    "rationale": [
+     "Under Article 1285(3) of the Civil Code, if the assignment is made without the knowledge of the debtor, he may set up the compensation of all credits prior to the assignment and also later ones until he had knowledge of the assignment.",
+     "Because C's P20,000.00 debt matured on November 1 (prior to both the November 15 assignment and December 1 knowledge), D can set up compensation for P20,000.00 against the P30,000.00 credit, leaving T able to collect only P10,000.00."
+    ],
+    "statement": {
+     "cols": [
+      "Debt / Event",
+      "Date",
+      "Legal Effect (Art. 1285[3])"
+     ],
+     "title": "Assignment Without Knowledge Compensation Analysis",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "C owes D P20,000.00",
+       "amt": "Matured Nov 1",
+       "how": "Matured prior to assignment and prior to D's knowledge."
+      },
+      {
+       "kind": "line",
+       "label": "C assigned P30,000.00 credit to T",
+       "amt": "Nov 15 (No notice)",
+       "how": "D had no knowledge of the assignment."
+      },
+      {
+       "kind": "line",
+       "label": "D learned of assignment",
+       "amt": "Dec 1",
+       "how": "D may offset all credits matured prior to Dec 1."
+      },
+      {
+       "kind": "total",
+       "label": "Net Collectable by T",
+       "amt": "P30,000.00 − P20,000.00",
+       "how": "P10,000.00"
+      }
+     ]
+    },
+    "steps": [
+     {
+      "title": "Compute net amount collectable by assignee T under Civil Code Art. 1285(3)",
+      "lines": [
+       {
+        "label": "Assigned credit (D owes C, due Dec 1)",
+        "value": "P30,000.00"
+       },
+       {
+        "label": "Less: Credit of D against C matured Nov 1 (prior to knowledge on Dec 1)",
+        "value": "(P20,000.00)",
+        "op": "−"
+       }
+      ],
+      "result": {
+       "label": "Net amount T can collect from D",
+       "value": "P10,000.00"
+      }
+     }
+    ],
+    "layman": "When a credit is assigned without the debtor's knowledge, the debtor can offset any debt the assignor owed him that matured before he learned of the assignment.",
+    "why": {
+     "B": "Applies only if D had consented to the assignment without reservation under Art. 1285(1).",
+     "C": "Represents the compensated amount rather than the remaining balance payable to T.",
+     "D": "The assignment is valid even without debtor consent, so the uncompensated P10,000.00 balance remains collectible."
+    },
+    "traps": [
+     "Assignment WITHOUT Debtor Knowledge = Debtor CAN set up compensation for ALL debts maturing prior to learning of the assignment (Art. 1285[3])."
+    ],
+    "tips": [
+     "Assignment WITHOUT debtor knowledge -> Debtor CAN offset all debts maturing before knowledge (Art. 1285[3])."
+    ],
+    "calc": [
+     "`30000 − 20000 =` gives 10,000."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_133",
+   "topic": "Loss of Benefit of Period - Violation of Undertakings",
+   "q": "133. C granted D a 2-year loan period on the explicit condition that D would not gamble or play in casinos during the loan period. 6 months later, C caught D playing high-stakes poker in a casino.\nWhat is the legal effect of D's act on the loan period?",
+   "choices": {
+    "A": "D loses the right to make use of the period, and the loan becomes immediately demandable.",
+    "B": "The loan maturity remains 2 years because gambling is a personal matter.",
+    "C": "The loan interest rate automatically doubles.",
+    "D": "The contract is void."
+   },
+   "answer": "A",
+   "solution": {
+    "rationale": [
+     "Under Article 1198(4) of the Civil Code, the debtor shall lose every right to make use of the period when he violates any undertaking, in consideration of which the creditor agreed to the period.",
+     "Because C granted the 2-year repayment period specifically in consideration of D's undertaking not to gamble in casinos, D's violation immediately forfeits the period and accelerates the loan."
+    ],
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Options",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "D loses the right to make use of the period, and the loan becomes immediately demandable.",
+       "amt": "Correct",
+       "how": "Art. 1198(4): Debtor forfeits the period upon violating any undertaking in consideration of which the creditor agreed to the period."
+      },
+      {
+       "kind": "line",
+       "label": "The loan maturity remains 2 years because gambling is a personal matter.",
+       "amt": "Incorrect",
+       "how": "D expressly bound himself not to gamble as consideration for the 2-year period."
+      },
+      {
+       "kind": "line",
+       "label": "The loan interest rate automatically doubles.",
+       "amt": "Incorrect",
+       "how": "Art. 1198 accelerates demandability rather than doubling interest."
+      },
+      {
+       "kind": "line",
+       "label": "The contract is void.",
+       "amt": "Incorrect",
+       "how": "The loan remains valid, but its maturity is accelerated."
+      }
+     ]
+    },
+    "steps": [
+     "Apply Civil Code Art. 1198(4): Violating the undertaking not to gamble—which induced C to grant the 2-year term—causes D to lose the right to make use of the period."
+    ],
+    "layman": "If a lender gives you a grace period specifically because you promised not to gamble, breaking that promise immediately forfeits the grace period and makes the loan due right away.",
+    "why": {
+     "B": "Valid contractual undertakings restrict the debtor's conduct in exchange for the payment term.",
+     "C": "No statutory rule doubles interest upon breach of an undertaking.",
+     "D": "Breach of a condition attached to the period forfeits the period, not the validity of the loan."
+    },
+    "traps": [
+     "Violating an undertaking that served as consideration for the period = INSTANT ACCELERATION of debt (Art. 1198[4])."
+    ],
+    "tips": [
+     "Violation of undertaking consideration for period -> Debtor LOSES benefit of period (Art. 1198[4])."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_134",
+   "topic": "Solidary Obligations - Insolvency after Condonation",
+   "q": "134. A, B, and C are solidary debtors of X for P30,000.00. X condoned A's share of P10,000.00. Later, B became insolvent when X demanded payment of the remaining P20,000.00 from C.\nMust A contribute to B's insolvency share?",
+   "choices": {
+    "A": "Yes, A must contribute P5,000.00 to C for B's insolvency under Art. 1219.",
+    "B": "No, because A's debt was completely condoned by X.",
+    "C": "No, C must bear B's insolvency alone.",
+    "D": "X must refund A's share."
+   },
+   "answer": "A",
+   "solution": {
+    "rationale": [
+     "Under Article 1219 of the Civil Code, the remission made by the creditor of the share which affects one of the solidary debtors does not release him from his responsibility towards the co-debtors, in case the debt had been totally paid by anyone of them before the remission was effected, or in case of insolvency of a co-debtor under Article 1217(3).",
+     "Under Article 1217(3), when one of the solidary debtors cannot, because of his insolvency, reimburse his share to the debtor paying the obligation, such share shall be borne by all his co-debtors in proportion to the debt of each; thus, B's P10,000.00 share is split equally between A and C (P10,000 ÷ 2 = P5,000.00 each)."
+    ],
+    "statement": {
+     "cols": [
+      "Solidary Debtor",
+      "Original Share",
+      "Condonation Status",
+      "Share of B's Insolvency"
+     ],
+     "title": "Solidary Condonation & Insolvency Allocation",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "A",
+       "amt": "P10,000.00",
+       "how": "Condoned by X; still liable for P5,000.00 (P10,000 ÷ 2) under Art. 1219."
+      },
+      {
+       "kind": "line",
+       "label": "B",
+       "amt": "P10,000.00",
+       "how": "Insolvent (P0 paid)."
+      },
+      {
+       "kind": "total",
+       "label": "C",
+       "amt": "P10,000.00",
+       "how": "Paid X P20,000.00 net; absorbs P5,000.00 and collects P5,000.00 from A."
+      }
+     ]
+    },
+    "steps": [
+     {
+      "title": "Compute A's contribution to insolvent co-debtor B's share",
+      "lines": [
+       {
+        "label": "Insolvent co-debtor B's share (P30,000 ÷ 3)",
+        "value": "P10,000.00"
+       },
+       {
+        "label": "Divide equally among remaining solvent solidary co-debtors (A and C)",
+        "value": "2",
+        "op": "÷"
+       }
+      ],
+      "result": {
+       "label": "Insolvency contribution A must pay to C",
+       "value": "P5,000.00"
+      }
+     }
+    ],
+    "layman": "Condonation of one solidary debtor's share frees him from the creditor, but he still has to help absorb a bankrupt co-debtor's share alongside the other solvent co-debtors.",
+    "why": {
+     "B": "Condonation releases A only as to A's own P10,000.00 share, not from internal solidary contribution for B's insolvency (Art. 1219).",
+     "C": "Art. 1217(3) requires all solvent solidary co-debtors to share proportionally in an insolvent co-debtor's portion.",
+     "D": "The creditor is unaffected by internal insolvency among solidary debtors after receiving the net P20,000.00 balance."
+    },
+    "traps": [
+     "Condoned Solidary Debtor MUST STILL SHARE in a co-debtor's INSOLVENCY (Art. 1217[3] & 1219)."
+    ],
+    "tips": [
+     "Condoned solidary debtor MUST contribute to a co-debtor's insolvency (Art. 1217/1219)."
+    ],
+    "calc": [
+     "`10000 ÷ 2 =` gives 5,000."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_135",
+   "topic": "Quality of Performance - Generic Obligations",
+   "q": "135. D promised to deliver 100 sacks of rice to C without specifying the quality. D tendered 100 sacks of the lowest, most rotten quality rice available. C demanded premium quality rice.\nWhat quality of rice is D required to deliver under Article 1246?",
+   "choices": {
+    "A": "Medium quality rice (neither of superior nor inferior quality).",
+    "B": "The lowest quality rice, because the debtor has the right to choose.",
+    "C": "The highest premium quality rice, as demanded by the creditor.",
+    "D": "Whatever rice D has in stock."
+   },
+   "answer": "A",
+   "solution": {
+    "rationale": [
+     "Article 1246 of the Civil Code provides: 'When the obligation consists in the delivery of an indeterminate or generic thing, whose quality and circumstances have not been stated, the creditor cannot demand a thing of superior quality. Neither can the debtor deliver a thing of inferior quality. The purpose of the obligation and other circumstances shall be taken into consideration.'",
+     "Accordingly, D must deliver medium quality rice—neither superior nor inferior."
+    ],
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Options",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "Medium quality rice (neither of superior nor inferior quality).",
+       "amt": "Correct",
+       "how": "Art. 1246 Rule of Medium Quality: Creditor cannot demand superior quality, nor debtor deliver inferior quality."
+      },
+      {
+       "kind": "line",
+       "label": "The lowest quality rice, because the debtor has the right to choose.",
+       "amt": "Incorrect",
+       "how": "Art. 1246 expressly prohibits the debtor from delivering inferior quality."
+      },
+      {
+       "kind": "line",
+       "label": "The highest premium quality rice, as demanded by the creditor.",
+       "amt": "Incorrect",
+       "how": "Art. 1246 expressly prohibits the creditor from demanding superior quality."
+      },
+      {
+       "kind": "line",
+       "label": "Whatever rice D has in stock.",
+       "amt": "Incorrect",
+       "how": "Existing stock may be inferior and cannot override Art. 1246."
+      }
+     ]
+    },
+    "steps": [
+     "Apply Civil Code Art. 1246 (Rule of Medium Quality): When quality is unspecified in a generic obligation, medium quality must be delivered."
+    ],
+    "layman": "When a contract for generic goods does not specify the grade, the seller cannot deliver trash and the buyer cannot demand luxury—medium quality is required.",
+    "why": {
+     "B": "The debtor's right to select generic units is bounded by the prohibition against inferior quality.",
+     "C": "The creditor cannot demand top-tier quality without stipulating it.",
+     "D": "Obligations require good-faith compliance with medium quality standards."
+    },
+    "traps": [
+     "Unspecified generic quality = MEDIUM / AVERAGE QUALITY (Art. 1246)."
+    ],
+    "tips": [
+     "Generic quality unstated -> MEDIUM QUALITY (Creditor can't demand superior; Debtor can't give inferior) (Art. 1246)."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_136",
+   "topic": "Suspensive Condition - Loss/Deterioration Rules",
+   "q": "136. D promised to give C a specific car if C passes the CPA exam. Pending the exam, the car's paint was scratched and dented due to D's negligence.\nUpon passing the CPA exam, what are C's rights regarding the deteriorated car?",
+   "choices": {
+    "A": "C may choose between rescission (cancellation) of the obligation or fulfillment, with indemnity for damages in either case.",
+    "B": "C must accept the car as is without damages.",
+    "C": "C can only demand a new car.",
+    "D": "The obligation is extinguished."
+   },
+   "answer": "A",
+   "solution": {
+    "rationale": [
+     "Under Article 1189(4) of the Civil Code, if the thing deteriorates through the fault of the debtor pending a suspensive condition, the creditor may choose between the rescission of the obligation and its fulfillment, with indemnity for damages in either case.",
+     "Because the car's scratches and dents resulted from D's negligence, C may elect either rescission plus damages or delivery of the dented car plus damages."
+    ],
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Options",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "C may choose between rescission (cancellation) of the obligation or fulfillment, with indemnity for damages in either case.",
+       "amt": "Correct",
+       "how": "Art. 1189(4): Deterioration through debtor's fault gives the creditor the choice of rescission or fulfillment, with damages in either case."
+      },
+      {
+       "kind": "line",
+       "label": "C must accept the car as is without damages.",
+       "amt": "Incorrect",
+       "how": "Accepting without impairment remedies applies only when deterioration occurs WITHOUT the debtor's fault (Art. 1189[3])."
+      },
+      {
+       "kind": "line",
+       "label": "C can only demand a new car.",
+       "amt": "Incorrect",
+       "how": "The obligation involves a specific/determinate car, not a generic replacement."
+      },
+      {
+       "kind": "line",
+       "label": "The obligation is extinguished.",
+       "amt": "Incorrect",
+       "how": "Deterioration by debtor fault does not extinguish the obligation."
+      }
+     ]
+    },
+    "steps": [
+     "Identify the cause of deterioration pending the suspensive condition: Debtor's negligence (fault).",
+     "Apply Civil Code Art. 1189(4): Creditor C may choose between rescission or fulfillment, with damages in either case."
+    ],
+    "layman": "If a specific item is damaged by the debtor's negligence while waiting for a suspensive condition to happen, the creditor can choose either to cancel the deal or take the damaged item, plus collect damages either way.",
+    "why": {
+     "B": "Confuses deterioration without debtor fault (Art. 1189[3]) with deterioration through debtor fault (Art. 1189[4]).",
+     "C": "Specific things cannot be substituted with another unit unless agreed.",
+     "D": "Extinguishment occurs only when a specific thing is lost without debtor fault (Art. 1189[1])."
+    },
+    "traps": [
+     "Deterioration WITHOUT debtor fault = Creditor bears impairment (Art. 1189[3]).",
+     "Deterioration WITH debtor fault = Creditor chooses RESCISSION or FULFILLMENT, both WITH DAMAGES (Art. 1189[4])."
+    ],
+    "tips": [
+     "Deterioration pending condition by DEBTOR FAULT -> Rescission OR Fulfillment + DAMAGES (Art. 1189[4])."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_137",
+   "topic": "Natural Obligations - Voluntary Payment",
+   "q": "137. D owed C P50,000.00. The debt prescribed after 10 years, extinguishing C's right to sue in court. Knowing the debt had prescribed, D voluntarily paid C P50,000.00. Later, D regretted paying and demanded his money back.\nCan D recover the P50,000.00 paid to C?",
+   "choices": {
+    "A": "No, because voluntary fulfillment of a natural obligation authorizes the creditor to retain what has been delivered.",
+    "B": "Yes, under solutio indebiti because the debt was no longer legally demandable.",
+    "C": "Yes, because prescribed debts are void.",
+    "D": "No, but C must pay interest back to D."
+   },
+   "answer": "A",
+   "solution": {
+    "rationale": [
+     "Under Article 1423 of the Civil Code, natural obligations, not being based on positive law but on equity and natural law, do not grant a right of action to enforce their performance, but after voluntary fulfillment by the obligor, they authorize the retention of what has been delivered or rendered by reason thereof.",
+     "Specifically, under Article 1424, when a right to sue upon a civil obligation has lapsed by extinctive prescription, the obligor who voluntarily performs the contract cannot recover what he has delivered or the value of the service he has rendered."
+    ],
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Options",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "No, because voluntary fulfillment of a natural obligation authorizes the creditor to retain what has been delivered.",
+       "amt": "Correct",
+       "how": "Art. 1423 & 1424: Voluntary payment of a prescribed debt fulfills a natural obligation and cannot be recovered."
+      },
+      {
+       "kind": "line",
+       "label": "Yes, under solutio indebiti because the debt was no longer legally demandable.",
+       "amt": "Incorrect",
+       "how": "Solutio indebiti requires payment by MISTAKE where no moral or natural obligation existed; D paid knowingly and voluntarily."
+      },
+      {
+       "kind": "line",
+       "label": "Yes, because prescribed debts are void.",
+       "amt": "Incorrect",
+       "how": "Extinctive prescription bars court action, converting the civil obligation into a valid natural obligation."
+      },
+      {
+       "kind": "line",
+       "label": "No, but C must pay interest back to D.",
+       "amt": "Incorrect",
+       "how": "C is entitled to retain the entire voluntary payment with no obligation to pay interest."
+      }
+     ]
+    },
+    "steps": [
+     "Apply Civil Code Art. 1423 and 1424: Extinctive prescription converts a civil obligation into a natural obligation; voluntary payment by D authorizes C to retain the P50,000.00."
+    ],
+    "layman": "Once you voluntarily pay off an old prescribed debt, you cannot change your mind and demand a refund—the law lets the creditor keep it as fulfillment of a natural obligation.",
+    "why": {
+     "B": "D knew the debt had prescribed and paid voluntarily, negating mistake under solutio indebiti.",
+     "C": "A prescribed debt is not void; it persists as a natural obligation.",
+     "D": "C has no duty to pay interest on validly retained funds."
+    },
+    "traps": [
+     "Voluntary Payment of Prescribed Debt = CANNOT BE RECOVERED (Natural Obligation under Art. 1424)."
+    ],
+    "tips": [
+     "Prescribed debt paid VOLUNTARILY = Natural Obligation -> CANNOT recover (Art. 1424)."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_138",
+   "topic": "Compensation - Debts Payable at Different Places",
+   "q": "138. D owes C P10,000.00 payable in Manila. C owes D P10,000.00 payable in Cebu. Both debts are due monetary obligations.\nCan legal compensation take place between D and C?",
+   "choices": {
+    "A": "Yes, but the party claiming compensation must indemnify the expenses of exchange or transportation.",
+    "B": "No, because the debts are payable at different places.",
+    "C": "No, unless both parties consent in writing.",
+    "D": "Yes, without any indemnity for transport."
+   },
+   "answer": "A",
+   "solution": {
+    "rationale": [
+     "Article 1286 of the Civil Code expressly provides: 'Compensation takes place by operation of law, even though the debts may be payable at different places, but there shall be an indemnity for expenses of exchange or transportation to the place of payment.'",
+     "Therefore, the P10,000.00 debts in Manila and Cebu are extinguished by legal compensation, subject to indemnification for any exchange or transportation expenses."
+    ],
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Options",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "Yes, but the party claiming compensation must indemnify the expenses of exchange or transportation.",
+       "amt": "Correct",
+       "how": "Art. 1286 explicit rule: Legal compensation operates even if debts are payable at different places, with indemnity for exchange/transportation expenses."
+      },
+      {
+       "kind": "line",
+       "label": "No, because the debts are payable at different places.",
+       "amt": "Incorrect",
+       "how": "Directly contradicts Article 1286."
+      },
+      {
+       "kind": "line",
+       "label": "No, unless both parties consent in writing.",
+       "amt": "Incorrect",
+       "how": "Legal compensation takes place by operation of law without requiring written agreement."
+      },
+      {
+       "kind": "line",
+       "label": "Yes, without any indemnity for transport.",
+       "amt": "Incorrect",
+       "how": "Omits the mandatory indemnity for exchange or transportation expenses under Art. 1286."
+      }
+     ]
+    },
+    "steps": [
+     "Apply Civil Code Art. 1286: Legal compensation takes place by operation of law even when the debts are payable at different places (Manila and Cebu), subject to indemnity for expenses of exchange or transportation."
+    ],
+    "layman": "Mutual debts payable in different cities still cancel each other out automatically by legal compensation, provided any exchange or remittance costs are reimbursed.",
+    "why": {
+     "B": "Different places of payment do not bar legal compensation under Art. 1286.",
+     "C": "Written consent is needed only for conventional compensation, not legal compensation.",
+     "D": "Art. 1286 specifically requires indemnity for expenses of exchange or transportation."
+    },
+    "traps": [
+     "Different places of payment = Legal compensation STILL APPLIES + Transport/Exchange Indemnity (Art. 1286)."
+    ],
+    "tips": [
+     "Different payment places -> Legal compensation STILL OCCURS + Transport/exchange indemnity (Art. 1286)."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_139",
+   "topic": "Assignment of Credit WITH Debtor Knowledge but WITHOUT Consent",
+   "q": "139. D owes C P50,000.00 due on December 31. C owes D P30,000.00 due on November 30. On December 1, C assigned his P50,000.00 credit to T. C notified D of the assignment, but D explicitly objected and did NOT consent to the assignment.\nOn December 31, how much can T collect from D?",
+   "choices": {
+    "A": "P20,000.00.",
+    "B": "P50,000.00.",
+    "C": "P30,000.00.",
+    "D": "Nothing."
+   },
+   "answer": "A",
+   "solution": {
+    "rationale": [
+     "Under Article 1285(2) of the Civil Code, if the creditor communicated the cession (assignment) to the debtor but the latter did not consent thereto, the debtor may set up the compensation of debts previous to the cession, but not of subsequent ones.",
+     "Because D was notified on December 1 and did not consent, D can set up compensation for C's P30,000.00 debt that matured on November 30 (prior to the December 1 assignment), leaving T able to collect only P20,000.00 on December 31."
+    ],
+    "statement": {
+     "cols": [
+      "Debt / Event",
+      "Date",
+      "Legal Effect (Art. 1285[2])"
+     ],
+     "title": "Notified Assignment Without Consent Analysis",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "C owes D P30,000.00",
+       "amt": "Matured Nov 30",
+       "how": "Matured PRIOR to the Dec 1 assignment."
+      },
+      {
+       "kind": "line",
+       "label": "C assigned P50,000.00 credit to T",
+       "amt": "Dec 1 (D notified, objected)",
+       "how": "D did not consent; retains right to offset debts matured prior to Dec 1."
+      },
+      {
+       "kind": "total",
+       "label": "Net Collectable by T on Dec 31",
+       "amt": "P50,000.00 − P30,000.00",
+       "how": "P20,000.00"
+      }
+     ]
+    },
+    "steps": [
+     {
+      "title": "Compute net amount collectable by T under Civil Code Art. 1285(2)",
+      "lines": [
+       {
+        "label": "Assigned credit (D owes C, due Dec 31)",
+        "value": "P50,000.00"
+       },
+       {
+        "label": "Less: Credit of D against C matured Nov 30 (prior to Dec 1 assignment)",
+        "value": "(P30,000.00)",
+        "op": "−"
+       }
+      ],
+      "result": {
+       "label": "Net amount T can collect from D",
+       "value": "P20,000.00"
+      }
+     }
+    ],
+    "layman": "If a debtor is notified of an assignment but does not consent to it, he can still offset any debt the original creditor owed him that matured before the assignment.",
+    "why": {
+     "B": "Applies only if D had consented to the assignment without reservation under Art. 1285(1).",
+     "C": "Represents the offset amount rather than the net balance payable to T.",
+     "D": "Debtor consent is not required for the validity of an assignment of credit, so the remaining P20,000.00 is valid."
+    },
+    "traps": [
+     "Notified but Debtor Dissenting/No Consent = Debtor CAN set up compensation for debts maturing PRIOR to the assignment, but NOT subsequent ones (Art. 1285[2])."
+    ],
+    "tips": [
+     "Assignment notified but debtor DISSENTS -> Debtor CAN offset debts maturing BEFORE assignment (Art. 1285[2])."
+    ],
+    "calc": [
+     "`50000 − 30000 =` gives 20,000."
+    ]
+   }
+  },
+  {
+   "id": "RFBT_140",
+   "topic": "Loss of Specific Thing - Exception to Extinguishment",
+   "q": "140. D promised to deliver a specific horse to C on June 30. On June 25, D promised the exact same specific horse to X. On June 28, the horse was killed by lightning.\nIs D's obligation to C extinguished by the lightning strike?",
+   "choices": {
+    "A": "No, because D promised to deliver the same specific thing to two or more persons who do not have the same interest.",
+    "B": "Yes, because lightning is a fortuitous event.",
+    "C": "Yes, provided D pays X damages.",
+    "D": "No, but D pays only half value."
+   },
+   "answer": "A",
+   "solution": {
+    "rationale": [
+     "Under Article 1165(3) of the Civil Code, if the obligor delays, or has promised to deliver the same thing to two or more persons who do not have the same interest, he shall be responsible for any fortuitous event until he has effected the delivery.",
+     "Because D promised the exact same specific horse to both C and X (who do not share the same interest), D lost the defense of fortuitous event and remains liable despite the lightning strike."
+    ],
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Options",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "No, because D promised to deliver the same specific thing to two or more persons who do not have the same interest.",
+       "amt": "Correct",
+       "how": "Art. 1165(3): Double-promising the same specific thing to separate persons makes the obligor responsible for fortuitous events until delivery."
+      },
+      {
+       "kind": "line",
+       "label": "Yes, because lightning is a fortuitous event.",
+       "amt": "Incorrect",
+       "how": "Art. 1165(3) is an express statutory exception to the fortuitous event exemption in Art. 1174 and 1262."
+      },
+      {
+       "kind": "line",
+       "label": "Yes, provided D pays X damages.",
+       "amt": "Incorrect",
+       "how": "D is liable for damages to both C and X; paying X does not extinguish D's liability to C."
+      },
+      {
+       "kind": "line",
+       "label": "No, but D pays only half value.",
+       "amt": "Incorrect",
+       "how": "D is liable for the full value and damages, not half."
+      }
+     ]
+    },
+    "steps": [
+     "Apply Civil Code Art. 1165(3): Because D promised the same specific horse to two persons (C and X) who do not have the same interest, D is liable even for loss caused by a fortuitous event (lightning)."
+    ],
+    "layman": "If you promise to deliver the exact same unique item to two different people, you lose the protection of force majeure and remain liable even if lightning destroys it.",
+    "why": {
+     "B": "Overlooks the statutory exception under Art. 1165(3) when a specific thing is promised to two or more separate creditors.",
+     "C": "Both C and X have independent rights to hold D liable for damages.",
+     "D": "There is no 50% reduction in liability under Art. 1165(3)."
+    },
+    "traps": [
+     "Promised specific thing to 2+ different persons who do not have the same interest = Debtor RESPONSIBLE for Fortuitous Events (Art. 1165[3])."
+    ],
+    "tips": [
+     "Specific thing promised to 2+ people -> Debtor LIABLE even for Fortuitous Events (Art. 1165[3])."
+    ]
+   }
+  }
+ ]
+}

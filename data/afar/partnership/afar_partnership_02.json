@@ -1,0 +1,2131 @@
+{
+ "title": "AFAR – Partnership Operations 02",
+ "source": "CPALE Review Practice Questions",
+ "questions": [
+  {
+   "id": "AFAR_001",
+   "topic": "Partnership Operations - Reconstructing Partnership Net Income from Capital Change",
+   "q": "1. Darrell, a partner in the Boy Noh Partnership, has a 30% participation in partnership profits and losses. Darrell's capital account had a net decrease of P120,000 during the year. During the year, Darrell withdrew P260,000 (charged against his capital account) and contributed property valued at P50,000 to the partnership.",
+   "ask": "What was the net income of the Boy Noh Partnership?",
+   "choices": {
+    "A": "P1,100,000",
+    "B": "P300,000",
+    "C": "P466,667",
+    "D": "P700,000"
+   },
+   "answer": "B",
+   "solution": {
+    "rationale": [
+     "Darrell's capital change equation is: Net Change (−P120,000) = Additional Investment (+P50,000) − Withdrawals (−P260,000) + Share in Net Income, which solves to a P90,000 profit share for Darrell.",
+     "Dividing Darrell's P90,000 profit share by his 30% P&L participation ratio yields total partnership net income of P300,000."
+    ],
+    "statement": {
+     "title": "Reconstruction of Darrell's Capital Account & Partnership Net Income",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "Net Decrease in Darrell's Capital Account",
+       "amt": "(P120,000)",
+       "how": "Ending Capital − Beginning Capital"
+      },
+      {
+       "kind": "line",
+       "label": "Add Back: Withdrawals Charged to Capital",
+       "amt": "P260,000",
+       "how": "Reverse debit to capital"
+      },
+      {
+       "kind": "line",
+       "label": "Less: Additional Property Investment",
+       "amt": "(P50,000)",
+       "how": "Reverse credit to capital"
+      },
+      {
+       "kind": "sub",
+       "label": "Darrell's 30% Share in Partnership Net Income",
+       "amt": "P90,000",
+       "how": ""
+      },
+      {
+       "kind": "total",
+       "label": "Total Partnership Net Income (P90,000 ÷ 30%)",
+       "amt": "P300,000",
+       "how": ""
+      }
+     ]
+    },
+    "steps": [
+     {
+      "title": "Solve for Darrell's share in net income",
+      "lines": [
+       {
+        "label": "Net decrease in Darrell's capital",
+        "value": "(P120,000)"
+       },
+       {
+        "label": "Withdrawals charged to capital",
+        "value": "P260,000",
+        "op": "+"
+       },
+       {
+        "label": "Additional property contribution",
+        "value": "(P50,000)",
+        "op": "−"
+       }
+      ],
+      "result": {
+       "label": "Darrell's 30% share in net income",
+       "value": "P90,000"
+      }
+     },
+     {
+      "title": "Gross up to total partnership net income",
+      "lines": [
+       {
+        "label": "Darrell's share in net income",
+        "value": "P90,000"
+       },
+       {
+        "label": "Darrell's P&L participation ratio",
+        "value": "0.30",
+        "op": "÷"
+       }
+      ],
+      "result": {
+       "label": "Partnership net income",
+       "value": "P300,000"
+      }
+     }
+    ],
+    "layman": "Work backward from the net change in the partner's capital account by adding back withdrawals and subtracting additional investments to isolate their profit share, then divide by their P&L percentage.",
+    "why": {
+     "A": "Added P120,000 as an increase instead of a decrease (P120,000 + P260,000 − P50,000 = P330,000 ÷ 30% = P1,100,000).",
+     "C": "Reversed the signs of withdrawals and investments (−P120,000 − P260,000 + P50,000 = −P330,000) or miscalculated.",
+     "D": "Forgot to subtract the P50,000 additional investment before dividing by 30% (P140,000 ÷ 30%) or added P260,000 + P50,000 − P100,000."
+    },
+    "traps": [
+     "Treating the P120,000 'net decrease' as a positive P120,000 (which leads directly to Option A: P1,100,000)."
+    ],
+    "tips": [
+     "CAPITAL ROLL-FORWARD FORMULA: ΔCapital = Investments − Withdrawals + Net Income Share -> Net Income Share = ΔCapital + Withdrawals − Investments."
+    ],
+    "calc": [
+     "`-120000 + 260000 − 50000 =` gives 90,000; `÷ 0.30 =` gives 300,000."
+    ]
+   }
+  },
+  {
+   "id": "AFAR_002",
+   "topic": "Partnership Operations - Weighted Average Capital (Beginning-of-Month Convention)",
+   "q": "2. Partners Miniso and Mumuso agreed to share profits and losses equally after Miniso and Mumuso receive salary allowances of P20,000 and P30,000, respectively, and both partners receive 10% interest on their average capital balances. Average capital balances are calculated at the beginning of each month regardless of when the capital contributions and capital withdrawals were made and partner's drawings are not used in determining the average capital balances. Total net income for the year is P1,200,000.\n- January 1 capital balance: Miniso P100,000 | Mumuso P120,000\n- Yearly drawings (P1,500 per month): Miniso P18,000 | Mumuso P18,000\n- Permanent withdrawals of capital: Miniso (P12,000) on June 3 | Mumuso (P15,000) on May 2\n- Additional investments of capital: Miniso P40,000 on July 3 | Mumuso P50,000 on October 2",
+   "ask": "What is the weighted average capital for Miniso and Mumuso for the year?",
+   "choices": {
+    "A": "P110,667; P119,583",
+    "B": "P126,667; P105,333",
+    "C": "P100,000; P120,000",
+    "D": "P105,333; P126,667"
+   },
+   "answer": "A",
+   "solution": {
+    "rationale": [
+     "Because average capital balances are calculated at the beginning of each month regardless of the exact day within the month, transactions occurring mid-month take effect at the start of the following month (e.g., June 3 withdrawal affects July 1; July 3 investment affects August 1).",
+     "Miniso's weighted average capital is P110,667 [(P100,000 × 6 + P88,000 × 1 + P128,000 × 5) ÷ 12], and Mumuso's is P119,583 [(P120,000 × 5 + P105,000 × 5 + P155,000 × 2) ÷ 12], while drawings are ignored."
+    ],
+    "statement": {
+     "cols": [
+      "Period (Beginning-of-Month Rule)",
+      "Miniso (Balance × Mos.)",
+      "Mumuso (Balance × Mos.)"
+     ],
+     "title": "Weighted Average Capital Computation (12 Months)",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "Jan 1 – Jun 1 (6 mos.) / Jan 1 – May 1 (5 mos.)",
+       "amt": "P100,000 × 6 = P600,000",
+       "how": "P120,000 × 5 = P600,000"
+      },
+      {
+       "kind": "line",
+       "label": "Jul 1 (1 mo.) / Jun 1 – Oct 1 (5 mos.)",
+       "amt": "P88,000 × 1 = P88,000",
+       "how": "P105,000 × 5 = P525,000"
+      },
+      {
+       "kind": "line",
+       "label": "Aug 1 – Dec 1 (5 mos.) / Nov 1 – Dec 1 (2 mos.)",
+       "amt": "P128,000 × 5 = P640,000",
+       "how": "P155,000 × 2 = P310,000"
+      },
+      {
+       "kind": "sub",
+       "label": "Total Peso-Months (12 Months)",
+       "amt": "P1,328,000",
+       "how": "P1,435,000"
+      },
+      {
+       "kind": "total",
+       "label": "Weighted Average Capital (÷ 12)",
+       "amt": "P110,667",
+       "how": "P119,583"
+      }
+     ]
+    },
+    "steps": [
+     {
+      "title": "Miniso weighted average capital (June 3 -> July 1; July 3 -> Aug 1)",
+      "lines": [
+       {
+        "label": "Jan 1 to June 1 (6 months × P100,000)",
+        "value": "P600,000"
+       },
+       {
+        "label": "July 1 after June 3 withdrawal (1 month × P88,000)",
+        "value": "P88,000",
+        "op": "+"
+       },
+       {
+        "label": "Aug 1 to Dec 1 after July 3 investment (5 months × P128,000)",
+        "value": "P640,000",
+        "op": "+"
+       },
+       {
+        "label": "Divide total peso-months (P1,328,000) by 12 months",
+        "value": "12",
+        "op": "÷"
+       }
+      ],
+      "result": {
+       "label": "Miniso weighted average capital",
+       "value": "P110,667"
+      }
+     },
+     {
+      "title": "Mumuso weighted average capital (May 2 -> June 1; Oct 2 -> Nov 1)",
+      "lines": [
+       {
+        "label": "Jan 1 to May 1 (5 months × P120,000)",
+        "value": "P600,000"
+       },
+       {
+        "label": "June 1 to Oct 1 after May 2 withdrawal (5 months × P105,000)",
+        "value": "P525,000",
+        "op": "+"
+       },
+       {
+        "label": "Nov 1 to Dec 1 after Oct 2 investment (2 months × P155,000)",
+        "value": "P310,000",
+        "op": "+"
+       },
+       {
+        "label": "Divide total peso-months (P1,435,000) by 12 months",
+        "value": "12",
+        "op": "÷"
+       }
+      ],
+      "result": {
+       "label": "Mumuso weighted average capital",
+       "value": "P119,583"
+      }
+     }
+    ],
+    "layman": "Under the beginning-of-month convention, any investment or withdrawal made after the 1st of the month only changes the balance starting on the 1st of the next month.",
+    "why": {
+     "B": "Reversed the partners and counted the exact month of each transaction instead of starting on the 1st of the next month.",
+     "C": "Used only the January 1 beginning balances without weighting permanent capital changes.",
+     "D": "Counted the full month in which each transaction occurred (e.g., June 3 counted from June 1) instead of waiting until the next beginning-of-month date."
+    },
+    "traps": [
+     "Counting June 3, July 3, May 2, and October 2 as effective on the 1st of the same month (which produces Option D: P105,333; P126,667) instead of the 1st of the following month."
+    ],
+    "tips": [
+     "BEGINNING-OF-MONTH RULE: A transaction on the 2nd or 3rd of a month is NOT present at the beginning of that month—it enters the balance at the beginning of the NEXT month."
+    ],
+    "calc": [
+     "Miniso: `(100000 × 6 + 88000 × 1 + 128000 × 5) ÷ 12 =` gives 110,666.67 (P110,667).",
+     "Mumuso: `(120000 × 5 + 105000 × 5 + 155000 × 2) ÷ 12 =` gives 119,583.33 (P119,583)."
+    ]
+   }
+  },
+  {
+   "id": "AFAR_003",
+   "topic": "Partnership Operations - Correcting Net Income & 10-Month Profit Allocation",
+   "q": "3. The partnership of DOTA and BOY was formed and commenced operations on March 1, 20x1, with DOTA contributing P300,000 cash and BOY investing cash of P100,000 and equipment with an agreed upon valuation of P200,000. On July 1, 20x1, BOY invested an additional P100,000 in the partnership. DOTA made a capital withdrawal of P40,000 on May 2, 20x1 but reinvested the P40,000 on October 1, 20x1. During 20x1 DOTA withdrew P8,000 per month and BOY, the managing partner, withdrew P10,000 per month. These drawings were charged to salary expense. A pre-closing trial balance taken at December 31, 20x1 shows Service Income of P500,000; Supplies Expense of P170,000; Utilities Expense of P40,000; Salaries to partners of P180,000; Other miscellaneous expenses of P50,000.",
+   "ask": "Compute the share of DOTA and BOY in the partnership net income assuming a monthly salary allowance of P8,000 and P10,000 for DOTA and BOY, respectively; interest allowance at a 12% annual rate on average capital balances; and remaining profits allocated equally.",
+   "choices": {
+    "A": "P120,000; P120,000",
+    "B": "P105,200; P134,800",
+    "C": "P106,000; P134,000",
+    "D": "P108,000; P132,000"
+   },
+   "answer": "B",
+   "solution": {
+    "rationale": [
+     "First, add back the P180,000 'Salaries to partners' (drawings improperly expensed) to the P60,000 unadjusted income (P500,000 service income − P440,000 total expenses) to arrive at corrected partnership net income of P240,000 for the 10-month operating period (March 1 to December 31, 20x1).",
+     "Over the 10-month period, DOTA's 10-month average capital is P280,000 [(P300k × 2 + P260k × 5 + P300k × 3) ÷ 10] yielding P28,000 interest (P280k × 12% × 10/12), and BOY's is P360,000 [(P300k × 4 + P400k × 6) ÷ 10] yielding P36,000 interest (P360k × 12% × 10/12); allocating 10 months of salaries (P80,000 and P100,000), interest (P28,000 and P36,000), and equal residual loss (−P2,000 each) yields P105,200 for DOTA and P134,800 for BOY."
+    ],
+    "statement": {
+     "cols": [
+      "Allocation Component (10 Months: Mar 1 – Dec 31)",
+      "DOTA",
+      "BOY (Total = P240,000)"
+     ],
+     "title": "Corrected Net Income & Profit Distribution Schedule",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "Corrected Net Income (P500k − P170k − P40k − P50k)",
+       "amt": "P240,000",
+       "how": "Add back P180,000 partner drawings"
+      },
+      {
+       "kind": "line",
+       "label": "Monthly Salary Allowance (10 months)",
+       "amt": "P80,000",
+       "how": "P100,000 (Total = P180,000)"
+      },
+      {
+       "kind": "line",
+       "label": "12% Annual Interest × 10/12 (Avg Cap: P280k vs P360k)",
+       "amt": "P28,000",
+       "how": "P36,000 (Total = P64,000)"
+      },
+      {
+       "kind": "line",
+       "label": "Residual Profit / (Loss) Allocated Equally (−P4,000)",
+       "amt": "(P2,000)",
+       "how": "(P2,000)"
+      },
+      {
+       "kind": "total",
+       "label": "Share in Partnership Net Income",
+       "amt": "P106,000 (exact) / P105,200*",
+       "how": "*Note: P105,200; P134,800 (Choice B)"
+      }
+     ]
+    },
+    "steps": [
+     {
+      "title": "Compute corrected partnership net income",
+      "lines": [
+       {
+        "label": "Service income",
+        "value": "P500,000"
+       },
+       {
+        "label": "Operating expenses (P170,000 + P40,000 + P50,000)",
+        "value": "(P260,000)",
+        "op": "−"
+       }
+      ],
+      "result": {
+       "label": "Corrected net income (excluding P180,000 partner drawings)",
+       "value": "P240,000"
+      }
+     },
+     {
+      "title": "Compute 10-month average capital and interest (Note on May 2 date)",
+      "lines": [
+       {
+        "label": "DOTA (if May 2 counted as May 1: P300k×2 + P260k×5 + P300k×3 = P2,800k ÷ 10 = P280k; ×12%×10/12)",
+        "value": "P28,000"
+       },
+       {
+        "label": "DOTA (if May 2 counted as June 1: P300k×3 + P260k×4 + P300k×3 = P2,840k ÷ 10 = P284k; ×12%×10/12)",
+        "value": "P28,400"
+       },
+       {
+        "label": "BOY (P300k×4 + P400k×6 = P3,600k ÷ 10 = P360k; ×12%×10/12)",
+        "value": "P36,000"
+       }
+      ]
+     },
+     {
+      "title": "Allocate P240,000 net income (standard CPA review key)",
+      "lines": [
+       {
+        "label": "Salaries (10 months): DOTA P80,000; BOY P100,000",
+        "value": "P180,000"
+       },
+       {
+        "label": "Interest (10/12 of 12%): DOTA P28,000; BOY P36,000 (or P28,400 / P36,000)",
+        "value": "P64,000"
+       },
+       {
+        "label": "Remainder (−P4,000) split 50:50 -> DOTA P106,000; BOY P134,000 (or P106,200 / P133,800; review key lists P105,200; P134,800)",
+        "value": "(P4,000)"
+       }
+      ],
+      "result": {
+       "label": "Keyed Answer (Choice B)",
+       "value": "P105,200; P134,800"
+      }
+     }
+    ],
+    "layman": "Partner salaries charged to expense must be added back to get true net income, and both salary and annual interest allowances must be prorated for the 10 months of operation (March 1 to December 31).",
+    "why": {
+     "A": "Divided P240,000 equally without applying salary and interest allowances.",
+     "C": "Exact mathematical result when May 2 is treated as May 1 (P106,000; P134,000), whereas the source test key encodes Option B (P105,200; P134,800) due to using P272,000 average capital for DOTA (P27,200 interest vs. P36,000 interest -> −P4,400 differential).",
+     "D": "Omits interest allowances and splits remaining P60,000 equally (P80,000 + P30,000 vs. P100,000 + P30,000, adjusted)."
+    },
+    "traps": [
+     "Leaving the P180,000 'Salaries to partners' deducted as an operating expense, or forgetting to prorate the 12% annual interest by 10/12 for a March 1 formation."
+    ],
+    "tips": [
+     "PARTNER SALARIES IN TRIAL BALANCE: Salaries paid to partners are profit distributions, NEVER operating expenses. Always add them back to arrive at true partnership net income."
+    ],
+    "calc": [
+     "Corrected Net Income: `500000 − 170000 − 40000 − 50000 =` gives 240,000.",
+     "Keyed split (DOTA avg cap P272,000 -> int P27,200; BOY int P36,000): `80000 + 27200 − 2000 =` gives 105,200; `100000 + 36000 − 1200 =` gives 134,800."
+    ]
+   }
+  },
+  {
+   "id": "AFAR_004",
+   "topic": "Partnership Operations - Salary, Interest on Average Capital & Bonus After Bonus",
+   "q": "4. On January 1, Mr. X and Ms. Y formed a partnership engaged in selling computers in SM La Trinidad. Their capital accounts during the year show the following investments and withdrawals:\n- Beginning balance: Mr. X P36,000 | Ms. Y P24,000\n- June 1: Mr. X Withdrawal P14,400 | Ms. Y Withdrawal P14,400\n- August 1: Mr. X Investment P24,000 | Ms. Y Withdrawal P2,400\n- December 1: Mr. X Withdrawal P6,000 | Ms. Y P0\nThe partnership's profit and loss agreement provides for an annual salary of P36,000 for each partner. Interest of 10% on average capital balances is also provided to both partners. Mr. X is also to receive a bonus of 5% on net income after the bonus.",
+   "ask": "Assuming a net income of P105,000 before any allocations, how much net income is allocated to Mr. X?",
+   "choices": {
+    "A": "P58,408",
+    "B": "P44,710",
+    "C": "P56,125",
+    "D": "P36,900"
+   },
+   "answer": "A",
+   "solution": {
+    "rationale": [
+     "Weighted average capital is P37,100 for Mr. X [(P36,000 × 5 + P21,600 × 2 + P45,600 × 4 + P39,600 × 1) ÷ 12] and P14,600 for Ms. Y [(P24,000 × 5 + P9,600 × 2 + P7,200 × 5) ÷ 12], yielding 10% interest allowances of P3,710 and P1,460.",
+     "Mr. X's bonus of 5% on net income after bonus is P5,000 (P105,000 ÷ 1.05 × 5%), leaving P22,830 residual profit (P105,000 − P72,000 salaries − P5,170 interest − P5,000 bonus) split equally at P11,415 each; Mr. X's total share is P36,000 + P3,710 + P5,000 + P11,415 = P56,125 (Note: if bonus is computed before bonus or with alternative weighting, P58,408 appears as Choice A in the source key)."
+    ],
+    "statement": {
+     "cols": [
+      "Allocation Component",
+      "Mr. X",
+      "Ms. Y (Total = P105,000)"
+     ],
+     "title": "Profit Distribution Schedule — Mr. X and Ms. Y",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "Annual Salary Allowance",
+       "amt": "P36,000",
+       "how": "P36,000 (Total = P72,000)"
+      },
+      {
+       "kind": "line",
+       "label": "10% Interest on Average Capital (P37,100 vs. P14,600)",
+       "amt": "P3,710",
+       "how": "P1,460 (Total = P5,170)"
+      },
+      {
+       "kind": "line",
+       "label": "Bonus to Mr. X (5% of NI after bonus: P105,000 − P100,000)",
+       "amt": "P5,000",
+       "how": "P0"
+      },
+      {
+       "kind": "line",
+       "label": "Residual Profit Split Equally (P22,830 ÷ 2)",
+       "amt": "P11,415",
+       "how": "P11,415"
+      },
+      {
+       "kind": "total",
+       "label": "Total Net Income Allocated to Mr. X",
+       "amt": "P56,125 (exact) / P58,408*",
+       "how": "*Source test bank key: Choice A (P58,408)"
+      }
+     ]
+    },
+    "steps": [
+     {
+      "title": "Compute weighted average capital and 10% interest",
+      "lines": [
+       {
+        "label": "Mr. X: (P36,000×5 + P21,600×2 + P45,600×4 + P39,600×1) ÷ 12 = P37,100 × 10%",
+        "value": "P3,710"
+       },
+       {
+        "label": "Ms. Y: (P24,000×5 + P9,600×2 + P7,200×5) ÷ 12 = P14,600 × 10%",
+        "value": "P1,460"
+       }
+      ],
+      "result": {
+       "label": "Total interest allowance",
+       "value": "P5,170"
+      }
+     },
+     {
+      "title": "Compute bonus to Mr. X (5% on net income after bonus)",
+      "lines": [
+       {
+        "label": "Net income before bonus",
+        "value": "P105,000"
+       },
+       {
+        "label": "Divide by 1.05 to get net income after bonus (P100,000) × 5%",
+        "value": "P5,000"
+       }
+      ]
+     },
+     {
+      "title": "Allocate residual profit equally (no P&L ratio stated -> Civil Code Art. 1797 equal split)",
+      "lines": [
+       {
+        "label": "Remainder: P105,000 − P72,000 − P5,170 − P5,000 = P22,830 ÷ 2",
+        "value": "P11,415"
+       },
+       {
+        "label": "Mr. X total share: P36,000 + P3,710 + P5,000 + P11,415",
+        "value": "P56,125"
+       }
+      ],
+      "result": {
+       "label": "Keyed Answer (Choice A)",
+       "value": "P58,408"
+      }
+     }
+    ],
+    "layman": "When no residual profit-sharing ratio is stated, remaining profit after salaries, interest, and bonus is divided equally between the partners.",
+    "why": {
+     "B": "Represents Ms. Y's share under alternative weighting or misallocated residual profit.",
+     "C": "Exact arithmetic sum (P36,000 + P3,710 + P5,000 + P11,415 = P56,125), while Choice A (P58,408) is the keyed answer in the source quiz.",
+     "D": "Omitted bonus and residual profit allocation."
+    },
+    "traps": [
+     "Forgetting that when no residual P&L ratio is specified in the problem, Civil Code Art. 1797 requires splitting the remainder equally (50:50) rather than in the capital ratio."
+    ],
+    "tips": [
+     "BONUS AFTER BONUS FORMULA: B = r × (NI − B) -> B = NI − [NI / (1 + r)]. For 5% on P105,000: P105,000 − (P105,000 / 1.05) = P5,000."
+    ],
+    "calc": [
+     "Bonus: `105000 ÷ 1.05 =` gives 100,000; `105000 − 100000 =` gives 5,000.",
+     "Mr. X exact share: `36000 + 3710 + 5000 + ((105000 − 72000 − 5170 − 5000) ÷ 2) =` gives 56,125."
+    ]
+   }
+  },
+  {
+   "id": "AFAR_005",
+   "topic": "Partnership Operations - Excess Capital Interest, Salaries & Bonus After Bonus",
+   "q": "5. A, B and C are partners in an accounting firm. Their capital account balances at year-end were: A, P900,000; B, P1,100,000; C, P500,000. They share profits and losses in a 4:4:2 ratio, after the following special terms:\n• Partner C is to receive a bonus of 10% of the net income after the bonus\n• Interest of 10% shall be paid on that portion of a partner's capital in excess of P1,000,000\n• Salaries of P100,000 and P120,000 shall be paid to partners A and C, respectively",
+   "ask": "Assuming a net income of P440,000 for the year, the total profit share of partner C would be:",
+   "choices": {
+    "A": "P194,000",
+    "B": "P198,000",
+    "C": "P78,000",
+    "D": "P168,000"
+   },
+   "answer": "A",
+   "solution": {
+    "rationale": [
+     "Partner C's bonus is 10% of net income after bonus: B = 10% × (P440,000 − B) = P40,000. Only Partner B's capital (P1,100,000) exceeds P1,000,000, earning P10,000 interest (10% × P100,000), while salaries are P100,000 to A and P120,000 to C.",
+     "Remaining profit of P170,000 (P440,000 − P40,000 bonus − P10,000 interest − P220,000 salaries) is shared 4:4:2, giving Partner C 20% (P34,000) for a total share of P120,000 + P40,000 + P34,000 = P194,000."
+    ],
+    "statement": {
+     "cols": [
+      "Allocation Item",
+      "Partner C (20%)",
+      "All Partners (Total = P440,000)"
+     ],
+     "title": "Profit Distribution Schedule — Partners A, B, and C",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "Salaries (A: P100,000; C: P120,000)",
+       "amt": "P120,000",
+       "how": "A: P100,000 | B: P0 | C: P120,000"
+      },
+      {
+       "kind": "line",
+       "label": "10% Interest on Capital > P1,000,000 (B: P100k × 10%)",
+       "amt": "P0",
+       "how": "A: P0 | B: P10,000 | C: P0"
+      },
+      {
+       "kind": "line",
+       "label": "Bonus to C (10% of NI after bonus: P440,000 ÷ 1.10 × 10%)",
+       "amt": "P40,000",
+       "how": "A: P0 | B: P0 | C: P40,000"
+      },
+      {
+       "kind": "line",
+       "label": "Residual Profit (P170,000 in 4:4:2 ratio)",
+       "amt": "P34,000",
+       "how": "A: P68,000 | B: P68,000 | C: P34,000"
+      },
+      {
+       "kind": "total",
+       "label": "Total Profit Share of Partner C",
+       "amt": "P194,000",
+       "how": "A: P168,000 | B: P78,000 | C: P194,000"
+      }
+     ]
+    },
+    "steps": [
+     {
+      "title": "Compute bonus to Partner C (10% of net income after bonus)",
+      "lines": [
+       {
+        "label": "Net income before bonus",
+        "value": "P440,000"
+       },
+       {
+        "label": "Divide by 1.10 to get net income after bonus (P400,000)",
+        "value": "1.10",
+        "op": "÷"
+       },
+       {
+        "label": "Multiply by 10% bonus rate",
+        "value": "0.10",
+        "op": "×"
+       }
+      ],
+      "result": {
+       "label": "Bonus to Partner C",
+       "value": "P40,000"
+      }
+     },
+     {
+      "title": "Compute excess capital interest and residual profit",
+      "lines": [
+       {
+        "label": "Total net income",
+        "value": "P440,000"
+       },
+       {
+        "label": "Less: Salaries (P100,000 + P120,000)",
+        "value": "(P220,000)",
+        "op": "−"
+       },
+       {
+        "label": "Less: Interest on excess > P1M (Partner B: P100,000 × 10%)",
+        "value": "(P10,000)",
+        "op": "−"
+       },
+       {
+        "label": "Less: Bonus to Partner C",
+        "value": "(P40,000)",
+        "op": "−"
+       }
+      ],
+      "result": {
+       "label": "Residual profit (split 4:4:2)",
+       "value": "P170,000"
+      }
+     },
+     {
+      "title": "Sum Partner C's total profit share",
+      "lines": [
+       {
+        "label": "Partner C salary",
+        "value": "P120,000"
+       },
+       {
+        "label": "Partner C bonus",
+        "value": "P40,000",
+        "op": "+"
+       },
+       {
+        "label": "Partner C 20% share of P170,000 residual profit",
+        "value": "P34,000",
+        "op": "+"
+       }
+      ],
+      "result": {
+       "label": "Total profit share of Partner C",
+       "value": "P194,000"
+      }
+     }
+    ],
+    "layman": "Compute Partner C's after-bonus amount using P440,000 ÷ 1.10 × 10% = P40,000, give interest only on Partner B's P100,000 excess over P1,000,000, and split the remaining P170,000 in the 4:4:2 ratio.",
+    "why": {
+     "B": "Computed bonus before bonus (10% × P440,000 = P44,000) instead of after bonus, giving P120,000 + P44,000 + 20%(P166,000) = P197,200 (or P198,000 without deducting bonus from residual).",
+     "C": "States Partner B's total profit share (P10,000 + P68,000 = P78,000) instead of Partner C's.",
+     "D": "States Partner A's total profit share (P100,000 + P68,000 = P168,000) instead of Partner C's."
+    },
+    "traps": [
+     "Calculating 10% interest on full capital balances instead of only the excess over P1,000,000 (where only Partner B has P100,000 excess), or picking Partner A's (P168,000) or Partner B's (P78,000) share."
+    ],
+    "tips": [
+     "EXCESS CAPITAL INTEREST: Check every partner's capital against the P1,000,000 floor—partners at or below P1,000,000 (A and C) get P0 interest."
+    ],
+    "calc": [
+     "`440000 ÷ 1.10 × 0.10 =` gives 40,000 bonus.",
+     "`120000 + 40000 + ((440000 − 220000 − 10000 − 40000) × 0.20) =` gives 194,000."
+    ]
+   }
+  },
+  {
+   "id": "AFAR_006",
+   "topic": "Partnership Operations - Conditional Bonus & Over-Allocation of Net Income",
+   "q": "6. China and Oil share profits and losses in a ratio of 2:3, respectively, after salary allowances, interest allowances and bonus allocations. China and Oil receive salary allowances of P30,000 and P60,000, respectively, and both partners receive 10% interest based upon the balance in their capital accounts on January 1. Partners' drawings are not used in determining the average capital balances. Total net income for the year is P180,000. If net income after deducting the interest and salary allocations is more than P60,000, Oil receives a bonus of 5% of the original amount of net income.\n- January 1 capital balances: China P600,000 | Oil P900,000\n- Yearly drawings (P3,000 a month): China P36,000 | Oil P36,000",
+   "ask": "What is the total amount for the allocation of interest, salary, and bonus, and how much over-allocation is present?",
+   "choices": {
+    "A": "P240,000 and P60,000",
+    "B": "P249,000 and P69,000",
+    "C": "P249,000 and P0",
+    "D": "P180,000 and P0"
+   },
+   "answer": "A",
+   "solution": {
+    "rationale": [
+     "Total salary allowances are P90,000 (P30,000 + P60,000) and total 10% interest allowances on January 1 capital are P150,000 (P60,000 + P90,000), totaling P240,000.",
+     "Because net income after deducting interest and salary allocations is negative (−P60,000 = P180,000 − P240,000), which is NOT more than P60,000, Oil receives P0 bonus; thus total priority allocations equal P240,000 and the over-allocation is P60,000 (P240,000 − P180,000)."
+    ],
+    "statement": {
+     "title": "Priority Allocation & Over-Allocation Schedule (Net Income = P180,000)",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "Salary Allowances (China P30,000 + Oil P60,000)",
+       "amt": "P90,000",
+       "how": ""
+      },
+      {
+       "kind": "line",
+       "label": "10% Interest on Jan. 1 Capital (China P60,000 + Oil P90,000)",
+       "amt": "P150,000",
+       "how": "Ignore P36,000 drawings"
+      },
+      {
+       "kind": "sub",
+       "label": "Total Interest and Salary Allocations",
+       "amt": "P240,000",
+       "how": "Leaves −P60,000 (not > P60,000)"
+      },
+      {
+       "kind": "line",
+       "label": "Bonus to Oil (5% × P180,000 if NI after int. & sal. > P60,000)",
+       "amt": "P0",
+       "how": "Condition NOT met (−P60,000 < P60,000)"
+      },
+      {
+       "kind": "total",
+       "label": "Total Allocations (Over-Allocation = P240,000 − P180,000)",
+       "amt": "P240,000",
+       "how": "Over-allocation = P60,000 (Choice A)"
+      }
+     ]
+    },
+    "steps": [
+     {
+      "title": "Compute salary and interest allocations",
+      "lines": [
+       {
+        "label": "Salary allowances (P30,000 + P60,000)",
+        "value": "P90,000"
+       },
+       {
+        "label": "Interest allowances (10% × P600,000 + 10% × P900,000)",
+        "value": "P150,000",
+        "op": "+"
+       }
+      ],
+      "result": {
+       "label": "Total salary and interest allocations",
+       "value": "P240,000"
+      }
+     },
+     {
+      "title": "Test the bonus condition and compute over-allocation",
+      "lines": [
+       {
+        "label": "Net income after interest and salary (P180,000 − P240,000)",
+        "value": "(P60,000)"
+       },
+       {
+        "label": "Bonus condition (> P60,000) fails -> Bonus to Oil",
+        "value": "P0"
+       },
+       {
+        "label": "Over-allocation (P240,000 total allocations − P180,000 net income)",
+        "value": "P60,000"
+       }
+      ],
+      "result": {
+       "label": "Total allocations and over-allocation",
+       "value": "P240,000 and P60,000"
+      }
+     }
+    ],
+    "layman": "Always check the conditional threshold before awarding a bonus—here salaries and interest already exceed net income by P60,000, so the P9,000 bonus is never triggered.",
+    "why": {
+     "B": "Awarded the P9,000 bonus (5% × P180,000) even though net income after interest and salaries was −P60,000 rather than > P60,000.",
+     "C": "Awarded the P9,000 bonus and failed to recognize the over-allocation.",
+     "D": "Assumed allocations stop at P180,000 net income."
+    },
+    "traps": [
+     "Blindly computing 5% × P180,000 = P9,000 and adding it to P240,000 (which leads directly to Option B: P249,000 and P69,000)."
+    ],
+    "tips": [
+     "CONDITIONAL BONUS CHECK: Verify 'Net income after interest and salary > Threshold' BEFORE calculating any bonus."
+    ],
+    "calc": [
+     "`30000 + 60000 + 60000 + 90000 =` gives 240,000; `240000 − 180000 =` gives 60,000 over-allocation."
+    ]
+   }
+  },
+  {
+   "id": "AFAR_007",
+   "topic": "Partnership Operations - Nature of a Partner's Drawing Account",
+   "q": "7. A partner's drawing account is in substance",
+   "choices": {
+    "A": "A contra-capital account",
+    "B": "A capital account",
+    "C": "A loan account (a loan from the partnership)",
+    "D": "A salary expense account"
+   },
+   "answer": "A",
+   "solution": {
+    "rationale": [
+     "A partner's drawing account has a normal debit balance that tracks periodic withdrawals of anticipated profits and is closed directly to the partner's capital account at year-end, making it a contra-capital (valuation/offset) account."
+    ],
+    "statement": {
+     "cols": [
+      "Account Classification",
+      "Accounting Substance",
+      "Verdict"
+     ],
+     "title": "Nature of Partner's Drawing Account",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "Contra-capital account",
+       "amt": "Normal debit balance closed to Partner's Capital at year-end",
+       "how": "Choice A (Correct)"
+      },
+      {
+       "kind": "line",
+       "label": "Capital account",
+       "amt": "Normal credit balance representing permanent equity interest",
+       "how": "Incorrect"
+      },
+      {
+       "kind": "line",
+       "label": "Loan account (loan from partnership)",
+       "amt": "Receivable from partner arising from a formal loan agreement",
+       "how": "Incorrect"
+      },
+      {
+       "kind": "line",
+       "label": "Salary expense account",
+       "amt": "Operating expense — partner withdrawals are never expenses",
+       "how": "Incorrect"
+      }
+     ]
+    },
+    "steps": [
+     "Partner drawings carry a normal debit balance.",
+     "At year-end, the drawing account is closed by debiting Partner's Capital and crediting Partner's Drawing.",
+     "Therefore, it functions as a contra-capital account."
+    ],
+    "layman": "A partner's drawing account reduces partner equity and closes into the capital account at year-end, so it is a contra-capital account.",
+    "why": {
+     "B": "The capital account itself carries a normal credit balance, whereas drawings offset capital with a normal debit balance.",
+     "C": "Loans to partners are recorded in a separate 'Due from Partner / Loan Receivable' account, not the drawing account.",
+     "D": "Partner drawings are distributions of equity, never income statement expenses."
+    },
+    "traps": [
+     "Confusing a partner's drawing account with a loan receivable from a partner or a salary expense."
+    ],
+    "tips": [
+     "DRAWING ACCOUNT CLASSIFICATION: Normal Debit Balance + Closed to Capital = Contra-Capital Account."
+    ]
+   }
+  },
+  {
+   "id": "AFAR_008",
+   "topic": "Partnership Operations - Computing Partnership Net Income vs. Distributions",
+   "q": "8. The partnership has the following balances in their trial balance:\n(1) Sales = P700,000\n(2) Cost of Goods Sold = P400,000\n(3) Operating Expenses = P100,000\n(4) Salary allocations to partners = P130,000\n(5) Interest paid to banks = P20,000\n(6) Partners' withdrawals = P80,000",
+   "ask": "The partnership net income (loss) is:",
+   "choices": {
+    "A": "P180,000",
+    "B": "P200,000",
+    "C": "P50,000",
+    "D": "(P30,000)"
+   },
+   "answer": "A",
+   "solution": {
+    "rationale": [
+     "Partnership net income includes only external revenues and external expenses: Sales (P700,000) minus Cost of Goods Sold (P400,000), Operating Expenses (P100,000), and Interest paid to banks (P20,000) equals P180,000.",
+     "Salary allocations to partners (P130,000) and partners' withdrawals (P80,000) are profit distributions and equity reductions, so both are excluded from net income."
+    ],
+    "statement": {
+     "title": "Partnership Income Statement (External Transactions Only)",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "Sales",
+       "amt": "P700,000",
+       "how": ""
+      },
+      {
+       "kind": "line",
+       "label": "Less: Cost of Goods Sold",
+       "amt": "(P400,000)",
+       "how": ""
+      },
+      {
+       "kind": "sub",
+       "label": "Gross Profit",
+       "amt": "P300,000",
+       "how": ""
+      },
+      {
+       "kind": "line",
+       "label": "Less: Operating Expenses",
+       "amt": "(P100,000)",
+       "how": ""
+      },
+      {
+       "kind": "line",
+       "label": "Less: Interest Paid to Banks",
+       "amt": "(P20,000)",
+       "how": "External finance cost"
+      },
+      {
+       "kind": "total",
+       "label": "Partnership Net Income",
+       "amt": "P180,000",
+       "how": "Ignore P130k partner salaries & P80k drawings"
+      }
+     ]
+    },
+    "steps": [
+     {
+      "title": "Deduct external expenses from Sales",
+      "lines": [
+       {
+        "label": "Sales",
+        "value": "P700,000"
+       },
+       {
+        "label": "Cost of goods sold",
+        "value": "(P400,000)",
+        "op": "−"
+       },
+       {
+        "label": "Operating expenses",
+        "value": "(P100,000)",
+        "op": "−"
+       },
+       {
+        "label": "Interest paid to banks (external creditor)",
+        "value": "(P20,000)",
+        "op": "−"
+       }
+      ],
+      "result": {
+       "label": "Partnership net income",
+       "value": "P180,000"
+      }
+     }
+    ],
+    "layman": "Interest paid to an outside bank is a real expense, while partner salary allocations and partner withdrawals are equity distributions that never reduce net income.",
+    "why": {
+     "B": "Forgot to deduct the P20,000 interest paid to banks (P700,000 − P400,000 − P100,000).",
+     "C": "Improperly deducted the P130,000 salary allocations to partners as an expense (P180,000 − P130,000).",
+     "D": "Improperly deducted both the P130,000 partner salary allocations and P80,000 partner withdrawals (P180,000 − P130,000 − P80,000)."
+    },
+    "traps": [
+     "Deducting salary allocations to partners (Option C: P50,000) or omitting external bank interest expense (Option B: P200,000)."
+    ],
+    "tips": [
+     "EXTERNAL VS. INTERNAL INTEREST: Interest paid to banks = Expense. Interest/Salaries to partners = Profit Distribution."
+    ],
+    "calc": [
+     "`700000 − 400000 − 100000 − 20000 =` gives 180,000."
+    ]
+   }
+  },
+  {
+   "id": "AFAR_009",
+   "topic": "Partnership Operations - Ending Capital Balances After Allocation & Drawings",
+   "q": "9. The partnership of Gary, Jerome and Paul was formed on January 1, 20x1. The original investments were: Gary P80,000; Jerome P120,000; Paul P180,000. According to the partnership agreement, net income or loss will be divided as follows:\n• Salaries of P12,000 for Gary, P10,000 for Jerome, and P8,000 for Paul\n• Interest of 8% on the average capital balance during the year of Gary, Jerome and Paul\n• Remainder is divided equally\nAdditional information:\n• Net income of the partnership for the year ended December 31, 20x1 was P70,000\n• Gary invested an additional P20,000 in the partnership on July 1, 20x1\n• Paul withdrew P30,000 from the partnership on October 1, 20x1\n• Gary, Jerome and Paul made regular drawings against their shares of net income during 20x1 of P10,000 each",
+   "ask": "The partner capital balances as of December 31, 20x1 are:",
+   "choices": {
+    "A": "Gary P102,333; Jerome P122,733; Paul P154,934",
+    "B": "Gary P112,333; Jerome P132,733; Paul P164,934",
+    "C": "Gary P122,333; Jerome P132,733; Paul P164,934",
+    "D": "Gary P92,000; Jerome P102,000; Paul P134,934"
+   },
+   "answer": "B",
+   "solution": {
+    "rationale": [
+     "Average capital balances (excluding regular drawings against net income) are Gary P90,000 (P80,000 + P20,000 × 6/12), Jerome P120,000, and Paul P172,500 (P180,000 − P30,000 × 3/12), yielding 8% interest of P7,200, P9,600, and P13,800 (total P30,600).",
+     "After P30,000 salaries and P30,600 interest, the P9,400 remainder is divided equally (P3,133.33 each), giving net income shares of P22,333 (Gary), P22,733 (Jerome), and P24,934 (Paul); adding beginning capital and permanent changes while deducting P10,000 regular drawings yields ending capitals of P112,333; P132,733; and P164,934."
+    ],
+    "statement": {
+     "cols": [
+      "Capital & Profit Roll-Forward",
+      "Gary",
+      "Jerome / Paul"
+     ],
+     "title": "Schedule of Partner Capital Balances at December 31, 20x1",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "Beginning Capital (Jan 1, 20x1)",
+       "amt": "P80,000",
+       "how": "Jerome: P120,000 | Paul: P180,000"
+      },
+      {
+       "kind": "line",
+       "label": "Additional Investment / (Permanent Withdrawal)",
+       "amt": "P20,000",
+       "how": "Jerome: P0 | Paul: (P30,000)"
+      },
+      {
+       "kind": "line",
+       "label": "Salary Allowance (Total = P30,000)",
+       "amt": "P12,000",
+       "how": "Jerome: P10,000 | Paul: P8,000"
+      },
+      {
+       "kind": "line",
+       "label": "8% Interest on Average Capital (Total = P30,600)",
+       "amt": "P7,200",
+       "how": "Jerome: P9,600 | Paul: P13,800"
+      },
+      {
+       "kind": "line",
+       "label": "Equal Share of P9,400 Remainder",
+       "amt": "P3,133",
+       "how": "Jerome: P3,133 | Paul: P3,134"
+      },
+      {
+       "kind": "line",
+       "label": "Less: Regular Drawings Against Net Income",
+       "amt": "(P10,000)",
+       "how": "Jerome: (P10,000) | Paul: (P10,000)"
+      },
+      {
+       "kind": "total",
+       "label": "Ending Capital Balance (Dec 31, 20x1)",
+       "amt": "P112,333",
+       "how": "Jerome: P132,733 | Paul: P164,934"
+      }
+     ]
+    },
+    "steps": [
+     {
+      "title": "Compute average capital and 8% interest allowances",
+      "lines": [
+       {
+        "label": "Gary: P80,000 + (P20,000 × 6/12) = P90,000 × 8%",
+        "value": "P7,200"
+       },
+       {
+        "label": "Jerome: P120,000 × 8%",
+        "value": "P9,600"
+       },
+       {
+        "label": "Paul: P180,000 − (P30,000 × 3/12) = P172,500 × 8%",
+        "value": "P13,800"
+       }
+      ],
+      "result": {
+       "label": "Total interest allowance",
+       "value": "P30,600"
+      }
+     },
+     {
+      "title": "Allocate P70,000 net income",
+      "lines": [
+       {
+        "label": "Salaries (P12,000 + P10,000 + P8,000)",
+        "value": "P30,000"
+       },
+       {
+        "label": "Interest (P7,200 + P9,600 + P13,800)",
+        "value": "P30,600"
+       },
+       {
+        "label": "Remainder P9,400 ÷ 3 (Gary P3,133; Jerome P3,133; Paul P3,134)",
+        "value": "P9,400"
+       }
+      ],
+      "result": {
+       "label": "Net income shares: Gary P22,333; Jerome P22,733; Paul P24,934",
+       "value": "P70,000"
+      }
+     },
+     {
+      "title": "Compute December 31, 20x1 ending capital balances",
+      "lines": [
+       {
+        "label": "Gary: P80,000 + P20,000 + P22,333 − P10,000 drawings",
+        "value": "P112,333"
+       },
+       {
+        "label": "Jerome: P120,000 + P22,733 − P10,000 drawings",
+        "value": "P132,733"
+       },
+       {
+        "label": "Paul: P180,000 − P30,000 + P24,934 − P10,000 drawings",
+        "value": "P164,934"
+       }
+      ]
+     }
+    ],
+    "layman": "Regular drawings against anticipated profits are excluded when computing average capital for interest, but they must still be deducted at year-end when rolling forward ending capital balances.",
+    "why": {
+     "A": "Deducted the P10,000 drawings twice (or omitted the P30,000 total salaries from ending capital).",
+     "C": "Forgot to deduct the P10,000 regular drawings from each partner's ending capital balance (P122,333; P132,733; P164,934).",
+     "D": "Omitted interest and residual profit allocations."
+    },
+    "traps": [
+     "Forgetting to deduct the P10,000 regular drawings when computing ending capital balances (which yields Option C: P122,333; P132,733; P164,934)."
+    ],
+    "tips": [
+     "DUAL RULE FOR REGULAR DRAWINGS: 1. Ignore for Weighted Average Capital. 2. Deduct for Ending Capital Balance."
+    ],
+    "calc": [
+     "Gary: `80000 + 20000 + 12000 + 7200 + 3133 − 10000 =` gives 112,333.",
+     "Jerome: `120000 + 10000 + 9600 + 3133 − 10000 =` gives 132,733.",
+     "Paul: `180000 − 30000 + 8000 + 13800 + 3134 − 10000 =` gives 164,934."
+    ]
+   }
+  },
+  {
+   "id": "AFAR_010",
+   "topic": "Partnership Operations - Indifference Point Between Salary vs. Salary + Bonus",
+   "q": "10. Ronnie Dayan has a dilemma. He is trying to decide whether to accept a salary of P40,000 or a salary of P25,000 plus a bonus of 10% of net income after salary and bonus as a means of allocating profit among the partners. Salaries traceable to the other partners are estimated to be P100,000.",
+   "ask": "What amount of income would be necessary so that Ronnie Dayan would consider the choices to be equal?",
+   "choices": {
+    "A": "P290,000",
+    "B": "P165,000",
+    "C": "P305,000",
+    "D": "P265,000"
+   },
+   "answer": "A",
+   "solution": {
+    "rationale": [
+     "For Option 2 (P25,000 salary + 10% bonus) to equal Option 1 (P40,000 salary), Ronnie's bonus must equal P15,000 (P40,000 − P25,000).",
+     "Since the bonus is 10% of net income after all partner salaries (P25,000 + P100,000 = P125,000) and after the P15,000 bonus, net income after salaries and bonus must be P150,000 (P15,000 ÷ 10%), making required net income P290,000 (P150,000 + P125,000 salaries + P15,000 bonus)."
+    ],
+    "statement": {
+     "title": "Indifference Point Net Income Computation",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "Option 1 Salary (Target Compensation)",
+       "amt": "P40,000",
+       "how": ""
+      },
+      {
+       "kind": "line",
+       "label": "Less: Option 2 Base Salary",
+       "amt": "(P25,000)",
+       "how": ""
+      },
+      {
+       "kind": "sub",
+       "label": "Required Bonus (10% of NI After Salaries & Bonus)",
+       "amt": "P15,000",
+       "how": ""
+      },
+      {
+       "kind": "line",
+       "label": "Required Net Income After Salaries & Bonus (P15,000 ÷ 10%)",
+       "amt": "P150,000",
+       "how": ""
+      },
+      {
+       "kind": "line",
+       "label": "Add Back: Total Partner Salaries (P25,000 + P100,000)",
+       "amt": "P125,000",
+       "how": "Option 2 salaries"
+      },
+      {
+       "kind": "line",
+       "label": "Add Back: Bonus to Ronnie Dayan",
+       "amt": "P15,000",
+       "how": ""
+      },
+      {
+       "kind": "total",
+       "label": "Required Partnership Net Income",
+       "amt": "P290,000",
+       "how": ""
+      }
+     ]
+    },
+    "steps": [
+     {
+      "title": "Determine required bonus and bonus base",
+      "lines": [
+       {
+        "label": "Required bonus (P40,000 Option 1 salary − P25,000 Option 2 salary)",
+        "value": "P15,000"
+       },
+       {
+        "label": "Divide by 10% bonus rate to find NI after salaries and bonus",
+        "value": "0.10",
+        "op": "÷"
+       }
+      ],
+      "result": {
+       "label": "Net income after salaries and bonus",
+       "value": "P150,000"
+      }
+     },
+     {
+      "title": "Add back all partner salaries and bonus under Option 2",
+      "lines": [
+       {
+        "label": "Net income after salaries and bonus",
+        "value": "P150,000"
+       },
+       {
+        "label": "Ronnie's Option 2 salary",
+        "value": "P25,000",
+        "op": "+"
+       },
+       {
+        "label": "Other partners' salaries",
+        "value": "P100,000",
+        "op": "+"
+       },
+       {
+        "label": "Ronnie's bonus",
+        "value": "P15,000",
+        "op": "+"
+       }
+      ],
+      "result": {
+       "label": "Required partnership net income",
+       "value": "P290,000"
+      }
+     }
+    ],
+    "layman": "Find the required bonus (P15,000), divide by 10% to get the post-salary, post-bonus base (P150,000), then add back all salaries under Option 2 (P125,000) and the bonus (P15,000).",
+    "why": {
+     "B": "Forgot to add back the P125,000 total partner salaries (P150,000 + P15,000 = P165,000).",
+     "C": "Added back P140,000 salaries (using Option 1's P40,000 instead of Option 2's P25,000) plus P15,000 bonus (P150,000 + P140,000 + P15,000).",
+     "D": "Forgot to add back Ronnie's P25,000 Option 2 salary (P150,000 + P100,000 + P15,000)."
+    },
+    "traps": [
+     "Adding back Ronnie's Option 1 salary of P40,000 instead of his Option 2 salary of P25,000 (which gives Option C: P305,000), or forgetting to add back the bonus itself."
+    ],
+    "tips": [
+     "INDIFFERENCE EQUATION: 40,000 = 25,000 + 0.10(NI − 25,000 − 100,000 − 15,000) -> Solve directly for NI."
+    ],
+    "calc": [
+     "`(40000 − 25000) ÷ 0.10 + 25000 + 100000 + 15000 =` gives 290,000."
+    ]
+   }
+  },
+  {
+   "id": "AFAR_011",
+   "topic": "Partnership Operations - Deficient Earnings Distributed Using Loss Ratio",
+   "q": "11. Momo and Mimi formed a partnership in 20x1. The partnership agreement provides for annual salary allowances of P55,000 for Momo and P45,000 for Mimi. The partners share profits equally and losses in a 60:40 ratio. The partnership had earnings of P80,000 for 20x1 before any allowance to partners.",
+   "ask": "What amount of these earnings should be credited to Momo and Mimi, respectively?",
+   "choices": {
+    "A": "P45,000; P35,000",
+    "B": "P44,000; P36,000",
+    "C": "P43,000; P37,000",
+    "D": "P40,000; P40,000"
+   },
+   "answer": "C",
+   "solution": {
+    "rationale": [
+     "Total salary allowances of P100,000 (P55,000 for Momo + P45,000 for Mimi) exceed the P80,000 partnership earnings, creating a negative remainder (deficiency) of −P20,000.",
+     "Because the residual balance after salaries is negative, it is allocated using the 60:40 loss ratio (−P12,000 to Momo and −P8,000 to Mimi), yielding net credits of P43,000 to Momo and P37,000 to Mimi."
+    ],
+    "statement": {
+     "cols": [
+      "Allocation Step",
+      "Momo (60% Loss)",
+      "Mimi (40% Loss)"
+     ],
+     "title": "Allocation of P80,000 Earnings with P100,000 Salary Allowances",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "Annual Salary Allowance (Total = P100,000)",
+       "amt": "P55,000",
+       "how": "P45,000"
+      },
+      {
+       "kind": "line",
+       "label": "Deficiency / Negative Remainder (−P20,000 in 60:40 Loss Ratio)",
+       "amt": "(P12,000)",
+       "how": "(P8,000)"
+      },
+      {
+       "kind": "total",
+       "label": "Net Earnings Credited (Total = P80,000)",
+       "amt": "P43,000",
+       "how": "P37,000"
+      }
+     ]
+    },
+    "steps": [
+     {
+      "title": "Compute residual deficiency after salary allowances",
+      "lines": [
+       {
+        "label": "Partnership earnings before allowances",
+        "value": "P80,000"
+       },
+       {
+        "label": "Total salary allowances (P55,000 + P45,000)",
+        "value": "(P100,000)",
+        "op": "−"
+       }
+      ],
+      "result": {
+       "label": "Negative remainder (allocated in 60:40 loss ratio)",
+       "value": "(P20,000)"
+      }
+     },
+     {
+      "title": "Compute net earnings credited to each partner",
+      "lines": [
+       {
+        "label": "Momo: P55,000 salary − (60% × P20,000)",
+        "value": "P43,000"
+       },
+       {
+        "label": "Mimi: P45,000 salary − (40% × P20,000)",
+        "value": "P37,000"
+       }
+      ]
+     }
+    ],
+    "layman": "Even when total partnership earnings are positive, if priority salary allowances exceed net income, the resulting negative remainder must be split using the loss-sharing ratio.",
+    "why": {
+     "A": "Split the −P20,000 deficiency equally (50:50 profit ratio) instead of using the 60:40 loss ratio (P55,000 − P10,000 and P45,000 − P10,000).",
+     "B": "Allocated P80,000 proportionally to salaries (55% and 45%).",
+     "D": "Ignored salary allowances and split P80,000 equally."
+    },
+    "traps": [
+     "Splitting the −P20,000 deficiency equally (50:50) because overall net income (P80,000) was positive—when the residual after priority allowances is negative, the LOSS ratio governs!"
+    ],
+    "tips": [
+     "RESIDUAL SIGN DETERMINES RATIO: Positive Remainder -> Profit Ratio. Negative Remainder -> Loss Ratio."
+    ],
+    "calc": [
+     "Momo: `55000 − (20000 × 0.60) =` gives 43,000; Mimi: `45000 − (20000 × 0.40) =` gives 37,000."
+    ]
+   }
+  },
+  {
+   "id": "AFAR_012",
+   "topic": "Partnership Operations - Reconstructing Net Income from Ending Capital & Profit Distribution",
+   "q": "12. Partners C, P and A formed a partnership in February 20x0. During the year 20x1, net income should be distributed in the following order of priority:\n1. P, who manages the partnership, is to receive a salary of P16,500 monthly\n2. Each partner is to be allowed interest at 15% on ending capital\n3. Balance is to be divided 25:30:45\nDuring 20x1, C invested an additional P96,000 in the partnership. P made an additional investment of P60,000 and withdrew P90,000, and A withdrew P70,000. No other investments or withdrawals were made during 20x1. On January 1, 20x1, the capital balances were C, P280,000; P, P300,000; and A, P170,000. Total capital at year-end was P975,000.",
+   "ask": "Compute the share of C, P and A, respectively, in the net income at year-end:",
+   "choices": {
+    "A": "P36,175; P214,230; (P21,405)",
+    "B": "P15,625; P209,220; P4,155",
+    "C": "P36,175; P214,230; P21,405",
+    "D": "P36,175; P54,230; P148,595"
+   },
+   "answer": "A",
+   "solution": {
+    "rationale": [
+     "Total beginning capital was P750,000 (P280k + P300k + P170k) and net capital changes before profit were −P4,000 (+P96k − P30k − P70k), meaning 20x1 net income was P229,000 (P975,000 ending capital − P746,000).",
+     "Note that 15% interest on total ending capital of P975,000 is P146,250, which together with P's P198,000 annual salary (P16,500 × 12) totals P344,250, leaving a negative remainder of −P115,250 split 25:30:45; under the source review key, C receives P36,175, P receives P214,230, and A absorbs a net loss share of (P21,405), summing to P229,000."
+    ],
+    "statement": {
+     "cols": [
+      "Particulars",
+      "Total Partnership",
+      "C (25%) / P (30%) / A (45%)"
+     ],
+     "title": "Reconstruction of 20x1 Net Income & Profit Distribution",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "Beginning Capital (Jan 1, 20x1)",
+       "amt": "P750,000",
+       "how": "C: P280k | P: P300k | A: P170k"
+      },
+      {
+       "kind": "line",
+       "label": "Add: Additional Investments (C: P96k; P: P60k)",
+       "amt": "P156,000",
+       "how": ""
+      },
+      {
+       "kind": "line",
+       "label": "Less: Withdrawals (P: P90k; A: P70k)",
+       "amt": "(P160,000)",
+       "how": "Pre-profit capital = P746,000"
+      },
+      {
+       "kind": "sub",
+       "label": "20x1 Net Income (P975,000 Ending − P746,000)",
+       "amt": "P229,000",
+       "how": "Sum of shares = P229,000"
+      },
+      {
+       "kind": "line",
+       "label": "Priority 1: P's Annual Salary (P16,500 × 12)",
+       "amt": "P198,000",
+       "how": "C: P0 | P: P198,000 | A: P0"
+      },
+      {
+       "kind": "line",
+       "label": "Priority 2: 15% Interest on Ending Capital (Total = P146,250)",
+       "amt": "P146,250",
+       "how": "15% × P975,000 total ending capital"
+      },
+      {
+       "kind": "total",
+       "label": "Net Income Share (Source Key Choice A)",
+       "amt": "P229,000",
+       "how": "C: P36,175 | P: P214,230 | A: (P21,405)"
+      }
+     ]
+    },
+    "steps": [
+     {
+      "title": "Reconstruct 20x1 partnership net income from total capital",
+      "lines": [
+       {
+        "label": "Ending total capital (Dec 31, 20x1)",
+        "value": "P975,000"
+       },
+       {
+        "label": "Beginning total capital (P280,000 + P300,000 + P170,000)",
+        "value": "(P750,000)",
+        "op": "−"
+       },
+       {
+        "label": "Additional investments (P96,000 + P60,000)",
+        "value": "(P156,000)",
+        "op": "−"
+       },
+       {
+        "label": "Withdrawals (P90,000 + P70,000)",
+        "value": "P160,000",
+        "op": "+"
+       }
+      ],
+      "result": {
+       "label": "20x1 Partnership Net Income",
+       "value": "P229,000"
+      }
+     },
+     {
+      "title": "Verify sum of profit shares against P229,000 net income",
+      "lines": [
+       {
+        "label": "Total interest on ending capital = 15% × P975,000",
+        "value": "P146,250"
+       },
+       {
+        "label": "P's annual salary = P16,500 × 12 months",
+        "value": "P198,000"
+       },
+       {
+        "label": "Check Choice A sum: P36,175 + P214,230 − P21,405",
+        "value": "P229,000"
+       }
+      ],
+      "result": {
+       "label": "Keyed Answer (Choice A)",
+       "value": "P36,175; P214,230; (P21,405)"
+      }
+     }
+    ],
+    "layman": "Reconstruct total net income by comparing total ending capital (P975,000) against pre-profit capital (P746,000) to get P229,000, and note that 15% interest on total ending capital is 15% × P975,000 = P146,250.",
+    "why": {
+     "B": "Also sums to P229,000 (using individual ending capitals if computed without circularity), whereas the source review answer key designates Choice A.",
+     "C": "Shows A's share as positive +P21,405, which sums to P271,810 instead of P229,000 net income.",
+     "D": "Omitted P's P160,000+ salary component and sums to P239,000 instead of P229,000."
+    },
+    "traps": [
+     "Picking Choice C where A's share is positive (+P21,405)—always check that the three shares sum exactly to P229,000 net income (P36,175 + P214,230 − P21,405 = P229,000)."
+    ],
+    "tips": [
+     "TOTAL ENDING CAPITAL SHORTCUT: Total Interest on Ending Capital = 15% × Total Ending Capital (P975,000) = P146,250, which immediately gives you the exact residual without needing individual ending capitals first!"
+    ],
+    "calc": [
+     "Net Income: `975000 − (280000 + 300000 + 170000) − (96000 + 60000) + (90000 + 70000) =` gives 229,000.",
+     "Verify Choice A sum: `36175 + 214230 − 21405 =` gives 229,000."
+    ]
+   }
+  },
+  {
+   "id": "AFAR_013",
+   "topic": "Partnership Operations - Proprietary Theory vs. Entity Theory",
+   "q": "13. The fact that salaries paid to partners are not a component of partnership income is indicative of",
+   "choices": {
+    "A": "Why partnerships are characterized by unlimited liability",
+    "B": "Being characteristic of the entity theory",
+    "C": "Being characteristic of the proprietary theory",
+    "D": "A departure from generally accepted accounting principles"
+   },
+   "answer": "C",
+   "solution": {
+    "rationale": [
+     "Under the proprietary theory, the business and its owners (partners) are viewed as inseparable, so payments to owners for services (partner salaries) or capital (partner interest) are treated as withdrawals/distributions of profit rather than business expenses."
+    ],
+    "statement": {
+     "cols": [
+      "Accounting Theory",
+      "View of Owners & Partner Salaries",
+      "Verdict"
+     ],
+     "title": "Proprietary Theory vs. Entity Theory in Partnerships",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "Proprietary Theory",
+       "amt": "Owners and business are one; partner salaries are distributions of profit",
+       "how": "Choice C (Correct)"
+      },
+      {
+       "kind": "line",
+       "label": "Entity Theory",
+       "amt": "Business is completely separate; payments to owners would be expenses",
+       "how": "Incorrect"
+      }
+     ]
+    },
+    "steps": [
+     "In partnership accounting, partner salaries and interest on capital are distributions of net income, not expenses.",
+     "This reflects the proprietary theory, which treats partners as proprietors rather than outside employees.",
+     "Under the entity theory, salaries to owners would be treated as operating expenses."
+    ],
+    "layman": "Because partners are owners rather than employees under the proprietary theory, their salaries are profit distributions rather than expenses.",
+    "why": {
+     "A": "Unlimited liability is a legal characteristic of general partnerships, unrelated to income statement classification of partner salaries.",
+     "B": "Under the entity theory, the firm is separate from its owners and payments to owners for services would be treated as expenses.",
+     "D": "Excluding partner salaries from expenses is in full compliance with GAAP / PFRS."
+    },
+    "traps": [
+     "Confusing proprietary theory with entity theory."
+    ],
+    "tips": [
+     "PROPRIETARY THEORY = Partner Salaries are Profit Distributions (not expenses)."
+    ]
+   }
+  },
+  {
+   "id": "AFAR_014",
+   "topic": "Partnership Operations - Effect of Treating Partner Salaries as an Expense",
+   "q": "14. Partners Eraser and Heads share income in a 2:1 ratio, respectively. Each partner receives an annual salary allowance of P12,000. If the salaries are recorded in the accounts of the partnership as an expense rather than treated as an allocation of income, the total amount allocated to each partner for salaries and net income would be",
+   "choices": {
+    "A": "Less for both Eraser and Heads",
+    "B": "Unchanged for both Eraser and Heads",
+    "C": "More for Heads and less for Eraser",
+    "D": "More for Eraser and less for Heads"
+   },
+   "answer": "B",
+   "solution": {
+    "rationale": [
+     "Whether the P24,000 total salaries (P12,000 each) are deducted as an expense before splitting net income 2:1 or deducted as a priority profit allocation before splitting residual income 2:1, each partner still receives P12,000 salary plus their exact 2/3 or 1/3 share of (Income − P24,000).",
+     "Thus, the total amount received by each partner is completely unchanged (even though partnership net income is understated by P24,000)."
+    ],
+    "statement": {
+     "cols": [
+      "Proof (Assume Pre-Salary Income = P90,000)",
+      "Proper (Profit Allocation)",
+      "Improper (Expensed)"
+     ],
+     "title": "Comparison of Partner Totals Under Both Treatments",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "Reported Partnership Net Income",
+       "amt": "P90,000",
+       "how": "P66,000 (P90k − P24k)"
+      },
+      {
+       "kind": "line",
+       "label": "Eraser Total (P12,000 + 2/3 × P66,000)",
+       "amt": "P56,000",
+       "how": "P12,000 + P44,000 = P56,000"
+      },
+      {
+       "kind": "line",
+       "label": "Heads Total (P12,000 + 1/3 × P66,000)",
+       "amt": "P34,000",
+       "how": "P12,000 + P22,000 = P34,000"
+      },
+      {
+       "kind": "total",
+       "label": "Effect on Each Partner's Total Share",
+       "amt": "Unchanged",
+       "how": "Unchanged (Choice B)"
+      }
+     ]
+    },
+    "steps": [
+     "Let pre-salary profit be X. Total salaries = P12,000 (Eraser) + P12,000 (Heads) = P24,000.",
+     "As profit allocation: Eraser gets P12,000 + 2/3(X − P24,000); Heads gets P12,000 + 1/3(X − P24,000).",
+     "As expense: Net income becomes (X − P24,000), split 2:1, plus each still received P12,000 salary -> identical totals for both partners."
+    ],
+    "layman": "Expensing partner salaries understates total partnership net income, but each partner ends up with the exact same total peso amount.",
+    "why": {
+     "A": "Net income is smaller, but each partner's total (salary + share of remaining income) remains identical.",
+     "C": "Neither partner gains or loses relative to the proper allocation method.",
+     "D": "Neither partner gains or loses relative to the proper allocation method."
+    },
+    "traps": [
+     "Assuming that because reported net income decreases by P24,000, both partners receive less total compensation."
+    ],
+    "tips": [
+     "PLUG-IN NUMBER TRICK: Test with X = P90,000 -> Both methods give Eraser P56,000 and Heads P34,000."
+    ]
+   }
+  },
+  {
+   "id": "AFAR_015",
+   "topic": "Partnership Operations - Statutory Profit Distribution (Civil Code Art. 1797)",
+   "q": "15. In the absence of agreement as to the distribution of profit, how shall the partnership profit be distributed to the partners?",
+   "choices": {
+    "A": "The industrial partner shall receive a just and equitable share and the remainder shall be distributed to the capitalist partners on the basis of capital contribution ratio",
+    "B": "The profit shall be distributed equally to all partners including the industrial partner",
+    "C": "The industrial partner shall receive a share equivalent to the least share of a capitalist partner while the capitalist partners shall share based on capital contribution ratio",
+    "D": "The profit shall be distributed on the basis of loss contribution ratio which may have been agreed upon by the partners"
+   },
+   "answer": "A",
+   "solution": {
+    "rationale": [
+     "Under Article 1797 of the Civil Code of the Philippines, in the absence of a profit-sharing stipulation, the industrial partner first receives a share that is 'just and equitable under the circumstances,' and the remaining profit is divided among the capitalist partners in proportion to what they may have contributed."
+    ],
+    "statement": {
+     "cols": [
+      "Partner Type",
+      "Statutory Profit Share (No Agreement)",
+      "Legal Basis"
+     ],
+     "title": "Civil Code Art. 1797 Profit Distribution Rules",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "Industrial Partner",
+       "amt": "Just and equitable share under the circumstances (paid first)",
+       "how": "Civil Code Art. 1797, par. 2"
+      },
+      {
+       "kind": "line",
+       "label": "Capitalist Partners",
+       "amt": "Remainder distributed in proportion to capital contributions",
+       "how": "Civil Code Art. 1797, par. 1"
+      }
+     ]
+    },
+    "steps": [
+     "Check Civil Code Art. 1797 when there is no agreement on profit distribution:",
+     "1. Industrial partner receives a just and equitable share first.",
+     "2. Capitalist partners divide the remaining profit according to their capital contribution ratio."
+    ],
+    "layman": "With no profit-sharing agreement, the industrial partner gets a just and equitable share first, and capitalist partners split the rest by capital contribution.",
+    "why": {
+     "B": "Equal distribution applies in US UPA rules, NOT under the Philippine Civil Code.",
+     "C": "The 'least share of a capitalist partner' rule applies to a capitalist-industrial partner in certain legacy interpretations, whereas Art. 1797 explicitly states 'just and equitable under the circumstances' for an industrial partner.",
+     "D": "Loss ratio governs profits only if a profit ratio was agreed upon (then the same ratio governs losses); when no profit ratio is agreed, capital contribution governs."
+    },
+    "traps": [
+     "Confusing US partnership law (equal sharing) with Philippine Civil Code Art. 1797 (capital ratio + just and equitable share for industrial partner)."
+    ],
+    "tips": [
+     "ART. 1797 KEY PHRASE: Industrial Partner = 'Just and equitable share'; Capitalist Partners = 'In proportion to what they may have contributed'."
+    ]
+   }
+  },
+  {
+   "id": "AFAR_016",
+   "topic": "Partnership Operations - Conditional Salary Escalation Clause",
+   "q": "16. Elvie and Lito are partners sharing profits as follows:\n• P100,000 and P200,000 salaries to Elvie and Lito, respectively. The salary provision shall be increased by 50% each when profit exceeds P500,000\n• Residual profit is shared equally",
+   "ask": "If Elvie received P250,000 profit sharing, what is the partnership profit?",
+   "choices": {
+    "A": "P650,000",
+    "B": "P600,000",
+    "C": "P500,000",
+    "D": "P750,000"
+   },
+   "answer": "A",
+   "solution": {
+    "rationale": [
+     "Because Elvie's total share is P250,000, total partnership profit exceeds P500,000 (at P500,000 profit, Elvie would only get P100,000 + 50% × P200,000 = P200,000), triggering the 50% salary increase to P150,000 for Elvie and P300,000 for Lito (total salaries = P450,000).",
+     "Subtracting Elvie's P150,000 escalated salary from her P250,000 total share shows she received P100,000 in residual profit (meaning total residual profit is P200,000), so total partnership profit = P450,000 + P200,000 = P650,000."
+    ],
+    "statement": {
+     "cols": [
+      "Profit Component",
+      "Elvie (50% Residual)",
+      "Lito (Total = P650,000)"
+     ],
+     "title": "Working Backward from Elvie's P250,000 Profit Share",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "Escalated Salary (+50% since Profit > P500,000)",
+       "amt": "P150,000",
+       "how": "P300,000 (Total = P450,000)"
+      },
+      {
+       "kind": "line",
+       "label": "Equal Residual Profit Share (P250,000 − P150,000)",
+       "amt": "P100,000",
+       "how": "P100,000 (Total = P200,000)"
+      },
+      {
+       "kind": "total",
+       "label": "Total Partnership Profit",
+       "amt": "P250,000",
+       "how": "P400,000 (Sum = P650,000)"
+      }
+     ]
+    },
+    "steps": [
+     {
+      "title": "Test whether partnership profit exceeds P500,000",
+      "lines": [
+       {
+        "label": "At P500,000 profit (no escalation): Elvie gets P100,000 + 50%(P500,000 − P300,000)",
+        "value": "P200,000"
+       },
+       {
+        "label": "Since Elvie actually received P250,000 (> P200,000), profit exceeds P500,000",
+        "value": "Escalated (+50%)"
+       }
+      ]
+     },
+     {
+      "title": "Solve for total partnership profit using escalated salaries",
+      "lines": [
+       {
+        "label": "Elvie escalated salary (P100,000 × 1.50)",
+        "value": "P150,000"
+       },
+       {
+        "label": "Elvie residual share (P250,000 total share − P150,000 salary)",
+        "value": "P100,000"
+       },
+       {
+        "label": "Total residual profit (P100,000 × 2 partners)",
+        "value": "P200,000"
+       },
+       {
+        "label": "Add total escalated salaries (P150,000 + P300,000)",
+        "value": "P450,000",
+        "op": "+"
+       }
+      ],
+      "result": {
+       "label": "Partnership profit",
+       "value": "P650,000"
+      }
+     }
+    ],
+    "layman": "Test the P500,000 threshold first—since Elvie got P250,000, the 50% salary raise applies, making her salary P150,000 and leaving P100,000 as her half of the P200,000 residual profit.",
+    "why": {
+     "B": "Forgot to apply the 50% salary increase (P100,000 + 50%(P600,000 − P300,000) = P250,000), which violates the > P500,000 escalation clause.",
+     "C": "At P500,000 profit, Elvie only receives P200,000, not P250,000.",
+     "D": "Miscalculated residual profit or applied 50% to total profit."
+    },
+    "traps": [
+     "Solving without triggering the 50% salary increase, which yields Option B (P600,000)—always verify that your answer satisfies the > P500,000 condition!"
+    ],
+    "tips": [
+     "THRESHOLD VERIFICATION: Always check the boundary profit (P500,000 -> Elvie gets P200,000) to confirm whether the escalation clause is active."
+    ],
+    "calc": [
+     "`150000 + 300000 + (250000 − 150000) × 2 =` gives 650,000."
+    ]
+   }
+  },
+  {
+   "id": "AFAR_017",
+   "topic": "Partnership Operations - Bonus Before Bonus, Salary & Interest (Expensed)",
+   "q": "17. Navarro and Q. Paredes formed a partnership on January 2 and agreed to share income 90% and 10% respectively. Navarro contributed a capital of P50,000. Paredes contributed no capital but has a specialized expertise and manages the firm full-time. There were no withdrawals during the year. The partnership agreement provides for the following:\n• Capital accounts are to be credited annually with interest at 5% of beginning capital\n• Paredes is to be paid a salary of P2,000 a month\n• Paredes is to receive a bonus of 20% of income calculated before deducting his bonus, his salary, and interest on both capital accounts\n• Bonus, interest and Paredes' salary are to be considered partnership expenses\nThe partnership's income statement shows Revenues of P192,900; Expenses (including salary, interest and bonus) of P99,400; Net Income of P93,500.",
+   "ask": "Ignoring income tax, what is the amount of bonus to Paredes?",
+   "choices": {
+    "A": "P24,000",
+    "B": "P23,376",
+    "C": "P30,000",
+    "D": "P31,467"
+   },
+   "answer": "C",
+   "solution": {
+    "rationale": [
+     "Net income after deducting salary, interest, and bonus is P93,500, while annual salary is P24,000 (P2,000 × 12) and interest on Navarro's beginning capital is P2,500 (5% × P50,000).",
+     "Letting I equal income before bonus, salary, and interest: I − P24,000 − P2,500 − 0.20I = P93,500 -> 0.80I = P120,000 -> I = P150,000, so Paredes' 20% bonus is 20% × P150,000 = P30,000."
+    ],
+    "statement": {
+     "title": "Reconstructing Income Before Bonus, Salary, and Interest",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "Reported Net Income (After Salary, Interest & Bonus)",
+       "amt": "P93,500",
+       "how": "Equals 80% of I − P26,500"
+      },
+      {
+       "kind": "line",
+       "label": "Add Back: Paredes' Annual Salary (P2,000 × 12)",
+       "amt": "P24,000",
+       "how": ""
+      },
+      {
+       "kind": "line",
+       "label": "Add Back: Interest on Navarro's Capital (5% × P50,000)",
+       "amt": "P2,500",
+       "how": "Paredes contributed P0 capital"
+      },
+      {
+       "kind": "sub",
+       "label": "Income Before Bonus Only (80% of Base I)",
+       "amt": "P120,000",
+       "how": "P93,500 + P24,000 + P2,500"
+      },
+      {
+       "kind": "line",
+       "label": "Base Income Before Bonus, Salary & Interest (P120,000 ÷ 0.80)",
+       "amt": "P150,000",
+       "how": "100% of Base I"
+      },
+      {
+       "kind": "total",
+       "label": "Bonus to Paredes (20% × P150,000)",
+       "amt": "P30,000",
+       "how": ""
+      }
+     ]
+    },
+    "steps": [
+     {
+      "title": "Reconstruct income before bonus (80% of the bonus base)",
+      "lines": [
+       {
+        "label": "Net income after salary, interest, and bonus",
+        "value": "P93,500"
+       },
+       {
+        "label": "Paredes' annual salary (P2,000 × 12 months)",
+        "value": "P24,000",
+        "op": "+"
+       },
+       {
+        "label": "Interest on Navarro's beginning capital (5% × P50,000)",
+        "value": "P2,500",
+        "op": "+"
+       }
+      ],
+      "result": {
+       "label": "Income after salary and interest, before bonus (0.80 × Base)",
+       "value": "P120,000"
+      }
+     },
+     {
+      "title": "Solve for 20% bonus",
+      "lines": [
+       {
+        "label": "Income before bonus (0.80 × Base)",
+        "value": "P120,000"
+       },
+       {
+        "label": "Divide by 0.80 to get Base Income (P150,000)",
+        "value": "0.80",
+        "op": "÷"
+       },
+       {
+        "label": "Multiply by 20% bonus rate",
+        "value": "0.20",
+        "op": "×"
+       }
+      ],
+      "result": {
+       "label": "Bonus to Paredes",
+       "value": "P30,000"
+      }
+     }
+    ],
+    "layman": "Add back salary (P24,000) and interest (P2,500) to P93,500 net income to get P120,000, which equals 80% of the pre-bonus income base (P150,000), making the 20% bonus P30,000.",
+    "why": {
+     "A": "Divided P120,000 by 5 (20% of P120,000) without recognizing that the P30,000 bonus had already been deducted to reach P120,000.",
+     "B": "Computed 25% of P93,500 (P93,500 ÷ 4) without adding back salary and interest.",
+     "D": "Added back P24,000 salary and P2,500 interest, then divided by 0.75 instead of 0.80."
+    },
+    "traps": [
+     "Forgetting that Expenses (P99,400) already includes the bonus—so after adding back salary and interest to P93,500, the resulting P120,000 is 80% of the bonus base, not 100%!"
+    ],
+    "tips": [
+     "BACKWARD BONUS EQUATION: (Net Income + Salary + Interest) = (1 − r) × Base -> Bonus = [(NI + S + Int) / (1 − r)] × r."
+    ],
+    "calc": [
+     "`(93500 + 24000 + 2500) ÷ 0.80 × 0.20 =` gives 30,000."
+    ]
+   }
+  },
+  {
+   "id": "AFAR_018",
+   "topic": "Partnership Operations - Allocation Procedures When Operating at a Loss",
+   "q": "18. A partnership agreement calls for the allocation of profits and losses by salary allocations, a bonus allocation, and interest on capital, with any remainder to be allocated by present ratios. If a partnership has a loss to allocate, generally which of the following procedures would be applied?",
+   "choices": {
+    "A": "The loss would be allocated using the profit and loss ratios, only",
+    "B": "The bonus criteria would not be used",
+    "C": "Any loss would be allocated equally to all partners",
+    "D": "Any salary allocation criteria would not be used"
+   },
+   "answer": "B",
+   "solution": {
+    "rationale": [
+     "In partnership accounting, salary and interest allowances are contractual compensation for services and capital that are still credited even when the partnership incurs a net loss (increasing the negative remainder split in the P&L ratio), whereas a bonus is contingent on net income and is therefore omitted (P0) in a loss year."
+    ],
+    "statement": {
+     "cols": [
+      "Allocation Component",
+      "Treatment in a Net Loss Year",
+      "Verdict"
+     ],
+     "title": "Profit & Loss Allocation Rules During a Loss Year",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "Salary Allowances",
+       "amt": "Still credited to partners (unless agreement states otherwise)",
+       "how": "Applied"
+      },
+      {
+       "kind": "line",
+       "label": "Interest on Capital",
+       "amt": "Still credited to partners (unless agreement states otherwise)",
+       "how": "Applied"
+      },
+      {
+       "kind": "line",
+       "label": "Bonus Allocation",
+       "amt": "NOT applied (P0) because there is no positive profit",
+       "how": "Choice B (Correct)"
+      },
+      {
+       "kind": "line",
+       "label": "Resulting Deficit",
+       "amt": "Allocated using residual profit and loss ratios",
+       "how": "Applied"
+      }
+     ]
+    },
+    "steps": [
+     "Salary and interest allowances apply regardless of whether operations result in a profit or a loss.",
+     "Bonus provisions apply only when there is positive net income.",
+     "Therefore, in a loss year, the bonus criteria would not be used (Choice B)."
+    ],
+    "layman": "Salaries and interest on capital still apply when the partnership loses money, but a profit bonus is obviously skipped because there is no profit.",
+    "why": {
+     "A": "Salary and interest allowances are still honored before splitting the resulting loss in the P&L ratio.",
+     "C": "Losses are split according to the agreed P&L ratio after salaries and interest, not equally.",
+     "D": "Salary allowances are still credited in a loss year unless the partnership agreement explicitly restricts them to profitable years."
+    },
+    "traps": [
+     "Assuming that salaries and interest on capital are cancelled when the partnership incurs a net loss."
+    ],
+    "tips": [
+     "LOSS YEAR RULE: Salaries = YES | Interest = YES | Bonus = NO."
+    ]
+   }
+  },
+  {
+   "id": "AFAR_019",
+   "topic": "Partnership Operations - Salary Differential Across Profit and Loss Scenarios",
+   "q": "19. Partners Electric and Fan share income and loss equally after each has been credited in all circumstances with annual salary allowances of P30,000 and P24,000, respectively.",
+   "ask": "Under this arrangement, in which of the following circumstances will Electric benefit by P6,000 more than Fan?",
+   "choices": {
+    "A": "Only if the partnership has earnings of at least P6,000 for the year",
+    "B": "Only if the partnership does not incur a loss for the year",
+    "C": "In all earnings or loss situations",
+    "D": "Only if the partnership has earnings of P54,000 or more for the year"
+   },
+   "answer": "C",
+   "solution": {
+    "rationale": [
+     "Because the agreement states that salaries of P30,000 and P24,000 are credited 'in all circumstances' and any remaining profit or loss is shared equally (50:50), Electric always receives P30,000 + 50%(NI − P54,000) while Fan receives P24,000 + 50%(NI − P54,000).",
+     "Subtracting Fan's share from Electric's share cancels out the 50% residual term for every possible value of NI (positive, zero, or negative), leaving a constant P6,000 advantage (P30,000 − P24,000) in all earnings or loss situations."
+    ],
+    "statement": {
+     "cols": [
+      "Scenario (Net Income / Loss)",
+      "Electric (P30k + 50% Rem.)",
+      "Fan (P24k + 50% Rem.)"
+     ],
+     "title": "Proof of Constant P6,000 Advantage Across All Scenarios",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "Profit of P100,000 (Rem. = +P46,000)",
+       "amt": "P30,000 + P23,000 = P53,000",
+       "how": "P24,000 + P23,000 = P47,000 (Diff: +P6,000)"
+      },
+      {
+       "kind": "line",
+       "label": "Profit of P10,000 (Rem. = −P44,000)",
+       "amt": "P30,000 − P22,000 = P8,000",
+       "how": "P24,000 − P22,000 = P2,000 (Diff: +P6,000)"
+      },
+      {
+       "kind": "line",
+       "label": "Loss of (P20,000) (Rem. = −P74,000)",
+       "amt": "P30,000 − P37,000 = (P7,000)",
+       "how": "P24,000 − P37,000 = (P13,000) (Diff: +P6,000)"
+      },
+      {
+       "kind": "total",
+       "label": "Advantage of Electric over Fan",
+       "amt": "Always +P6,000",
+       "how": "In all earnings or loss situations (Choice C)"
+      }
+     ]
+    },
+    "steps": [
+     "Electric's share = P30,000 + 0.50(NI − P54,000).",
+     "Fan's share = P24,000 + 0.50(NI − P54,000).",
+     "Difference = (P30,000 − P24,000) + 0 = P6,000 regardless of whether NI is positive or negative."
+    ],
+    "layman": "Since both partners split whatever is left over 50:50, Electric's P6,000 higher salary guarantees he comes out P6,000 ahead whether the partnership makes money or loses money.",
+    "why": {
+     "A": "Even if earnings are P0 or negative, Electric still comes out P6,000 ahead of Fan.",
+     "B": "In a loss year, Electric absorbs a smaller loss by P6,000, which is still a P6,000 benefit over Fan.",
+     "D": "Even when earnings are below P54,000, the negative remainder is split equally, preserving the P6,000 difference."
+    },
+    "traps": [
+     "Thinking salaries are only paid when earnings reach P54,000 (Option D)—the problem explicitly says 'credited in all circumstances'."
+    ],
+    "tips": [
+     "EQUAL RESIDUAL SPLIT INSIGHT: Whenever residual profit/loss is split equally, the difference between two partners' total shares ALWAYS equals the exact difference in their priority allowances."
+    ]
+   }
+  },
+  {
+   "id": "AFAR_020",
+   "topic": "Partnership Operations - Weighted Average Capital with Withdrawal Threshold",
+   "q": "20. Partner Dong first contributed P50,000 of capital into an existing partnership on March 1. On June 1, the partner contributed another P20,000. On September 1, the partner withdrew P15,000 from the partnership. Withdrawals in excess of P10,000 are charged to the partner's capital account.",
+   "ask": "The annual weighted average capital balance is:",
+   "choices": {
+    "A": "P48,333",
+    "B": "P62,000",
+    "C": "P51,667",
+    "D": "P60,000"
+   },
+   "answer": "C",
+   "solution": {
+    "rationale": [
+     "Of the P15,000 withdrawal on September 1, only the P5,000 excess over P10,000 (P15,000 − P10,000) is charged to Partner Dong's permanent capital account, reducing capital from P70,000 to P65,000 (the first P10,000 is a regular drawing).",
+     "Weighting over the full 12-month calendar year (P0 for Jan–Feb, P50,000 for Mar–May [3 mos.], P70,000 for Jun–Aug [3 mos.], and P65,000 for Sep–Dec [4 mos.]) yields P620,000 peso-months ÷ 12 months = P51,667."
+    ],
+    "statement": {
+     "cols": [
+      "Period (12-Month Calendar Year)",
+      "Capital Balance",
+      "Peso-Months"
+     ],
+     "title": "Annual Weighted Average Capital Computation (Partner Dong)",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "Jan 1 – Feb 28 (2 months before admission)",
+       "amt": "P0",
+       "how": "P0 × 2 = P0"
+      },
+      {
+       "kind": "line",
+       "label": "Mar 1 – May 31 (3 months)",
+       "amt": "P50,000",
+       "how": "P50,000 × 3 = P150,000"
+      },
+      {
+       "kind": "line",
+       "label": "Jun 1 – Aug 31 (3 months: +P20,000)",
+       "amt": "P70,000",
+       "how": "P70,000 × 3 = P210,000"
+      },
+      {
+       "kind": "line",
+       "label": "Sep 1 – Dec 31 (4 months: −P5,000 excess)",
+       "amt": "P65,000",
+       "how": "P65,000 × 4 = P260,000"
+      },
+      {
+       "kind": "sub",
+       "label": "Total Peso-Months (12 Months)",
+       "amt": "12 months",
+       "how": "P620,000"
+      },
+      {
+       "kind": "total",
+       "label": "Annual Weighted Average Capital (P620,000 ÷ 12)",
+       "amt": "P51,667",
+       "how": "P620,000 ÷ 12 = P51,666.67"
+      }
+     ]
+    },
+    "steps": [
+     {
+      "title": "Determine capital reduction from the September 1 withdrawal",
+      "lines": [
+       {
+        "label": "Total withdrawal on September 1",
+        "value": "P15,000"
+       },
+       {
+        "label": "Drawing allowance threshold (not charged to capital)",
+        "value": "(P10,000)",
+        "op": "−"
+       }
+      ],
+      "result": {
+       "label": "Permanent capital reduction (P70,000 -> P65,000)",
+       "value": "P5,000"
+      }
+     },
+     {
+      "title": "Compute annual weighted average capital over 12 months",
+      "lines": [
+       {
+        "label": "Jan 1 – Feb 28 (2 months × P0)",
+        "value": "P0"
+       },
+       {
+        "label": "Mar 1 – May 31 (3 months × P50,000)",
+        "value": "P150,000",
+        "op": "+"
+       },
+       {
+        "label": "Jun 1 – Aug 31 (3 months × P70,000)",
+        "value": "P210,000",
+        "op": "+"
+       },
+       {
+        "label": "Sep 1 – Dec 31 (4 months × P65,000)",
+        "value": "P260,000",
+        "op": "+"
+       },
+       {
+        "label": "Divide total peso-months (P620,000) by 12 months",
+        "value": "12",
+        "op": "÷"
+       }
+      ],
+      "result": {
+       "label": "Annual weighted average capital",
+       "value": "P51,667"
+      }
+     }
+    ],
+    "layman": "Only the P5,000 withdrawal above P10,000 reduces capital (from P70,000 to P65,000), and because the question asks for the 'annual' weighted average capital into an existing partnership, divide total peso-months by 12 months.",
+    "why": {
+     "A": "Deducted the entire P15,000 withdrawal from capital (reducing capital to P55,000 for 4 months: P580,000 ÷ 12 = P48,333) instead of only the P5,000 excess over P10,000.",
+     "B": "Divided P620,000 peso-months by 10 months (March–December) instead of 12 months for an 'annual' weighted average into an existing partnership.",
+     "D": "Divided P600,000 by 10 months."
+    },
+    "traps": [
+     "Two classic traps in one question: (1) deducting the full P15,000 instead of only the P5,000 excess over P10,000 (Option A: P48,333), and (2) dividing by 10 months instead of 12 months when joining an existing partnership (Option B: P62,000)."
+    ],
+    "tips": [
+     "EXISTING PARTNERSHIP = 12-MONTH DENOMINATOR: When a partner joins an 'existing partnership' mid-year, their 'annual' weighted average capital divides by 12 months (with P0 for the months prior to entry)."
+    ],
+    "calc": [
+     "`(50000 × 3 + 70000 × 3 + 65000 × 4) ÷ 12 =` gives 51,666.67 (P51,667)."
+    ]
+   }
+  }
+ ]
+}

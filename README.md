@@ -1,0 +1,84 @@
+# CYU CPALE Reviewer
+
+A personal, installable study app for the CPALE (Philippines). It runs in Safari on iPad and iPhone, works offline with silent background pre-caching, and needs no server: it is a static site hosted on GitHub Pages, with all content stored as simple JSON, Markdown and PDF files in this repository.
+
+Last updated: December 19, 2026 (version 1.7.1).
+
+---
+
+## How content is organised
+
+- **Quizzes:** `data/<subject>/<topic folder>/*.json`. Topics appear automatically from the folders. Subfolders inside a topic become groups.
+- **Notes:** `data/notes/<subject>/<topic folder>/` (`.md` or `.pdf`).
+- **Recall:** `data/notes/<subject>/<topic folder>/<topic>-recall.json`, next to the note. One file per topic feeds all three games.
+- **Naming scheme (one rule for everything):** the topic folder uses hyphens, and every file in it is `<subject>_<topic words>_<nn>.json` in lowercase with underscores. Example: `data/afar/business-combination/afar_business_combination_03.json`. The set name shown in the app comes from the `title` inside the file, not from the file name.
+- `github_uploader.py` reads this same scheme, so a converted file named `at_code_of_ethics_04.json` lands in `data/at/code-of-ethics/` by itself.
+- Renaming a file or folder later: add the old and new path to `data/renames.json` and your progress follows it (see below).
+
+## Renaming files (since 1.7.1)
+
+Progress is saved under each file's path. `data/renames.json` lists `"old path": "new path"` pairs (paths are relative to `data/`). When the app starts it moves progress, flags, drawings, saved quizzes and tries from the old path to the new one. Keep the file in the repo; it does nothing once the progress has moved.
+
+## Question ids (since 1.7)
+
+Every quiz file has its own ids. Part 2 can reuse `AFAR_001` and nothing clashes: the app stores progress, flags, drawings and saved quizzes under `file path # id`. Two things to know:
+- Moving or renaming a quiz file starts that file's progress from zero, because the path is part of the key.
+- Inside one file, ids should still differ from each other. If a file repeats an id, the repeats are numbered by position.
+
+## Recall files (the template)
+
+`data/notes/tax/estate-tax/estate-tax-recall.json` is the reference file. Structure:
+
+```json
+{
+  "schema": "cpale-recall/1",
+  "title": "Estate Tax – Recall",
+  "sets": {
+    "gross-estate": { "title": "In or out of the gross estate?", "buckets": ["IN", "OUT"] }
+  },
+  "items": [
+    { "id": "tx-t001", "type": "fact",  "chapter": "7.5", "front": "Rate and effectivity?", "back": "6% flat; deaths on or after Jan 1, 2018", "src": "6% flat; deaths on/after Jan 1, 2018" },
+    { "id": "tx-t021", "type": "list",  "front": "Hook: ShiFTERS", "back": ["Shipwreck", "Fire", "Theft"], "src": "Shipwreck · Fire · Theft" },
+    { "id": "tx-s001", "type": "sort",  "set": "gross-estate", "item": "SSS death benefit", "bucket": "OUT", "why": "W2AVeS CUFFS: SSS/GSIS.", "src": "SSS death benefit" },
+    { "id": "tx-c001", "type": "cloze", "text": "Estate tax is a flat {{6%}} of the net estate.", "wrong": ["5%", "12%", "20%"], "why": "TRAIN replaced the old table.", "src": "Flat 6% of net estate" }
+  ]
+}
+```
+
+| Type | Fields | Used by |
+|---|---|---|
+| `term`, `fact` | `front`, `back` | Flashcards |
+| `list`, `steps` | `front`, `back` (array) | Flashcards (steps are numbered) |
+| `sort` | `set`, `item`, `bucket`, `why` | Sort it (the buckets come from `sets`) |
+| `cloze` | `text` with exactly one `{{blank}}`, optional `wrong` (up to 3), `why` | Fill in the blank (missing wrong options are taken from other answers) |
+
+Rules: each `id` is unique inside the file. `src` is a short quote copied from the note. It is not shown in the app, but it lets `tools/verify_recall.py` prove an item really comes from the note. If a topic has no recall file, the app falls back to the old tables in the note (headings with "Flashcards", "In or out" or "Matching").
+
+Check a new file before uploading: `python3 tools/verify_recall.py <topic>-recall.json <note>.md`
+
+### Mastery
+
+Each item has its own progress. Right: it moves up a box and returns after 1, 3, 7, then 14 days. Wrong: it returns in 10 minutes. A round picks due items first, then new ones. Mastered means box 3 or higher. "Reset mastery for this topic" clears one topic. Mastery is part of `progress.json` backups and sync.
+
+## Changelog
+
+**1.7.1 (December 19, 2026)**
+- All quiz files and folders renamed to one scheme (hyphen folders, underscore file names). `data/renames.json` makes the app carry your progress over to the new names.
+- Service worker cache `cpale-v9`.
+
+**1.7 (December 19, 2026)**
+- **Quiz ids are per file.** Ids no longer need to be unique across files. Existing progress, drawings, flags, activity and saved quizzes are migrated once on first launch. Where the same old id existed in several files, that old progress cannot be assigned and is dropped.
+- **Recall rebuilt.** One `*-recall.json` per topic drives three games: **Flashcards**, **Sort it**, **Fill in the blank**. Per-item mastery with spaced review, round size 10 / 15 / 25 / All, and a mastery bar per topic. The old table-in-note format still works as a fallback.
+- Added the Estate Tax recall file (188 items) as the template, and `tools/verify_recall.py` for checking new files.
+- Fixed: the two AFAR monthly assessment files had no `.json` extension, so the app ignored them. The PPE note was copied into `data/notes/far/ppe/` so it shows in Notes.
+- Service worker cache `cpale-v8`.
+
+**1.5 (December 18, 2026)**
+- **Inline Quiz Navigation:** Moved `← Previous`, `Discard`, and `Submit Answer` directly under the choices; once you submit an answer, `Submit Answer` automatically becomes **`Next →`** (or **`Finish`** on the last question) so you never have to scroll to the bottom.
+- **Native Pinch-to-Zoom Quiz Notepad:** Removed the `−` / `+` buttons and added smooth two-finger pinch-to-zoom and pan directly on the Notepad canvas (100%–400%), with transform-aware stylus coordinate mapping so writing stays pixel-accurate while zoomed in. Tap the zoom percentage label to reset to 100%.
+- **Quiz Completion Analytics Screen:** Finishing a quiz now displays a **PASS (≥ 75%) / FAIL (< 75%)** banner, stat cards (Correct, Incorrect, Accuracy, Attempt #, Best Score, Target), a list of missed questions with your picked vs. correct answer, and quick **Retry Missed** / **Retake Full Quiz** buttons.
+- **Per-Quiz Try Counter:** Every quiz set card (and the active quiz header) now tracks how many times you have taken it (`Tries: N`), along with your best score and last PASS/FAIL badge. Included in `progress.json` backups.
+- **Service Worker Cache:** Bumped cache version to `cpale-v7`.
+
+**1.4 (December 17, 2026)**
+- Silent background pre-caching (`silentPrecacheAll()`), local `pdf.js` fallback, per-quiz Resume/Discard (`SESSIONS`), per-topic Wrong-Answer Bank, and Force Download / Daily Auto-Download (`progress.json`).

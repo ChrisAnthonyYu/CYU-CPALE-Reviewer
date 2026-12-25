@@ -1,0 +1,2683 @@
+{
+ "title": "RFBT Obligations General – Book 02 (Items 041–080)",
+ "source": "CPALE RFBT Reviewer",
+ "questions": [
+  {
+   "id": "rfbt-obli02-q041",
+   "topic": "Legal Tender - Concept and Definition",
+   "q": "The money or currency which the debtor may compel the creditor to accept in payment of a debt, whether public or private, is known as:",
+   "choices": {
+    "A": "notes payable to order.",
+    "B": "legal tender.",
+    "C": "bill of exchange.",
+    "D": "mercantile document."
+   },
+   "answer": "B",
+   "solution": {
+    "rationale": [
+     "Legal tender is that currency which offered by the debtor in the right amount, the creditor cannot refuse of accepting in discharge of the debt, whether public or private (Art. 1249, Civil Code; Republic Act No. 7653 / Bangko Sentral Rules)."
+    ],
+    "layman": "Legal tender is the currency the law compels a creditor to accept in payment of monetary obligations.",
+    "steps": [
+     "Legal tender is the exact legal term for currency that legally compels a creditor to accept performance when tendered by the debtor for monetary debts.",
+     "Promissory notes, bills of exchange, and mercantile documents are negotiable instruments. They do not possess legal tender power and only produce the effect of payment when cashed or impaired through creditor fault (Art. 1249)."
+    ],
+    "traps": [
+     "Checks and negotiable instruments, even if certified or cashier's checks, are NOT legal tender."
+    ],
+    "tips": [
+     "Legal tender = Currency mandatory for creditor acceptance.",
+     "Checks/Notes = NOT legal tender."
+    ],
+    "why": {
+     "A": "Negotiable instrument; not legal tender unless cashed.",
+     "C": "Mercantile document; does not produce effect of payment until cashed.",
+     "D": "Commercial paper; requires acceptance or encashment to discharge obligation."
+    },
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Options",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "notes payable to order.",
+       "amt": "Incorrect",
+       "how": "Negotiable instrument; not legal tender unless cashed."
+      },
+      {
+       "kind": "line",
+       "label": "legal tender.",
+       "amt": "Correct",
+       "how": "Statutory definition of currency that a creditor is legally bound to accept for debt payment."
+      },
+      {
+       "kind": "line",
+       "label": "bill of exchange.",
+       "amt": "Incorrect",
+       "how": "Mercantile document; does not produce effect of payment until cashed."
+      },
+      {
+       "kind": "line",
+       "label": "mercantile document.",
+       "amt": "Incorrect",
+       "how": "Commercial paper; requires acceptance or encashment to discharge obligation."
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "rfbt-obli02-q042",
+   "topic": "Dacion en Pago - Concept",
+   "q": "The delivery and transmission of ownership of a thing by the debtor to the creditor as an accepted equivalent of performance is known as:",
+   "choices": {
+    "A": "payment by cession.",
+    "B": "dation in payment.",
+    "C": "application of payment.",
+    "D": "consignation."
+   },
+   "answer": "B",
+   "solution": {
+    "rationale": [
+     "Under Article 1245 of the Civil Code, Dation in payment (*dacion en pago*) is the alienation of property to the creditor in satisfaction of a debt in money. It transfers ownership of a thing to the creditor as an accepted equivalent of monetary performance and is governed by the Law on Sales."
+    ],
+    "layman": "Dation in payment transfers ownership of a property to extinguish a monetary debt.",
+    "steps": [
+     "Transferring ownership of a specific property as equivalent performance for a debt defines dation in payment (*dacion en pago*).",
+     "Payment by cession only transfers possession and authority to sell without transferring ownership. Application of payment designates which debt is paid. Consignation is judicial deposit."
+    ],
+    "traps": [
+     "Dacion en pago transfers ownership to the creditor; payment by cession does NOT transfer ownership."
+    ],
+    "tips": [
+     "Dacion en pago = Ownership transferred + Governed by Law on Sales."
+    ],
+    "why": {
+     "A": "Assignment of properties to sell; does not transfer ownership to creditors.",
+     "C": "Designation of debt to which payment is applied.",
+     "D": "Deposit of thing due with judicial authorities."
+    },
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Options",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "payment by cession.",
+       "amt": "Incorrect",
+       "how": "Assignment of properties to sell; does not transfer ownership to creditors."
+      },
+      {
+       "kind": "line",
+       "label": "dation in payment.",
+       "amt": "Correct",
+       "how": "Statutory definition of dacion en pago under Art. 1245 (governed by law on sales)."
+      },
+      {
+       "kind": "line",
+       "label": "application of payment.",
+       "amt": "Incorrect",
+       "how": "Designation of debt to which payment is applied."
+      },
+      {
+       "kind": "line",
+       "label": "consignation.",
+       "amt": "Incorrect",
+       "how": "Deposit of thing due with judicial authorities."
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "rfbt-obli02-q043",
+   "topic": "Application of Payments - Right of Debtor and Terms for Creditor",
+   "q": "D owes C the following debts: P6,000.00 due on June 12; P6,000.00 due on June 15; P6,000.00 due on June 18; and P6,000.00 due on June 20. All debts are unsecured except the debt due on June 20 which is secured by a pledge of D's diamond ring to C. By agreement, the benefit of the term on the 4 debts was granted to C. Assuming that D has P6,000.00 on June 18 and is ready to pay C.\n\nWhich of the following statements is correct?",
+   "choices": {
+    "A": "D may apply his payment of P6,000.00 to any of the debts due on June 12, June 15, and June 18 since they are all due as of June 18.",
+    "B": "D may apply his payment only to the debt due on June 20 because it is the most burdensome to him.",
+    "C": "D must apply the payment proportionately to the debts due as of June 18 at P2,000.00 each.",
+    "D": "D may apply the payment to any of the four debts."
+   },
+   "answer": "A",
+   "solution": {
+    "rationale": [
+     "Under Article 1252, a debtor has the right to declare at the time of payment to which debt the payment shall be applied, provided the debts are **due**. If a period is established for the **creditor's benefit** (Art. 1196), the debtor cannot compel the creditor to accept payment before the arrival of the due date."
+    ],
+    "layman": "Debtors can designate payment among due debts, but cannot force payment on unmatured debts benefiting the creditor.",
+    "steps": [
+     "As of June 18, the debts due on June 12, June 15, and June 18 are all mature and due. The debt due on June 20 is not yet due, and since the term was granted for the benefit of C, D cannot force payment on the June 20 debt prior to maturity. Thus, D can choose any among the three mature debts (June 12, 15, or 18).",
+     "D cannot apply payment to June 20 because it is not yet due and the period favors the creditor. Proportionate application under Art. 1254 applies only if neither debtor nor creditor makes a designation."
+    ],
+    "traps": [
+     "Debtor cannot apply payment to a debt that is not yet due if the benefit of the period belongs to the creditor."
+    ],
+    "tips": [
+     "Application of payment requires debts to be DUE.",
+     "If term favors creditor, debtor cannot pay before due date."
+    ],
+    "why": {
+     "B": "Fails to recognize term is for creditor's benefit; debt not yet due without creditor consent (Invalid selection).",
+     "C": "Proportionate rule applies only when neither party designates application under Art. 1254 (Invalid restriction).",
+     "D": "Ignores that June 20 term is for creditor's benefit and not yet due (Invalid inclusion of June 20)."
+    },
+    "statement": {
+     "cols": [
+      "Debt Due Date / Status as of June 18",
+      "Benefit of Term Holder",
+      "Can Debtor Apply Payment?"
+     ],
+     "title": "Application of Payment Analysis",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "June 12 (Due and demandable)",
+       "amt": "Expired",
+       "how": "Yes"
+      },
+      {
+       "kind": "line",
+       "label": "June 15 (Due and demandable)",
+       "amt": "Expired",
+       "how": "Yes"
+      },
+      {
+       "kind": "line",
+       "label": "June 18 (Due and demandable)",
+       "amt": "Matured today",
+       "how": "Yes"
+      },
+      {
+       "kind": "line",
+       "label": "June 20 (Not yet due)",
+       "amt": "Creditor (C)",
+       "how": "No (Debtor cannot compel payment before due date if term is for creditor's benefit)"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "rfbt-obli02-q044",
+   "topic": "Application of Payments - Rules and Requisites",
+   "q": "These statements are presented to you for evaluation:",
+   "statements": [
+    "Statement I - The rules on application of payment applies to a single debt which is payable in two or more installments.",
+    "Statement II - When the debtor and the creditor did not stipulate on who shall have the right to apply the payment, such right belongs to the debtor."
+   ],
+   "choices": {
+    "A": "Both statements are true.",
+    "B": "Both statements are false.",
+    "C": "Only Statement I is true.",
+    "D": "Only Statement II is true."
+   },
+   "answer": "D",
+   "solution": {
+    "rationale": [
+     "1. **Requisites of Application of Payments (Art. 1252):** There must be one debtor, one creditor, and a **plurality of distinct debts** of the same kind that are due. It does NOT apply to a single obligation payable in installments.",
+     "2. **Right to Apply:** The primary right to designate which debt is being paid belongs to the **debtor** at the time of making payment."
+    ],
+    "layman": "Application of payment requires several distinct debts, and the primary right of designation belongs to the debtor.",
+    "steps": [
+     "Statement I is false because application of payments requires multiple separate obligations, not one debt in installments. Statement II is true because the law gives the primary right of application to the debtor.",
+     "Statement I incorrectly extends application rules to single installment debts, making choices indicating both are true or Statement I is true incorrect."
+    ],
+    "traps": [
+     "Single debt in installments = NOT application of payments.",
+     "Multiple distinct debts = Application of payments."
+    ],
+    "tips": [
+     "Application of payments requires PLURALITY of distinct debts.",
+     "Primary right belongs to the DEBTOR."
+    ],
+    "why": {
+     "A": "Statement I incorrectly extends application rules to single installment debts, making choices indicating both are true or Statement I is true incorrect.",
+     "B": "Statement I incorrectly extends application rules to single installment debts, making choices indicating both are true or Statement I is true incorrect.",
+     "C": "Statement I incorrectly extends application rules to single installment debts, making choices indicating both are true or Statement I is true incorrect."
+    },
+    "statement": {
+     "cols": [
+      "Statement",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Statements",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "Statement I",
+       "amt": "False",
+       "how": "Application of payment requires a PLURALITY of distinct debts (Art. 1252); it does not apply to a single debt payable in installments."
+      },
+      {
+       "kind": "line",
+       "label": "Statement II",
+       "amt": "True",
+       "how": "Art. 1252 explicitly grants the primary right of application of payment to the DEBTOR."
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "rfbt-obli02-q045",
+   "topic": "Tender of Payment - Definition",
+   "q": "The offer made by the debtor to pay his obligation to his creditor is known as:",
+   "choices": {
+    "A": "consignation.",
+    "B": "tender of payment.",
+    "C": "application of payment.",
+    "D": "dation in payment."
+   },
+   "answer": "B",
+   "solution": {
+    "rationale": [
+     "**Tender of payment** is the definitive act of offering to the creditor what is due, together with the demand that the creditor accept it. It is an extrajudicial, preparatory act to consignation."
+    ],
+    "layman": "Tender of payment is the extrajudicial offer made by the debtor to satisfy an obligation.",
+    "steps": [
+     "The voluntary offer by the debtor to settle the obligation is tender of payment.",
+     "Consignation is judicial deposit. Application of payment designates which debt is paid. Dation in payment transfers property ownership."
+    ],
+    "traps": [
+     "Tender of payment alone does NOT extinguish an obligation; it must be followed by valid consignation if refused without cause."
+    ],
+    "tips": [
+     "Tender of payment = Extrajudicial offer to pay.",
+     "Consignation = Judicial deposit in court."
+    ],
+    "why": {
+     "A": "Judicial deposit of the thing due.",
+     "C": "Designation of debt being paid among several debts.",
+     "D": "Alienation of property to satisfy debt."
+    },
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Options",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "consignation.",
+       "amt": "Incorrect",
+       "how": "Judicial deposit of the thing due."
+      },
+      {
+       "kind": "line",
+       "label": "tender of payment.",
+       "amt": "Correct",
+       "how": "Manifestation of debtor to creditor of decision to satisfy debt (extrajudicial offer)."
+      },
+      {
+       "kind": "line",
+       "label": "application of payment.",
+       "amt": "Incorrect",
+       "how": "Designation of debt being paid among several debts."
+      },
+      {
+       "kind": "line",
+       "label": "dation in payment.",
+       "amt": "Incorrect",
+       "how": "Alienation of property to satisfy debt."
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "rfbt-obli02-q046",
+   "topic": "Consignation without Tender of Payment - Exceptions",
+   "q": "Consignation alone without any tender of payment is sufficient in the following cases, except:",
+   "choices": {
+    "A": "when the creditor is absent or unknown or does not appear at the place of payment.",
+    "B": "when the creditor presents the title to the obligation for collection.",
+    "C": "when without just cause, the creditor refuses to give a receipt.",
+    "D": "when two or more persons claim the same right to collect."
+   },
+   "answer": "B",
+   "solution": {
+    "rationale": [
+     "Under Article 1256, consignation alone without prior tender of payment extinguishes the obligation in 5 cases:",
+     "1. Creditor is absent or unknown, or does not appear at place of payment.",
+     "2. Creditor is incapacitated to receive payment at time it is due.",
+     "3. Without just cause, creditor refuses to give receipt.",
+     "4. Two or more persons claim same right to collect.",
+     "5. **Title of the obligation has been LOST.**"
+    ],
+    "layman": "Consignation without prior tender is permitted when the title of the obligation is lost, not when presented.",
+    "steps": [
+     "When a creditor *presents* title for collection, payment should be made directly to him. Consignation without tender is allowed when title is *lost*, not presented.",
+     "Creditor absence, refusal to issue receipt, and multiple conflicting claimants are statutory exceptions under Art. 1256 where prior tender of payment is dispensed with."
+    ],
+    "traps": [
+     "Read carefully: Title must be LOST, not presented!"
+    ],
+    "tips": [
+     "Consignation without prior tender grounds: Absent/Unknown, Incapacitated, Refuses Receipt, 2+ Claimants, Title LOST."
+    ],
+    "why": {
+     "A": "Valid ground for consignation without tender (Art. 1256[1]).",
+     "C": "Valid ground for consignation without tender (Art. 1256[2]).",
+     "D": "Valid ground for consignation without tender (Art. 1256[3])."
+    },
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Options",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "when the creditor is absent or unknown or does not appear at the place of payment.",
+       "amt": "Incorrect",
+       "how": "Valid ground for consignation without tender (Art. 1256[1])."
+      },
+      {
+       "kind": "line",
+       "label": "when the creditor presents the title to the obligation for collection.",
+       "amt": "Correct (EXCEPTION)",
+       "how": "NOT a ground. The actual ground under Art. 1256(4) is when the creditor LOSES the title to the obligation. Presenting it is normal collection."
+      },
+      {
+       "kind": "line",
+       "label": "when without just cause, the creditor refuses to give a receipt.",
+       "amt": "Incorrect",
+       "how": "Valid ground for consignation without tender (Art. 1256[2])."
+      },
+      {
+       "kind": "line",
+       "label": "when two or more persons claim the same right to collect.",
+       "amt": "Incorrect",
+       "how": "Valid ground for consignation without tender (Art. 1256[3])."
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "rfbt-obli02-q047",
+   "topic": "Tender of Payment vs Consignation",
+   "q": "These statements are presented to you for evaluation:",
+   "statements": [
+    "Statement I - Tender of payment is an act preparatory to consignation and is necessarily an extrajudicial act.",
+    "Statement II - Consignation is necessarily a judicial act."
+   ],
+   "choices": {
+    "A": "Both statements are true.",
+    "B": "Both statements are false.",
+    "C": "Only Statement I is true.",
+    "D": "Only Statement II is true."
+   },
+   "answer": "A",
+   "solution": {
+    "rationale": [
+     "* **Tender of Payment:** Extrajudicial act of offering performance directly to the creditor.",
+     "* **Consignation:** Judicial deposit of the thing or sum due at the disposal of judicial authority (court) following statutory formalities (Art. 1256, 1258)."
+    ],
+    "layman": "Tender of payment is extrajudicial while consignation is a judicial proceeding.",
+    "steps": [
+     "Both statements are correct. Tender of payment is extrajudicial and preparatory; consignation is strictly judicial.",
+     "Since both statements correctly characterize tender and consignation, options asserting falsity are incorrect."
+    ],
+    "traps": [
+     "Consignation cannot be made extrajudicially (e.g., depositing in a bank without court authority does not satisfy legal consignation unless agreed)."
+    ],
+    "tips": [
+     "Tender = Extrajudicial.",
+     "Consignation = Judicial (Court deposit)."
+    ],
+    "why": {
+     "B": "Since both statements correctly characterize tender and consignation, options asserting falsity are incorrect.",
+     "C": "Since both statements correctly characterize tender and consignation, options asserting falsity are incorrect.",
+     "D": "Since both statements correctly characterize tender and consignation, options asserting falsity are incorrect."
+    },
+    "statement": {
+     "cols": [
+      "Statement",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Statements",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "Statement I",
+       "amt": "True",
+       "how": "Tender of payment is an extrajudicial offer made directly by debtor to creditor."
+      },
+      {
+       "kind": "line",
+       "label": "Statement II",
+       "amt": "True",
+       "how": "Consignation requires depositing the thing/money with judicial authorities (court)."
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "rfbt-obli02-q048",
+   "topic": "Confusion or Merger of Rights",
+   "q": "M owes P P10,000.00. The obligation is evidenced by a promissory note. Subsequently, P assigned the note to A, A to B, B to C, and C back to M.\n\nThe obligation of M is extinguished by:",
+   "choices": {
+    "A": "compensation.",
+    "B": "confusion.",
+    "C": "condonation.",
+    "D": "The obligation is not extinguished because there was no payment."
+   },
+   "answer": "B",
+   "solution": {
+    "rationale": [
+     "Under Article 1275 of the Civil Code, an obligation is extinguished by **confusion or merger** of rights when the characters of creditor and debtor are merged in the same person."
+    ],
+    "layman": "Merger of debtor and creditor qualities in one person extinguishes the obligation.",
+    "steps": [
+     "When the promissory note was endorsed back to the maker M, M became both the debtor and creditor of his own note. A person cannot collect a debt from himself; thus, the obligation is extinguished by confusion.",
+     "Compensation requires two distinct persons. Condonation is gratuitous forgiveness. Confusion is a recognized mode of extinguishment under Art. 1231."
+    ],
+    "traps": [
+     "When a debtor acquires the negotiable instrument of which he is the maker/drawee at or after maturity, the instrument is discharged by merger/confusion."
+    ],
+    "tips": [
+     "Maker receives own note back = Confusion / Merger of rights."
+    ],
+    "why": {
+     "A": "Requires two persons who are mutual debtors and creditors of each other.",
+     "C": "Gratuitous renunciation of debt by creditor.",
+     "D": "Confusion is a valid legal mode of extinguishment under Art. 1231."
+    },
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Options",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "compensation.",
+       "amt": "Incorrect",
+       "how": "Requires two persons who are mutual debtors and creditors of each other."
+      },
+      {
+       "kind": "line",
+       "label": "confusion.",
+       "amt": "Correct",
+       "how": "Art. 1275: Characters of creditor and debtor are merged in the same person (M)."
+      },
+      {
+       "kind": "line",
+       "label": "condonation.",
+       "amt": "Incorrect",
+       "how": "Gratuitous renunciation of debt by creditor."
+      },
+      {
+       "kind": "line",
+       "label": "The obligation is not extinguished because there was no payment.",
+       "amt": "Incorrect",
+       "how": "Confusion is a valid legal mode of extinguishment under Art. 1231."
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "rfbt-obli02-q049",
+   "topic": "Condonation / Remission - Formalities for Movable Property",
+   "q": "In order that condonation may extinguish an obligation involving a movable property whose value exceeds P5,000.00:",
+   "choices": {
+    "A": "It is sufficient that the condonation and the acceptance are in writing, even a private one.",
+    "B": "It is required that the condonation and the acceptance be in a public instrument.",
+    "C": "The delivery of the document evidencing the debt is sufficient since the property is movable.",
+    "D": "The condonation and the acceptance may be made orally."
+   },
+   "answer": "A",
+   "solution": {
+    "rationale": [
+     "Under Article 1270, condonation or remission is governed by the rules on **donations**:",
+     "* **Movable Property P5,000 or less:** May be made orally with simultaneous delivery, or in writing.",
+     "* **Movable Property Exceeding P5,000 (Art. 748):** The condonation and acceptance MUST be in **writing** (a private instrument is sufficient; public instrument is not mandatory).",
+     "* **Immovable Property (Art. 749):** Must be in a **public instrument**."
+    ],
+    "layman": "Condonation of movable debt over P5,000 must be in writing (private or public).",
+    "steps": [
+     "For movables exceeding P5,000, Article 748 requires writing (public or private) for both donation and acceptance.",
+     "Public instruments are required for immovables. Oral condonation is void if value exceeds P5,000."
+    ],
+    "traps": [
+     "Movable > P5,000 = In WRITING (Private or Public).",
+     "Immovable = PUBLIC INSTRUMENT."
+    ],
+    "tips": [
+     "Condonation rules follow Donation rules:",
+     "Movable <= P5,000: Oral ok if delivered.",
+     "Movable > P5,000: WRITING (Private/Public).",
+     "Immovable: PUBLIC INSTRUMENT."
+    ],
+    "why": {
+     "B": "Public instrument required ONLY for IMMOVABLE property under Art. 749.",
+     "C": "Delivery creates presumption, but formal writing is legally required if over P5,000.",
+     "D": "Oral condonation valid ONLY if value is P5,000 or less with simultaneous delivery."
+    },
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Options",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "It is sufficient that the condonation and the acceptance are in writing, even a private one.",
+       "amt": "Correct",
+       "how": "Art. 1270 applies donation rules (Art. 748): Movable donation exceeding P5,000 requires writing (public or private)."
+      },
+      {
+       "kind": "line",
+       "label": "It is required that the condonation and the acceptance be in a public instrument.",
+       "amt": "Incorrect",
+       "how": "Public instrument required ONLY for IMMOVABLE property under Art. 749."
+      },
+      {
+       "kind": "line",
+       "label": "The delivery of the document evidencing the debt is sufficient since the property is movable.",
+       "amt": "Incorrect",
+       "how": "Delivery creates presumption, but formal writing is legally required if over P5,000."
+      },
+      {
+       "kind": "line",
+       "label": "The condonation and the acceptance may be made orally.",
+       "amt": "Incorrect",
+       "how": "Oral condonation valid ONLY if value is P5,000 or less with simultaneous delivery."
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "rfbt-obli02-q050",
+   "topic": "Legal Compensation - Requisites",
+   "q": "One of the following is not a requisite of legal compensation. Which is it?",
+   "choices": {
+    "A": "That each one of the obligors be bound principally, and that he be at the same time a principal creditor of the other.",
+    "B": "That the two debts be due.",
+    "C": "That both debts be liquidated and demandable.",
+    "D": "That the debts are payable at the same place."
+   },
+   "answer": "D",
+   "solution": {
+    "rationale": [
+     "Under Article 1279, legal compensation requires:",
+     "1. Principal obligors and creditors of each other.",
+     "2. Debts consist in money or consumable things of same kind/quality.",
+     "3. Both debts are due.",
+     "4. Both debts are liquidated and demandable.",
+     "5. No retention or controversy by 3rd persons.",
+     "**Article 1286** explicitly states that legal compensation takes place even if debts are payable at **different places** (expenses of monetary exchange/transport indemnified)."
+    ],
+    "layman": "Legal compensation takes place even if the debts are payable at different places.",
+    "steps": [
+     "Payable at the same place is NOT a requisite. Legal compensation occurs by operation of law even if payment places differ.",
+     "Principal mutuality, due dates, and liquidated demandability are mandatory statutory requisites under Art. 1279."
+    ],
+    "traps": [
+     "Debts payable at different places CAN be legally compensated (expenses compensated under Art. 1286)."
+    ],
+    "tips": [
+     "Legal compensation requisites: Principal mutuality, Same kind/quality, Due, Liquidated, Demandable, No 3rd party retention.",
+     "Place of payment does NOT affect legal compensation."
+    ],
+    "why": {
+     "A": "Mandatory requisite under Art. 1279(1).",
+     "B": "Mandatory requisite under Art. 1279(3).",
+     "C": "Mandatory requisite under Art. 1279(4)."
+    },
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Options",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "That each one of the obligors be bound principally, and that he be at the same time a principal creditor of the other.",
+       "amt": "Incorrect",
+       "how": "Mandatory requisite under Art. 1279(1)."
+      },
+      {
+       "kind": "line",
+       "label": "That the two debts be due.",
+       "amt": "Incorrect",
+       "how": "Mandatory requisite under Art. 1279(3)."
+      },
+      {
+       "kind": "line",
+       "label": "That both debts be liquidated and demandable.",
+       "amt": "Incorrect",
+       "how": "Mandatory requisite under Art. 1279(4)."
+      },
+      {
+       "kind": "line",
+       "label": "That the debts are payable at the same place.",
+       "amt": "Correct (NOT REQUISITE)",
+       "how": "Article 1286 explicitly provides that compensation takes place even if debts are payable at DIFFERENT places."
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "rfbt-obli02-q051",
+   "topic": "Legal Compensation - Exempt Obligations (Support)",
+   "q": "Henry, husband, and Wilma, wife, are legally separated. By order of the court which decreed the legal separation, Henry is obliged to give a monthly support of P10,000.00 to Wilma payable within the first five days of the month. Wilma owes Henry P10,000.00 by way of a business loan. On the other hand, Henry has not yet given Wilma's support of P10,000.00 for this month. Both debts are already due.\n\nWhich of the following statements is correct?",
+   "choices": {
+    "A": "Both debts are extinguished by legal compensation because both are already due.",
+    "B": "Wilma may claim compensation but not Henry.",
+    "C": "Henry may claim compensation but not Wilma.",
+    "D": "Neither one may claim compensation because the debts are not of the same kind."
+   },
+   "answer": "B",
+   "solution": {
+    "rationale": [
+     "Under Article 1287 of the Civil Code, compensation cannot be set up against a creditor who has a claim for **future support due by gratuitous title**. However, the party entitled to support (Wilma) may claim or consent to compensation (**Facultative Compensation**)."
+    ],
+    "layman": "The recipient of support may claim compensation, but the obligor of support cannot.",
+    "steps": [
+     "Henry (debtor of support) cannot claim legal compensation because the law protects support. But Wilma (creditor of support) may choose to set up compensation against her loan obligation.",
+     "Legal compensation does not operate automatically here because support is protected. Henry cannot invoke it, but Wilma can."
+    ],
+    "traps": [
+     "Support cannot be compensated by the person OWING support (Henry), but CAN be invoked/waived by the person RECEIVING support (Wilma)."
+    ],
+    "tips": [
+     "Support debtor CANNOT set up compensation.",
+     "Support creditor CAN set up facultative compensation."
+    ],
+    "why": {
+     "A": "Support by gratuitous title cannot be compensated by the obligor owing support (Art. 1287).",
+     "C": "Prohibited for Henry under Art. 1287.",
+     "D": "Both are monetary obligations."
+    },
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Options",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "Both debts are extinguished by legal compensation because both are already due.",
+       "amt": "Incorrect",
+       "how": "Support by gratuitous title cannot be compensated by the obligor owing support (Art. 1287)."
+      },
+      {
+       "kind": "line",
+       "label": "Wilma may claim compensation but not Henry.",
+       "amt": "Correct",
+       "how": "Facultative compensation: Wilma (recipient of support) can claim or waive compensation, but Henry (obligor of support) cannot set it up (Art. 1287)."
+      },
+      {
+       "kind": "line",
+       "label": "Henry may claim compensation but not Wilma.",
+       "amt": "Incorrect",
+       "how": "Prohibited for Henry under Art. 1287."
+      },
+      {
+       "kind": "line",
+       "label": "Neither one may claim compensation because the debts are not of the same kind.",
+       "amt": "Incorrect",
+       "how": "Both are monetary obligations."
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "rfbt-obli02-q052",
+   "topic": "Compensation and Guarantors",
+   "q": "D owes C P10,000.00 with G as guarantor. C, on the other hand, owes D, P8,000.00. Both debts are already due but D is insolvent.\n\nIn this case:",
+   "choices": {
+    "A": "C may collect from G P10,000.00.",
+    "B": "C may collect from G P2,000.00 because a guarantor can set up compensation as regards what the creditor owes the principal debtor.",
+    "C": "C may collect nothing from G because D is insolvent.",
+    "D": "C may collect P8,000.00 from G."
+   },
+   "answer": "B",
+   "solution": {
+    "rationale": [
+     "Under Article 1280 of the Civil Code, **a guarantor may set up compensation** as regards what the creditor may owe the principal debtor. Legal compensation operates automatically by operation of law (Art. 1290) to extinguish both debts to the concurrent amount."
+    ],
+    "layman": "A guarantor can invoke legal compensation regarding what the creditor owes the principal debtor.",
+    "steps": [
+     "Legal compensation extinguishes the debts up to P8,000 automatically. The remaining balance of the debt is P2,000. Guarantor G can invoke this compensation and is liable only for P2,000.",
+     "Collecting P10,000 ignores Art. 1280. Insolvency of the principal debtor is the exact reason why the guarantor is called upon, so it does not release G."
+    ],
+    "traps": [
+     "Guarantor CAN invoke compensation between creditor and principal debtor under Art. 1280."
+    ],
+    "tips": [
+     "Guarantor right under Art. 1280: G can set up compensation of C's debt to D."
+    ],
+    "why": {
+     "A": "Denying guarantor the right to set up compensation under Art. 1280 (P10,000).",
+     "C": "Assuming insolvency of debtor releases guarantor (P0).",
+     "D": "Collecting compensated amount instead of net balance (P8,000)."
+    },
+    "statement": {
+     "cols": [
+      "Item",
+      "Details",
+      "Amount"
+     ],
+     "title": "Guarantor Compensation Computation",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "Principal Debt (D to C)",
+       "amt": "Owed by principal debtor D",
+       "how": "P10,000"
+      },
+      {
+       "kind": "line",
+       "label": "Creditor Debt (C to D)",
+       "amt": "Owed by creditor C to principal debtor D",
+       "how": "P8,000"
+      },
+      {
+       "kind": "line",
+       "label": "Compensation Amount (Art. 1280)",
+       "amt": "Set off up to concurrent amount",
+       "how": "P8,000"
+      },
+      {
+       "kind": "line",
+       "label": "Net Balance Collectable from G",
+       "amt": "P10,000 - P8,000",
+       "how": "P2,000"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "rfbt-obli02-q053",
+   "topic": "Novation - Substitution of Debtor (Delegacion vs Expromision)",
+   "q": "D borrowed P50,000.00 from C. Subsequently, D proposed to C that T would assume his (D's) debt. C accepted the proposal of D.\n\nThis substitution of debtor is known as:",
+   "choices": {
+    "A": "expromision.",
+    "B": "delegacion.",
+    "C": "tradition.",
+    "D": "dacion en pago."
+   },
+   "answer": "B",
+   "solution": {
+    "rationale": [
+     "* **Delegacion:** Substitution of debtor initiated by the **original debtor** (*delegante*), who proposes a new debtor (*delegado*) to the creditor (*delegatario*), with all parties consenting.",
+     "* **Expromision:** Substitution of debtor initiated by a **third person**, with or without the consent of the original debtor."
+    ],
+    "layman": "Delegacion occurs when the debtor initiates the substitution of a new debtor accepted by the creditor.",
+    "steps": [
+     "Since D (the original debtor) proposed the substitution to C, the novation is *delegacion*.",
+     "*Expromision* is initiated by a 3rd person. *Tradition* is delivery. *Dacion en pago* is property alienation."
+    ],
+    "traps": [
+     "Initiated by DEBTOR = Delegacion.",
+     "Initiated by THIRD PERSON = Expromision."
+    ],
+    "tips": [
+     "Debtor proposes = Delegacion.",
+     "Third person proposes = Expromision."
+    ],
+    "why": {
+     "A": "Substitution initiated by a third person WITHOUT initiative of debtor.",
+     "C": "Delivery of property.",
+     "D": "Alienation of property to satisfy debt."
+    },
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Options",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "expromision.",
+       "amt": "Incorrect",
+       "how": "Substitution initiated by a third person WITHOUT initiative of debtor."
+      },
+      {
+       "kind": "line",
+       "label": "delegacion.",
+       "amt": "Correct",
+       "how": "Substitution initiated by the DEBTOR (D) proposing a new debtor (T) accepted by creditor."
+      },
+      {
+       "kind": "line",
+       "label": "tradition.",
+       "amt": "Incorrect",
+       "how": "Delivery of property."
+      },
+      {
+       "kind": "line",
+       "label": "dacion en pago.",
+       "amt": "Incorrect",
+       "how": "Alienation of property to satisfy debt."
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "rfbt-obli02-q054",
+   "topic": "Novation - Insolvency of New Debtor in Delegacion",
+   "q": "D borrowed P50,000.00 from C. Subsequently, D proposed to C that T would assume his (D's) debt. C accepted the proposal of D. Assume also that on due date, T could not pay because of his insolvency which was in fact subsisting but was not known to D or of public knowledge at the time that D delegated his debt.\n\nIn this case:",
+   "choices": {
+    "A": "C can revive D's debt because T's insolvency was already existing at the time that D delegated his debt.",
+    "B": "C can revive D's debt whether or not he (D) was aware of T's insolvency since he (D) proposed the substitution.",
+    "C": "C cannot hold D liable because his (D's) obligation was extinguished when he was substituted by T.",
+    "D": "The novation is void because D did not take steps to determine the solvency of T when he (D) delegated his debt."
+   },
+   "answer": "C",
+   "solution": {
+    "rationale": [
+     "Under Article 1295 of the Civil Code, in **delegacion**, the insolvency of the new debtor (T) shall **NOT revive** the action of the creditor against the original debtor (D).",
+     "**Exceptions** (Original debt IS revived):",
+     "1. Said insolvency was already existing AND of **public knowledge** at delegacion time.",
+     "2. Said insolvency was already existing AND **known to the debtor (D)** at delegacion time."
+    ],
+    "layman": "Insolvency of a delegated debtor does not revive original debtor liability unless publicly known or known to the debtor.",
+    "steps": [
+     "Since T's insolvency was NOT known to D and NOT of public knowledge at delegacion time, neither exception applies. The original obligation of D remains extinguished, and C cannot collect from D.",
+     "Mere pre-existence of insolvency is not enough; it must be either publicly known OR known to D."
+    ],
+    "traps": [
+     "Insolvency of new debtor in delegacion DOES NOT revive old debt UNLESS (1) Publicly known OR (2) Known to old debtor."
+    ],
+    "tips": [
+     "Delegacion insolvency rule: Old debtor NOT liable UNLESS insolvency was existing AND (Publicly known OR Known to old debtor)."
+    ],
+    "why": {
+     "A": "Existing insolvency revives debt ONLY if known to D OR of public knowledge (Art. 1295).",
+     "B": "Violates Art. 1295 exception rules.",
+     "D": "Novation is valid; risk of insolvency transferred to creditor."
+    },
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Options",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "C can revive D's debt because T's insolvency was already existing at the time that D delegated his debt.",
+       "amt": "Incorrect",
+       "how": "Existing insolvency revives debt ONLY if known to D OR of public knowledge (Art. 1295)."
+      },
+      {
+       "kind": "line",
+       "label": "C can revive D's debt whether or not he (D) was aware of T's insolvency since he (D) proposed the substitution.",
+       "amt": "Incorrect",
+       "how": "Violates Art. 1295 exception rules."
+      },
+      {
+       "kind": "line",
+       "label": "C cannot hold D liable because his (D's) obligation was extinguished when he was substituted by T.",
+       "amt": "Correct",
+       "how": "Art. 1295: Insolvency of new debtor in delegacion does NOT revive old debtor's liability unless insolvency was ALREADY EXISTING AND either of public knowledge OR known to the debtor."
+      },
+      {
+       "kind": "line",
+       "label": "The novation is void because D did not take steps to determine the solvency of T when he (D) delegated his debt.",
+       "amt": "Incorrect",
+       "how": "Novation is valid; risk of insolvency transferred to creditor."
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "rfbt-obli02-q055",
+   "topic": "Novation - Void Original Obligation",
+   "q": "D obliged himself to give 5 grams of \"shabu\" to C. Later the parties agreed that D would instead give to C 5 sacks of rice.\n\nWhich of the following statements is correct?",
+   "choices": {
+    "A": "The novation is void because the original obligation is void. Hence, C cannot demand the delivery of 5 sacks of rice from D.",
+    "B": "The novation is valid because the new obligation is valid. Hence, C can demand the delivery of 5 sacks of rice from D.",
+    "C": "The original obligation although void is validated by the new obligation. Hence, C can demand the delivery of 5 sacks of rice from D.",
+    "D": "The new obligation is only voidable because D had not yet performed the original obligation at the time of the novation. Accordingly, the new obligation is binding and C may demand the delivery of 5 sacks of rice from D until the new obligation is annulled by a proper action in court."
+   },
+   "answer": "A",
+   "solution": {
+    "rationale": [
+     "Under Article 1298 of the Civil Code: **\"The novation is void if the original obligation was void\"**, except when annulment may be claimed by the debtor, or when ratification validates acts which are voidable."
+    ],
+    "layman": "Novation of an absolute void obligation is void.",
+    "steps": [
+     "The original obligation (delivering shabu) is illegal and void *ab initio* (Art. 1409). Because the original obligation is void, the novation substituting rice is also VOID. C cannot demand delivery of rice.",
+     "A void obligation cannot be validated or novated into a valid contract."
+    ],
+    "traps": [
+     "Void original obligation -> Novation VOID.",
+     "Voidable original obligation -> Novation VALID (if ratified/cured)."
+    ],
+    "tips": [
+     "Original obligation VOID = Novation VOID.",
+     "Original obligation VOIDABLE = Novation VALID."
+    ],
+    "why": {
+     "B": "Violates Art. 1298.",
+     "C": "Void obligations cannot be validated by novation.",
+     "D": "Illegal object makes original obligation void, rendering novation void."
+    },
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Options",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "The novation is void because the original obligation is void. Hence, C cannot demand the delivery of 5 sacks of rice from D.",
+       "amt": "Correct",
+       "how": "Art. 1298: If the original obligation is void, the novation is VOID."
+      },
+      {
+       "kind": "line",
+       "label": "The novation is valid because the new obligation is valid. Hence, C can demand the delivery of 5 sacks of rice from D.",
+       "amt": "Incorrect",
+       "how": "Violates Art. 1298."
+      },
+      {
+       "kind": "line",
+       "label": "The original obligation although void is validated by the new obligation. Hence, C can demand the delivery of 5 sacks of rice from D.",
+       "amt": "Incorrect",
+       "how": "Void obligations cannot be validated by novation."
+      },
+      {
+       "kind": "line",
+       "label": "The new obligation is only voidable because D had not yet performed the original obligation at the time of the novation.",
+       "amt": "Incorrect",
+       "how": "Illegal object makes original obligation void, rendering novation void."
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "rfbt-obli02-q056",
+   "topic": "Positive Condition - Definition",
+   "q": "On July 1, 2023, D obliged himself to give C P50,000.00 if C will marry X on or before December 31, 2023.\n\nThe condition of the obligation is a:",
+   "choices": {
+    "A": "positive condition.",
+    "B": "negative condition.",
+    "C": "joint condition.",
+    "D": "impossible condition."
+   },
+   "answer": "A",
+   "solution": {
+    "rationale": [
+     "Under Article 1184, a **positive condition** is one that involves the happening of an event at a determinate time. The obligation is extinguished as soon as the time expires or if it becomes indubitable that the event will not take place."
+    ],
+    "layman": "A condition requiring an act or event to occur within a designated time is a positive condition.",
+    "steps": [
+     "\"If C will marry X on or before Dec 31\" requires an affirmative event to happen within a specified period, defining a positive condition.",
+     "Negative conditions require an event NOT to happen. Marrying X is legal and physically possible."
+    ],
+    "traps": [
+     "Positive = Event WILL happen.",
+     "Negative = Event WILL NOT happen."
+    ],
+    "tips": [
+     "Happening of an event = Positive condition (Art. 1184)."
+    ],
+    "why": {
+     "B": "Refers to an event NOT happening (Art. 1185).",
+     "C": "Refers to multiple conditions required together.",
+     "D": "Refers to events contrary to nature or law."
+    },
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Options",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "positive condition.",
+       "amt": "Correct",
+       "how": "Condition involves the happening of an event (marrying X) at a determinate time (Art. 1184)."
+      },
+      {
+       "kind": "line",
+       "label": "negative condition.",
+       "amt": "Incorrect",
+       "how": "Refers to an event NOT happening (Art. 1185)."
+      },
+      {
+       "kind": "line",
+       "label": "joint condition.",
+       "amt": "Incorrect",
+       "how": "Refers to multiple conditions required together."
+      },
+      {
+       "kind": "line",
+       "label": "impossible condition.",
+       "amt": "Incorrect",
+       "how": "Refers to events contrary to nature or law."
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "rfbt-obli02-q057",
+   "topic": "Positive Condition - Extinguishment Rules",
+   "q": "On July 1, 2023, D obliged himself to give C P50,000.00 if C will marry X on or before December 31, 2023.\n\nWhich of the following statements is incorrect?",
+   "choices": {
+    "A": "The obligation of D is demandable if C marries X on or before December 31, 2023.",
+    "B": "The obligation of D is extinguished if it is already January 1, 2024 and C has not yet married X.",
+    "C": "The obligation of D is extinguished on December 2, 2023 if X dies on the said date and C has not yet married X.",
+    "D": "The obligation is demandable if C marries X on January 1, 2024."
+   },
+   "answer": "D",
+   "solution": {
+    "rationale": [
+     "Under Article 1184, a positive condition that an event happen at a determinate time **extinguishes the obligation**:",
+     "1. As soon as the time expires without the event happening.",
+     "2. As soon as it becomes indubitable that the event will not take place (e.g., death of a party)."
+    ],
+    "layman": "Failure to fulfill a positive condition within the stipulated timeframe extinguishes the obligation.",
+    "steps": [
+     "Since the deadline was Dec 31, 2023, marriage on Jan 1, 2024 occurs after expiration. The obligation was already extinguished on Jan 1, 2024, so it is NOT demandable.",
+     "Fulfilling before deadline makes it demandable. Passing deadline or X dying extinguishes the obligation under Art. 1184."
+    ],
+    "traps": [
+     "Once the deadline passes, subsequent fulfillment DOES NOT revive the extinguished obligation."
+    ],
+    "tips": [
+     "Positive condition deadline missed = Obligation EXTINGUISHED forever."
+    ],
+    "why": {
+     "A": "Condition fulfilled within stipulated period.",
+     "B": "Time expired without fulfillment (Art. 1184).",
+     "C": "Event became indubitably impossible upon death of X (Art. 1184)."
+    },
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Options",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "The obligation of D is demandable if C marries X on or before December 31, 2023.",
+       "amt": "Correct (Statement is True)",
+       "how": "Condition fulfilled within stipulated period."
+      },
+      {
+       "kind": "line",
+       "label": "The obligation of D is extinguished if it is already January 1, 2024 and C has not yet married X.",
+       "amt": "Correct (Statement is True)",
+       "how": "Time expired without fulfillment (Art. 1184)."
+      },
+      {
+       "kind": "line",
+       "label": "The obligation of D is extinguished on December 2, 2023 if X dies on the said date and C has not yet married X.",
+       "amt": "Correct (Statement is True)",
+       "how": "Event became indubitably impossible upon death of X (Art. 1184)."
+      },
+      {
+       "kind": "line",
+       "label": "The obligation is demandable if C marries X on January 1, 2024.",
+       "amt": "Incorrect (Statement is FALSE)",
+       "how": "Marriage on Jan 1, 2024 occurs AFTER the Dec 31, 2023 deadline; obligation was already extinguished."
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "rfbt-obli02-q058",
+   "topic": "Negative Condition - Definition",
+   "q": "On July 1, 2023, D obliged himself to give C a specific car if C will not marry X on or before December 31, 2023.\n\nThe condition of the obligation is a:",
+   "choices": {
+    "A": "positive condition.",
+    "B": "negative condition.",
+    "C": "divisible condition.",
+    "D": "impossible condition."
+   },
+   "answer": "B",
+   "solution": {
+    "rationale": [
+     "Under Article 1185, a **negative condition** is one that an event will **NOT happen** at a determinate time."
+    ],
+    "layman": "A condition requiring that an event will not occur within a specified time is a negative condition.",
+    "steps": [
+     "\"If C will NOT marry X on or before Dec 31\" specifies non-occurrence of an event, constituting a negative condition.",
+     "It is not positive because it requires non-happening. Refraining from marriage to X is legal and possible."
+    ],
+    "traps": [
+     "Negative condition = NON-happening of an event."
+    ],
+    "tips": [
+     "Not happening of an event = Negative condition (Art. 1185)."
+    ],
+    "why": {
+     "A": "Refers to happening of event.",
+     "C": "Refers to partial fulfillment.",
+     "D": "Refers to unlawful or physically impossible acts."
+    },
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Options",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "positive condition.",
+       "amt": "Incorrect",
+       "how": "Refers to happening of event."
+      },
+      {
+       "kind": "line",
+       "label": "negative condition.",
+       "amt": "Correct",
+       "how": "Condition that an event will NOT happen at a determinate time (Art. 1185)."
+      },
+      {
+       "kind": "line",
+       "label": "divisible condition.",
+       "amt": "Incorrect",
+       "how": "Refers to partial fulfillment."
+      },
+      {
+       "kind": "line",
+       "label": "impossible condition.",
+       "amt": "Incorrect",
+       "how": "Refers to unlawful or physically impossible acts."
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "rfbt-obli02-q059",
+   "topic": "Negative Condition - Rules on Demandability",
+   "q": "On July 1, 2023, D obliged himself to give C a specific car if C will not marry X on or before December 31, 2023.\n\nWhich of the following statements is incorrect?",
+   "choices": {
+    "A": "The obligation of D is demandable if C marries X on January 1, 2024.",
+    "B": "The obligation of D is demandable on December 2, 2023 if X dies on the said date and D has not yet married X.",
+    "C": "The obligation of D is demandable if it is already January 1, 2024 and D has not yet married X.",
+    "D": "The obligation is demandable if C marries X on December 2, 2023."
+   },
+   "answer": "D",
+   "solution": {
+    "rationale": [
+     "Under Article 1185, a negative condition renders the obligation **effective/demandable** from the moment:",
+     "1. The indicated time elapsed without the event occurring.",
+     "2. It has become evident that the event cannot occur (e.g., death of X).",
+     "If the forbidden event DOES occur within the period, the condition fails and the obligation is **extinguished**."
+    ],
+    "layman": "Performing the prohibited act within the designated timeframe extinguishes an obligation subject to a negative condition.",
+    "steps": [
+     "Marrying X on Dec 2, 2023 violates the condition (\"shall NOT marry X on or before Dec 31\"). Thus, the obligation is extinguished, NOT demandable.",
+     "Marrying after Dec 31, X dying, or passing Dec 31 without marriage all fulfill the negative condition, making the obligation demandable."
+    ],
+    "traps": [
+     "In a negative condition, doing the prohibited act BEFORE the deadline DESTROYS the obligation."
+    ],
+    "tips": [
+     "Negative condition: Prohibited act done within period = Obligation EXTINGUISHED."
+    ],
+    "why": {
+     "A": "Deadline passed without marriage taking place during stipulated period.",
+     "B": "X's death makes marriage indubitably impossible (Art. 1185).",
+     "C": "Time expired without event happening."
+    },
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Options",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "The obligation of D is demandable if C marries X on January 1, 2024.",
+       "amt": "Correct (Statement is True)",
+       "how": "Deadline passed without marriage taking place during stipulated period."
+      },
+      {
+       "kind": "line",
+       "label": "The obligation of D is demandable on December 2, 2023 if X dies on the said date and D has not yet married X.",
+       "amt": "Correct (Statement is True)",
+       "how": "X's death makes marriage indubitably impossible (Art. 1185)."
+      },
+      {
+       "kind": "line",
+       "label": "The obligation of D is demandable if it is already January 1, 2024 and D has not yet married X.",
+       "amt": "Correct (Statement is True)",
+       "how": "Time expired without event happening."
+      },
+      {
+       "kind": "line",
+       "label": "The obligation is demandable if C marries X on December 2, 2023.",
+       "amt": "Incorrect (Statement is FALSE)",
+       "how": "Marrying X on Dec 2, 2023 VIOLATES the negative condition (C did marry X before deadline), EXTINGUISHING the obligation."
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "rfbt-obli02-q060",
+   "topic": "Third-Person Payment without Debtor Consent - Validity",
+   "q": "D owes C P5,000.00. T, a third person and without any intention to be reimbursed by D, paid the debt without the consent of D. C accepted the payment.\n\nWhich of the following statements is correct?",
+   "choices": {
+    "A": "The payment did not extinguish the debt of D to C because it was made without the consent of D.",
+    "B": "The payment did not extinguish the debt because it was not made by D himself.",
+    "C": "The payment is considered valid because it was accepted by the creditor.",
+    "D": "The payment will be considered valid only if T had the intention to be reimbursed when he made the payment."
+   },
+   "answer": "C",
+   "solution": {
+    "rationale": [
+     "Under Article 1238 of the Civil Code, payment made by a third person who does not intend to be reimbursed by the debtor is deemed to be a donation, which requires the debtor's consent. **However, if the debtor does not give consent, the payment shall nevertheless be VALID as to the creditor who accepted it**, and the original debt is extinguished."
+    ],
+    "layman": "Payment accepted by a creditor from a third person is valid and discharges the debt regardless of debtor consent.",
+    "steps": [
+     "Lack of debtor consent prevents the payment from being treated as a valid donation between D and T, but as between debtor/creditor, C's acceptance renders the payment **valid** and extinguishes C's credit.",
+     "Creditors must accept payment from third persons (Art. 1236). Lack of debtor consent does not invalidate payment accepted by creditor."
+    ],
+    "traps": [
+     "Lack of debtor consent to a donation payment invalidates the DONATION, but DOES NOT invalidate the PAYMENT as to the creditor."
+    ],
+    "tips": [
+     "Third person pays without debtor consent & no reimbursement intent = Payment is VALID as to creditor; debt EXTINGUISHED."
+    ],
+    "why": {
+     "A": "Art. 1236: Creditor is bound to accept payment by 3rd person; debt is extinguished as to creditor.",
+     "B": "3rd persons can pay debts.",
+     "D": "Intention regarding reimbursement affects debtor-payor relation, not validity as to creditor."
+    },
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Options",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "The payment did not extinguish the debt of D to C because it was made without the consent of D.",
+       "amt": "Incorrect",
+       "how": "Art. 1236: Creditor is bound to accept payment by 3rd person; debt is extinguished as to creditor."
+      },
+      {
+       "kind": "line",
+       "label": "The payment did not extinguish the debt because it was not made by D himself.",
+       "amt": "Incorrect",
+       "how": "3rd persons can pay debts."
+      },
+      {
+       "kind": "line",
+       "label": "The payment is considered valid because it was accepted by the creditor.",
+       "amt": "Correct",
+       "how": "Art. 1238: Payment by 3rd person who does not intend reimbursement is deemed a donation requiring debtor consent, BUT payment remains VALID as to the creditor who accepted it."
+      },
+      {
+       "kind": "line",
+       "label": "The payment will be considered valid only if T had the intention to be reimbursed when he made the payment.",
+       "amt": "Incorrect",
+       "how": "Intention regarding reimbursement affects debtor-payor relation, not validity as to creditor."
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "rfbt-obli02-q061",
+   "topic": "Extinguishment - Compensation Definition",
+   "q": "A mode of extinguishing obligations up to their concurrent amount when two persons are principal debtors and creditors of each other is called:",
+   "choices": {
+    "A": "novation.",
+    "B": "payment.",
+    "C": "compensation.",
+    "D": "merger."
+   },
+   "answer": "C",
+   "solution": {
+    "rationale": [
+     "Under Article 1278 of the Civil Code, **compensation** takes place when two persons, in their own right, are creditors and debtors of each other, extinguishing both debts to the concurrent amount."
+    ],
+    "layman": "Compensation extinguishes mutual obligations between two persons up to the concurrent amount.",
+    "steps": [
+     "The prompt provides the literal definition of legal compensation under Art. 1278.",
+     "Novation substitutes obligations. Payment is actual performance. Merger combines creditor and debtor into one single person."
+    ],
+    "traps": [
+     "Compensation = TWO persons mutual debtors/creditors.",
+     "Merger (Confusion) = ONE person becomes debtor & creditor of himself."
+    ],
+    "tips": [
+     "Compensation = 2 persons mutually indebted.",
+     "Merger = 1 person holding both roles."
+    ],
+    "why": {
+     "A": "Modification or substitution of obligation.",
+     "B": "Performance by delivery of money or thing.",
+     "D": "Meeting of debtor and creditor qualities in ONE person."
+    },
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Options",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "novation.",
+       "amt": "Incorrect",
+       "how": "Modification or substitution of obligation."
+      },
+      {
+       "kind": "line",
+       "label": "payment.",
+       "amt": "Incorrect",
+       "how": "Performance by delivery of money or thing."
+      },
+      {
+       "kind": "line",
+       "label": "compensation.",
+       "amt": "Correct",
+       "how": "Statutory definition under Art. 1278 (balancing two debts to concurrent amount)."
+      },
+      {
+       "kind": "line",
+       "label": "merger.",
+       "amt": "Incorrect",
+       "how": "Meeting of debtor and creditor qualities in ONE person."
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "rfbt-obli02-q062",
+   "topic": "Pure Obligations - Demandability",
+   "q": "D owes C P6,000.00. No date for payment was stipulated by the parties.\n\nWhich of the following statements is correct?",
+   "choices": {
+    "A": "C cannot require D to pay because there is no date for payment.",
+    "B": "C can require D to pay at anytime.",
+    "C": "D is not liable to C because the obligation is void there being no date of payment.",
+    "D": "D is not required to pay unless C goes to court and asks the court to fix a period for the payment."
+   },
+   "answer": "B",
+   "solution": {
+    "rationale": [
+     "Under Article 1179 of the Civil Code, an obligation that is not subject to a condition or period is a **pure obligation** and is **demandable at once**."
+    ],
+    "layman": "Pure obligations without period or condition are immediately demandable.",
+    "steps": [
+     "Since no date or condition was stipulated, the loan is pure and C can demand payment immediately at any time.",
+     "Pure obligations do not require court action to fix a period unless it can be inferred that a period was intended by the parties (Art. 1197)."
+    ],
+    "traps": [
+     "No date stipulated + No period intended = PURE obligation (Demandable AT ONCE)."
+    ],
+    "tips": [
+     "No date & no condition = Pure obligation -> Demandable AT ONCE."
+    ],
+    "why": {
+     "A": "Pure obligations are immediately demandable.",
+     "C": "Absence of date makes obligation pure and valid.",
+     "D": "Court fixes period only if intended by parties (Art. 1197); pure loan requires no period fixing."
+    },
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Options",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "C cannot require D to pay because there is no date for payment.",
+       "amt": "Incorrect",
+       "how": "Pure obligations are immediately demandable."
+      },
+      {
+       "kind": "line",
+       "label": "C can require D to pay at anytime.",
+       "amt": "Correct",
+       "how": "Art. 1179: Every obligation whose performance does not depend upon a future or uncertain event, nor upon a past event unknown to the parties, is demandable AT ONCE (pure obligation)."
+      },
+      {
+       "kind": "line",
+       "label": "D is not liable to C because the obligation is void there being no date of payment.",
+       "amt": "Incorrect",
+       "how": "Absence of date makes obligation pure and valid."
+      },
+      {
+       "kind": "line",
+       "label": "D is not required to pay unless C goes to court and asks the court to fix a period for the payment.",
+       "amt": "Incorrect",
+       "how": "Court fixes period only if intended by parties (Art. 1197); pure loan requires no period fixing."
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "rfbt-obli02-q063",
+   "topic": "Fortuitous Event - Premature Demand and Default",
+   "q": "Under a contract executed on November 1, 2023, D obliged himself to give a specific horse to C on December 10, 2023. On December 8, 2023, C demanded the delivery of the horse but D did not comply. The following day, the horse was struck by lightning and died instantly.\n\nIn this case:",
+   "choices": {
+    "A": "The obligation of D is extinguished because the loss is due to fortuitous event and D was not in default.",
+    "B": "The obligation of D is not extinguished because D can deliver another horse.",
+    "C": "The obligation of D is not extinguished because D was in default.",
+    "D": "The obligation of D is not extinguished because the demand made by C was premature."
+   },
+   "answer": "A",
+   "solution": {
+    "rationale": [
+     "Under Article 1174 and 1262, an obligation to deliver a specific thing is **extinguished** if it is lost by fortuitous event before the debtor incurs in delay. For legal delay (*mora*) to exist, demand must be made **on or after the due date**."
+    ],
+    "layman": "Demand made prior to the maturity date is ineffective and cannot place the debtor in default.",
+    "steps": [
+     "Demand made on Dec 8 was premature because the debt was due on Dec 10. Thus, D was NOT in legal delay when the horse was killed by lightning on Dec 9. The loss of a specific horse by fortuitous event without debtor delay extinguishes D's obligation.",
+     "Premature demand cannot put a debtor in default. A specific horse cannot be substituted by another. Since D was not in default, fortuitous event extinguishes liability."
+    ],
+    "traps": [
+     "Demand made BEFORE the due date is VOID and CANNOT produce legal delay!"
+    ],
+    "tips": [
+     "Premature demand = INVALID demand -> NO legal delay -> Fortuitous event EXTINGUISHES specific obligation."
+    ],
+    "why": {
+     "B": "Treating a specific horse as a generic obligation (Generic rule error).",
+     "C": "Treating premature demand (Dec 8) as valid legal demand (Mora rule error).",
+     "D": "Fails to recognize that lack of default leads to extinguishment (Outcome error)."
+    },
+    "statement": {
+     "cols": [
+      "Fact / Event",
+      "Date",
+      "Legal Status / Effect"
+     ],
+     "title": "Default and Fortuitous Event Analysis",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "Due Date",
+       "amt": "December 10, 2023",
+       "how": "Obligation not yet due on Dec 8"
+      },
+      {
+       "kind": "line",
+       "label": "Creditor Demand",
+       "amt": "December 8, 2023",
+       "how": "PREMATURE demand; invalid to put debtor in legal delay (mora)"
+      },
+      {
+       "kind": "line",
+       "label": "Loss by Lightning",
+       "amt": "December 9, 2023",
+       "how": "Fortuitous event before maturity date"
+      },
+      {
+       "kind": "line",
+       "label": "Debtor Default Status",
+       "amt": "Dec 8 - Dec 9",
+       "how": "NOT in delay (demand was invalid/premature)"
+      },
+      {
+       "kind": "line",
+       "label": "Final Outcome",
+       "amt": "December 9, 2023",
+       "how": "Obligation EXTINGUISHED under Art. 1174 & 1262"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "rfbt-obli02-q064",
+   "topic": "Conditional Obligations - Exceptions (Pay When Means Permit)",
+   "q": "Which of the following is not considered a conditional obligation?",
+   "choices": {
+    "A": "D to pay C P5,000.00 as soon as D has the means.",
+    "B": "D to pay C P5,000.00 if C marries Y.",
+    "C": "D to pay C P5,000.00 if C tops the CPA Licensure Examination.",
+    "D": "D to pay C if X dies of COVID-19."
+   },
+   "answer": "A",
+   "solution": {
+    "rationale": [
+     "Under Article 1180 of the Civil Code, when the debtor binds himself to pay \"when his means permit him to do so\", the obligation is **deemed to be one with a period**, NOT a conditional obligation."
+    ],
+    "layman": "An obligation to pay when means permit is legally an obligation with a period.",
+    "steps": [
+     "\"As soon as D has the means\" is legally classified as an obligation with a period (Art. 1180), making it the correct choice for an obligation that is NOT conditional.",
+     "Marrying Y, topping the CPALE, and dying of a specific disease (COVID-19) are all future and uncertain events, constituting true conditional obligations."
+    ],
+    "traps": [
+     "\"When means permit\" sounds like a condition, but Art. 1180 explicitly reclassifies it as a PERIOD."
+    ],
+    "tips": [
+     "\"As soon as means permit\" = OBLIGATION WITH A PERIOD (Art. 1180)."
+    ],
+    "why": {
+     "B": "Valid conditional obligation.",
+     "C": "Valid conditional obligation.",
+     "D": "Valid conditional obligation (dying of a specific cause is uncertain)."
+    },
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Options",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "D to pay C P5,000.00 as soon as D has the means.",
+       "amt": "Correct (NOT conditional)",
+       "how": "Reclassified by Art. 1180 as an obligation with a PERIOD."
+      },
+      {
+       "kind": "line",
+       "label": "D to pay C P5,000.00 if C marries Y.",
+       "amt": "Incorrect",
+       "how": "Valid conditional obligation."
+      },
+      {
+       "kind": "line",
+       "label": "D to pay C P5,000.00 if C tops the CPA Licensure Examination.",
+       "amt": "Incorrect",
+       "how": "Valid conditional obligation."
+      },
+      {
+       "kind": "line",
+       "label": "D to pay C if X dies of COVID-19.",
+       "amt": "Incorrect",
+       "how": "Valid conditional obligation (dying of a specific cause is uncertain)."
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "rfbt-obli02-q065",
+   "topic": "Merger vs Compensation - Distinctions",
+   "q": "The distinction between merger and compensation is that in merger:",
+   "choices": {
+    "A": "The two debts may be payable at different places.",
+    "B": "Two persons are in their own right debtors and creditors of each other.",
+    "C": "The debtor and creditor may agree on the set-off of debts that are not yet due.",
+    "D": "The debtor and the creditor refer to only one person."
+   },
+   "answer": "D",
+   "solution": {
+    "rationale": [
+     "* **Merger (Confusion):** Qualities of debtor and creditor meet in **ONE single person** (Art. 1275).",
+     "* **Compensation:** **TWO persons** are mutual debtors and creditors of each other (Art. 1278)."
+    ],
+    "layman": "Merger involves only one person, while compensation involves two persons.",
+    "steps": [
+     "In merger, there is only ONE person holding both debtor and creditor capacities.",
+     "Debts payable at different places, two persons mutual debtors/creditors, and set-off agreements describe compensation."
+    ],
+    "traps": [
+     "Merger = 1 Person.",
+     "Compensation = 2 Persons."
+    ],
+    "tips": [
+     "Merger = 1 Person holds both roles.",
+     "Compensation = 2 Persons hold mutual roles."
+    ],
+    "why": {
+     "A": "Feature of legal compensation (Art. 1286).",
+     "B": "Feature of compensation (Art. 1278).",
+     "C": "Feature of voluntary compensation (Art. 1282)."
+    },
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Options",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "The two debts may be payable at different places.",
+       "amt": "Incorrect",
+       "how": "Feature of legal compensation (Art. 1286)."
+      },
+      {
+       "kind": "line",
+       "label": "Two persons are in their own right debtors and creditors of each other.",
+       "amt": "Incorrect",
+       "how": "Feature of compensation (Art. 1278)."
+      },
+      {
+       "kind": "line",
+       "label": "The debtor and creditor may agree on the set-off of debts that are not yet due.",
+       "amt": "Incorrect",
+       "how": "Feature of voluntary compensation (Art. 1282)."
+      },
+      {
+       "kind": "line",
+       "label": "The debtor and the creditor refer to only one person.",
+       "amt": "Correct",
+       "how": "Distinguishing feature of Merger/Confusion (Art. 1275): Qualities of creditor and debtor meet in ONE person."
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "rfbt-obli02-q066",
+   "topic": "Prescription - Definition",
+   "q": "The passage of time as a mode of acquiring or losing a right including the extinguishment of an obligation is called:",
+   "choices": {
+    "A": "remission.",
+    "B": "novation.",
+    "C": "merger.",
+    "D": "prescription."
+   },
+   "answer": "D",
+   "solution": {
+    "rationale": [
+     "Under Article 1106 and 1231 of the Civil Code, **prescription** is a mode whereby by the lapse of time, one acquires ownership and other real rights (acquisitive prescription) or loses rights and actions (extinctive prescription/limitation of actions)."
+    ],
+    "layman": "Prescription extinguishes obligations through the lapse of time specified by law.",
+    "steps": [
+     "The loss or acquisition of rights through the mere passage of time is prescription.",
+     "Remission is forgiveness, novation is modification, merger is combining debtor/creditor roles."
+    ],
+    "traps": [
+     "Extinctive prescription extinguishes the civil action/obligation by lapse of time fixed by law."
+    ],
+    "tips": [
+     "Passage of time = Prescription (Art. 1231)."
+    ],
+    "why": {
+     "A": "Gratuitous forgiveness of debt.",
+     "B": "Modification/substitution of obligation.",
+     "C": "Meeting of debtor/creditor in 1 person."
+    },
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Options",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "remission.",
+       "amt": "Incorrect",
+       "how": "Gratuitous forgiveness of debt."
+      },
+      {
+       "kind": "line",
+       "label": "novation.",
+       "amt": "Incorrect",
+       "how": "Modification/substitution of obligation."
+      },
+      {
+       "kind": "line",
+       "label": "merger.",
+       "amt": "Incorrect",
+       "how": "Meeting of debtor/creditor in 1 person."
+      },
+      {
+       "kind": "line",
+       "label": "prescription.",
+       "amt": "Correct",
+       "how": "Statutory definition of prescription under Art. 1106 & 1231."
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "rfbt-obli02-q067",
+   "topic": "Legal Compensation - Exceptions (Bank Deposit vs Loan)",
+   "q": "If one of the debts is a loan obligation, legal compensation shall be proper if the other debt arose from:",
+   "choices": {
+    "A": "commodatum.",
+    "B": "civil liability arising from a criminal offense.",
+    "C": "gratuitous support.",
+    "D": "bank deposit."
+   },
+   "answer": "D",
+   "solution": {
+    "rationale": [
+     "Under Article 1287 and 1288, legal compensation CANNOT take place if one debt arises from:",
+     "1. Depositum or commodatum.",
+     "2. Future support due by gratuitous title.",
+     "3. Civil liability arising from a penal offense.",
+     "**Bank Deposit Exception:** Under Article 1980, bank deposits are NOT depositum; they are **simple loans (*mutuum*)**. Therefore, a bank can set off a customer's bank deposit against the customer's due loan obligation."
+    ],
+    "layman": "Bank deposits are simple loans and may be legally compensated against loan debts.",
+    "steps": [
+     "Since a bank deposit is legally a loan (*mutuum*), legal compensation is proper between a bank deposit and a loan debt.",
+     "Commodatum, criminal civil liability, and gratuitous support are explicitly prohibited by law (Art. 1287, 1288) from legal compensation."
+    ],
+    "traps": [
+     "Bank deposit is NOT a depositum under Art. 1287; it is a MUTUUM (loan), so compensation IS allowed!"
+    ],
+    "tips": [
+     "Prohibited from legal compensation: Commodatum, Depositum, Support, Penal civil liability.",
+     "Bank deposit = Mutuum (Loan) -> Legal compensation IS PROPER."
+    ],
+    "why": {
+     "A": "Prohibited from legal compensation under Art. 1287.",
+     "B": "Prohibited from legal compensation under Art. 1288.",
+     "C": "Prohibited from legal compensation under Art. 1287."
+    },
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Options",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "commodatum.",
+       "amt": "Incorrect",
+       "how": "Prohibited from legal compensation under Art. 1287."
+      },
+      {
+       "kind": "line",
+       "label": "civil liability arising from a criminal offense.",
+       "amt": "Incorrect",
+       "how": "Prohibited from legal compensation under Art. 1288."
+      },
+      {
+       "kind": "line",
+       "label": "gratuitous support.",
+       "amt": "Incorrect",
+       "how": "Prohibited from legal compensation under Art. 1287."
+      },
+      {
+       "kind": "line",
+       "label": "bank deposit.",
+       "amt": "Correct",
+       "how": "A bank deposit is legally a simple loan (*mutuum*) under Art. 1980; thus legal compensation is proper between bank deposit and bank loan."
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "rfbt-obli02-q068",
+   "topic": "Legal Tender - Philippine Peso Coin Limits",
+   "q": "Cecilia, the owner of a sari-sari store, purchased several bags of \"Dulcita\" candy worth P5,000.00 from Olga, an authorized dealer of the product. On due date, Cecilia, who sells the candies at P1.00 each, tendered her payment to Olga consisting of 5,000 pieces of P1.00 coins.\n\nWhich of the following statements is correct?",
+   "choices": {
+    "A": "Olga may refuse to accept the payment and demand that she be paid in bills.",
+    "B": "Olga may not refuse to accept the payment because what Cecilia was offering as payment is money circulated in the Philippines.",
+    "C": "Cecilia may consign the payment in court if Olga refuses to accept it.",
+    "D": "The tender made by Cecilia was valid because the P1.00 coins came from her sales and she had plenty of them."
+   },
+   "answer": "A",
+   "solution": {
+    "rationale": [
+     "Under BSP Circular Rules and Republic Act No. 7653, coins have legal tender limits:",
+     "* **P1.00, P5.00, P10.00, and P20.00 coins:** Legal tender up to **P2,000.00**.",
+     "* **1 centavo, 5 centavos, 10 centavos, 25 centavos coins:** Legal tender up to **P200.00**.",
+     "* **Bills/Banknotes:** Legal tender for **ANY amount** without limit."
+    ],
+    "layman": "1-peso coins are legal tender only up to P2,000; excess amounts can be legally refused.",
+    "steps": [
+     "Tendering P5,000 in P1.00 coins exceeds the P2,000 legal tender limit for 1-peso coins. Olga is legally justified in refusing the payment and demanding paper bills or valid legal tender.",
+     "Coins do not have unlimited legal tender status. Because the tender was invalid, consignation in court would not be valid."
+    ],
+    "traps": [
+     "Coins are legal tender ONLY up to their statutory limits (P2,000 for 1/5/10/20 peso coins). Tendering above the limit allows the creditor to refuse payment."
+    ],
+    "tips": [
+     "1, 5, 10, 20 Peso coins limit = P2,000.",
+     "Centavo coins limit = P200.",
+     "Paper bills = Unlimited."
+    ],
+    "why": {
+     "B": "Assumes coins have unlimited legal tender power (Incorrect rule).",
+     "C": "Consignation requires VALID tender of payment; invalid tender makes consignation improper (Improper consignation).",
+     "D": "Source of funds does not alter statutory legal tender limits (Irrelevant basis)."
+    },
+    "statement": {
+     "cols": [
+      "Coin Denominations / BSP Legal Tender Limit",
+      "Amount Tendered",
+      "Validity of Tender"
+     ],
+     "title": "Legal Tender Coin Limit Analysis",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "P1.00, P5.00, P10.00, P20.00 coins (Up to P2,000.00 (BSP Circular 1162 / R.A. 7653 rules))",
+       "amt": "5,000 pieces of P1.00 (P5,000.00)",
+       "how": "EXCEEDS limit; NOT valid legal tender"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "rfbt-obli02-q069",
+   "topic": "Solidary Obligations - Interest on Early Payment",
+   "q": "Dominico and Domingo are jointly and severally liable to Crispino for P100,000.00. The obligation is due on June 30, 2023. On June 25, 2023, Dominico paid the whole amount of the note to Crispino. If Domingo reimburses Dominico on July 15, 2023.\n\nDominico is entitled to receive from Domingo:",
+   "choices": {
+    "A": "P50,000.00 plus interest from June 25 to July 15, 2023.",
+    "B": "P50,000.00 plus interest from June 25 to June 30, 2023.",
+    "C": "P50,000.00 plus interest from June 30 to July 15, 2023.",
+    "D": "P50,000.00 with no interest because Dominico paid the note before due date."
+   },
+   "answer": "C",
+   "solution": {
+    "rationale": [
+     "Under Article 1217 of the Civil Code: Payment by a solidary debtor entitles him to reimbursement from co-debtors for their proportionate shares with interest from the date of payment. **HOWEVER, if payment is made BEFORE the debt is due, NO interest for the period prior to the due date may be demanded.**"
+    ],
+    "layman": "Interest on solidary reimbursement for early payment accrues only after the obligation's maturity date.",
+    "steps": [
+     "Dominico paid on June 25, before the June 30 due date. Under Art. 1217, no interest accrues between June 25 and June 30. From June 30 (due date) to July 15 (reimbursement date), Domingo is in delay of reimbursement, so interest accrues from **June 30 to July 15, 2023**.",
+     "Interest cannot be charged from June 25 because pre-maturity interest is barred by Art. 1217. Interest must be paid for the delay after June 30."
+    ],
+    "traps": [
+     "Pre-maturity payment = NO interest before due date. Interest starts running ONLY from the due date!"
+    ],
+    "tips": [
+     "Early solidary payment: Interest runs ONLY from DUE DATE to reimbursement date."
+    ],
+    "why": {
+     "A": "Charging interest before maturity date (Art. 1217 explicitly bars pre-maturity interest) (Excessive interest).",
+     "B": "Charging interest ONLY during pre-maturity period (Reverse period error).",
+     "D": "Failing to charge interest after maturity date (Zero interest error)."
+    },
+    "statement": {
+     "cols": [
+      "Period",
+      "Status of Obligation",
+      "Is Interest Earned on Reimbursement?"
+     ],
+     "title": "Solidary Reimbursement Interest Timeline",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "June 25 to June 30",
+       "amt": "Paid BEFORE due date (June 30)",
+       "how": "NO interest allowed under Art. 1217(2) prior to maturity"
+      },
+      {
+       "kind": "line",
+       "label": "June 30 onwards",
+       "amt": "Obligation has MATURED",
+       "how": "YES, interest runs from due date (June 30) until actual reimbursement (July 15)"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "rfbt-obli02-q070",
+   "topic": "Dacion en Pago - Non-Applicable Features",
+   "q": "One of the following statements does not pertain to dacion en pago. Which is it?",
+   "choices": {
+    "A": "Ownership of the thing is transferred to the creditor.",
+    "B": "The debtor must be insolvent.",
+    "C": "It does not affect all the properties of the debtor.",
+    "D": "It does not require plurality of creditors."
+   },
+   "answer": "B",
+   "solution": {
+    "rationale": [
+     "* **Dacion en Pago:** Debtor transfers ownership of a specific property to a creditor to extinguish a debt. The debtor **does NOT need to be insolvent**.",
+     "* **Payment by Cession:** Insolvent debtor assigns all non-exempt property to multiple creditors. Insolvency is mandatory."
+    ],
+    "layman": "Dation in payment does not require the debtor to be insolvent.",
+    "steps": [
+     "Requiring debtor insolvency is a feature of payment by cession, NOT dacion en pago.",
+     "Transferring ownership, involving specific properties, and needing only one creditor are true characteristics of dacion en pago."
+    ],
+    "traps": [
+     "Dacion en pago = Solvency or Insolvency.",
+     "Cession = INSOLVENCY MANDATORY."
+    ],
+    "tips": [
+     "Dacion en pago: Solvency NOT required, 1 creditor ok, Ownership transferred.",
+     "Cession: Insolvency MANDATORY, Plurality of creditors required, Power to sell only."
+    ],
+    "why": {
+     "A": "True feature of dacion en pago.",
+     "C": "True feature; usually involves specific property.",
+     "D": "True feature; can involve only 1 creditor."
+    },
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Options",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "Ownership of the thing is transferred to the creditor.",
+       "amt": "Incorrect",
+       "how": "True feature of dacion en pago."
+      },
+      {
+       "kind": "line",
+       "label": "The debtor must be insolvent.",
+       "amt": "Correct (NON-APPLICABLE)",
+       "how": "FALSE feature: Dacion en pago does NOT require insolvency (debtor may be solvent). Insolvency is required for payment by cession."
+      },
+      {
+       "kind": "line",
+       "label": "It does not affect all the properties of the debtor.",
+       "amt": "Incorrect",
+       "how": "True feature; usually involves specific property."
+      },
+      {
+       "kind": "line",
+       "label": "It does not require plurality of creditors.",
+       "amt": "Incorrect",
+       "how": "True feature; can involve only 1 creditor."
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "rfbt-obli02-q071",
+   "topic": "Payment by Cession - Non-Applicable Features",
+   "q": "One of the following does not apply to payment by cession. Which is it?",
+   "choices": {
+    "A": "Ownership of the debtor's properties is transferred to the creditor.",
+    "B": "The debtor must be insolvent.",
+    "C": "It affects all the properties of the debtor except those that are exempt from execution.",
+    "D": "There are several creditors."
+   },
+   "answer": "A",
+   "solution": {
+    "rationale": [
+     "In **Payment by Cession** (Art. 1255), the debtor cedes non-exempt properties to creditors so they may sell them. The creditors **do NOT acquire ownership** of the property; they only acquire the right to sell the property and apply the net proceeds to their respective credits."
+    ],
+    "layman": "Payment by cession does not transfer ownership of property to creditors.",
+    "steps": [
+     "Transferring ownership does NOT apply to payment by cession (ownership transfer happens in *dacion en pago*).",
+     "Insolvency of debtor, affecting all non-exempt properties, and presence of multiple creditors are essential elements of payment by cession."
+    ],
+    "traps": [
+     "Remember: In Cession, creditors are agents for sale, NOT new owners."
+    ],
+    "tips": [
+     "Cession = NO ownership transfer (Sale authority only)."
+    ],
+    "why": {
+     "B": "True feature of payment by cession.",
+     "C": "True feature of payment by cession.",
+     "D": "True feature of payment by cession."
+    },
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Options",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "Ownership of the debtor's properties is transferred to the creditor.",
+       "amt": "Correct (NON-APPLICABLE)",
+       "how": "FALSE feature: Payment by cession does NOT transfer ownership to creditors; creditors only get authorization to sell (Art. 1255)."
+      },
+      {
+       "kind": "line",
+       "label": "The debtor must be insolvent.",
+       "amt": "Incorrect",
+       "how": "True feature of payment by cession."
+      },
+      {
+       "kind": "line",
+       "label": "It affects all the properties of the debtor except those that are exempt from execution.",
+       "amt": "Incorrect",
+       "how": "True feature of payment by cession."
+      },
+      {
+       "kind": "line",
+       "label": "There are several creditors.",
+       "amt": "Incorrect",
+       "how": "True feature of payment by cession."
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "rfbt-obli02-q072",
+   "topic": "Solidary Obligations - Insolvency of Co-Debtor",
+   "q": "A, B and C are solidarily liable to X for P30,000.00. A pays X the whole amount due. C, however, is insolvent.\n\nWhich of the following statements is correct?",
+   "choices": {
+    "A": "A alone will bear the share of C who is insolvent since he (A) made the payment voluntarily to X.",
+    "B": "A can collect from B P10,000.00.",
+    "C": "A can collect from B P15,000.00.",
+    "D": "A can demand a refund of P10,000.00 from X pertaining to C's share since C is insolvent."
+   },
+   "answer": "C",
+   "solution": {
+    "rationale": [
+     "Under Article 1217 of the Civil Code: When one solidary debtor pays the entire debt and a co-debtor is **insolvent**, **his share shall be borne by all his co-debtors, in proportion to the debt of each** (including the paying debtor)."
+    ],
+    "layman": "Solvent solidary co-debtors must proportionally absorb the share of an insolvent co-debtor.",
+    "steps": [
+     "Original equal shares: A = P10,000, B = P10,000, C = P10,000.",
+     "When C is insolvent, C's P10,000 share is divided equally between solvent debtors A and B (P5,000 each).",
+     "Therefore, B must reimburse A his own share (P10,000) PLUS his half-share of C's insolvency (P5,000) = **P15,000.00**.",
+     "A does not bear C's share alone. B cannot pay only P10,000 because B must share in C's insolvency. X is not liable to refund anything."
+    ],
+    "traps": [
+     "Insolvency of one solidary debtor is SHARED PROPORTIONATELY by all solvent co-debtors!"
+    ],
+    "tips": [
+     "Insolvent solidary debtor share = Shared by ALL solvent co-debtors proportionately."
+    ],
+    "why": {
+     "A": "Ignoring Art. 1217 rule requiring all solvent co-debtors to share insolvent's loss (A bears P20,000).",
+     "B": "Failing to add B's proportionate share of insolvent C's debt (P10,000).",
+     "D": "Solidary creditor is entitled to 100% payment; no refund allowed from creditor (Invalid refund claim)."
+    },
+    "statement": {
+     "cols": [
+      "Debtor / Original Equal Share",
+      "Share of Insolvent C (P10,000) Distributed Proportionately",
+      "Total Amount Borne by Debtor"
+     ],
+     "title": "Solidary Insolvency Share Computation",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "A (Paid X) (P10,000)",
+       "amt": "P5,000 (1/2 of C's share)",
+       "how": "P15,000"
+      },
+      {
+       "kind": "line",
+       "label": "B (Co-debtor) (P10,000)",
+       "amt": "P5,000 (1/2 of C's share)",
+       "how": "P15,000"
+      },
+      {
+       "kind": "line",
+       "label": "C (Insolvent) (P10,000)",
+       "amt": "P0 (Insolvent)",
+       "how": "P0"
+      },
+      {
+       "kind": "line",
+       "label": "Total (P30,000)",
+       "amt": "P10,000",
+       "how": "P30,000"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "rfbt-obli02-q073",
+   "topic": "Joint vs Solidary Note Wording (I Promise to Pay Signed by 3)",
+   "q": "Anna Almeda, Belinda Bersola, and Claudia Cabrera executed the following promissory note:\n\"I promise to pay Dolores Dominguez or order the sum of P30,000.00 on June 30, 2023.\n(Sgd.) Anna Almeda\n(Sgd.) Belinda Bersola\n(Sgd.) Claudia Cabrera\"\n\nOn June 30, 2023, Dolores Dominguez can collect from Anna Almeda:",
+   "choices": {
+    "A": "P10,000.00.",
+    "B": "P30,000.00.",
+    "C": "P20,000.00.",
+    "D": "Nothing, because the note is void since it says \"I promise\" but was signed by three persons."
+   },
+   "answer": "B",
+   "solution": {
+    "rationale": [
+     "Under Article 1207 of the Civil Code and Section 17(g) of the Negotiable Instruments Law: Where an instrument containing the words **\"I promise to pay\" is signed by two or more persons**, they are deemed to be **jointly and severally (SOLIDARILY) liable**."
+    ],
+    "layman": "A promissory note stating 'I promise to pay' signed by multiple debtors binds them solidarily.",
+    "steps": [
+     "\"I promise to pay\" signed by 3 individuals creates a SOLIDARY obligation. As a solidary creditor, Dolores can collect the ENTIRE **P30,000.00** from Anna Almeda.",
+     "P10,000 treats the note as joint (which would require \"We promise to pay\"). The note is completely valid under commercial law."
+    ],
+    "traps": [
+     "\"I promise to pay\" + 2 or more signers = SOLIDARY (100% collectable).",
+     "\"We promise to pay\" + 2 or more signers = JOINT (Equal split)."
+    ],
+    "tips": [
+     "\"I promise to pay\" + Multiple signers = SOLIDARY obligation."
+    ],
+    "why": {
+     "A": "Treating the note as joint (dividing P30,000 by 3) (Joint error).",
+     "C": "Dividing by 2 (Math error).",
+     "D": "Assuming grammatical inconsistency voids the instrument (Void error)."
+    },
+    "statement": {
+     "cols": [
+      "Promissory Note Text / Signatories",
+      "Legal Classification (Art. 1207 / Negotiable Instruments Law)",
+      "Collectable Amount from Anna"
+     ],
+     "title": "Promissory Note Rule Analysis",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "\"I promise to pay\" (Signed by 3 persons (Anna, Belinda, Claudia))",
+       "amt": "SOLIDARY Obligation (Joint and Several)",
+       "how": "Full P30,000.00"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "rfbt-obli02-q074",
+   "topic": "Validity of Conditions - Impossible vs Valid",
+   "q": "One of the following is a valid obligation. Which is it?",
+   "choices": {
+    "A": "D promised to give C P50,000.00 if C will not swim across the Pacific Ocean.",
+    "B": "D promised to give C P50,000.00 if D goes to Tokyo.",
+    "C": "D promised to give C P50,000.00 if C can fly to the moon.",
+    "D": "D promised to give C P50,000.00 if C gives him 5 grams of \"shabu\"."
+   },
+   "answer": "A",
+   "solution": {
+    "rationale": [
+     "Under Article 1183 of the Civil Code:",
+     "* **Positive Impossible Condition:** Annuls the obligation.",
+     "* **Negative Impossible Condition (\"Condition NOT to do an impossible thing\"):** Shall be considered as NOT agreed upon; the obligation is **VALID and PURE**."
+    ],
+    "layman": "A condition not to do an impossible thing is disregarded, leaving the obligation valid and pure.",
+    "steps": [
+     "Not swimming across the Pacific Ocean is a negative impossible condition. Under Art. 1183, the impossible condition is disregarded, and the obligation to give P50,000 is valid and immediately demandable as a pure obligation.",
+     "Going to Tokyo depends on debtor's sole will (void under Art. 1182). Flying to moon is positive impossible (void). Giving shabu is illegal (void)."
+    ],
+    "traps": [
+     "Negative impossible condition = VALID & PURE obligation!",
+     "Positive impossible condition = VOID obligation."
+    ],
+    "tips": [
+     "Not to do an impossible thing = Disregarded -> VALID & PURE obligation."
+    ],
+    "why": {
+     "B": "VOID under Art. 1182 (Suspensive condition dependent solely on debtor's will).",
+     "C": "VOID under Art. 1183 (Positive physically impossible condition).",
+     "D": "VOID under Art. 1183 (Illicit/unlawful condition)."
+    },
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Options",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "D promised to give C P50,000.00 if C will not swim across the Pacific Ocean.",
+       "amt": "Correct",
+       "how": "Negative impossible condition under Art. 1183: Condition not to do an impossible thing is disregarded, leaving obligation VALID and PURE."
+      },
+      {
+       "kind": "line",
+       "label": "D promised to give C P50,000.00 if D goes to Tokyo.",
+       "amt": "Incorrect",
+       "how": "VOID under Art. 1182 (Suspensive condition dependent solely on debtor's will)."
+      },
+      {
+       "kind": "line",
+       "label": "D promised to give C P50,000.00 if C can fly to the moon.",
+       "amt": "Incorrect",
+       "how": "VOID under Art. 1183 (Positive physically impossible condition)."
+      },
+      {
+       "kind": "line",
+       "label": "D promised to give C P50,000.00 if C gives him 5 grams of \"shabu\".",
+       "amt": "Incorrect",
+       "how": "VOID under Art. 1183 (Illicit/unlawful condition)."
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "rfbt-obli02-q075",
+   "topic": "Conjunctive Obligations - Definition",
+   "q": "An obligation where various prestations are due but the performance of all of them is required in order to extinguish the obligation is known as:",
+   "choices": {
+    "A": "alternative obligation.",
+    "B": "facultative obligation.",
+    "C": "conjunctive obligation.",
+    "D": "simple obligation."
+   },
+   "answer": "C",
+   "solution": {
+    "rationale": [
+     "* **Conjunctive Obligation:** An obligation where several prestations are due and the debtor must perform **ALL** of them to extinguish the obligation.",
+     "* **Alternative Obligation:** Several prestations are due, but performing ONE completely extinguishes the debt."
+    ],
+    "layman": "In a conjunctive obligation, the debtor must perform all prestations to satisfy the debt.",
+    "steps": [
+     "When all prestations are required for complete performance, it is a conjunctive obligation.",
+     "Alternative obligations require only one performance. Facultative obligations involve a substitute. Simple obligations have only one prestation."
+    ],
+    "traps": [
+     "Conjunctive = ALL prestations required (\"and\").",
+     "Alternative = ONE prestation required (\"or\")."
+    ],
+    "tips": [
+     "Conjunctive = Perform ALL prestations.",
+     "Alternative = Perform ONE prestation."
+    ],
+    "why": {
+     "A": "Debtor performs 1 out of several prestations.",
+     "B": "1 principal due, substitute allowed.",
+     "D": "Only 1 prestation due."
+    },
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Options",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "alternative obligation.",
+       "amt": "Incorrect",
+       "how": "Debtor performs 1 out of several prestations."
+      },
+      {
+       "kind": "line",
+       "label": "facultative obligation.",
+       "amt": "Incorrect",
+       "how": "1 principal due, substitute allowed."
+      },
+      {
+       "kind": "line",
+       "label": "conjunctive obligation.",
+       "amt": "Correct",
+       "how": "Obligation where ALL multiple prestations must be fully performed to extinguish debt."
+      },
+      {
+       "kind": "line",
+       "label": "simple obligation.",
+       "amt": "Incorrect",
+       "how": "Only 1 prestation due."
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "rfbt-obli02-q076",
+   "topic": "Solidary Obligations - Condonation of One Debtor's Share",
+   "q": "A, B and C are solidary debtors of X in the amount of P9,000.00. Subsequently, X renounced the share of A. A accepted the renunciation of his share. On due date, B paid X P6,000.00. B demanded reimbursement from C but C is insolvent.\n\nIn this case:",
+   "choices": {
+    "A": "B may demand the payment of P3,000.00 from A.",
+    "B": "B may not demand any payment from A because the share of A had already been renounced or condoned.",
+    "C": "B may demand P1,500.00 from A representing A's share in C's insolvency.",
+    "D": "B may demand from A P4,500.00 so that their sharing in the total debt is equal."
+   },
+   "answer": "C",
+   "solution": {
+    "rationale": [
+     "Under Article 1219 of the Civil Code: The remission made by the creditor of the share which affects one of the solidary debtors **does not release him from his responsibility towards the co-debtors**, in case the debt had been totally paid by any of them before the remission was effected, OR in case of **insolvency of any co-debtors** (Art. 1217)."
+    ],
+    "layman": "Condonation of a solidary debtor's share does not exempt him from sharing in a co-debtor's insolvency.",
+    "steps": [
+     "A's P3,000 share was condoned by X. Remaining debt paid by B was P6,000 (satisfying B and C's shares). However, C is insolvent (P3,000). Under Art. 1217 and 1219, C's P3,000 insolvency must be shared equally by solvent debtors A and B (P1,500 each). B can collect **P1,500.00** from A.",
+     "Condonation releases A from X, but DOES NOT release A from contributing to C's insolvency toward B."
+    ],
+    "traps": [
+     "Condonation protects a solidary debtor from the CREDITOR, but NOT from contributing to a co-debtor's INSOLVENCY!"
+    ],
+    "tips": [
+     "Condoned solidary debtor MUST STILL contribute to an insolvent co-debtor's share under Art. 1219."
+    ],
+    "why": {
+     "A": "Ignoring condonation of A's primary share (P3,000).",
+     "B": "Failing to apply Art. 1219 (condonation does not release debtor from co-debtor insolvency share) (P0).",
+     "D": "Math error (P4,500)."
+    },
+    "statement": {
+     "cols": [
+      "Debtor / Original Share",
+      "Condoned Status",
+      "Share in Insolvent C's Debt (P3,000 / 2)"
+     ],
+     "title": "Condoned Solidary Debt Insolvency Analysis",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "A (P3,000)",
+       "amt": "Condoned by X (A owes X nothing)",
+       "how": "P1,500 (Art. 1219: Condonation does not exempt A from insolvency share)"
+      },
+      {
+       "kind": "line",
+       "label": "B (P3,000)",
+       "amt": "Paid P6,000 to X",
+       "how": "P1,500"
+      },
+      {
+       "kind": "line",
+       "label": "C (P3,000)",
+       "amt": "Insolvent",
+       "how": "P0"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "rfbt-obli02-q077",
+   "topic": "Assignment of Credit - Consent without Reservation of Compensation",
+   "q": "D is indebted to C for P20,000.00 which is due on June 10. C owes D P15,000.00 which is due on June 5. On June 8, C assigned his credit rights to T. D gave his consent to the assignment but did not reserve his right to the compensation.\n\nOn June 10, how much may T collect from D?",
+   "choices": {
+    "A": "P20,000.00.",
+    "B": "Nothing.",
+    "C": "P15,000.00.",
+    "D": "P5,000.00."
+   },
+   "answer": "A",
+   "solution": {
+    "rationale": [
+     "Under Article 1285(1) of the Civil Code: The debtor who has **consented to the assignment of rights** made by a creditor in favor of a third person **cannot set up against the assignee the compensation** which would pertain to him against the assignor, **unless the assignor was notified by the debtor at the time he gave his consent that he reserved his right to the compensation**."
+    ],
+    "layman": "A debtor who consents to an assignment without reserving compensation rights cannot invoke compensation against the assignee.",
+    "steps": [
+     "Since D consented to the assignment without reserving his right to compensation, D waived the compensation of P15,000 against T. Assignee T can collect the full **P20,000.00** from D. (D's remedy is to collect P15,000 directly from C).",
+     "P5,000 applies if D was notified but did NOT consent, or if D consented WITH reservation of compensation."
+    ],
+    "traps": [
+     "Consent WITHOUT reservation = Debtor CANNOT set up compensation against assignee (Assignee collects 100%).",
+     "Consent WITH reservation = Debtor CAN set up compensation against assignee."
+    ],
+    "tips": [
+     "Debtor consented to assignment without reservation -> WAIVES compensation -> Assignee gets 100%."
+    ],
+    "why": {
+     "B": "Setting up compensation against T as if D did not consent or reserved right (P20,000 - P15,000).",
+     "C": "Collecting compensated portion (P15,000).",
+     "D": "Assuming assignment is void (P0)."
+    },
+    "statement": {
+     "cols": [
+      "Debtor Consent Status / Legal Rule (Art. 1285)",
+      "Effect on Compensation",
+      "Collectable by Assignee T"
+     ],
+     "title": "Assignment Consent Compensation Rules",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "D consented WITHOUT reserving right to compensation (Debtor who consents cannot set up compensation against assignee for debts maturing prior to assignment)",
+       "amt": "Compensation WAIVED against T",
+       "how": "Full P20,000.00"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "rfbt-obli02-q078",
+   "topic": "Generic Obligations - Loss by Fortuitous Event",
+   "q": "On May 1, 2023, D executed a written undertaking obliging himself to deliver 100 sacks of rice to C on May 31, 2023. On May 28, 2023, C demanded the delivery of 100 sacks of rice from D but D did not comply. The following day, a fire of undetermined origin destroyed D's warehouse together with about 500 sacks of rice stored therein and from which D intended to get 100 sacks of rice for delivery to C.\n\nWhich of the following statements is correct?",
+   "choices": {
+    "A": "D's obligation to deliver 100 sacks of rice to C is extinguished, the cause of the loss being a fortuitous event.",
+    "B": "D's obligation to deliver 100 sacks of rice to C is not extinguished because he can get 100 sacks of rice from other sources.",
+    "C": "D's obligation to deliver 100 sacks of rice to C is not extinguished because D was in default.",
+    "D": "D's obligation is to pay damages because he was in default."
+   },
+   "answer": "B",
+   "solution": {
+    "rationale": [
+     "Under Article 1263 of the Civil Code: In an obligation to deliver an **indeterminate or generic thing**, the loss or destruction of anything of the same kind **does NOT extinguish the obligation** (*Genus nunquam perit* – Genus never perishes)."
+    ],
+    "layman": "Generic obligations are not extinguished by fortuitous events.",
+    "steps": [
+     "100 sacks of rice is generic. Burning of D's warehouse does not extinguish the debt because rice of that quality can be procured elsewhere.",
+     "Fortuitous event excuses only *determinate* things. Default argument fails because demand on May 28 was premature (due May 31)."
+    ],
+    "traps": [
+     "Always distinguish specific items from generic items! Generic things never perish."
+    ],
+    "tips": [
+     "Generic thing (rice, money, oil) -> Loss by fire DOES NOT EXTINGUISH obligation (*Genus nunquam perit*)."
+    ],
+    "why": {
+     "A": "Generic obligations never perish (*Genus nunquam perit* under Art. 1263).",
+     "C": "Demand on May 28 was premature (due date May 31); D was not in default, but obligation subsists because it is generic.",
+     "D": "No default existed due to premature demand."
+    },
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Options",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "D's obligation is extinguished by fortuitous event.",
+       "amt": "Incorrect",
+       "how": "Generic obligations never perish (*Genus nunquam perit* under Art. 1263)."
+      },
+      {
+       "kind": "line",
+       "label": "D's obligation is not extinguished because he can get 100 sacks of rice from other sources.",
+       "amt": "Correct",
+       "how": "100 sacks of rice is a GENERIC thing. Loss of stock in warehouse does not extinguish generic obligation (*Genus nunquam perit*)."
+      },
+      {
+       "kind": "line",
+       "label": "D's obligation is not extinguished because D was in default.",
+       "amt": "Incorrect",
+       "how": "Demand on May 28 was premature (due date May 31); D was not in default, but obligation subsists because it is generic."
+      },
+      {
+       "kind": "line",
+       "label": "D's obligation is to pay damages because he was in default.",
+       "amt": "Incorrect",
+       "how": "No default existed due to premature demand."
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "rfbt-obli02-q079",
+   "topic": "Loss of Security - Forfeiture of Period",
+   "q": "On June 1, 2023, Demetrio obtained a loan of P100,000.00 from Cornelio. The loan, which is payable on or before June 1, 2024, is secured by a chattel mortgage on Demetrio's brand-new Toyota car with plate number XYZ 123. On February 1, 2024, while Demetrio was opening the trunk of his car at the parking lot of a grocery store to place the groceries he had just purchased, three unidentified men approached him and took his car at gunpoint. He reported the carnapping to the authorities but his car has not been recovered.\n\nIn this case:",
+   "choices": {
+    "A": "Cornelio may demand immediate payment of the loan unless Demetrio gives another security therefor.",
+    "B": "Cornelio may demand payment only on June 1, 2024 because Demetrio has the benefit of the period and the loss of the car was due to force majeure.",
+    "C": "Cornelio may no longer demand payment since the loan was extinguished by reason of the loss of the car due to fortuitous event.",
+    "D": "Cornelio may demand immediate payment even if Demetrio offers another security because the car is determinate and could not be replaced."
+   },
+   "answer": "A",
+   "solution": {
+    "rationale": [
+     "Under Article 1198(3) of the Civil Code: The debtor shall **lose every right to make use of the period** when by a fortuitous event the guaranties or securities after their establishment **disappear**, **UNLESS he immediately gives new ones equally satisfactory**."
+    ],
+    "layman": "Loss of security through fortuitous events accelerates debt maturity unless substitute security is provided.",
+    "steps": [
+     "Carnapping of the mortgaged car is a fortuitous event that destroyed the security. Demetrio forfeits the period, allowing Cornelio to demand immediate loan payment UNLESS Demetrio provides a new replacement security.",
+     "The monetary loan is generic and NOT extinguished by car loss. The debtor can prevent immediate demand by offering substitute security."
+    ],
+    "traps": [
+     "Loss of security by fortuitous event forfeits period UNLESS debtor immediately gives new security!"
+    ],
+    "tips": [
+     "Security lost by fortuitous event = Debtor loses period UNLESS new security furnished."
+    ],
+    "why": {
+     "B": "Violates Art. 1198(3).",
+     "C": "Loan is monetary (generic); loss of mortgage security does NOT extinguish principal monetary debt.",
+     "D": "Debtor has right to avoid acceleration by giving new security under Art. 1198(3)."
+    },
+    "statement": {
+     "cols": [
+      "Option",
+      "Verdict",
+      "Why"
+     ],
+     "title": "Evaluation of Options",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "Cornelio may demand immediate payment of the loan unless Demetrio gives another security therefor.",
+       "amt": "Correct",
+       "how": "Art. 1198(3): Debtor loses right to make use of period when security is lost through fortuitous event, UNLESS he immediately gives a new equally satisfactory one."
+      },
+      {
+       "kind": "line",
+       "label": "Cornelio may demand payment only on June 1, 2024.",
+       "amt": "Incorrect",
+       "how": "Violates Art. 1198(3)."
+      },
+      {
+       "kind": "line",
+       "label": "Cornelio may no longer demand payment since loan was extinguished.",
+       "amt": "Incorrect",
+       "how": "Loan is monetary (generic); loss of mortgage security does NOT extinguish principal monetary debt."
+      },
+      {
+       "kind": "line",
+       "label": "Cornelio may demand immediate payment even if Demetrio offers another security.",
+       "amt": "Incorrect",
+       "how": "Debtor has right to avoid acceleration by giving new security under Art. 1198(3)."
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "rfbt-obli02-q080",
+   "topic": "Transmissibility of Rights - Intuitu Personae vs Transmissible",
+   "q": "The estate of X who died recently, shows, among other documents/contracts, the following:\n\nThe rights of X that will be transmitted to his heirs are those that arose from document/contract numbers:",
+   "statements": [
+    "I. A certificate from Harvard University granting a scholarship to X. X was subjected to exhaustive examinations and interviews before he was granted the scholarship. He was supposed to start studying at Harvard in 3 months' time.",
+    "II. Articles of partnership of XYZ Enterprise showing X as a general partner.",
+    "III. A stock certificate of DEF Corporation showing X as the owner of 5,000 shares of stock.",
+    "IV. A promissory note amounting to P100,000.00 executed by M in favor of X. The note is due after 90 days."
+   ],
+   "choices": {
+    "A": "I and II.",
+    "B": "II and III.",
+    "C": "III and IV.",
+    "D": "I and IV."
+   },
+   "answer": "C",
+   "solution": {
+    "rationale": [
+     "Under Article 1178 and 1311 of the Civil Code, rights are transmissible to heirs **EXCEPT** when they are strictly personal by nature (*intuitu personae*), prohibited by law, or barred by stipulation.",
+     "* **Intuitu personae (Non-transmissible):** Personal scholarship (Item I) and partnership membership (Item II - death dissolves partnership under Art. 1830).",
+     "* **Property/Credit Rights (Transmissible):** Corporate shares (Item III) and promissory notes/credits (Item IV)."
+    ],
+    "layman": "Property rights and monetary receivables pass to heirs, whereas purely personal obligations do not.",
+    "steps": [
+     "Items III (shares of stock) and IV (promissory note credit) are property rights that transmit to X's legal heirs upon death.",
+     "Scholarships and partnership contracts are personal and terminate upon death."
+    ],
+    "traps": [
+     "Partnerships and personal qualifications DO NOT pass to heirs; property shares and monetary credits DO."
+    ],
+    "tips": [
+     "Transmissible = Shares of stock, Monetary receivables.",
+     "Non-transmissible = Personal scholarships, Partnership shares, Employment contracts."
+    ],
+    "why": {
+     "A": "Selecting purely personal contracts (Incorrect).",
+     "B": "Including partnership which dissolves on death (Incorrect).",
+     "D": "Including non-transmissible scholarship (Incorrect)."
+    },
+    "statement": {
+     "cols": [
+      "Item",
+      "Nature of Contract / Right",
+      "Transmissible to Heirs? (Art. 1178, 1311)"
+     ],
+     "title": "Transmissibility Analysis of Estate Items",
+     "rows": [
+      {
+       "kind": "line",
+       "label": "I. Harvard Scholarship",
+       "amt": "Purely personal (*intuitu personae*) based on personal qualifications",
+       "how": "NO"
+      },
+      {
+       "kind": "line",
+       "label": "II. General Partnership",
+       "amt": "Personal relation; death of partner dissolves partnership (Art. 1830)",
+       "how": "NO"
+      },
+      {
+       "kind": "line",
+       "label": "III. 5,000 Shares of Stock",
+       "amt": "Property right in corporation",
+       "how": "YES"
+      },
+      {
+       "kind": "line",
+       "label": "IV. Promissory Note Receivable",
+       "amt": "Monetary credit right",
+       "how": "YES"
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

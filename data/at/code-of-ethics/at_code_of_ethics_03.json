@@ -1,0 +1,821 @@
+{
+  "title": "AT – Code of Ethics 03",
+  "source": "Code of Ethics for Professional Accountants in the Philippines",
+  "questions": [
+    {
+      "id": "at-coe03-q01",
+      "topic": "Advertising vs. publicity vs. solicitation",
+      "q": "Advertising, as defined in the Code of Ethics, means:",
+      "choices": {
+        "A": "The communication to the public of facts about a professional accountant that are not designed for the deliberate promotion of that professional accountant.",
+        "B": "The approach to a potential client for the purpose of offering professional services.",
+        "C": "The communication to the public of information as to the services or skills provided by professional accountants in public practice with a view to procuring professional business.",
+        "D": "Any of the above."
+      },
+      "answer": "C",
+      "solution": {
+        "rationale": [
+          "Advertising is the communication to the public of information as to the services or skills provided by professional accountants in public practice with a view to procuring professional business.",
+          "Publicity refers to communicating facts about a professional accountant not designed for deliberate promotion (Option A). Solicitation refers to approaching a potential client to offer professional services (Option B)."
+        ],
+        "layman": "Advertising = telling the public what services you offer so they hire you. Publicity = sharing facts without trying to sell. Solicitation = directly pitching a potential client.",
+        "steps": [
+          "Distinguish the three definitions: Publicity (A), Solicitation (B), Advertising (C)."
+        ],
+        "traps": [
+          "Picking \"Any of the above\" (D) by blending all three marketing concepts together."
+        ],
+        "tips": [
+          "Advertising = public + procure business. Publicity = facts, no deliberate promotion. Solicitation = approach a potential client."
+        ],
+        "why": {
+          "A": "Defines publicity, not advertising.",
+          "B": "Defines solicitation, not advertising.",
+          "D": "Only C defines advertising."
+        }
+      }
+    },
+    {
+      "id": "at-coe03-q02",
+      "topic": "Recurring engagements, experts & second opinions",
+      "q": "Which of the following is/are true?\nStatement 1: For a recurring client engagement, a professional accountant shall periodically review whether to continue with the engagement.\nStatement 2: When a professional accountant intends to use the work of an expert, the accountant shall determine whether the use is warranted.\nStatement 3: If an entity seeking a second opinion from a professional accountant will not permit the accountant to communicate with the existing or predecessor accountant, the accountant shall determine whether the accountant may provide the second opinion sought.",
+      "choices": {
+        "A": "Only one statement is correct",
+        "B": "Only two statements are correct",
+        "C": "All statements are correct",
+        "D": "All statements are incorrect"
+      },
+      "answer": "C",
+      "solution": {
+        "rationale": [
+          "All three statements reflect requirements under Part 3 of the Code: periodically reviewing recurring engagements (continuance), determining whether using an expert is warranted, and assessing whether a second opinion may be provided if the entity refuses permission to communicate with the existing/predecessor accountant."
+        ],
+        "layman": "Check in on recurring clients, make sure you actually need an expert before using one, and think twice before giving a second opinion if the client won't let you talk to their current CPA—all three are true.",
+        "steps": [
+          "Statement 1: True.",
+          "Statement 2: True.",
+          "Statement 3: True."
+        ],
+        "traps": [
+          "Assuming Statement 3 requires an automatic refusal without first determining whether the second opinion may be provided."
+        ],
+        "tips": [
+          "Second opinion without permission to talk to existing CPA = determine whether you may provide it."
+        ],
+        "why": {
+          "A": "All three statements are correct.",
+          "B": "All three statements are correct.",
+          "D": "All three statements are correct."
+        }
+      }
+    },
+    {
+      "id": "at-coe03-q03",
+      "topic": "Contingent fees",
+      "q": "The CPA should not undertake an engagement if his fee is to be based upon:",
+      "choices": {
+        "A": "Per diem rates plus expenses",
+        "B": "The findings of a tax authority",
+        "C": "A percentage of audited net income",
+        "D": "The complexity of the service rendered"
+      },
+      "answer": "C",
+      "solution": {
+        "rationale": [
+          "A fee based on a percentage of audited net income is a contingent fee (its amount depends on the outcome or result of the audit). Charging a contingent fee for an audit or assurance engagement creates a significant self-interest threat that cannot be reduced to an acceptable level."
+        ],
+        "layman": "Getting paid a percentage of audited net income gives you a reason to inflate the profit—that's a prohibited **contingent fee**.",
+        "steps": [
+          "Identify which fee basis depends on the outcome of the engagement: percentage of audited net income (C)."
+        ],
+        "traps": [
+          "Confusing normal billing bases (per diem, complexity) or outcomes fixed by a court/tax authority (B) with a prohibited contingent fee."
+        ],
+        "tips": [
+          "Percentage of audited net income = prohibited contingent fee."
+        ],
+        "why": {
+          "A": "Permissible standard billing method.",
+          "B": "Fees determined by a court or other public authority/tax authority are not treated as contingent fees.",
+          "D": "Permissible factor in setting professional fees."
+        }
+      }
+    },
+    {
+      "id": "at-coe03-q04",
+      "topic": "Overdue fees from an assurance client",
+      "q": "A self-interest threat may be created if fees due from an assurance client for professional services remain unpaid for a long time. Hence, professional fees for prior year's engagements must be paid before:",
+      "choices": {
+        "A": "The client engages the services of the professional accountant to audit the current year's financial statements.",
+        "B": "The professional accountant formulates an opinion on the current year's financial statements.",
+        "C": "The audit report on the current year's financial statements is issued.",
+        "D": "The commencement of the current year's audit engagement."
+      },
+      "answer": "C",
+      "solution": {
+        "rationale": [
+          "To reduce the self-interest threat created by overdue fees to an acceptably low level, fees for prior year's professional services must generally be paid before the audit report for the following period is issued."
+        ],
+        "layman": "Collect last year's unpaid fees before you release this year's audit report.",
+        "steps": [
+          "Recall the exact cutoff point for overdue fees under the Code: before the issuance of the current year's audit report."
+        ],
+        "traps": [
+          "Thinking overdue fees must be paid before accepting (A) or starting (D) the current year's audit."
+        ],
+        "tips": [
+          "Overdue fees deadline = BEFORE the current year's audit report is issued."
+        ],
+        "why": {
+          "A": "Too early; the cutoff is report issuance.",
+          "B": "Formulating the opinion is not the Code's cutoff date.",
+          "D": "Too early; fieldwork may commence while payment is pending."
+        }
+      }
+    },
+    {
+      "id": "at-coe03-q05",
+      "topic": "Activities incompatible with public practice",
+      "q": "Which statement is incorrect regarding activities incompatible with the practice of public accountancy?",
+      "choices": {
+        "A": "A professional accountant in public practice should not concurrently engage in any business, occupation or activity which impairs or might impair integrity, objectivity or independence, or the good reputation of the profession.",
+        "B": "A professional accountant in public practice should not concurrently engage in any business, occupation or activity which would be incompatible with the rendering of professional services.",
+        "C": "The rendering of two or more types of professional services concurrently does by itself impair integrity, objectivity or independence.",
+        "D": "The simultaneous engagement in another business, occupation or activity unrelated to professional services which has the effect of not allowing the professional accountant in public practice properly to conduct a professional practice in accordance with the fundamental ethical principles of the accountancy profession should be regarded as inconsistent with the practice of public accountancy."
+      },
+      "answer": "C",
+      "solution": {
+        "rationale": [
+          "Rendering two or more types of professional services concurrently does **not** by itself impair integrity, objectivity, or independence. It is permitted as long as appropriate safeguards are in place (and no prohibited service rules are violated)."
+        ],
+        "layman": "Offering more than one service (like audit + tax) doesn't automatically ruin your independence—as long as you apply the right safeguards.",
+        "steps": [
+          "Spot the false absolute in Option C (\"does by itself impair\")."
+        ],
+        "traps": [
+          "Missing the missing word \"not\" in Option C."
+        ],
+        "tips": [
+          "Concurrent professional services ≠ automatic impairment."
+        ],
+        "why": {
+          "A": "True statement.",
+          "B": "True statement.",
+          "D": "True statement."
+        }
+      }
+    },
+    {
+      "id": "at-coe03-q06",
+      "topic": "Independence in auditing",
+      "q": "Independence in auditing means:",
+      "choices": {
+        "A": "Taking an unbiased viewpoint.",
+        "B": "Being an advocate of the assurance client.",
+        "C": "Not having a loan to or from an assurance client.",
+        "D": "Not having any financial or economic relationship with the client."
+      },
+      "answer": "A",
+      "solution": {
+        "rationale": [
+          "Independence comprises independence of mind and independence in appearance, both centered on acting with integrity, objectivity (an unbiased viewpoint), and professional skepticism."
+        ],
+        "layman": "At its core, independence means staying **unbiased**—both in your own head and to outside observers.",
+        "steps": [
+          "Distinguish the core concept of independence (taking an unbiased viewpoint) from specific rules/prohibitions (no loans, no financial interests)."
+        ],
+        "traps": [
+          "Picking specific safeguards (C or D) instead of the core definition (A)."
+        ],
+        "tips": [
+          "Independence = unbiased viewpoint (in mind + in appearance)."
+        ],
+        "why": {
+          "B": "Being an advocate creates an advocacy threat that impairs independence.",
+          "C": "A specific prohibition/safeguard, not the overall definition of independence.",
+          "D": "Overbroad; the auditor has an economic relationship via audit fees."
+        }
+      }
+    },
+    {
+      "id": "at-coe03-q07",
+      "topic": "Purpose of independence in appearance",
+      "q": "A CPA, while performing an audit, strives to achieve independence in appearance in order to:",
+      "choices": {
+        "A": "Reduce risk and liability.",
+        "B": "Comply with the generally accepted standards of field work.",
+        "C": "Become independent in mind.",
+        "D": "Maintain public confidence in the profession."
+      },
+      "answer": "D",
+      "solution": {
+        "rationale": [
+          "Independence in appearance is avoiding facts and circumstances so significant that a reasonable and informed third party would likely conclude the auditor's integrity, objectivity, or skepticism has been compromised. Its main purpose is to maintain public confidence in the auditor's work and the profession."
+        ],
+        "layman": "You avoid even *looking* biased so the public continues to trust the profession.",
+        "steps": [
+          "Link \"in appearance\" (how outsiders see it) directly to \"public confidence\"."
+        ],
+        "traps": [
+          "Confusing independence in appearance with independence in mind (C)."
+        ],
+        "tips": [
+          "Independence in appearance → Maintain public confidence."
+        ],
+        "why": {
+          "A": "Not the primary purpose of independence in appearance.",
+          "B": "Unrelated to the specific standards of fieldwork.",
+          "C": "You can be independent in mind without appearing so, and vice versa."
+        }
+      }
+    },
+    {
+      "id": "at-coe03-q08",
+      "topic": "Circumstances least likely to impair independence",
+      "q": "Which of the following will least likely impair independence?",
+      "choices": {
+        "A": "An immediate family member of a member of the assurance team is a director, an officer or an employee of the assurance client in a position to exert direct and significant influence over the subject matter of the assurance engagement.",
+        "B": "A partner or employee of the firm or a network firm serves as Company Secretary for an audit client, the duties and functions undertaken are limited to those of a routine and formal administrative nature such as the preparation of minutes and maintenance of statutory returns.",
+        "C": "A member of the assurance team participates in the assurance engagement while knowing, or having reason to believe, that he or she is to, or may, join the assurance client some time in the future.",
+        "D": "A partner or employee of the firm serves as an officer or as a director on the board of an assurance client."
+      },
+      "answer": "B",
+      "solution": {
+        "rationale": [
+          "Routine and formal administrative duties as Company Secretary (e.g., preparing minutes and maintaining statutory returns) do not directly or significantly influence the subject matter of the assurance engagement, so they are least likely to impair independence."
+        ],
+        "layman": "Taking meeting minutes and filing routine paperwork doesn't give you power over the financial statements—so it's least likely to impair independence.",
+        "steps": [
+          "Eliminate clear impairments: A (immediate family as key officer → familiarity), C (joining the client → self-interest), D (serving as officer/director → self-interest/management role)."
+        ],
+        "traps": [
+          "Assuming any \"Company Secretary\" title automatically impairs independence."
+        ],
+        "tips": [
+          "Routine/administrative Company Secretary duties = least likely to impair."
+        ],
+        "why": {
+          "A": "Creates a significant familiarity threat.",
+          "C": "Creates a significant self-interest threat.",
+          "D": "Creates severe self-interest/self-review threats (management role)."
+        }
+      }
+    },
+    {
+      "id": "at-coe03-q09",
+      "topic": "Engagement period",
+      "q": "Which of the following is incorrect in relation to the engagement period?",
+      "choices": {
+        "A": "Commencement of the engagement starts when the assurance team begins to perform assurance services.",
+        "B": "Culmination of a non-recurring engagement is when the assurance report is issued.",
+        "C": "Culmination of recurring engagement is the later of the date of notification by either party that the professional relationship has terminated or the issuance of the final assurance report.",
+        "D": "Culmination of recurring engagement is the earlier of the date of notification by either party that the professional relationship has terminated or the issuance of the final assurance report."
+      },
+      "answer": "D",
+      "solution": {
+        "rationale": [
+          "For a recurring engagement, the engagement period ends at the **later** (not the earlier) of the date either party notifies that the professional relationship has terminated or the date the final assurance report is issued."
+        ],
+        "layman": "A recurring audit relationship doesn't end until the **later** of: firing/resigning notice, or issuing the final report.",
+        "steps": [
+          "Compare C (\"later\") vs. D (\"earlier\").",
+          "Select D as the incorrect statement."
+        ],
+        "traps": [
+          "Skimming \"earlier\" vs. \"later\"."
+        ],
+        "tips": [
+          "Recurring engagement ends on the **later** date."
+        ],
+        "why": {
+          "A": "Correct definition of commencement.",
+          "B": "Correct definition for non-recurring engagements.",
+          "C": "Correct definition for recurring engagements."
+        }
+      }
+    },
+    {
+      "id": "at-coe03-q10",
+      "topic": "Emergency bookkeeping services for audit clients",
+      "q": "The provision of accounting and bookkeeping services to audit clients in emergency or other unusual situations, when it is impractical for the audit client to make other arrangements, would not be considered to pose an unacceptable threat to independence provided:\nI. The firm, or network firm, does not assume any managerial role or make any managerial decisions.\nII. The audit client accepts responsibility for the results of the work.\nIII. Personnel providing the services are not members of the assurance team.",
+      "choices": {
+        "A": "I and II",
+        "B": "II and III",
+        "C": "I and III",
+        "D": "I, II, and III"
+      },
+      "answer": "D",
+      "solution": {
+        "rationale": [
+          "In emergency or unusual situations where it is impractical for the audit client to make other arrangements, providing bookkeeping services is allowed if all three safeguards are met: no managerial role/decisions (I), client accepts responsibility (II), and separate personnel who are not on the assurance team perform the work (III)."
+        ],
+        "layman": "All three guardrails must be in place before an audit firm can help out with emergency bookkeeping.",
+        "steps": [
+          "Verify all three conditions (I, II, III) are required."
+        ],
+        "traps": [
+          "Dropping any one of the three conditions."
+        ],
+        "tips": [
+          "Emergency bookkeeping: No management role + Client accepts responsibility + Separate team."
+        ],
+        "why": {
+          "A": "Misses III (separate personnel).",
+          "B": "Misses I (no managerial role).",
+          "C": "Misses II (client responsibility)."
+        }
+      }
+    },
+    {
+      "id": "at-coe03-q11",
+      "topic": "Documentation of threats & safeguards",
+      "q": "When threats to compliance with fundamental principles that are not clearly insignificant are identified, the following are appropriate, except:",
+      "choices": {
+        "A": "Professional judgment is used to determine the appropriate safeguards to eliminate threats to compliance with fundamental principles or to reduce them to an acceptable level.",
+        "B": "In situations when no safeguards are available to reduce the threat to an acceptable level, the only possible actions are to eliminate the activities or interest creating the threat, or to refuse to accept or continue the assurance engagement.",
+        "C": "When the firm decides to accept or continue the assurance engagement, the decision need not be documented provided the threats identified were eliminated.",
+        "D": "The evaluation of the significance of any threats to compliance with fundamental principles and the safeguards necessary to reduce any threats to an acceptable level, takes into account the public interest."
+      },
+      "answer": "C",
+      "solution": {
+        "rationale": [
+          "Even when identified threats are eliminated or reduced to an acceptable level, the firm's decision to accept or continue the engagement **must be documented** (including the nature of the threat and safeguards applied)."
+        ],
+        "layman": "If it's not documented, it didn't happen—you still have to document your decision even after fixing or eliminating the threat.",
+        "steps": [
+          "Spot the false exception in Option C (\"need not be documented\")."
+        ],
+        "traps": [
+          "Assuming documentation is only required if a threat remains unresolved."
+        ],
+        "tips": [
+          "Always document significant threats, safeguards, and acceptance/continuance decisions."
+        ],
+        "why": {
+          "A": "Appropriate requirement.",
+          "B": "Appropriate requirement.",
+          "D": "Appropriate requirement."
+        }
+      }
+    },
+    {
+      "id": "at-coe03-q12",
+      "topic": "Threats to independence – insignificant gifts",
+      "q": "Which of the following is least likely to create a threat to independence?",
+      "choices": {
+        "A": "The fees generated by the assurance client represent a large proportion of the revenue of an individual partner.",
+        "B": "The firm charges a contingent fee to an assurance client.",
+        "C": "Accepting gifts or hospitality, the value of which is clearly insignificant, from an assurance client.",
+        "D": "When litigation takes place, or appears likely, between the firm or a member of the assurance team and the assurance client."
+      },
+      "answer": "C",
+      "solution": {
+        "rationale": [
+          "Accepting gifts or hospitality whose value is clearly insignificant (trivial and inconsequential) is not prohibited by the Code and is least likely to create a threat to independence."
+        ],
+        "layman": "A cheap, trivial gift won't wreck your independence—unlike fee dependence, contingent fees, or lawsuits.",
+        "steps": [
+          "Eliminate major threats: A (fee dependence), B (contingent fee), D (litigation)."
+        ],
+        "traps": [
+          "None—classic comparison."
+        ],
+        "tips": [
+          "Clearly insignificant gifts = least likely to impair independence."
+        ],
+        "why": {
+          "A": "Creates a significant self-interest threat.",
+          "B": "Creates a significant self-interest threat.",
+          "D": "Creates significant self-interest and intimidation threats."
+        }
+      }
+    },
+    {
+      "id": "at-coe03-q13",
+      "topic": "Partner rotation when client becomes listed/PIE",
+      "q": "When an audit client becomes a listed entity, the length of time the lead engagement partner has served the audit client in that capacity should be considered in determining when the partner should be rotated. However, the partner may continue to serve as the lead engagement partner, before rotating off the engagement, for:",
+      "choices": {
+        "A": "One additional year",
+        "B": "Two additional years",
+        "C": "Three additional years",
+        "D": "Five additional years"
+      },
+      "answer": "B",
+      "solution": {
+        "rationale": [
+          "If an individual has served as a key audit partner for six or more cumulative years when an audit client becomes a public interest entity (listed entity), that individual may continue to serve in that capacity—with the concurrence of those charged with governance—for a maximum of **two additional years** before rotating off."
+        ],
+        "layman": "When a private client goes public, a veteran lead partner gets a grace period of up to **2 more years** (with TCWG approval) before having to rotate off.",
+        "steps": [
+          "Recall the transition exception under long association rules: maximum of 2 additional years."
+        ],
+        "traps": [
+          "Mixing up the cooling-off period (e.g., 5 years for engagement partner) with the 2-year transition extension."
+        ],
+        "tips": [
+          "Client becomes listed (PIE) → max **2 additional years** before rotating off."
+        ],
+        "why": {
+          "A": "Incorrect—maximum is two additional years.",
+          "C": "Incorrect—maximum is two additional years.",
+          "D": "Confuses transition period with the cooling-off period."
+        }
+      }
+    },
+    {
+      "id": "at-coe03-q14",
+      "topic": "Direct financial interest in an audit client",
+      "q": "If a firm, or a network firm, has a direct financial interest in an audit client of the firm, the self-interest threat created would be so significant and no safeguard could reduce the threat to an acceptable level. The action appropriate to permit the firm to perform the engagement would be to:\nI. Dispose of the financial interest.\nII. Dispose of a sufficient amount of it so that the remaining interest is no longer material.",
+      "choices": {
+        "A": "I only",
+        "B": "II only",
+        "C": "Either I or II",
+        "D": "Neither I nor II"
+      },
+      "answer": "A",
+      "solution": {
+        "rationale": [
+          "A **direct** financial interest impairs independence regardless of materiality. Therefore, merely reducing it to an immaterial amount (II) is insufficient; the entire direct financial interest must be disposed of (I)."
+        ],
+        "layman": "With a *direct* financial interest, even $1 ruins independence—you have to sell **all** of it, not just most of it.",
+        "steps": [
+          "Direct financial interest → materiality does NOT matter.",
+          "Must dispose of the entire interest (I only)."
+        ],
+        "traps": [
+          "Confusing the rule for *indirect* financial interests (dispose enough to be immaterial) with *direct* financial interests (dispose of ALL)."
+        ],
+        "tips": [
+          "Direct interest = dispose ALL. Indirect interest = dispose until immaterial."
+        ],
+        "why": {
+          "B": "Only applies to indirect financial interests, not direct ones.",
+          "C": "II is insufficient for a direct financial interest.",
+          "D": "I is the correct required action."
+        }
+      }
+    },
+    {
+      "id": "at-coe03-q15",
+      "topic": "Part 4A – audit vs. review & related entities",
+      "q": "Which of the following statements is/are true?\nStatement 1: In Part 4A, the term audit applies equally to review.\nStatement 2: Regardless of whether an audit client is a listed entity or not, the audit client includes its related entities.",
+      "choices": {
+        "A": "Statement 1 is correct",
+        "B": "Statement 2 is correct",
+        "C": "Both statements are correct",
+        "D": "Both statements are incorrect"
+      },
+      "answer": "A",
+      "solution": {
+        "rationale": [
+          "Statement 1 is true: Part 4A applies equally to audit and review engagements.",
+          "Statement 2 is false: For a **listed entity**, the audit client always includes all related entities. For a **non-listed entity**, the audit client includes only those related entities over which the client has direct or indirect control."
+        ],
+        "layman": "In Part 4A, \"audit\" also covers \"review.\" For related entities, *all* related entities count if the client is listed—only *controlled* ones count if it's private.",
+        "steps": [
+          "Statement 1: True.",
+          "Statement 2: False (fails to distinguish listed vs. non-listed related entities)."
+        ],
+        "traps": [
+          "Overlooking the listed vs. non-listed distinction for related entities."
+        ],
+        "tips": [
+          "Listed = ALL related entities. Non-listed = only CONTROLLED related entities."
+        ],
+        "why": {
+          "B": "Statement 2 is false.",
+          "C": "Statement 2 is false.",
+          "D": "Statement 1 is true."
+        }
+      }
+    },
+    {
+      "id": "at-coe03-q16",
+      "topic": "Communicating with those charged with governance",
+      "q": "Which of the following is/are correct?\nStatement 1: When communicating with those charged with governance in accordance with the Code, a professional accountant shall determine the appropriate individual(s) within the employing organization's governance structure with whom to communicate.\nStatement 2: If the accountant communicates with a subgroup of those charged with governance, the accountant shall be satisfied that communication with a subgroup of those charged with governance adequately informs all those charged with governance.\nStatement 3: If a professional accountant communicates with individuals who have management responsibilities as well as governance responsibilities, the accountant shall be satisfied that communication with those individuals adequately informs all of those in a governance role with whom the accountant would otherwise communicate.",
+      "choices": {
+        "A": "Only one statement is correct",
+        "B": "Only two statements are correct",
+        "C": "All statements are correct",
+        "D": "All statements are incorrect"
+      },
+      "answer": "B",
+      "solution": {
+        "rationale": [
+          "Statements 1 and 3 are correct. Statement 2 is incorrect because under Part 2 of the Code, when communicating with a subgroup of those charged with governance, the accountant shall **determine whether communication with all of those charged with governance is also necessary** so that they are adequately informed (not simply be satisfied that subgroup communication suffices)."
+        ],
+        "layman": "Two out of three are right. Talking to a *subgroup* means you have to check whether you also need to notify the full board.",
+        "steps": [
+          "Statement 1: True.",
+          "Statement 2: False (exact Code wording requires determining whether communication with *all* TCWG is also necessary).",
+          "Statement 3: True."
+        ],
+        "traps": [
+          "Assuming Statements 2 and 3 use identical wording."
+        ],
+        "tips": [
+          "Subgroup of TCWG → determine if communicating with ALL TCWG is also necessary."
+        ],
+        "why": {
+          "A": "Both Statements 1 and 3 are correct.",
+          "C": "Statement 2 is incorrect.",
+          "D": "Statements 1 and 3 are correct."
+        }
+      }
+    },
+    {
+      "id": "at-coe03-q17",
+      "topic": "Supervision & professional competence",
+      "q": "A CPA firm was engaged to provide tax advisory services to a client involving a complex international tax arrangement. The engagement partner assigned the engagement to a newly hired associate who had limited experience in international taxation. Although the associate informed the partner of his lack of expertise, the partner instructed him to proceed without additional training or consultation because the deadline was approaching. Which of the following best describes the ethical issue arising from the partner's decision?",
+      "choices": {
+        "A": "The partner violates the principle of professional behavior because the firm accepted an engagement beyond its professional capacity.",
+        "B": "The partner violates the principle of professional competence and due care because appropriate training, supervision, and consultation were not provided.",
+        "C": "The partner violates the principle of integrity because the associate was instructed to perform work despite his limited experience.",
+        "D": "The partner violates the principle of confidentiality because the client was not informed about the associate's lack of expertise."
+      },
+      "answer": "B",
+      "solution": {
+        "rationale": [
+          "Under Section 113 (Professional Competence and Due Care), professional accountants must maintain required knowledge and skill and act diligently. Assigning a complex task to an inexperienced associate without training, supervision, or consultation—even under a tight deadline—violates competence and due care."
+        ],
+        "layman": "Throwing a newbie into complex international tax with no help just to beat a deadline breaches **professional competence and due care**.",
+        "steps": [
+          "Identify failure: no training, supervision, or consultation provided.",
+          "Match to Professional Competence and Due Care."
+        ],
+        "traps": [
+          "Letting the approaching deadline excuse skipping supervision."
+        ],
+        "tips": [
+          "Tight deadlines never justify sacrificing competence and due care."
+        ],
+        "why": {
+          "A": "Does not specifically address the lack of training/supervision.",
+          "C": "No dishonesty or deception is involved.",
+          "D": "No unauthorized disclosure of confidential information occurred."
+        }
+      }
+    },
+    {
+      "id": "at-coe03-q18",
+      "topic": "Contingent fee in non-assurance services",
+      "q": "A CPA firm agreed to provide consulting services to a client for a fee that would be payable only if the client successfully obtained a substantial tax refund from the tax authorities. The engagement partner believes that the arrangement is acceptable because the firm will receive compensation only if the desired outcome is achieved. Which of the following best describes the ethical concern?",
+      "choices": {
+        "A": "The arrangement automatically violates the principle of professional competence and due care.",
+        "B": "The arrangement is permissible because contingent fees are not prohibited for all professional services.",
+        "C": "The arrangement creates a self-interest threat that must be evaluated under the conceptual framework.",
+        "D": "The arrangement creates an advocacy threat that is always unacceptable regardless of the circumstances."
+      },
+      "answer": "C",
+      "solution": {
+        "rationale": [
+          "Under Section 330 (Fees and Other Types of Remuneration), a contingent fee for non-assurance/consulting services does not automatically violate the Code in every case, but it creates a self-interest threat (especially to objectivity) that must be identified, evaluated, and addressed under the conceptual framework."
+        ],
+        "layman": "No-win-no-fee consulting isn't automatically banned, but it creates a **self-interest threat** you have to evaluate and safeguard.",
+        "steps": [
+          "Recognize contingent fee in non-assurance consulting.",
+          "Apply Section 330: evaluate the resulting self-interest threat under the conceptual framework."
+        ],
+        "traps": [
+          "Overreacting with \"automatically violates\" (A) or \"always unacceptable\" (D)."
+        ],
+        "tips": [
+          "Contingent fees in consulting → self-interest threat evaluated under conceptual framework."
+        ],
+        "why": {
+          "A": "Relates to objectivity/self-interest, not competence and due care.",
+          "B": "Fails to address the ethical concern (the threat must still be evaluated).",
+          "D": "Overstates the rule—not always automatically unacceptable for non-assurance services."
+        }
+      }
+    },
+    {
+      "id": "at-coe03-q19",
+      "topic": "Preparing FS for an audit client (Section 600)",
+      "q": "A CPA firm is currently auditing XYZ Corporation. Before the commencement of the audit, the client requests the firm to prepare its financial statements, including determining significant accounting estimates and selecting appropriate accounting policies. The firm's management argues that the service is acceptable because the client will review and approve the financial statements before they are issued. Which of the following best describes the appropriate ethical treatment?",
+      "choices": {
+        "A": "The service is prohibited only when the audit client is a publicly traded entity.",
+        "B": "The service is permissible provided that a different engagement team performs the audit.",
+        "C": "The service is automatically permissible because management will approve the financial statements.",
+        "D": "The firm must evaluate the threats to independence arising from the service, including self-review threats, and determine whether the service is permitted under the applicable requirements."
+      },
+      "answer": "D",
+      "solution": {
+        "rationale": [
+          "Under Section 600 (Provision of Non-Assurance Services to an Audit Client), preparing financial statements and making significant accounting judgments creates self-review threats and risks assuming management responsibilities. Management approval alone does not automatically eliminate threats or permit a prohibited service."
+        ],
+        "layman": "Having the client rubber-stamp your accounting choices doesn't magically fix the independence problem—you still have to evaluate the threats (especially self-review) and check if the service is even allowed.",
+        "steps": [
+          "Identify management responsibility risk + self-review threat.",
+          "Select D: evaluate threats to independence and determine whether permitted."
+        ],
+        "traps": [
+          "Thinking client approval (C) or a separate team (B) automatically clears the service."
+        ],
+        "tips": [
+          "Firms must never assume management responsibilities for an audit client."
+        ],
+        "why": {
+          "A": "Too narrow—management responsibilities are prohibited for all audit clients, not just publicly traded ones.",
+          "B": "A separate team alone does not resolve assuming management responsibilities.",
+          "C": "Management approval alone does not eliminate threats."
+        }
+      }
+    },
+    {
+      "id": "at-coe03-q20",
+      "topic": "Recent service with an assurance client (Section 922)",
+      "q": "A CPA firm was engaged to provide assurance on the effectiveness of an entity's internal control system. Before accepting the engagement, the firm discovered that one of its partners had recently served as the entity's chief financial officer. The partner resigned from the entity six months before the assurance engagement commenced. The firm believes that the partner's previous employment should not affect independence because he is no longer employed by the client. Which of the following is the most appropriate action?",
+      "choices": {
+        "A": "Evaluate the threats to independence arising from the partner's recent service with the assurance client, particularly self-interest, self-review, and familiarity threats.",
+        "B": "Automatically reject the engagement because any previous employment with an assurance client permanently impairs independence.",
+        "C": "Accept the engagement without further evaluation because the partner is no longer employed by the assurance client.",
+        "D": "Accept the engagement provided that the partner does not sign the assurance report."
+      },
+      "answer": "A",
+      "solution": {
+        "rationale": [
+          "Under Section 922 (Recent Service with an Assurance Client), prior employment as an officer/CFO can create self-interest, self-review, and familiarity threats even after resignation. The firm must evaluate their significance based on the former role, time elapsed, and new role on the engagement."
+        ],
+        "layman": "Quitting six months ago doesn't erase the past—you have to evaluate self-interest, self-review, and familiarity threats before moving forward.",
+        "steps": [
+          "Identify recent service as CFO (6 months ago).",
+          "Apply Section 922: evaluate self-interest, self-review, and familiarity threats."
+        ],
+        "traps": [
+          "Assuming resignation immediately eliminates all threats (C) or permanently bans the firm (B)."
+        ],
+        "tips": [
+          "Recent service with client → Self-interest, Self-review, Familiarity threats."
+        ],
+        "why": {
+          "B": "Too absolute—does not permanently bar the firm from all engagements.",
+          "C": "Leaving the client does not automatically remove the threats.",
+          "D": "Simply not signing the report does not address the firm's evaluation duty."
+        }
+      }
+    },
+    {
+      "id": "at-coe03-q21",
+      "topic": "Definition of Assurance team",
+      "q": "Which of the following items is included in the \"Assurance team\"?\nI. Engagement team\nII. All others within the firm who can directly or indirectly influence the outcome of the assurance engagement.\nIII. Network firm",
+      "choices": {
+        "A": "I and II",
+        "B": "I and III",
+        "C": "II and III",
+        "D": "I, II and III"
+      },
+      "answer": "B",
+      "solution": {
+        "rationale": [
+          "The assurance team includes: (a) all members of the engagement team, (b) all others within the firm who can **directly** influence the outcome of the engagement (not indirectly), and (c) all those within a network firm who can directly influence the outcome of the engagement."
+        ],
+        "layman": "Look at the trap word in II: \"or **indirectly**\". The Code only counts people who can **directly** influence the outcome.",
+        "steps": [
+          "I: Included (engagement team).",
+          "II: Excluded as written because it adds \"or indirectly\".",
+          "III: Included per the source answer key (relevant individuals within a network firm who can directly influence the outcome)."
+        ],
+        "traps": [
+          "Missing \"or indirectly\" in Statement II."
+        ],
+        "tips": [
+          "Assurance team = **directly** influence only (not indirectly)."
+        ],
+        "why": {
+          "A": "II includes \"or indirectly\", which is broader than the Code's definition.",
+          "C": "Omits I (engagement team) and includes II.",
+          "D": "Includes II."
+        }
+      }
+    },
+    {
+      "id": "at-coe03-q22",
+      "topic": "Accountant definitions (existing, predecessor, proposed)",
+      "q": "Which of the following statements is incorrect?",
+      "choices": {
+        "A": "A Professional accountant is an individual who is a member of an IFAC member body engaged in public practice.",
+        "B": "An Existing accountant is a professional accountant in public practice currently holding an audit appointment or carrying out accounting, tax, consulting or similar professional services for a client.",
+        "C": "A Predecessor accountant is a professional accountant in public practice who most recently held an audit appointment or carried out accounting, tax, consulting or similar professional services for a client, where there is no existing accountant.",
+        "D": "A Proposed accountant is a professional accountant in public practice who is considering accepting an audit appointment or an engagement to perform accounting, tax, consulting or similar professional services for a prospective client (or in some cases, an existing client)."
+      },
+      "answer": "A",
+      "solution": {
+        "rationale": [
+          "A professional accountant is an individual who is a member of an IFAC member body (such as PICPA) **regardless of the sector** in which they are engaged—not only those engaged in public practice."
+        ],
+        "layman": "A CPA is a \"professional accountant\" in *any* sector, not just public practice.",
+        "steps": [
+          "Spot the overly narrow wording in Option A (\"engaged in public practice\")."
+        ],
+        "traps": [
+          "Confusing \"professional accountant\" with \"professional accountant in public practice\"."
+        ],
+        "tips": [
+          "Existing = current. Predecessor = most recent (no existing). Proposed = considering accepting."
+        ],
+        "why": {
+          "B": "Correct definition of existing accountant.",
+          "C": "Correct definition of predecessor accountant.",
+          "D": "Correct definition of proposed accountant."
+        }
+      }
+    },
+    {
+      "id": "at-coe03-q23",
+      "topic": "Immediate vs. close family members",
+      "q": "The following are classified as close family members, except:",
+      "choices": {
+        "A": "Spouse",
+        "B": "Parent",
+        "C": "Sibling",
+        "D": "Independent children"
+      },
+      "answer": "A",
+      "solution": {
+        "rationale": [
+          "A spouse (or equivalent) or dependent is classified as an **immediate** family member. Parents, siblings, and non-dependent (independent) children are classified as **close** family members."
+        ],
+        "layman": "**Immediate** = spouse + dependents. **Close** = parents, siblings, independent kids.",
+        "steps": [
+          "Separate immediate family (spouse/dependents) from close family (parent, sibling, independent child)."
+        ],
+        "traps": [
+          "Mixing up immediate and close family definitions."
+        ],
+        "tips": [
+          "Spouse & dependents = Immediate. Parents, siblings, non-dependent children = Close."
+        ],
+        "why": {
+          "B": "Classified as a close family member.",
+          "C": "Classified as a close family member.",
+          "D": "Classified as a close family member."
+        }
+      }
+    },
+    {
+      "id": "at-coe03-q24",
+      "topic": "Direct vs. indirect financial interest (intermediaries)",
+      "q": "Which of the following statements is incorrect?",
+      "choices": {
+        "A": "A financial interest is an interest in an equity or other security, debenture, loan or other debt instrument of an entity, including rights and obligations to acquire such an interest and derivatives directly related to such interest.",
+        "B": "A financial interest owned directly by and under the control of an individual or entity (including those managed on a discretionary basis by others) is classified as a direct financial interest.",
+        "C": "A financial interest beneficially owned through a collective investment vehicle, estate, trust, or other intermediary over which the individual or entity has control, or the ability to influence investment decisions, is classified as an indirect financial interest.",
+        "D": "The main distinguishing feature between direct and indirect financial interests is the ability to control or influence investment decisions."
+      },
+      "answer": "C",
+      "solution": {
+        "rationale": [
+          "If an individual or entity holds a financial interest through an intermediary (like a mutual fund, estate, or trust) **and has control or the ability to influence investment decisions**, it is classified as a **direct** financial interest—not an indirect one."
+        ],
+        "layman": "Even if a trust or fund holds it, if *you* control the investment decisions, it's **direct**.",
+        "steps": [
+          "Apply the control test: control/influence over intermediary = direct financial interest."
+        ],
+        "traps": [
+          "Thinking anything inside a trust or fund is automatically indirect."
+        ],
+        "tips": [
+          "Control over intermediary = **direct** financial interest."
+        ],
+        "why": {
+          "A": "Correct definition of financial interest.",
+          "B": "Correct definition of direct financial interest.",
+          "D": "Correct distinguishing feature."
+        }
+      }
+    },
+    {
+      "id": "at-coe03-q25",
+      "topic": "Definition of a network vs. network firm",
+      "q": "Which of the following is included in the definition of the term \"network\"?\nI. A larger structure that is aimed at co-operation; and\nII. A larger structure that is clearly aimed at profit or cost sharing or shares common ownership, control or management, common quality control policies and procedures, common business strategy, the use of a common brand-name, or a significant part of professional resources.\nIII. A firm or entity that belongs to a network.",
+      "choices": {
+        "A": "I and II",
+        "B": "I and III",
+        "C": "II and III",
+        "D": "I, II and III"
+      },
+      "answer": "A",
+      "solution": {
+        "rationale": [
+          "Items I and II define a **network** (a larger structure aimed at cooperation and profit/cost sharing, common ownership, quality control, strategy, brand name, or significant resources). Item III defines a **network firm** (a firm or entity belonging to a network)."
+        ],
+        "layman": "The *network* is the whole structure (I & II); a *network firm* is just one firm inside it (III).",
+        "steps": [
+          "Separate \"network\" (I and II) from \"network firm\" (III)."
+        ],
+        "traps": [
+          "Including III inside the definition of \"network\"."
+        ],
+        "tips": [
+          "Network = larger structure (I + II). Network firm = firm belonging to it (III)."
+        ],
+        "why": {
+          "B": "III defines network firm, not network.",
+          "C": "III defines network firm, not network.",
+          "D": "III defines network firm, not network."
+        }
+      }
+    }
+  ]
+}
