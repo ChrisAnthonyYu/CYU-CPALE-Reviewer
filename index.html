@@ -302,6 +302,14 @@ code{background:var(--code-bg);border:1px solid var(--line);border-radius:6px;pa
 .fill{font-weight:700;padding:0 4px;border-radius:4px}
 .fill.ok{background:var(--okbg);color:var(--ok)}.fill.bad{background:var(--badbg);color:var(--bad)}
 .tp .grow{flex:1}.cp .grow{flex:1;display:flex;flex-direction:column;gap:3px}
+.mermaid-box{margin:12px 0;padding:12px;border:1px solid var(--line);border-radius:12px;background:var(--card);overflow-x:auto;text-align:center}
+.mermaid-box svg{max-width:100%;height:auto}.mermaid-box.done .md-tree{display:none}
+.mm-note{margin-top:6px;font-size:.85rem;color:var(--mute);text-align:left}
+.mdsvg{margin:12px 0;overflow-x:auto;text-align:center}.mdsvg svg{max-width:100%;height:auto}
+.notes a.mdl{color:var(--acc);text-decoration:underline}
+.notes h1,.notes h2,.notes h3,.notes h4,.notes h5{scroll-margin-top:90px}
+.notes img.mdimg{max-width:100%;height:auto}.notes mark.mdhl{background:rgba(255,214,10,.35);color:inherit;padding:0 2px;border-radius:3px}
+.notes .mdtask{font-size:1.1em}
 </style></head>
 <body>
 <header class="topbar">
@@ -473,7 +481,27 @@ document.getElementById('brand').onclick=()=>{
 
 /* ---------- Rich Markdown Parser with Callout Cards & ASCII Diagrams ---------- */
 const esc=s=>String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
-const inl=s=>esc(s).replace(/`([^`]+)`/g,'<code>$1</code>').replace(/\*\*([^*]+)\*\*/g,'<b>$1</b>').replace(/\*([^*]+)\*/g,'<em>$1</em>');
+let MD_BASE='',MD_SLUGS={};
+const mdSrc=u=>/^(https?:|data:image\/)/i.test(u)?u:MD_BASE+u;
+const mdLink=(tx,u)=>{
+  if(u.startsWith('#'))return `<a class="mdl" href="#" data-slug="${u.slice(1).toLowerCase()}">${tx}</a>`;
+  if(/^(https?:|mailto:)/i.test(u))return `<a class="mdl ext" href="${u}" target="_blank" rel="noopener">${tx}</a>`;
+  return tx;
+};
+const inl=s=>esc(s).replace(/`([^`]+)`/g,'<code>$1</code>')
+  .replace(/!\[([^\]]*)\]\(([^)\s]+)\)/g,(m,a,u)=>`<img class="mdimg" alt="${a}" src="${mdSrc(u)}">`)
+  .replace(/\[([^\]]+)\]\(([^)\s]+)\)/g,(m,tx,u)=>mdLink(tx,u))
+  .replace(/\*\*([^*]+)\*\*/g,'<b>$1</b>').replace(/\*([^*]+)\*/g,'<em>$1</em>')
+  .replace(/~~([^~]+)~~/g,'<s>$1</s>').replace(/==([^=]+)==/g,'<mark class="mdhl">$1</mark>');
+const ghSlug=s=>String(s).replace(/[*`]/g,'').toLowerCase().trim().replace(/[^\p{L}\p{N}\s_-]/gu,'').replace(/\s/g,'-');
+function cleanHtml(src){
+  const t=document.createElement('template');t.innerHTML=src;
+  t.content.querySelectorAll('script,iframe,object,embed,link,meta,base,form,style').forEach(n=>n.remove());
+  t.content.querySelectorAll('*').forEach(el=>[...el.attributes].forEach(a=>{
+    const n=a.name.toLowerCase(),v=a.value;
+    if(n.startsWith('on')||((n==='href'||n==='xlink:href'||n==='src')&&/^\s*(javascript|data:text)/i.test(v)))el.removeAttribute(a.name)}));
+  return t.innerHTML;
+}
 
 const CALLOUT_META={
   RULE:{cls:'c-rule',label:'The Codal / Rule'},
@@ -491,12 +519,17 @@ function renderMdBlocks(lines){
   while(i<lines.length){
     const l=lines[i];
     if(l.trim().startsWith('```')){
+      const lang=l.trim().slice(3).trim().toLowerCase().split(/\s+/)[0];
       i++;const buf=[];
       while(i<lines.length&&!lines[i].trim().startsWith('```')){buf.push(lines[i++])}
       i++;
-      o.push(`<pre class="md-tree">${esc(buf.join('\n'))}</pre>`);
+      const code=buf.join('\n');
+      if(lang==='mermaid'){o.push(`<div class="mermaid-box" data-mm="${encodeURIComponent(code)}"><pre class="md-tree">${esc(code)}</pre></div>`);continue}
+      if(lang==='svg'||lang==='html'){o.push(`<div class="mdsvg">${cleanHtml(code)}</div>`);continue}
+      o.push(`<pre class="md-tree">${esc(code)}</pre>`);
       continue;
     }
+    if(/^\s*<svg[\s>]/i.test(l)){const b=[];while(i<lines.length){b.push(lines[i]);if(/<\/svg>/i.test(lines[i++]))break}o.push(`<div class="mdsvg">${cleanHtml(b.join('\n'))}</div>`);continue;}
     if(/^\s*---+\s*$/.test(l)){o.push('<hr>');i++;continue;}
     if(l.trimStart().startsWith('>')){
       const bq=[];
@@ -531,11 +564,12 @@ function renderMdBlocks(lines){
     }
     if(m=l.match(/^(#{1,4})\s+(.*)/)){
       const lvl=Math.min(4,m[1].length+1);
-      o.push(`<h${lvl}>${inl(m[2])}</h${lvl}>`);
+      const sg=ghSlug(m[2]),c=(MD_SLUGS[sg]=(MD_SLUGS[sg]||0)+1);
+      o.push(`<h${lvl} data-slug="${c>1?sg+'-'+(c-1):sg}">${inl(m[2])}</h${lvl}>`);
       i++;continue;
     }
     if(/^\s*[-*]\s+/.test(l)){
-      const li=[];while(i<lines.length&&/^\s*[-*]\s+/.test(lines[i]))li.push('<li>'+inl(lines[i++].replace(/^\s*[-*]\s+/,''))+'</li>');
+      const li=[];while(i<lines.length&&/^\s*[-*]\s+/.test(lines[i]))li.push('<li>'+inl(lines[i++].replace(/^\s*[-*]\s+/,'')).replace(/^\[( |x|X)\]\s+/,(q,c)=>`<span class="mdtask">${c===' '?'\u2610':'\u2611'}</span> `)+'</li>');
       o.push('<ul>'+li.join('')+'</ul>');continue;
     }
     if(/^\s*\d+\.\s+/.test(l)){
@@ -547,7 +581,7 @@ function renderMdBlocks(lines){
   }
   return o.join('');
 }
-const md=t=>renderMdBlocks(String(t||'').replace(/\r\n/g,'\n').split('\n'));
+const md=t=>{MD_SLUGS={};return renderMdBlocks(String(t||'').replace(/\r\n/g,'\n').split('\n'))};
 
 /* ---------- Dynamic Markdown Parser for Recall Games (NO hardcoded decks) ---------- */
 function extractMdSection(text, headingRe){
@@ -962,13 +996,42 @@ async function openSingleNote(d,back){
       }
     }else{
       const x=await get(d.p);
+      MD_BASE='data/'+d.p.split('/').slice(0,-1).map(encodeURIComponent).join('/')+'/';
       nc.innerHTML=`<div class="card"><div class="qa notes" id="nb">${md(x)}<canvas class="ik"></canvas></div></div>`;
       inkLayer(document.getElementById('nb'),document.querySelector('#nb canvas'),'n:'+d.p);
+      enhanceMd(document.getElementById('nb'));
     }
   }catch(e){
     nc.innerHTML='<div class="card">Could not open this file. Check that it exists on GitHub and try again.</div>';
   }
   bindTools(true);
+}
+
+/* ---------- Notes extras: in-note links and Mermaid diagrams ---------- */
+let mermaidP=null,mmN=0;
+function loadMermaid(){return mermaidP||(mermaidP=new Promise((res,rej)=>{const s=document.createElement('script');s.src='vendor/mermaid.min.js';
+  s.onload=()=>window.mermaid?res(window.mermaid):rej(new Error('mermaid missing'));s.onerror=()=>{mermaidP=null;rej(new Error('mermaid load'))};document.head.appendChild(s)}))}
+const cssv=(n,d)=>getComputedStyle(document.documentElement).getPropertyValue(n).trim()||d;
+async function renderMermaids(root){
+  const boxes=[...root.querySelectorAll('.mermaid-box[data-mm]')];if(!boxes.length)return;
+  let mm;
+  try{mm=await loadMermaid()}
+  catch(e){boxes.forEach(b=>b.insertAdjacentHTML('beforeend','<div class="mm-note">The diagram viewer could not load (it needs vendor/mermaid.min.js). Showing the diagram code.</div>'));return}
+  mm.initialize({startOnLoad:false,securityLevel:'strict',theme:'base',flowchart:{htmlLabels:true,curve:'basis'},themeVariables:{
+    background:'transparent',fontFamily:'inherit',primaryColor:cssv('--card','#fff'),primaryTextColor:cssv('--ink','#111'),primaryBorderColor:cssv('--mute','#888'),
+    lineColor:cssv('--mute','#888'),secondaryColor:cssv('--bg','#eee'),tertiaryColor:cssv('--bg','#eee'),textColor:cssv('--ink','#111'),noteBkgColor:cssv('--card','#fff'),noteTextColor:cssv('--ink','#111')}});
+  for(const b of boxes){
+    const id='mm'+(++mmN);
+    try{const {svg}=await mm.render(id,decodeURIComponent(b.dataset.mm));b.innerHTML=svg;b.classList.add('done')}
+    catch(e){b.insertAdjacentHTML('beforeend','<div class="mm-note">Mermaid could not read this diagram. Showing the code.</div>');['d'+id,id].forEach(x=>{const n=document.getElementById(x);if(n&&!b.contains(n))n.remove()})}
+  }
+}
+function enhanceMd(root){
+  if(!root)return;
+  const heads=()=>[...root.querySelectorAll('[data-slug]')].filter(x=>/^H[1-6]$/.test(x.tagName)),flat=v=>v.replace(/-+/g,'-');
+  root.querySelectorAll('a.mdl[data-slug]').forEach(a=>{a.onclick=e=>{e.preventDefault();const s=a.dataset.slug,hs=heads();
+    const t=hs.find(x=>x.dataset.slug===s)||hs.find(x=>flat(x.dataset.slug)===flat(s));if(t)t.scrollIntoView({behavior:'smooth',block:'start'})}});
+  renderMermaids(root);
 }
 
 /* ---------- RECALL SECTION (100% Dynamic from .md files — ZERO hardcoded decks) ---------- */

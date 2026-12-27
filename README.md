@@ -2,7 +2,7 @@
 
 A personal, installable study app for the CPALE (Philippines). It runs in Safari on iPad and iPhone, works offline with silent background pre-caching, and needs no server: it is a static site hosted on GitHub Pages, with all content stored as simple JSON, Markdown and PDF files in this repository.
 
-Last updated: December 19, 2026 (version 1.7.1).
+Last updated: December 19, 2026 (version 1.7.2).
 
 ---
 
@@ -14,6 +14,17 @@ Last updated: December 19, 2026 (version 1.7.1).
 - **Naming scheme (one rule for everything):** the topic folder uses hyphens, and every file in it is `<subject>_<topic words>_<nn>.json` in lowercase with underscores. Example: `data/afar/business-combination/afar_business_combination_03.json`. The set name shown in the app comes from the `title` inside the file, not from the file name.
 - `github_uploader.py` reads this same scheme, so a converted file named `at_code_of_ethics_04.json` lands in `data/at/code-of-ethics/` by itself.
 - Renaming a file or folder later: add the old and new path to `data/renames.json` and your progress follows it (see below).
+
+## What notes can contain (since 1.7.2)
+
+Notes are plain Markdown (`.md`). Supported:
+- Headings, bold, italic, `inline code`, lists, tables, `---` lines, blockquotes and callouts (`> [!RULE]`, `> [!LAYMAN]`, ...)
+- **Links:** `[text](#chapter-1--title)` jumps to that heading inside the note (the anchor is the heading in lowercase with spaces as hyphens and symbols removed, like GitHub). `[text](https://...)` opens in a new tab.
+- **Diagrams:** a fenced block starting with ```` ```mermaid ```` is drawn as a diagram (flowcharts, timelines, mind maps and the other Mermaid types), in the app's light or dark colours. If Mermaid cannot read a diagram, the code is shown with a short message instead.
+- **SVG / HTML pictures:** a ```` ```svg ```` or ```` ```html ```` block, or a raw `<svg>...</svg>` block, is shown as a picture. Scripts, event handlers and `<style>` tags are removed.
+- Images `![alt](https://...)` or `![alt](picture.png)` (a picture placed in the same folder as the note), `==highlight==`, `~~strike~~`, and task lists `- [ ]` / `- [x]`.
+
+Mermaid is bundled in `vendor/mermaid.min.js` (version 11.17.2, about 3.5 MB), so diagrams work offline after you have opened a note with a diagram once online. Keep that file in the repo.
 
 ## Renaming files (since 1.7.1)
 
@@ -61,6 +72,11 @@ Check a new file before uploading: `python3 tools/verify_recall.py <topic>-recal
 Each item has its own progress. Right: it moves up a box and returns after 1, 3, 7, then 14 days. Wrong: it returns in 10 minutes. A round picks due items first, then new ones. Mastered means box 3 or higher. "Reset mastery for this topic" clears one topic. Mastery is part of `progress.json` backups and sync.
 
 ## Changelog
+
+**1.7.2 (December 26, 2026)**
+- Notes now draw `mermaid` diagrams and inline SVG/HTML pictures instead of showing their code.
+- Links in notes work: `#anchor` links jump to the heading, web links open in a new tab. Added images, highlight, strike-through and task lists.
+- Added `vendor/mermaid.min.js`. Service worker cache `cpale-v10`.
 
 **1.7.1 (December 19, 2026)**
 - All quiz files and folders renamed to one scheme (hyphen folders, underscore file names). `data/renames.json` makes the app carry your progress over to the new names.
