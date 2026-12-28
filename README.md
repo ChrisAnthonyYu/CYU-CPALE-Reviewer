@@ -2,7 +2,7 @@
 
 A personal, installable study app for the CPALE (Philippines). It runs in Safari on iPad and iPhone, works offline with silent background pre-caching, and needs no server: it is a static site hosted on GitHub Pages, with all content stored as simple JSON, Markdown and PDF files in this repository.
 
-Last updated: December 19, 2026 (version 1.7.2).
+Last updated: December 19, 2026 (version 1.8).
 
 ---
 
@@ -14,6 +14,19 @@ Last updated: December 19, 2026 (version 1.7.2).
 - **Naming scheme (one rule for everything):** the topic folder uses hyphens, and every file in it is `<subject>_<topic words>_<nn>.json` in lowercase with underscores. Example: `data/afar/business-combination/afar_business_combination_03.json`. The set name shown in the app comes from the `title` inside the file, not from the file name.
 - `github_uploader.py` reads this same scheme, so a converted file named `at_code_of_ethics_04.json` lands in `data/at/code-of-ethics/` by itself.
 - Renaming a file or folder later: add the old and new path to `data/renames.json` and your progress follows it (see below).
+
+## Reading and annotating notes (since 1.8)
+
+When you open a note, a bar stays at the top while you scroll:
+- **← Back to Notes** returns to the list (the Quiz screen has **← Save & Back**, and the Recall games have **← Back**).
+- **☰ Contents** lists every heading in the note. Tap one to jump there, or type in the filter box to find a section.
+- **‹ ›** jump to the previous or next section. **↑** goes to the top.
+- The middle of the bar shows the section you are in, and the percentage shows how far through the note you are. For PDFs it shows the page number, and you can type a page to jump to it.
+- **Resume:** the app remembers the section (and the spot inside it) where you stopped, for each note. Open the note again and it scrolls back there, with a small "Resumed at ..." message and a **Start from top** option.
+
+**Annotations** (pen, highlighter, eraser, shapes) work on notes of any length. Long notes are drawn in small pieces so that iPad Safari can handle them. Marks and reading positions are saved in the browser right away and are included in the progress file (`ink` and `notepos`), so **Back up progress** and sync carry them.
+- Marks are placed by position on the page, not attached to the words. If you edit the text of a note, the marks stay where they were.
+- If the device runs out of storage, the app shows a warning. Back up when you see it.
 
 ## What notes can contain (since 1.7.2)
 
@@ -72,6 +85,13 @@ Check a new file before uploading: `python3 tools/verify_recall.py <topic>-recal
 Each item has its own progress. Right: it moves up a box and returns after 1, 3, 7, then 14 days. Wrong: it returns in 10 minutes. A round picks due items first, then new ones. Mastered means box 3 or higher. "Reset mastery for this topic" clears one topic. Mastery is part of `progress.json` backups and sync.
 
 ## Changelog
+
+**1.8 (December 26, 2026)**
+- **Fixed: no annotation on long notes.** Each note used one giant drawing canvas, which iPad Safari refuses above a certain size. Drawing now uses small tiles that only exist near the screen, which also saves memory on long PDFs.
+- **Note viewer bar:** Back, Contents, previous/next section, progress %, current section name, jump to top; page box for PDFs. The bar stays visible while scrolling.
+- **Resume:** each note reopens where you stopped. Positions are saved in the progress file.
+- Clear back buttons in Quiz (← Save & Back) and the Recall games (← Back).
+- Storage-full warning. Progress file version 1.8. Service worker cache `cpale-v11`.
 
 **1.7.2 (December 26, 2026)**
 - Notes now draw `mermaid` diagrams and inline SVG/HTML pictures instead of showing their code.
