@@ -398,6 +398,8 @@ const slugify=s=>String(s||'').toLowerCase().trim().replace(/[^a-z0-9]+/g,'-').r
 const ACRONYMS={ppe:'PPE',hoba:'HOBA',pfrs:'PFRS',pas:'PAS',ifrs:'IFRS',ias:'IAS',vat:'VAT',cgt:'CGT',fwt:'FWT',dst:'DST',opt:'OPT',bir:'BIR',sec:'SEC',bsp:'BSP',aml:'AML',amla:'AMLA',pdic:'PDIC',ip:'IP',frcp:'FRCP',obl:'Obligations',far:'FAR',afar:'AFAR',mas:'MAS',at:'AT',tax:'TAX',rfbt:'RFBT',sme:'SME',smes:'SMEs',oci:'OCI',eps:'EPS',nrv:'NRV',lcm:'LCM',cogs:'COGS',ar:'AR',ap:'AP',nr:'NR',np:'NP',jv:'JV',bo:'BO',ho:'HO'};
 const prettyTopicName=slug=>slug.split(/[-_\s]+/).filter(Boolean).map(w=>{const lw=w.toLowerCase();return ACRONYMS[lw]||(w.charAt(0).toUpperCase()+w.slice(1))}).join(' ');
 const prettyG=s=>s.split('/').map(x=>prettyTopicName(x)).join(' › ');
+// "Capital Gains_final.pdf" -> "Capital Gains"; keeps your own capital letters
+const noteTitle=name=>{let s=String(name).split('/').pop().replace(/\.(md|pdf)$/i,'');s=s.replace(/[\s_-]*\(?final\)?$/i,'').replace(/_+/g,' ').replace(/\s+/g,' ').trim();return /[A-Z]/.test(s)?s:prettyTopicName(s)};
 
 async function syncCatalogFolders(){
   const paths=await treePaths();
@@ -902,6 +904,9 @@ async function discoverAllNotes(){
         const topicFolder=parts[2];
         const fname=parts[parts.length-1];
         list.push({p,subId,topicId:slugify(topicFolder),topicName:prettyTopicName(topicFolder),name:fname});
+      }else if(parts.length===3){
+        const label=noteTitle(parts[2]);
+        list.push({p,subId:parts[1].toLowerCase(),topicId:slugify(label),topicName:label,topicLabel:label,folder:label,name:parts[2]});
       }
     }
   });
@@ -963,10 +968,10 @@ async function notesHub(){
     m.innerHTML=`<div class="card">
       <span class="badge">${t.subId.toUpperCase()}</span>
       <h2 style="margin:8px 0 4px">${fx(t.topicName)}</h2>
-      <div class="mute">${t.files.length} file${t.files.length===1?'':'s'} in <code>data/notes/${t.subId}/${t.topicId}/</code></div>
+      <div class="mute">${t.files.length} file${t.files.length===1?'':'s'} in <code>data/${[...new Set(t.files.map(f=>f.p.split('/').slice(0,-1).join('/')))].join(', ')}/</code></div>
     </div>
     <div class="note-grid">${t.files.map((d,idx)=>{
-      const isPdf=/\.pdf$/i.test(d.name),cleanTitle=prettyTopicName(d.name.replace(/\.(md|pdf)$/i,''));
+      const isPdf=/\.pdf$/i.test(d.name),cleanTitle=noteTitle(d.name);
       const inkKeys=Object.keys(INK).filter(k=>k===('n:'+d.p)||k.startsWith('n:'+d.p+'#'));
       return`<div class="note-card">
         <div>
@@ -988,7 +993,7 @@ async function notesHub(){
 async function openSingleNote(d,back){
   if(NAVOFF){NAVOFF();NAVOFF=null}
   app.className='wide';layers=[];padL=[];lastLayer=null;
-  const isPdf=/\.pdf$/i.test(d.name),cleanTitle=prettyTopicName(d.name.replace(/\.(md|pdf)$/i,''));
+  const isPdf=/\.pdf$/i.test(d.name),cleanTitle=noteTitle(d.name);
   app.innerHTML=`<div class="stk"><div class="nbar">${btn('bk-note','← Back to Notes','tab')}${isPdf?'':btn('nv-toc','☰ Contents','tab')}${btn('nv-prev','‹','tab')}${btn('nv-next','›','tab')}<span class="nbar-t" id="nv-title">${fx(cleanTitle)}</span><span class="nbar-p" id="nv-pct"></span>${isPdf?'<input class="nv-in" id="nv-page" type="number" min="1" inputmode="numeric" aria-label="Go to page"><span class="nbar-p" id="nv-of"></span>':''}${btn('nv-top','↑','tab')}</div>${tbHtml('')}</div><div id="nv-tocwrap"></div><div id="nc"><div class="card mute">Loading note…</div></div>`;
   let items=[],ready=false,restoredY=-1,progAt=0,tick=0,lastSave=0;
   const sticky=()=>{const s=document.querySelector('.stk');return s?s.getBoundingClientRect().bottom:120};
@@ -1139,8 +1144,8 @@ async function recallHub(){
   ids.forEach(id=>on('rtab-'+id,()=>{rCur=id;if(rSel&&rCur!=='ALL'&&rSel[0]!==rCur)rSel=null;recallHub()}));
   document.getElementById('rflt').oninput=e=>{rFilt=e.target.value;renderRecallList()};
   const topicMap={};
-  const addT=(subId,folder,file)=>{const k=subId+'::'+slugify(folder);if(!topicMap[k])topicMap[k]={subId,topicId:slugify(folder),topicName:prettyTopicName(folder),files:[]};if(file)topicMap[k].files.push(file)};
-  (await discoverAllNotes()).filter(n=>/\.md$/i.test(n.name)).forEach(n=>addT(n.subId,n.p.split('/')[2],n));
+  const addT=(subId,folder,file,label)=>{const k=subId+'::'+slugify(folder);if(!topicMap[k])topicMap[k]={subId,topicId:slugify(folder),topicName:label||prettyTopicName(folder),files:[]};if(file)topicMap[k].files.push(file)};
+  (await discoverAllNotes()).filter(n=>/\.md$/i.test(n.name)).forEach(n=>addT(n.subId,n.folder||n.p.split('/')[2],n,n.topicLabel));
   (await treePaths()).forEach(p=>{if(/^notes\/[^/]+\/[^/]+\/.*recall[^/]*\.json$/i.test(p)){const q=p.split('/');addT(q[1].toLowerCase(),q[2],null)}});
   const topics=Object.values(topicMap).sort((a,b)=>a.subId.localeCompare(b.subId)||a.topicName.localeCompare(b.topicName));
   function renderRecallList(){

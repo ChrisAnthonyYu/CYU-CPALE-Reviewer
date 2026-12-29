@@ -2,18 +2,31 @@
 
 A personal, installable study app for the CPALE (Philippines). It runs in Safari on iPad and iPhone, works offline with silent background pre-caching, and needs no server: it is a static site hosted on GitHub Pages, with all content stored as simple JSON, Markdown and PDF files in this repository.
 
-Last updated: December 19, 2026 (version 1.8).
+Last updated: December 19, 2026 (version 1.8.1).
 
 ---
 
 ## How content is organised
 
 - **Quizzes:** `data/<subject>/<topic folder>/*.json`. Topics appear automatically from the folders. Subfolders inside a topic become groups.
-- **Notes:** `data/notes/<subject>/<topic folder>/` (`.md` or `.pdf`).
+- **Notes:** `.md` or `.pdf` files in `data/notes/<subject>/<topic folder>/`, or dropped straight into `data/notes/<subject>/` (see below).
 - **Recall:** `data/notes/<subject>/<topic folder>/<topic>-recall.json`, next to the note. One file per topic feeds all three games.
 - **Naming scheme (one rule for everything):** the topic folder uses hyphens, and every file in it is `<subject>_<topic words>_<nn>.json` in lowercase with underscores. Example: `data/afar/business-combination/afar_business_combination_03.json`. The set name shown in the app comes from the `title` inside the file, not from the file name.
 - `github_uploader.py` reads this same scheme, so a converted file named `at_code_of_ethics_04.json` lands in `data/at/code-of-ethics/` by itself.
 - Renaming a file or folder later: add the old and new path to `data/renames.json` and your progress follows it (see below).
+
+## Dropping notes in without folders (since 1.8.1)
+
+A note or PDF placed directly in `data/notes/<subject>/` (for example `data/notes/tax/Capital Gains_final.pdf`) becomes its own topic in the Notes list, named after the file. You do not need to make a folder for it.
+- A trailing "final" is hidden everywhere: `Capital Gains_final.pdf` shows as **Capital Gains**. Your own capital letters are kept, and underscores become spaces.
+- Files with the same title are grouped into one topic. `Fringe Benefit.md` and `Fringe Benefit_final.pdf` show as one topic, **Fringe Benefit**, with two notes.
+- A loose file whose title matches an existing topic folder (for example `Estate Tax.pdf` next to the `estate-tax` folder) joins that topic.
+- Recall files (`*-recall.json`) still need a topic folder.
+- Renaming a file later starts its annotations and reading position again, because they are saved under the file's path.
+
+## PDF notes
+
+PDFs open in the app with the same toolbar as Markdown notes. Pages load as you scroll. Pen, highlighter, eraser and shapes work on every page, and the marks are saved per page in the browser and in the progress file. The top bar shows the page number (type a number to jump to a page) and resumes at the page you left. The PDF reader is bundled in the repo (`pdf.min.js` and `pdf.worker.min.js`, version 3.11.174), so PDFs open offline after the first time. Text in a PDF page cannot be selected or copied.
 
 ## Reading and annotating notes (since 1.8)
 
@@ -85,6 +98,10 @@ Check a new file before uploading: `python3 tools/verify_recall.py <topic>-recal
 Each item has its own progress. Right: it moves up a box and returns after 1, 3, 7, then 14 days. Wrong: it returns in 10 minutes. A round picks due items first, then new ones. Mastered means box 3 or higher. "Reset mastery for this topic" clears one topic. Mastery is part of `progress.json` backups and sync.
 
 ## Changelog
+
+**1.8.1 (December 28, 2026)**
+- Notes and PDFs dropped directly into `data/notes/<subject>/` now appear as topics, named after the file, with a trailing "final" hidden. Same-title files are grouped.
+- The PDF reader is now bundled in the repo (`pdf.min.js`, `pdf.worker.min.js`) instead of loading from the internet. Service worker cache `cpale-v12`.
 
 **1.8 (December 26, 2026)**
 - **Fixed: no annotation on long notes.** Each note used one giant drawing canvas, which iPad Safari refuses above a certain size. Drawing now uses small tiles that only exist near the screen, which also saves memory on long PDFs.
