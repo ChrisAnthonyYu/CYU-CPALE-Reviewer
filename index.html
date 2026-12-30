@@ -503,15 +503,19 @@ function adapt(x){
 
 const gh=()=>{const m=location.hostname.match(/^(.+)\.github\.io$/),r=location.pathname.split('/')[1];return m&&r?{o:m[1],r}:null};
 let treeP;
+const loadLocalManifest=async()=>{
+  try{const r=await fetch('data/manifest.json');if(!r.ok)return[];const j=await r.json();return Array.isArray(j.files)?j.files:[]}catch(e){return[]}
+};
 const treePaths=()=>treeP||(treeP=(async()=>{
-  const g=gh();if(!g)return[];
+  const g=gh();
+  if(!g)return await loadLocalManifest();
   try{const c=JSON.parse(localStorage.getItem('cpale-tree')||'null');if(c&&Date.now()-c.t<12e4)return c.p}catch(e){}
   for(const ref of['main','HEAD']){
     try{const r=await fetch(`https://api.github.com/repos/${g.o}/${g.r}/git/trees/${ref}?recursive=1`);if(!r.ok)continue;
       const j=await r.json(),p=(j.tree||[]).filter(x=>x.type==='blob'&&x.path.startsWith('data/')).map(x=>x.path.slice(5));
       try{localStorage.setItem('cpale-tree',JSON.stringify({t:Date.now(),p}))}catch(e){}return p}catch(e){}}
-  try{const c=JSON.parse(localStorage.getItem('cpale-tree')||'null');if(c)return c.p}catch(e){}
-  return[];
+  try{const c=JSON.parse(localStorage.getItem('cpale-tree')||'null');if(c&&Array.isArray(c.p)&&c.p.length)return c.p}catch(e){}
+  return await loadLocalManifest();
 })());
 
 let precacheStarted=false;
@@ -526,7 +530,7 @@ async function silentPrecacheAll(){
       navigator.serviceWorker.controller.postMessage({type:'PRECACHE_URLS',urls});
     }
     if('caches' in window){
-      const c=await caches.open('cpale-v14');
+      const c=await caches.open('cpale-v15');
       for(const u of urls){
         try{const hit=await c.match(u);if(!hit){const r=await fetch(u);if(r.ok)await c.put(u,r.clone());}}catch(e){}
       }

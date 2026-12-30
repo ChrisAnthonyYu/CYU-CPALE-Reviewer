@@ -16,7 +16,8 @@
      "id": "inventories",
      "name": "Inventories",
      "quiz": [
-      "far/inventories/far_inventories_05.json"
+      "far/inventories/far_inventories_05.json",
+      "far/inventories/far_inventories_06.json"
      ]
     }
    ]
@@ -24,7 +25,23 @@
   {
    "id": "afar",
    "name": "Advanced Financial Accounting and Reporting (AFAR)",
-   "topics": []
+   "topics": [
+    {
+     "id": "business-combination",
+     "name": "Business Combination",
+     "dir": "afar/business-combination"
+    },
+    {
+     "id": "monthly-assessment",
+     "name": "Monthly Assessment",
+     "dir": "afar/monthly-assessment"
+    },
+    {
+     "id": "partnership",
+     "name": "Partnership",
+     "dir": "afar/partnership"
+    }
+   ]
   },
   {
    "id": "mas",
@@ -34,17 +51,45 @@
   {
    "id": "at",
    "name": "Auditing Theory (AT)",
-   "topics": []
+   "topics": [
+    {
+     "id": "code-of-ethics",
+     "name": "Code of Ethics",
+     "dir": "at/code-of-ethics"
+    },
+    {
+     "id": "fundamental-of-assurance-services",
+     "name": "Fundamental of Assurance Services",
+     "dir": "at/fundamental-of-assurance-services"
+    }
+   ]
   },
   {
    "id": "tax",
    "name": "Taxation (TAX)",
-   "topics": []
+   "topics": [
+    {
+     "id": "final-income-tax",
+     "name": "Final Income Tax",
+     "dir": "tax/final income tax"
+    }
+   ]
   },
   {
    "id": "rfbt",
    "name": "Regulatory Framework for Business Transactions (RFBT)",
-   "topics": []
+   "topics": [
+    {
+     "id": "contracts",
+     "name": "Contracts",
+     "dir": "rfbt/contracts"
+    },
+    {
+     "id": "obligations",
+     "name": "Obligations",
+     "dir": "rfbt/obligations"
+    }
+   ]
   }
  ]
 }
