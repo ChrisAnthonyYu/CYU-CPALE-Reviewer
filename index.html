@@ -7,67 +7,95 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="CYU CPALE">
-<meta name="theme-color" content="#1B3C53">
+<meta name="theme-color" content="#0b0f17">
 <style>
 :root{
-  --bg:#f4f6f8;--card:#ffffff;--ink:#1b2833;--mute:#5d6f7e;--line:#d5dde4;
-  --acc:#1B3C53;--acc2:#456882;--accink:#ffffff;
-  --ok:#1f7a4a;--okbg:#e3f3ea;--bad:#b3362b;--badbg:#f9e4e2;
-  --flg:#d9822b;--flgbg:rgba(217,130,43,.14);
-  --rule-bg:#eef4f8;--rule-bd:#1B3C53;
-  --lay-bg:#f2f7f4;--lay-bd:#2d6a4f;
-  --mind-bg:#f1f5f9;--mind-bd:#456882;
-  --trap-bg:#fdf2f2;--trap-bd:#b3362b;
-  --tip-bg:#fef9ec;--tip-bd:#c2820a;
+  --bg:#f4f6fa;--card:#ffffff;--card2:#f8fafc;--ink:#0f172a;--mute:#64748b;--line:#e2e8f0;--line2:#cbd5e1;
+  --acc:#2563eb;--acc2:#3b82f6;--acc-soft:rgba(37,99,235,.10);--accink:#ffffff;
+  --ok:#16a34a;--okbg:rgba(22,163,74,.12);--bad:#dc2626;--badbg:rgba(220,38,38,.10);
+  --warm:#ea580c;--warmbg:rgba(234,88,12,.12);
+  --flg:#d97706;--flgbg:rgba(217,119,6,.14);
+  --rule-bg:#eff6ff;--rule-bd:#2563eb;
+  --lay-bg:#f0fdf4;--lay-bd:#16a34a;
+  --mind-bg:#f1f5f9;--mind-bd:#475569;
+  --trap-bg:#fef2f2;--trap-bd:#dc2626;
+  --tip-bg:#fefce8;--tip-bd:#ca8a04;
   --upd-bg:#eff6ff;--upd-bd:#2563eb;
-  --ex-bg:#f5f3ff;--ex-bd:#5b4b8a;
-  --hook-bg:#f0fdfa;--hook-bd:#0f766e;
-  --code-bg:#edf2f6;
+  --ex-bg:#f5f3ff;--ex-bd:#7c3aed;
+  --hook-bg:#f0fdfa;--hook-bd:#0d9488;
+  --code-bg:#eef2f6;
   color-scheme:light
 }
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]){
-  --bg:#0f1922;--card:#162431;--ink:#e8eef3;--mute:#9ab0c1;--line:#263b4d;
-  --acc:#7aa6c4;--acc2:#456882;--accink:#0d1720;
-  --ok:#7fd1a0;--okbg:#183829;--bad:#f09a90;--badbg:#421f1c;
-  --flg:#f09a36;--flgbg:rgba(240,154,54,.18);
-  --rule-bg:#1b2f40;--rule-bd:#6fa3c7;
-  --lay-bg:#152c23;--lay-bd:#52b788;
-  --mind-bg:#1c2d3b;--mind-bd:#7aa6c4;
-  --trap-bg:#331c1e;--trap-bd:#e57373;
-  --tip-bg:#332814;--tip-bd:#e6b450;
-  --upd-bg:#172740;--upd-bd:#60a5fa;
-  --ex-bg:#241f38;--ex-bd:#a78bfa;
-  --hook-bg:#142e2c;--hook-bd:#4fd1c5;
-  --code-bg:#1f3344;
+  --bg:#0b0f17;--card:#111722;--card2:#151c29;--ink:#edf2f7;--mute:#8c9bb0;--line:#1f2a3d;--line2:#2a384f;
+  --acc:#3b82f6;--acc2:#60a5fa;--acc-soft:rgba(59,130,246,.14);--accink:#ffffff;
+  --ok:#34d399;--okbg:rgba(16,185,129,.14);--bad:#f87171;--badbg:rgba(239,68,68,.14);
+  --warm:#fb923c;--warmbg:rgba(249,115,22,.16);
+  --flg:#fbbf24;--flgbg:rgba(245,158,11,.16);
+  --rule-bg:#142236;--rule-bd:#60a5fa;
+  --lay-bg:#10241d;--lay-bd:#34d399;
+  --mind-bg:#172131;--mind-bd:#93c5fd;
+  --trap-bg:#2a1518;--trap-bd:#f87171;
+  --tip-bg:#2a2211;--tip-bd:#fbbf24;
+  --upd-bg:#13233b;--upd-bd:#60a5fa;
+  --ex-bg:#1f1933;--ex-bd:#a78bfa;
+  --hook-bg:#102424;--hook-bd:#2dd4bf;
+  --code-bg:#0d131d;
   color-scheme:dark
 }}
 :root[data-theme=dark]{
-  --bg:#0f1922;--card:#162431;--ink:#e8eef3;--mute:#9ab0c1;--line:#263b4d;
-  --acc:#7aa6c4;--acc2:#456882;--accink:#0d1720;
-  --ok:#7fd1a0;--okbg:#183829;--bad:#f09a90;--badbg:#421f1c;
-  --flg:#f09a36;--flgbg:rgba(240,154,54,.18);
-  --rule-bg:#1b2f40;--rule-bd:#6fa3c7;
-  --lay-bg:#152c23;--lay-bd:#52b788;
-  --mind-bg:#1c2d3b;--mind-bd:#7aa6c4;
-  --trap-bg:#331c1e;--trap-bd:#e57373;
-  --tip-bg:#332814;--tip-bd:#e6b450;
-  --upd-bg:#172740;--upd-bd:#60a5fa;
-  --ex-bg:#241f38;--ex-bd:#a78bfa;
-  --hook-bg:#142e2c;--hook-bd:#4fd1c5;
-  --code-bg:#1f3344;
+  --bg:#0b0f17;--card:#111722;--card2:#151c29;--ink:#edf2f7;--mute:#8c9bb0;--line:#1f2a3d;--line2:#2a384f;
+  --acc:#3b82f6;--acc2:#60a5fa;--acc-soft:rgba(59,130,246,.14);--accink:#ffffff;
+  --ok:#34d399;--okbg:rgba(16,185,129,.14);--bad:#f87171;--badbg:rgba(239,68,68,.14);
+  --warm:#fb923c;--warmbg:rgba(249,115,22,.16);
+  --flg:#fbbf24;--flgbg:rgba(245,158,11,.16);
+  --rule-bg:#142236;--rule-bd:#60a5fa;
+  --lay-bg:#10241d;--lay-bd:#34d399;
+  --mind-bg:#172131;--mind-bd:#93c5fd;
+  --trap-bg:#2a1518;--trap-bd:#f87171;
+  --tip-bg:#2a2211;--tip-bd:#fbbf24;
+  --upd-bg:#13233b;--upd-bd:#60a5fa;
+  --ex-bg:#1f1933;--ex-bd:#a78bfa;
+  --hook-bg:#102424;--hook-bd:#2dd4bf;
+  --code-bg:#0d131d;
   color-scheme:dark
 }
 *{box-sizing:border-box}
-html,body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.58 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Georgia,serif}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 -apple-system,BlinkMacSystemFont,"Inter","Segoe UI",Roboto,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
 body{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 
-/* Frozen Top App Bar */
-.topbar{position:sticky;top:0;z-index:60;background:var(--bg);border-bottom:1px solid var(--line)}
-.topbar-in{max-width:1200px;margin:0 auto;padding:10px 16px;display:flex;justify-content:space-between;align-items:center;gap:12px}
-.brand{background:none;border:0;padding:4px 0;min-height:0;font-size:1.35rem;font-weight:800;color:var(--acc);text-align:left;letter-spacing:-.02em}
-.brand:hover{opacity:.85}
+/* Unified Sticky Header */
+.topbar{position:sticky;top:0;z-index:60;background:var(--bg);border-bottom:1px solid var(--line);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.topbar-in{max-width:1360px;margin:0 auto;padding:10px 20px;display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
+.brand-wrap{display:flex;align-items:center;gap:10px;min-width:0}
+.brand{background:none;border:0;padding:4px 0;min-height:0;font-size:1.08rem;font-weight:700;color:var(--ink);text-align:left;letter-spacing:-.02em;display:inline-flex;align-items:center;gap:9px;white-space:nowrap}
+.brand:hover{opacity:.88}
+.brand-ico{width:28px;height:28px;border-radius:8px;background:var(--acc-soft);border:1px solid rgba(59,130,246,.32);color:var(--acc2);display:grid;place-items:center;flex:none}
+.ver-pill{font:600 .7rem/1 ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--mute);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:4px 8px;white-space:nowrap}
+.top-nav{display:flex;align-items:center;gap:2px;background:var(--card);border:1px solid var(--line);border-radius:11px;padding:3px;overflow-x:auto;max-width:100%}
+.tnav{border:0;background:transparent;color:var(--mute);font-size:.86rem;font-weight:500;padding:6px 12px;min-height:34px;border-radius:8px;display:inline-flex;align-items:center;gap:6px;white-space:nowrap;transition:background .15s,color .15s}
+.tnav:hover{color:var(--ink);background:rgba(148,163,184,.08)}
+.tnav.on{background:var(--card2);color:var(--ink);font-weight:600;box-shadow:inset 0 0 0 1px var(--line2)}
+.tnav.on svg{color:var(--acc2)}
+.top-acts{display:flex;align-items:center;gap:8px}
+.srch-btn{min-height:34px;padding:5px 10px;border-radius:9px;background:var(--card);border:1px solid var(--line);color:var(--mute);font-size:.82rem;display:inline-flex;align-items:center;gap:8px;min-width:150px;justify-content:space-between}
+.srch-btn:hover{border-color:var(--line2);color:var(--ink)}
+.srch-btn .sl{display:inline-flex;align-items:center;gap:6px}
+.kbd{font:600 .66rem/1 ui-monospace,SFMono-Regular,Menlo,monospace;border:1px solid var(--line2);background:var(--bg);color:var(--mute);border-radius:5px;padding:3px 5px}
+.sync-pill{min-height:34px;padding:5px 11px;border-radius:9px;background:var(--okbg);border:1px solid rgba(52,211,153,.28);color:var(--ok);font-size:.79rem;font-weight:600;display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.sync-pill.off{background:var(--warmbg);border-color:rgba(251,146,60,.3);color:var(--warm)}
+.sdot{width:7px;height:7px;border-radius:50%;background:currentColor;flex:none}
+.theme-btn{min-height:34px;padding:5px 11px;border-radius:9px;background:var(--card);border:1px solid var(--line);color:var(--ink);font-size:.8rem;font-weight:500;display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.avatar{width:34px;height:34px;min-height:0;padding:0;border-radius:50%;background:var(--card2);border:1px solid var(--line2);color:var(--ink);font:700 .72rem/1 system-ui,sans-serif;display:grid;place-items:center;position:relative;flex:none}
+.avatar::after{content:'';position:absolute;right:-1px;bottom:-1px;width:9px;height:9px;border-radius:50%;background:var(--ok);border:2px solid var(--bg)}
+@media(max-width:980px){
+  .top-nav{order:3;width:100%;justify-content:flex-start}
+  .srch-btn{min-width:0;padding:5px 9px}
+  .srch-btn .kbd,.srch-btn .srch-txt{display:none}
+  .theme-btn .th-txt{display:none}
+}
 
-main{max-width:1200px;margin:0 auto;padding:14px 16px 28px}
+main{max-width:1360px;margin:0 auto;padding:22px 20px 36px}
 #app.narrow{max-width:780px;margin:0 auto}
 #app.wide{max-width:1200px;margin:0 auto}
 h1{font-size:1.5rem;margin:0}
@@ -246,15 +274,98 @@ input[type=date]{font:inherit;color:var(--ink);background:var(--bg);border:1px s
 .res-list{display:grid;gap:6px;margin-top:8px}
 .res-row{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);font-size:.9rem}
 
-.dash-wrap{max-width:860px;margin:0 auto}
-.dash-hero{margin-bottom:20px}
-.dash-kicker{letter-spacing:.08em;font-size:.78rem;font-weight:700;color:var(--mute);text-transform:uppercase}
-.dash-title{font-size:1.85rem;margin:4px 0 6px}
-.dash-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin:16px 0}
-.dash-card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;display:flex;flex-direction:column;justify-content:space-between;gap:12px}
-.dash-card-label{font-size:.85rem;text-transform:uppercase;letter-spacing:.06em;color:var(--mute);font-weight:700}
-.dash-card-val{font-size:2.3rem;font-weight:700;line-height:1.1;color:var(--ink)}
-.dash-card-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;padding-top:10px;border-top:1px solid var(--line)}
+/* ---------- Modern Dashboard Layout ---------- */
+.dash-wrap{max-width:1320px;margin:0 auto}
+.dash-top{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:20px}
+.dash-title{font-size:1.75rem;font-weight:700;letter-spacing:-.025em;margin:0 0 4px;line-height:1.15}
+.dash-sub{color:var(--mute);font-size:.92rem;margin:0}
+.streak-pill{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 18px;display:flex;align-items:center;gap:22px;flex-wrap:wrap}
+.streak-pill-l{display:flex;flex-direction:column;gap:2px}
+.streak-pill-h{display:inline-flex;align-items:center;gap:6px;font-size:.9rem;font-weight:600;color:var(--ink)}
+.streak-pill-h svg{color:var(--warm)}
+.week-dots{display:flex;gap:8px;align-items:center}
+.wdot{display:flex;flex-direction:column;align-items:center;gap:4px;font:600 .66rem/1 system-ui,sans-serif;color:var(--mute)}
+.wdot i{display:block;width:11px;height:11px;border-radius:50%;background:var(--line2)}
+.wdot.on i{background:var(--acc);box-shadow:0 0 0 3px var(--acc-soft)}
+.wdot.on{color:var(--ink)}
+
+.kpi-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-bottom:18px}
+@media(max-width:1024px){.kpi-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.kpi-grid{grid-template-columns:1fr}}
+.kpi-card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;display:flex;flex-direction:column;justify-content:space-between;gap:10px;min-height:152px;transition:border-color .15s}
+.kpi-card:hover{border-color:var(--line2)}
+.kpi-head{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}
+.kpi-lbl{font:600 .72rem/1.2 system-ui,sans-serif;text-transform:uppercase;letter-spacing:.07em;color:var(--mute)}
+.kpi-val{font-size:1.72rem;font-weight:700;letter-spacing:-.02em;line-height:1.15;color:var(--ink);margin-top:6px}
+.kpi-meta{font-size:.82rem;color:var(--mute);margin-top:3px}
+.kpi-ico{width:32px;height:32px;border-radius:9px;display:grid;place-items:center;flex:none;border:1px solid var(--line)}
+.kpi-ico.warm{background:var(--warmbg);border-color:rgba(251,146,60,.28);color:var(--warm)}
+.kpi-ico.blue{background:var(--acc-soft);border-color:rgba(59,130,246,.28);color:var(--acc2)}
+.kpi-bar{height:5px;background:var(--line);border-radius:99px;overflow:hidden;margin-top:6px}
+.kpi-bar i{display:block;height:100%;background:var(--acc);border-radius:99px;transition:width .25s}
+.kpi-foot{display:flex;justify-content:space-between;align-items:center;gap:8px;min-height:22px}
+.kpi-good{font-size:.76rem;font-weight:600;color:var(--ok)}
+.kpi-date-in{position:absolute;opacity:0;width:1px;height:1px;pointer-events:none}
+.kpi-btn{min-height:32px;padding:5px 12px;font-size:.8rem;font-weight:600;border-radius:8px;background:var(--card2);border:1px solid var(--line2);color:var(--ink)}
+.kpi-btn:hover:not(:disabled){border-color:var(--acc);color:var(--acc2)}
+.spark{width:100%;height:30px;display:block}
+
+.dash-grid{display:grid;grid-template-columns:1.5fr 1fr;gap:16px;align-items:start}
+@media(max-width:980px){.dash-grid{grid-template-columns:1fr}}
+.dash-col{display:grid;gap:16px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+.panel-head{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:14px}
+.panel-kicker{font:700 .72rem/1 system-ui,sans-serif;text-transform:uppercase;letter-spacing:.08em;color:var(--mute)}
+.panel-title{font-size:1.05rem;font-weight:700;margin:0;color:var(--ink)}
+
+.track-list{display:grid;gap:9px}
+.track-row{display:flex;align-items:center;gap:12px;padding:12px 14px;border:1px solid var(--line);border-radius:11px;background:var(--card2);transition:border-color .15s,background .15s}
+.track-row:hover{border-color:var(--line2)}
+.track-code{width:44px;height:36px;border-radius:8px;background:var(--card);border:1px solid var(--line2);display:grid;place-items:center;font:700 .74rem/1 ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--ink);flex:none}
+.track-body{flex:1;min-width:0}
+.track-name{font-size:.94rem;font-weight:600;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.track-sub{font-size:.78rem;color:var(--mute);margin-top:2px}
+.track-btn{min-height:32px;padding:5px 13px;border-radius:8px;background:var(--card);border:1px solid var(--line2);font-size:.8rem;font-weight:600;color:var(--ink);flex:none}
+.track-btn:hover{border-color:var(--acc);color:var(--acc2)}
+
+.sess-banner{margin-top:12px;padding:12px 14px;border-radius:11px;background:rgba(59,130,246,.08);border:1px solid rgba(59,130,246,.28);display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.sess-info{display:flex;align-items:center;gap:8px;font-size:.85rem;color:var(--ink);min-width:0}
+.sess-info svg{color:var(--acc2);flex:none}
+.sess-acts{display:flex;gap:8px;align-items:center}
+.sess-acts .pri{min-height:32px;padding:5px 13px;font-size:.8rem;border-radius:8px}
+.sess-acts .dsc{min-height:32px;padding:5px 10px;font-size:.78rem;border-radius:8px;background:transparent;border:1px solid var(--line2);color:var(--mute)}
+
+.sync-path{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:9px 12px;border-radius:10px;background:var(--bg);border:1px solid var(--line);margin:12px 0;font:.82rem/1 ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--ink)}
+.sync-path-acts{display:flex;gap:4px}
+.icon-btn{min-height:28px;width:28px;padding:0;border-radius:6px;background:transparent;border:0;color:var(--mute);display:grid;place-items:center}
+.icon-btn:hover{background:var(--card2);color:var(--ink)}
+.sync-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+@media(max-width:480px){.sync-grid{grid-template-columns:1fr}}
+.sync-act{min-height:38px;padding:7px 11px;border-radius:9px;background:var(--card2);border:1px solid var(--line);color:var(--ink);font-size:.78rem;font-weight:500;display:flex;align-items:center;gap:7px;text-align:left;transition:border-color .15s}
+.sync-act:hover:not(:disabled){border-color:var(--line2);background:var(--bg)}
+.sync-act svg{color:var(--mute);flex:none}
+.sync-act span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+
+.recent-list{display:grid;gap:8px}
+.recent-row{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:11px 12px;border-radius:10px;border:1px solid var(--line);background:var(--card2)}
+.recent-body{min-width:0;flex:1}
+.recent-title{font-size:.88rem;font-weight:600;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.recent-sub{font-size:.76rem;color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:2px}
+.recent-btn{min-height:30px;padding:4px 11px;border-radius:8px;background:var(--card);border:1px solid var(--line2);font-size:.76rem;font-weight:600;color:var(--ink);white-space:nowrap;flex:none}
+.recent-btn:hover{border-color:var(--acc);color:var(--acc2)}
+
+/* ---------- Quick Search Modal (Ctrl/Cmd+K) ---------- */
+.cmd-back{position:fixed;inset:0;background:rgba(4,8,15,.68);backdrop-filter:blur(4px);z-index:120;display:flex;align-items:flex-start;justify-content:center;padding:10vh 16px 20px}
+.cmd-box{width:min(580px,100%);background:var(--card);border:1px solid var(--line2);border-radius:16px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.55)}
+.cmd-in-row{display:flex;align-items:center;gap:10px;padding:12px 16px;border-bottom:1px solid var(--line)}
+.cmd-in-row svg{color:var(--mute);flex:none}
+.cmd-in{flex:1;background:transparent;border:0;outline:0;color:var(--ink);font:inherit;font-size:.98rem}
+.cmd-list{max-height:56vh;overflow:auto;padding:8px;display:grid;gap:4px}
+.cmd-item{width:100%;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 12px;border:0;border-radius:10px;background:transparent;color:var(--ink);text-align:left;min-height:44px}
+.cmd-item:hover{background:var(--card2)}
+.cmd-item-l{min-width:0;display:flex;align-items:center;gap:10px}
+.cmd-item-t{font-weight:600;font-size:.9rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cmd-item-s{font-size:.76rem;color:var(--mute)}
 
 .note-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px;margin:14px 0}
 .note-card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;display:flex;flex-direction:column;justify-content:space-between;gap:12px;transition:border-color .15s}
@@ -326,8 +437,26 @@ code{background:var(--code-bg);border:1px solid var(--line);border-radius:6px;pa
 <body>
 <header class="topbar">
   <div class="topbar-in">
-    <button class="brand" id="brand" aria-label="Go to Dashboard">CYU CPALE Reviewer</button>
-    <button id="theme" aria-label="Toggle dark mode">Dark / light</button>
+    <div class="brand-wrap">
+      <button class="brand" id="brand" aria-label="Go to Dashboard">
+        <span class="brand-ico"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg></span>
+        <span>CYU CPALE Reviewer</span>
+      </button>
+      <span class="ver-pill">v2.0</span>
+    </div>
+    <nav class="top-nav" id="top-nav" aria-label="Main navigation"></nav>
+    <div class="top-acts">
+      <button class="srch-btn" id="cmd-open" aria-label="Quick search">
+        <span class="sl"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg><span class="srch-txt">Search</span></span>
+        <span class="kbd">Ctrl K</span>
+      </button>
+      <button class="sync-pill" id="sync-pill" title="Sync status — click to rescan"><span class="sdot"></span><span id="sync-pill-txt">Synced</span></button>
+      <button class="theme-btn" id="theme" aria-label="Toggle dark mode">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        <span class="th-txt">Dark / light</span>
+      </button>
+      <button class="avatar" id="avatar-btn" aria-label="Dashboard">CY</button>
+    </div>
   </div>
 </header>
 <main>
@@ -386,7 +515,7 @@ async function silentPrecacheAll(){
       navigator.serviceWorker.controller.postMessage({type:'PRECACHE_URLS',urls});
     }
     if('caches' in window){
-      const c=await caches.open('cpale-v7');
+      const c=await caches.open('cpale-v13');
       for(const u of urls){
         try{const hit=await c.match(u);if(!hit){const r=await fetch(u);if(r.ok)await c.put(u,r.clone());}}catch(e){}
       }
@@ -736,56 +865,148 @@ async function init(){
   }
 }
 
-/* ---------- Top Navigation (Study renamed to Quiz) ---------- */
-const navHtml=()=>`<nav class="nav">${[
-  ['dash','Dashboard'],
-  ['study','Quiz'],
-  ['notes','Notes'],
-  ['recall','Recall'],
-  ['an','Analytics']
-].map(([k,l])=>btn('nv-'+k,l,'tab'+(view===k?' on':''))).join('')}</nav>`;
+/* ---------- Top Navigation (unified in sticky header) ---------- */
+const NAV_ITEMS=[
+  ['dash','Dashboard','<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/></svg>'],
+  ['study','Quiz','<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><path d="M12 17h.01"/></svg>'],
+  ['notes','Notes','<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"/><polyline points="14 2 14 8 20 8"/></svg>'],
+  ['recall','Recall','<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/><path d="M8 16H3v5"/></svg>'],
+  ['an','Analytics','<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" x2="18" y1="20" y2="10"/><line x1="12" x2="12" y1="20" y2="4"/><line x1="6" x2="6" y1="20" y2="14"/></svg>']
+];
+function renderTopNav(active){
+  const nav=document.getElementById('top-nav');
+  if(!nav)return;
+  nav.innerHTML=NAV_ITEMS.map(([k,l,ic])=>`<button class="tnav${active===k?' on':''}" id="nv-${k}">${ic}<span>${l}</span></button>`).join('');
+  NAV_ITEMS.forEach(([k])=>on('nv-'+k,()=>{view=k;home()}));
+}
+function updateSyncPill(){
+  const p=document.getElementById('sync-pill'),t=document.getElementById('sync-pill-txt');
+  if(!p||!t)return;
+  const online=navigator.onLine;
+  p.classList.toggle('off',!online);
+  t.textContent=online?'Auto-Synced':'Offline';
+}
+window.addEventListener('online',updateSyncPill);
+window.addEventListener('offline',updateSyncPill);
+on('avatar-btn',()=>{put('cpale-sessions',SESSIONS);put('cpale-ink',INK);put('cpale-flags',FLAGS);put('cpale-attempts',ATTEMPTS);view='dash';home()});
+on('sync-pill',async()=>{
+  const t=document.getElementById('sync-pill-txt');if(t)t.textContent='Syncing…';
+  try{localStorage.removeItem('cpale-tree');localStorage.removeItem('cpale-gh-prog-stamp')}catch(e){}
+  treeP=null;IDX=null;cache={};precacheStarted=false;
+  try{C=await get('catalog.json',true);await syncCatalogFolders();await syncRepoProgress(true);silentPrecacheAll()}catch(e){}
+  updateSyncPill();
+  nToast('Files and local progress checked.');
+});
+
+/* ---------- Quick Search Command Palette (Ctrl/Cmd+K) ---------- */
+async function openCmd(){
+  if(document.getElementById('cmd-back'))return;
+  const back=document.createElement('div');back.id='cmd-back';back.className='cmd-back';
+  back.innerHTML=`<div class="cmd-box" role="dialog" aria-modal="true" aria-label="Quick search">
+    <div class="cmd-in-row">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+      <input class="cmd-in" id="cmd-in" type="search" placeholder="Jump to a quiz topic, note, or recall deck…" autocomplete="off">
+      <span class="kbd">Esc</span>
+    </div>
+    <div class="cmd-list" id="cmd-list"><div class="mute" style="padding:12px">Loading items…</div></div>
+  </div>`;
+  document.body.appendChild(back);
+  const close=()=>{back.remove();document.removeEventListener('keydown',onKey)};
+  const onKey=e=>{if(e.key==='Escape')close()};
+  back.onclick=e=>{if(e.target===back)close()};
+  document.addEventListener('keydown',onKey);
+  const inp=document.getElementById('cmd-in');inp.focus();
+
+  const items=[];
+  C.subjects.forEach(s=>(s.topics||[]).forEach(t=>items.push({kind:'QUIZ',sub:s.id.toUpperCase(),title:t.name,subTxt:'Quiz topic',run:()=>{cur=s.id;sel=[s.id,t.id];view='study';home()}})));
+  try{
+    const notes=await discoverAllNotes();
+    notes.forEach(n=>items.push({kind:/\.pdf$/i.test(n.name)?'PDF':'NOTE',sub:n.subId.toUpperCase(),title:noteTitle(n.name),subTxt:n.topicName,run:()=>{nCur=n.subId;nSel=[n.subId,n.topicId];view='notes';openSingleNote(n,home)}}));
+    const seen=new Set();
+    notes.filter(n=>/\.md$/i.test(n.name)).forEach(n=>{const k=n.subId+'::'+n.topicId;if(seen.has(k))return;seen.add(k);items.push({kind:'RECALL',sub:n.subId.toUpperCase(),title:n.topicName,subTxt:'Active recall games',run:()=>{rCur=n.subId;rSel=[n.subId,n.topicId];view='recall';home()}})});
+  }catch(e){}
+  if(!items.length)C.subjects.forEach(s=>items.push({kind:'SUBJ',sub:s.id.toUpperCase(),title:s.name,subTxt:'Open quiz tab',run:()=>{cur=s.id;sel=null;view='study';home()}}));
+
+  const render=q=>{
+    const f=q.trim().toLowerCase();
+    const hits=items.filter(x=>!f||x.title.toLowerCase().includes(f)||x.sub.toLowerCase().includes(f)||x.subTxt.toLowerCase().includes(f)||x.kind.toLowerCase().includes(f)).slice(0,30);
+    const list=document.getElementById('cmd-list');if(!list)return;
+    list.innerHTML=hits.length?hits.map((x,i)=>`<button class="cmd-item" id="cmdi-${i}"><span class="cmd-item-l"><span class="badge">${x.sub}</span><span><div class="cmd-item-t">${fx(x.title)}</div><div class="cmd-item-s">${fx(x.subTxt)}</div></span></span><span class="badge">${x.kind}</span></button>`).join(''):'<div class="mute" style="padding:12px">No matches found.</div>';
+    hits.forEach((x,i)=>on('cmdi-'+i,()=>{close();x.run()}));
+  };
+  render('');
+  inp.oninput=e=>render(e.target.value);
+}
+on('cmd-open',openCmd);
+document.addEventListener('keydown',e=>{if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='k'){e.preventDefault();openCmd()}});
+
 const V=()=>document.getElementById('v');
 function home(){
-  app.className='';app.innerHTML=navHtml()+'<div id="v"></div>';
-  ['dash','study','notes','recall','an'].forEach(k=>on('nv-'+k,()=>{view=k;home()}));
+  renderTopNav(view);updateSyncPill();
+  app.className='';app.innerHTML='<div id="v"></div>';
   ({dash,study,notes:notesHub,recall:recallHub,an:analytics}[view])();
 }
 
-/* ---------- Dashboard ---------- */
+/* ---------- Icons (inline, offline-safe) ---------- */
+const ICO={
+  flame:'<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></svg>',
+  cal:'<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="4" rx="2"/><line x1="16" x2="16" y1="2" y2="6"/><line x1="8" x2="8" y1="2" y2="6"/><line x1="3" x2="21" y1="10" y2="10"/></svg>',
+  dl:'<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg>',
+  copy:'<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="14" height="14" x="8" y="8" rx="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>',
+  warn:'<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" x2="12" y1="8" y2="12"/><line x1="12" x2="12.01" y1="16" y2="16"/></svg>',
+  up:'<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" x2="12" y1="3" y2="15"/></svg>',
+  refresh:'<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/><path d="M8 16H3v5"/></svg>',
+  search:'<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>',
+  clock:'<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>'
+};
+
+/* ---------- Dashboard Helpers ---------- */
+function weekDotsHtml(){
+  const labels=['M','T','W','T','F','S','S'];
+  const activeDays=new Set(LOG.map(x=>dayKey(x.t)));
+  const now=new Date();now.setHours(0,0,0,0);
+  const dow=(now.getDay()+6)%7; // 0 = Mon
+  const mon=new Date(now);mon.setDate(now.getDate()-dow);
+  return labels.map((lb,idx)=>{const d=new Date(mon);d.setDate(mon.getDate()+idx);const on=activeDays.has(dayKey(d.getTime()));return`<div class="wdot${on?' on':''}"><i></i><span>${lb}</span></div>`}).join('');
+}
+function sparkSvg(vals){
+  const W=220,H=28,p=3,mx=Math.max(1,...vals),step=vals.length>1?(W-p*2)/(vals.length-1):0;
+  const pts=vals.map((v,i)=>[p+i*step,H-p-(v/mx)*(H-p*2)]);
+  const line=pts.map(pt=>pt[0].toFixed(1)+','+pt[1].toFixed(1)).join(' ');
+  const area=`${p},${H} ${line} ${W-p},${H}`;
+  return`<svg class="spark" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" aria-hidden="true"><polygon points="${area}" fill="var(--acc)" opacity="0.14"/><polyline points="${line}" fill="none" stroke="var(--acc)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+}
 function inProgressListCard(){
   const entries=Object.values(SESSIONS).filter(s=>s&&s.ids&&s.ids.length);
   if(!entries.length)return'';
-  return`<div class="card" style="margin-top:16px">
-    <h2 style="margin:0 0 8px">Quizzes in Progress (${entries.length})</h2>
-    <div style="display:grid;gap:10px">
-      ${entries.map((s,idx)=>`<div class="row" style="padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);flex-wrap:wrap">
-        <div><b>${fx(s.label||'Quiz')}</b><div class="mute">Question ${Math.min(s.i+1,s.ids.length)} of ${s.ids.length} · ${Object.keys(s.ans||{}).length} answered · Score ${s.score||0}</div></div>
-        <div class="row"><button class="pri" id="drsm-${idx}">Resume</button><button id="ddsc-${idx}">Discard</button></div>
-      </div>`).join('')}
-    </div></div>`;
+  return entries.map((s,idx)=>`<div class="sess-banner">
+    <div class="sess-info">${ICO.clock}<span><b>Active Session:</b> ${fx(s.label||'Quiz')} · Q${Math.min(s.i+1,s.ids.length)}/${s.ids.length} · Score ${s.score||0}</span></div>
+    <div class="sess-acts"><button class="dsc" id="ddsc-${idx}">Discard</button><button class="pri" id="drsm-${idx}">Resume Session</button></div>
+  </div>`).join('');
 }
-
 function yourDataCard(){
   const w=wrongIds().length,inkCount=Object.keys(INK).length,ansCount=Object.keys(P).length;
   const autoDl=localStorage.getItem('cpale-auto-dl')==='1',lastDl=localStorage.getItem('cpale-last-dl')||'Never';
-  return`<div class="card" style="margin-top:16px">
-    <div class="row" style="flex-wrap:wrap;margin-bottom:6px"><h2 style="margin:0">Your Data &amp; Progress Sync</h2>
-      <span class="mute">${ansCount} answered · ${inkCount} annotated page${inkCount===1?'':'s'} · ${LOG.length} log entries</span></div>
-    <p class="mute" style="margin:0 0 10px">Back up everything (quiz answers, attempts, notes annotations, flags, active sessions, and logs) into one JSON file. Upload it as <code>data/progress.json</code> to auto-sync. Last download: <b>${lastDl}</b>.</p>
-    ${note?`<p><b>${note}</b></p>`:''}
-    <div class="cards">
-      ${act('wb','Wrong-answer bank ('+w+')','Retry missed across all subjects',!w)}
-      ${act('bk','Force Download progress.json','Save latest progress right now')}
-      ${act('adl','Daily Auto-Download: '+(autoDl?'ON':'OFF'),'Auto-download once/day when opening')}
-      ${act('rt','Restore from Backup','Load a saved .json progress file')}
-      ${act('rscan','Rescan GitHub Files','Auto-load new quizzes, notes &amp; progress')}
-      ${act('rs','Reset Progress','Erase local answers &amp; logs')}
+  return`<div class="panel">
+    <div class="panel-head" style="margin-bottom:4px"><h2 class="panel-title">Data &amp; Progress Sync</h2><span class="mute" style="font-size:.74rem">${ansCount} ans · ${inkCount} ink</span></div>
+    <div class="mute" style="font-size:.8rem">Last backup: <b>${lastDl}</b> · ${LOG.length} log entries</div>
+    <div class="sync-path"><span>data/progress.json</span><span class="sync-path-acts"><button class="icon-btn" id="bk-ico" title="Download progress.json">${ICO.dl}</button><button class="icon-btn" id="cp-path" title="Copy path">${ICO.copy}</button></span></div>
+    ${note?`<div class="mute" style="color:var(--ok);font-size:.8rem;margin-bottom:8px"><b>${note}</b></div>`:''}
+    <div class="sync-grid">
+      <button class="sync-act" id="wb" ${w?'':'disabled'}>${ICO.warn}<span>Wrong-Answer Bank (${w})</span></button>
+      <button class="sync-act" id="bk">${ICO.dl}<span>Force Download JSON</span></button>
+      <button class="sync-act" id="adl">${ICO.dl}<span>Auto-Download: ${autoDl?'ON':'OFF'}</span></button>
+      <button class="sync-act" id="rt">${ICO.up}<span>Restore from Backup</span></button>
+      <button class="sync-act" id="rscan">${ICO.search}<span>Rescan GitHub Files</span></button>
+      <button class="sync-act" id="rs">${ICO.refresh}<span>Reset Progress</span></button>
     </div><input type="file" id="fi" accept=".json,application/json" hidden></div>`;
 }
 
 function bindYourData(){
   on('wb',async()=>{const q=await allQ();const ids=new Set(wrongIds());const list=shuffle(q.filter(x=>ids.has(x.id)));clearQuizInk(list.map(x=>x.id));quiz(list,home,'wrong:all','Wrong-Answer Bank (All)')});
   on('bk',()=>backup(false));
+  on('bk-ico',()=>backup(false));
+  on('cp-path',()=>{try{navigator.clipboard.writeText('data/progress.json');nToast('Copied "data/progress.json"')}catch(e){nToast('Path: data/progress.json')}});
   on('adl',()=>{const curOn=localStorage.getItem('cpale-auto-dl')==='1';localStorage.setItem('cpale-auto-dl',curOn?'0':'1');note=curOn?'Daily auto-download turned OFF.':'Daily auto-download turned ON.';home()});
   on('rt',()=>document.getElementById('fi').click());
   const fi=document.getElementById('fi');if(fi)fi.onchange=e=>{const f=e.target.files[0];if(f)restore(f)};
@@ -796,31 +1017,105 @@ function bindYourData(){
     note=res.found?`Rescanned all folders & synced ${res.file} (${res.merged} updated).`:'Rescanned all GitHub folders & files (including data/notes/).';
     home();
   });
-  on('rs',function(){if(this.dataset.sure){P={};save();SESSIONS={};put('cpale-sessions',SESSIONS);ATTEMPTS={};put('cpale-attempts',ATTEMPTS);LOG=[];put('cpale-log',LOG);FLAGS={};put('cpale-flags',FLAGS);note='Local progress reset.';home()}else{this.dataset.sure=1;this.querySelector('b').textContent='Tap again to erase'}});
+  on('rs',function(){if(this.dataset.sure){P={};save();SESSIONS={};put('cpale-sessions',SESSIONS);ATTEMPTS={};put('cpale-attempts',ATTEMPTS);LOG=[];put('cpale-log',LOG);FLAGS={};put('cpale-flags',FLAGS);note='Local progress reset.';home()}else{this.dataset.sure=1;this.querySelector('span').textContent='Tap again to erase'}});
 }
 
 async function dash(){
   const {d,n}=examInfo(),nice=new Date(d+'T00:00:00').toLocaleDateString('en-US',{year:'numeric',month:'long',day:'numeric'});
   const lines=['Small, honest reps beat last-minute cramming.','Review the misses. They are the fastest points.','One topic a day adds up faster than you think.','Accuracy first, speed second.','Show up today. Tomorrow will be easier.'];
+  const w=wrongIds().length,topicCount=C.subjects.reduce((a,s)=>a+(s.topics||[]).length,0);
+  const trackRows=C.subjects.map(s=>`<div class="track-row">
+    <div class="track-code">${s.id.toUpperCase()}</div>
+    <div class="track-body"><div class="track-name">${fx(s.name.replace(/\s*\([^)]+\)\s*$/,''))}</div><div class="track-sub" id="trsub-${s.id}">${(s.topics||[]).length} topic${(s.topics||[]).length===1?'':'s'}</div></div>
+    <button class="track-btn" id="trgo-${s.id}">Practice</button>
+  </div>`).join('');
   V().innerHTML=`<div class="dash-wrap">
-    <div class="dash-hero"><div class="dash-kicker">CPALE · Review Dashboard</div><h2 class="dash-title">Welcome back</h2><div class="mute">${lines[new Date().getDate()%lines.length]}</div></div>
-    <div class="dash-cards">
-      <div class="dash-card"><div><div class="dash-card-label">Study Streak</div><div class="dash-card-val" id="stk">–</div></div>
-        <div class="dash-card-foot"><span class="mute" id="stk-sub">Keep your daily momentum</span>${btn('go-study','Start Studying','pri')}</div></div>
-      <div class="dash-card"><div><div class="dash-card-label">Target Exam Date</div><div class="dash-card-val">${n} day${n===1?'':'s'}</div><div class="mute" style="margin-top:4px">${nice}</div></div>
-        <div class="dash-card-foot"><label for="ed" class="mute">Change date</label><input type="date" id="ed" value="${d}" aria-label="Change exam date"></div></div>
-    </div>${inProgressListCard()}${yourDataCard()}</div>`;
+    <div class="dash-top">
+      <div><h1 class="dash-title">Welcome back, Chris</h1><p class="dash-sub">${lines[new Date().getDate()%lines.length]}</p></div>
+      <div class="streak-pill">
+        <div class="streak-pill-l"><span class="streak-pill-h">${ICO.flame}<span id="stk-pill">Daily Streak: –</span></span><span class="mute" style="font-size:.78rem">Target: ${n} day${n===1?'':'s'} remaining</span></div>
+        <div class="week-dots">${weekDotsHtml()}</div>
+      </div>
+    </div>
+    <div class="kpi-grid">
+      <div class="kpi-card">
+        <div class="kpi-head"><div><div class="kpi-lbl">Study Streak</div><div class="kpi-val" id="stk">–</div><div class="kpi-meta" id="stk-sub">Keep your momentum alive</div></div><div class="kpi-ico warm">${ICO.flame}</div></div>
+        <div id="stk-spark"></div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-head"><div><div class="kpi-lbl">Target Exam Date</div><div class="kpi-val">${n} Day${n===1?'':'s'}</div><div class="kpi-meta">${nice}</div></div><button class="kpi-ico blue" id="ed-btn" title="Change exam date" aria-label="Change exam date">${ICO.cal}</button><input type="date" id="ed" class="kpi-date-in" value="${d}" aria-label="Change exam date"></div>
+        <div class="kpi-bar"><i style="width:${Math.max(5,Math.min(100,100-Math.round(n/365*100)))}%"></i></div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-head"><div><div class="kpi-lbl">Completion Rate</div><div class="kpi-val" id="cmp-pct">–</div><div class="kpi-meta" id="cmp-sub">Calculating progress…</div></div></div>
+        <div><div class="kpi-bar"><i id="cmp-bar" style="width:0%"></i></div><div class="kpi-foot" style="margin-top:4px"><span class="mute" style="font-size:.74rem" id="cmp-acc"></span><span class="kpi-good" id="cmp-today"></span></div></div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-head"><div><div class="kpi-lbl">Wrong-Answer Bank</div><div class="kpi-val">${w} Question${w===1?'':'s'}</div><div class="kpi-meta">${w?'Targeted recall active':'All caught up'}</div></div></div>
+        <div class="kpi-foot"><button class="kpi-btn" id="kpi-wb" ${w?'':'disabled'}>Review Missed</button></div>
+      </div>
+    </div>
+    <div class="dash-grid">
+      <div class="dash-col">
+        <div class="panel">
+          <div class="panel-head"><span class="panel-kicker">Subject Tracks</span><span class="mute" style="font-size:.8rem">${C.subjects.length} Subjects · ${topicCount} Topic${topicCount===1?'':'s'}</span></div>
+          <div class="track-list">${trackRows}</div>
+          ${inProgressListCard()}
+        </div>
+      </div>
+      <div class="dash-col">
+        ${yourDataCard()}
+        <div class="panel">
+          <div class="panel-head"><h2 class="panel-title">Recent Notes &amp; Active Recall</h2></div>
+          <div class="recent-list" id="rec-list"><div class="mute" style="font-size:.82rem">Loading notes…</div></div>
+        </div>
+      </div>
+    </div>
+  </div>`;
   note='';
-  document.getElementById('ed').onchange=e=>{try{if(e.target.value)localStorage.setItem('cpale-exam',e.target.value)}catch(x){}home()};
-  on('go-study',()=>{view='study';home()});
+  const ed=document.getElementById('ed');
+  on('ed-btn',()=>{if(ed.showPicker)ed.showPicker();else ed.click()});
+  ed.onchange=e=>{try{if(e.target.value)localStorage.setItem('cpale-exam',e.target.value)}catch(x){}home()};
+  on('kpi-wb',async()=>{const q=await allQ();const ids=new Set(wrongIds());const list=shuffle(q.filter(x=>ids.has(x.id)));clearQuizInk(list.map(x=>x.id));quiz(list,home,'wrong:all','Wrong-Answer Bank (All)')});
+  C.subjects.forEach(s=>on('trgo-'+s.id,()=>{cur=s.id;sel=(s.topics&&s.topics.length===1)?[s.id,s.topics[0].id]:null;view='study';home()}));
   Object.values(SESSIONS).filter(s=>s&&s.ids&&s.ids.length).forEach((s,idx)=>{
     on('drsm-'+idx,async()=>{const by=Object.fromEntries((await allQ()).map(q=>[q.id,q])),l=s.ids.map(id=>by[id]).filter(Boolean);if(!l.length){clearQuizSession(s.key);home();return}quiz(l,home,s.key,s.label,Math.min(s.i,l.length-1),s.score,s.ans||{})});
     on('ddsc-'+idx,()=>{clearQuizInk(s.ids);clearQuizSession(s.key);home()});
   });
   bindYourData();
+
+  // Populate Recent Notes & Active Recall asynchronously
+  discoverAllNotes().then(notes=>{
+    const rl=document.getElementById('rec-list');if(!rl||view!=='dash')return;
+    const topNotes=notes.slice(0,2);
+    const mdTopics=new Set(notes.filter(n=>/\.md$/i.test(n.name)).map(n=>n.subId+'::'+n.topicId)).size;
+    let html=topNotes.map((nt,i)=>`<div class="recent-row"><div class="recent-body"><div class="recent-title">${fx(nt.subId.toUpperCase())} · ${fx(noteTitle(nt.name))}</div><div class="recent-sub">${fx(nt.topicName)} · Ready to study</div></div><button class="recent-btn" id="rnote-${i}">Open Note</button></div>`).join('');
+    html+=`<div class="recent-row"><div class="recent-body"><div class="recent-title">RECALL · Active Recall Games</div><div class="recent-sub">${mdTopics} topic deck${mdTopics===1?'':'s'} ready for review</div></div><button class="recent-btn" id="rrec-go">Start Recall</button></div>`;
+    rl.innerHTML=html;
+    topNotes.forEach((nt,i)=>on('rnote-'+i,()=>openSingleNote(nt,home)));
+    on('rrec-go',()=>{view='recall';home()});
+  }).catch(()=>{});
+
+  // Populate real KPI metrics & Subject Tracks progress asynchronously
   const X=await metrics();if(view!=='dash')return;
-  document.getElementById('stk').textContent=X.streak+' day'+(X.streak===1?'':'s');
+  document.getElementById('stk').textContent=X.streak+' Day'+(X.streak===1?'':'s');
+  document.getElementById('stk-pill').textContent='Daily Streak: '+X.streak+' Day'+(X.streak===1?'':'s');
   if(X.maxStreak>0)document.getElementById('stk-sub').textContent='Best streak: '+X.maxStreak+' day'+(X.maxStreak===1?'':'s');
+  const spVals=[];for(let i=6;i>=0;i--){const dt=new Date();dt.setDate(dt.getDate()-i);spVals.push(X.days[dayKey(dt.getTime())]||0)}
+  const spEl=document.getElementById('stk-spark');if(spEl)spEl.innerHTML=sparkSvg(spVals);
+  const pct=X.total?Math.round(X.all.a/X.total*100):0;
+  document.getElementById('cmp-pct').textContent=pct+'% Completed';
+  document.getElementById('cmp-sub').textContent=`${X.all.a} / ${X.total} questions answered`;
+  document.getElementById('cmp-bar').style.width=pct+'%';
+  if(X.all.acc!=null)document.getElementById('cmp-acc').textContent=`${X.all.acc}% accuracy`;
+  if(X.today.length>0)document.getElementById('cmp-today').textContent=`+${X.today.length} today`;
+  C.subjects.forEach(s=>{
+    const el=document.getElementById('trsub-'+s.id);if(!el)return;
+    const sIds=X.ids.filter(id=>X.m[id].s===s);
+    if(!sIds.length){el.textContent=`${(s.topics||[]).length} topic${(s.topics||[]).length===1?'':'s'} · Add files in data/${s.id}/`;return}
+    const st=X.st(sIds),sp=st.n?Math.round(st.a/st.n*100):0;
+    el.textContent=`${sp}% complete · ${st.n} items · ${(s.topics||[]).length} topic${(s.topics||[]).length===1?'':'s'}`;
+  });
 }
 
 /* ---------- Quiz View (original Study view, untouched layout) ---------- */
