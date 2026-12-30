@@ -2,7 +2,7 @@
 
 A personal, installable study app for the CPALE (Philippines). It runs in Safari on iPad and iPhone, works offline with silent background pre-caching, and needs no server: it is a static site hosted on GitHub Pages, with all content stored as simple JSON, Markdown and PDF files in this repository.
 
-Last updated: December 19, 2026 (version 1.8.1).
+Last updated: December 31, 2026 (version 2.0).
 
 ---
 
@@ -98,6 +98,12 @@ Check a new file before uploading: `python3 tools/verify_recall.py <topic>-recal
 Each item has its own progress. Right: it moves up a box and returns after 1, 3, 7, then 14 days. Wrong: it returns in 10 minutes. A round picks due items first, then new ones. Mastered means box 3 or higher. "Reset mastery for this topic" clears one topic. Mastery is part of `progress.json` backups and sync.
 
 ## Changelog
+
+**2.0 (December 31, 2026)**
+- **Modern Dashboard & Unified Header:** Deep slate-navy dark theme (with matching light mode), icon navigation tabs in the sticky header, working `Ctrl/⌘+K` Quick Search modal (searches quizzes, notes, and recall decks), weekly `M–S` streak dots, 4 live KPI cards (streak sparkline, editable exam countdown, completion rate, wrong-answer bank), Subject Tracks with Active Session resume banner, compact Data & Progress Sync panel, and Recent Notes & Active Recall panel.
+- **Firebase Cloud Sync (Firestore + Google Sign-In):** Optional, private, offline-friendly auto-sync across Mac, iPad, and iPhone. Zero keys are stored in the repo — paste your own `firebaseConfig` once in the in-app **Cloud Sync** modal on each device. Annotations sync per page (`users/{uid}/ink_pages/`) to avoid Firestore's 1 MB document limit. Existing `progress.json` Export/Import stays intact.
+- **Local & Offline File Discovery:** Added `tools/update_manifest.py` and `data/manifest.json` so quizzes, notes, PDFs, and recall decks load locally and fall back cleanly when offline or GitHub API rate-limited. Updated `data/catalog.json` with all current subjects/topics.
+- **UI Polish across Quiz, Notes, Recall & Analytics:** Cohesive slate-navy cards, hover/active states, recall card polish, and responsive mobile/iPad toolbar behavior. Service worker cache `cpale-v16`.
 
 **1.8.1 (December 28, 2026)**
 - Notes and PDFs dropped directly into `data/notes/<subject>/` now appear as topics, named after the file, with a trailing "final" hidden. Same-title files are grouped.
