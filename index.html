@@ -366,6 +366,17 @@ input[type=date]{font:inherit;color:var(--ink);background:var(--bg);border:1px s
 .cmd-item-l{min-width:0;display:flex;align-items:center;gap:10px}
 .cmd-item-t{font-weight:600;font-size:.9rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .cmd-item-s{font-size:.76rem;color:var(--mute)}
+.fb-body{padding:16px;display:grid;gap:12px}
+.fb-stat{padding:12px;border-radius:10px;background:var(--card2);border:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.fb-ta{width:100%;min-height:118px;font:12px/1.45 ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--ink);background:var(--bg);border:1px solid var(--line2);border-radius:10px;padding:10px;resize:vertical}
+.fb-acts{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}
+.fb-acts button{min-height:36px;padding:6px 14px;font-size:.84rem;border-radius:9px}
+.fb-user{display:flex;align-items:center;gap:10px;min-width:0}
+.fb-user-meta{min-width:0}
+.fb-user-name{font-weight:600;font-size:.9rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.fb-user-mail{font-size:.76rem;color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.fb-details summary{cursor:pointer;font-size:.82rem;color:var(--mute);font-weight:600;padding:4px 0}
+.sync-pill.idle{background:var(--acc-soft);border-color:rgba(59,130,246,.3);color:var(--acc2)}
 
 .note-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px;margin:14px 0}
 .note-card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;display:flex;flex-direction:column;justify-content:space-between;gap:12px;transition:border-color .15s}
@@ -466,7 +477,7 @@ code{background:var(--code-bg);border:1px solid var(--line);border-radius:6px;pa
 const app=document.getElementById('app');
 let C={subjects:[]},P={},cache={};
 try{P=JSON.parse(localStorage.getItem('cpale-progress')||'{}')}catch(e){}
-const save=()=>{try{localStorage.setItem('cpale-progress',JSON.stringify(P))}catch(e){}};
+const save=()=>{try{localStorage.setItem('cpale-progress',JSON.stringify(P))}catch(e){}if(typeof fbSchedulePush==='function')fbSchedulePush()};
 const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 const wrongIds=()=>Object.keys(P).filter(k=>P[k].last===false);
 const encPath=p=>String(p||'').split('/').map(s=>encodeURIComponent(s)).join('/');
@@ -515,7 +526,7 @@ async function silentPrecacheAll(){
       navigator.serviceWorker.controller.postMessage({type:'PRECACHE_URLS',urls});
     }
     if('caches' in window){
-      const c=await caches.open('cpale-v13');
+      const c=await caches.open('cpale-v14');
       for(const u of urls){
         try{const hit=await c.match(u);if(!hit){const r=await fetch(u);if(r.ok)await c.put(u,r.clone());}}catch(e){}
       }
@@ -769,7 +780,7 @@ const SW=[['ink','Black'],['#2f6fed','Blue'],['#e5484d','Red'],['#2e9e5b','Green
 const SZ={pen:[1.5,3,5,8],hl:[12,18,26,34],er:[12,24,40]};
 T.er={w:24};
 let lastWarn=0;
-const put=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v));return true}catch(e){if(Date.now()-lastWarn>20000){lastWarn=Date.now();nToast('This device is out of storage, so your latest changes may not be saved. Back up your progress now.')}return false}};
+const put=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v));if(typeof fbSchedulePush==='function'&&k!=='cpale-log'&&k!=='cpale-fb-config'&&k!=='cpale-fb-meta')fbSchedulePush(k==='cpale-ink'?'ink':'state');return true}catch(e){if(Date.now()-lastWarn>20000){lastWarn=Date.now();nToast('This device is out of storage, so your latest changes may not be saved. Back up your progress now.')}return false}};
 function nToast(msg,label,fn){const o=document.getElementById('ntoast');if(o)o.remove();const t=document.createElement('div');t.id='ntoast';t.className='toast';t.innerHTML='<span></span>'+(label?'<button class="lnk">'+label+'</button>':'');t.firstChild.textContent=msg;if(label)t.querySelector('button').onclick=()=>{t.remove();fn&&fn()};document.body.appendChild(t);setTimeout(()=>{if(t.isConnected)t.remove()},label?9000:7000)}
 try{const o=JSON.parse(localStorage.getItem('cpale-tools')||'null');if(o){T=Object.assign({pen:{col:'#e5484d',w:3},hl:{col:'#ffd60a',w:18},er:{w:24}},o.T||{});tool=o.tool||tool;touchDraw=!!(o.touchDraw??o.finger);straightLock=!!o.straightLock}}catch(e){}
 try{
@@ -858,6 +869,7 @@ async function init(){
     applyRenames();
     checkDailyBackup();
     home();
+    if(typeof fbInit==='function')fbInit().catch(()=>{});
     buildRawMap().then(()=>{if(migrateLegacyIds()&&document.getElementById('v'))home()}).catch(()=>{});
     setTimeout(silentPrecacheAll,1200);
   }catch(e){
@@ -879,24 +891,237 @@ function renderTopNav(active){
   nav.innerHTML=NAV_ITEMS.map(([k,l,ic])=>`<button class="tnav${active===k?' on':''}" id="nv-${k}">${ic}<span>${l}</span></button>`).join('');
   NAV_ITEMS.forEach(([k])=>on('nv-'+k,()=>{view=k;home()}));
 }
+/* ---------- Firebase Cloud Sync (Firestore + Google Sign-In, zero hardcoded keys) ---------- */
+const FB_VER='10.14.1';
+const FB_STATE_KEYS=['progress','attempts','log','flags','recall','notepos','sessions','tools','exam','theme'];
+let FB={ready:false,loading:false,app:null,auth:null,db:null,user:null,syncing:false,lastSync:null,error:''};
+let fbPushTimer=0,fbDirtyState=false,fbDirtyInk=new Set(),fbLastInkJson={};
+const fbCfg=()=>{
+  if(window.CPALE_FIREBASE_CONFIG&&window.CPALE_FIREBASE_CONFIG.projectId)return window.CPALE_FIREBASE_CONFIG;
+  try{const raw=localStorage.getItem('cpale-fb-config');if(raw){const c=JSON.parse(raw);if(c&&c.apiKey&&c.projectId)return c}}catch(e){}
+  return null;
+};
+const fbParseConfig=txt=>{
+  let s=String(txt||'').trim();if(!s)return null;
+  try{const j=JSON.parse(s);if(j&&j.apiKey&&j.projectId)return j}catch(e){}
+  const out={};
+  ['apiKey','authDomain','projectId','storageBucket','messagingSenderId','appId'].forEach(k=>{
+    const m=s.match(new RegExp(`["']?${k}["']?\\s*:\\s*["']([^"']+)["']`));
+    if(m)out[k]=m[1];
+  });
+  return out.apiKey&&out.projectId?out:null;
+};
+const fbInkDocId=k=>{
+  let h=0;for(let i=0;i<k.length;i++)h=((h<<5)-h+k.charCodeAt(i))|0;
+  return 'p_'+Math.abs(h).toString(36)+'_'+k.length;
+};
+const fbBuildState=()=>{
+  let ex='',th='';try{ex=localStorage.getItem('cpale-exam')||'';th=localStorage.getItem('cpale-theme')||''}catch(e){}
+  return{app:'cpale-reviewer',version:'2.0',saved:new Date().toISOString(),savedMs:Date.now(),exam:ex,theme:th,progress:P,attempts:ATTEMPTS,log:LOG.slice(-1500),flags:FLAGS,recall:RC,notepos:NPOS,sessions:SESSIONS,tools:{T,tool,touchDraw,straightLock}};
+};
+const fbLoadSdk=()=>new Promise((res,rej)=>{
+  if(window.firebase&&window.firebase.auth&&window.firebase.firestore)return res(window.firebase);
+  const srcs=[
+    `https://www.gstatic.com/firebasejs/${FB_VER}/firebase-app-compat.js`,
+    `https://www.gstatic.com/firebasejs/${FB_VER}/firebase-auth-compat.js`,
+    `https://www.gstatic.com/firebasejs/${FB_VER}/firebase-firestore-compat.js`
+  ];
+  let idx=0;
+  const next=()=>{
+    if(idx>=srcs.length)return window.firebase?res(window.firebase):rej(new Error('Firebase SDK missing'));
+    const s=document.createElement('script');s.src=srcs[idx++];s.onload=next;s.onerror=()=>rej(new Error('Could not load Firebase SDK'));
+    document.head.appendChild(s);
+  };
+  next();
+});
+function fbSchedulePush(kind='state'){
+  if(!FB.user||!FB.db)return;
+  if(kind==='ink'){Object.keys(INK).forEach(k=>fbDirtyInk.add(k))}else{fbDirtyState=true}
+  clearTimeout(fbPushTimer);
+  fbPushTimer=setTimeout(()=>{fbPush().catch(()=>{})},2500);
+}
+async function fbPush(forceAll=false){
+  if(!FB.user||!FB.db||FB.syncing)return false;
+  FB.syncing=true;FB.error='';updateSyncPill();
+  try{
+    const uid=FB.user.uid;
+    if(forceAll||fbDirtyState){
+      const payload=fbBuildState();
+      await FB.db.collection('users').doc(uid).collection('cpale').doc('state').set(payload,{merge:true});
+      fbDirtyState=false;
+    }
+    const inkCol=FB.db.collection('users').doc(uid).collection('ink_pages');
+    const keys=forceAll?Object.keys(INK):[...fbDirtyInk];
+    fbDirtyInk.clear();
+    for(const k of keys){
+      const val=INK[k];
+      if(!val||!val.length){if(fbLastInkJson[k]){await inkCol.doc(fbInkDocId(k)).delete().catch(()=>{});delete fbLastInkJson[k]}continue}
+      const enc=JSON.stringify(val);
+      if(enc.length>850000)continue; // skip oversized single page safely
+      if(!forceAll&&fbLastInkJson[k]===enc)continue;
+      await inkCol.doc(fbInkDocId(k)).set({key:k,data:enc,t:Date.now()});
+      fbLastInkJson[k]=enc;
+    }
+    FB.lastSync=new Date().toISOString();
+    try{localStorage.setItem('cpale-fb-meta',JSON.stringify({lastSync:FB.lastSync}))}catch(e){}
+    return true;
+  }catch(e){
+    FB.error=e&&e.message?e.message:'Sync failed';
+    return false;
+  }finally{
+    FB.syncing=false;updateSyncPill();
+  }
+}
+async function fbPullAndMerge(){
+  if(!FB.user||!FB.db)return 0;
+  FB.syncing=true;FB.error='';updateSyncPill();
+  try{
+    const uid=FB.user.uid;
+    const snap=await FB.db.collection('users').doc(uid).collection('cpale').doc('state').get();
+    let merged=0;
+    if(snap.exists){
+      const d=snap.data();
+      if(d&&d.progress){
+        const savedPrev=FB.user;
+        FB.user=null; // pause re-push during merge
+        merged=mergeProgressPayload(d,'firebase');
+        FB.user=savedPrev;
+      }
+    }
+    const inkSnap=await FB.db.collection('users').doc(uid).collection('ink_pages').get();
+    let inkChanged=false;
+    inkSnap.forEach(doc=>{
+      const r=doc.data();if(!r||!r.key||!r.data)return;
+      try{
+        const arr=JSON.parse(r.data);
+        if(Array.isArray(arr)&&(!INK[r.key]||arr.length>INK[r.key].length)){INK[r.key]=arr;inkChanged=true}
+        fbLastInkJson[r.key]=r.data;
+      }catch(e){}
+    });
+    if(inkChanged){try{localStorage.setItem('cpale-ink',JSON.stringify(INK))}catch(e){}}
+    FB.lastSync=new Date().toISOString();
+    try{localStorage.setItem('cpale-fb-meta',JSON.stringify({lastSync:FB.lastSync}))}catch(e){}
+    return merged;
+  }catch(e){
+    FB.error=e&&e.message?e.message:'Pull failed';
+    return 0;
+  }finally{
+    FB.syncing=false;updateSyncPill();
+  }
+}
+async function fbSyncNow(){
+  if(!FB.user||!FB.db)return;
+  await fbPullAndMerge();
+  await fbPush(true);
+  if(view==='dash')home();
+}
+async function fbInit(){
+  try{const m=JSON.parse(localStorage.getItem('cpale-fb-meta')||'null');if(m&&m.lastSync)FB.lastSync=m.lastSync}catch(e){}
+  const cfg=fbCfg();
+  if(!cfg||!navigator.onLine){updateSyncPill();return false}
+  if(FB.ready)return true;
+  if(FB.loading)return false;
+  FB.loading=true;updateSyncPill();
+  try{
+    const fb=await fbLoadSdk();
+    FB.app=fb.apps&&fb.apps.length?fb.apps[0]:fb.initializeApp(cfg);
+    FB.auth=fb.auth();
+    FB.db=fb.firestore();
+    try{await FB.db.enablePersistence({synchronizeTabs:true})}catch(e){}
+    FB.auth.onAuthStateChanged(async u=>{
+      FB.user=u||null;updateSyncPill();
+      if(u){await fbSyncNow()}
+    });
+    FB.ready=true;FB.error='';
+    return true;
+  }catch(e){
+    FB.error=e&&e.message?e.message:'Firebase init failed';
+    return false;
+  }finally{
+    FB.loading=false;updateSyncPill();
+  }
+}
+async function fbSignIn(){
+  const ok=await fbInit();
+  if(!ok||!FB.auth){nToast('Paste your Firebase config first in Cloud Sync.');return}
+  const provider=new window.firebase.auth.GoogleAuthProvider();
+  try{await FB.auth.signInWithPopup(provider);nToast('Signed in with Google.')}
+  catch(e){
+    if(e&&(e.code==='auth/popup-blocked'||e.code==='auth/operation-not-supported-in-this-environment')){
+      try{await FB.auth.signInWithRedirect(provider)}catch(e2){nToast('Sign-in failed: '+(e2.message||e2.code))}
+    }else if(e&&e.code!=='auth/popup-closed-by-user'){
+      nToast('Sign-in failed: '+(e.message||e.code));
+    }
+  }
+}
+async function fbSignOut(){
+  if(FB.auth)try{await FB.auth.signOut()}catch(e){}
+  FB.user=null;updateSyncPill();nToast('Signed out. Local progress is still saved.');
+}
+function fbStatusText(){
+  if(!navigator.onLine)return{cls:'off',txt:'Offline'};
+  if(FB.syncing)return{cls:'idle',txt:'Syncing…'};
+  if(FB.user)return{cls:'',txt:'Cloud Synced'};
+  if(fbCfg())return{cls:'idle',txt:'Sign in to Sync'};
+  return{cls:'idle',txt:'Local Only'};
+}
 function updateSyncPill(){
   const p=document.getElementById('sync-pill'),t=document.getElementById('sync-pill-txt');
   if(!p||!t)return;
-  const online=navigator.onLine;
-  p.classList.toggle('off',!online);
-  t.textContent=online?'Auto-Synced':'Offline';
+  const st=fbStatusText();
+  p.classList.remove('off','idle');
+  if(st.cls)p.classList.add(st.cls);
+  t.textContent=st.txt;
 }
-window.addEventListener('online',updateSyncPill);
+function openSyncModal(){
+  if(document.getElementById('fb-back'))return;
+  const back=document.createElement('div');back.id='fb-back';back.className='cmd-back';
+  const close=()=>{back.remove();document.removeEventListener('keydown',onKey)};
+  const onKey=e=>{if(e.key==='Escape')close()};
+  back.onclick=e=>{if(e.target===back)close()};
+  document.addEventListener('keydown',onKey);
+  document.body.appendChild(back);
+  const draw=()=>{
+    const cfg=fbCfg(),u=FB.user,last=FB.lastSync?new Date(FB.lastSync).toLocaleString():'Not synced yet';
+    const userHtml=u?`<div class="fb-stat">
+      <div class="fb-user"><span class="avatar" style="width:36px;height:36px">${fx((u.displayName||u.email||'C').slice(0,2).toUpperCase())}</span><div class="fb-user-meta"><div class="fb-user-name">${fx(u.displayName||'Google Account')}</div><div class="fb-user-mail">${fx(u.email||'')}</div></div></div>
+      <span class="badge ok">Connected</span>
+    </div>
+    <div class="mute" style="font-size:.82rem">Last cloud sync: <b>${fx(last)}</b> · Auto-syncs across iPhone, iPad &amp; Mac.</div>
+    ${FB.error?`<div class="flag" style="margin:0;font-size:.82rem">${fx(FB.error)}</div>`:''}
+    <div class="fb-acts"><button id="fb-out">Sign Out</button><button class="pri" id="fb-now">${FB.syncing?'Syncing…':'Sync Now'}</button></div>`
+    :(cfg?`<div class="fb-stat"><div><b>Firebase ready (${fx(cfg.projectId)})</b><div class="mute" style="font-size:.78rem">Sign in with Google to sync privately across devices.</div></div><span class="badge">Offline-ready</span></div>
+    ${FB.error?`<div class="flag" style="margin:0;font-size:.82rem">${fx(FB.error)}</div>`:''}
+    <div class="fb-acts"><button id="fb-clr-cfg">Remove Config</button><button class="pri" id="fb-in">Sign in with Google</button></div>`
+    :`<div class="mute" style="font-size:.85rem">Connect your own Firebase project for private, offline-friendly auto-sync across iPhone, iPad, and Mac. Your config stays in this browser (never committed to GitHub).</div>
+    <textarea class="fb-ta" id="fb-ta" placeholder='Paste your firebaseConfig JSON or JS snippet here…'></textarea>
+    <div class="fb-acts"><button id="fb-close">Close</button><button class="pri" id="fb-save">Save Config</button></div>`);
+    back.innerHTML=`<div class="cmd-box" role="dialog" aria-modal="true" aria-label="Cloud Sync Settings">
+      <div class="cmd-in-row" style="justify-content:space-between"><b>Cloud Sync (Firebase)</b><button class="icon-btn" id="fb-x" aria-label="Close">✕</button></div>
+      <div class="fb-body">${userHtml}
+        <details class="fb-details"><summary>Manual JSON Backup (always works offline)</summary>
+          <div class="fb-acts" style="justify-content:flex-start;margin-top:8px"><button id="fb-bk">Download progress.json</button><button id="fb-rt">Restore JSON</button></div>
+        </details>
+        ${cfg?`<details class="fb-details"><summary>Update Firebase Config</summary><textarea class="fb-ta" id="fb-ta2" style="margin-top:8px" placeholder="Paste updated firebaseConfig…"></textarea><div class="fb-acts" style="margin-top:8px"><button id="fb-save2">Update</button></div></details>`:''}
+      </div></div>`;
+    on('fb-x',close);on('fb-close',close);
+    on('fb-bk',()=>backup(false));
+    on('fb-rt',()=>{const fi=document.getElementById('fi');if(fi)fi.click();else nToast('Use Restore from Backup on the Dashboard.')});
+    on('fb-in',async()=>{await fbSignIn();draw()});
+    on('fb-out',async()=>{await fbSignOut();draw()});
+    on('fb-now',async()=>{await fbSyncNow();nToast('Cloud sync complete.');draw()});
+    on('fb-clr-cfg',()=>{try{localStorage.removeItem('cpale-fb-config');localStorage.removeItem('cpale-fb-meta')}catch(e){}FB.user=null;FB.ready=false;FB.lastSync=null;updateSyncPill();draw()});
+    const saveCfg=taId=>{const el=document.getElementById(taId);const parsed=fbParseConfig(el?el.value:'');if(!parsed){nToast('Could not read apiKey and projectId from that snippet.');return}try{localStorage.setItem('cpale-fb-config',JSON.stringify(parsed))}catch(e){}FB.ready=false;fbInit().then(()=>draw());nToast('Firebase config saved locally.')};
+    on('fb-save',()=>saveCfg('fb-ta'));
+    on('fb-save2',()=>saveCfg('fb-ta2'));
+  };
+  draw();
+}
+
+window.addEventListener('online',()=>{updateSyncPill();if(fbCfg()&&!FB.ready)fbInit().catch(()=>{});else if(FB.user)fbSyncNow().catch(()=>{})});
 window.addEventListener('offline',updateSyncPill);
-on('avatar-btn',()=>{put('cpale-sessions',SESSIONS);put('cpale-ink',INK);put('cpale-flags',FLAGS);put('cpale-attempts',ATTEMPTS);view='dash';home()});
-on('sync-pill',async()=>{
-  const t=document.getElementById('sync-pill-txt');if(t)t.textContent='Syncing…';
-  try{localStorage.removeItem('cpale-tree');localStorage.removeItem('cpale-gh-prog-stamp')}catch(e){}
-  treeP=null;IDX=null;cache={};precacheStarted=false;
-  try{C=await get('catalog.json',true);await syncCatalogFolders();await syncRepoProgress(true);silentPrecacheAll()}catch(e){}
-  updateSyncPill();
-  nToast('Files and local progress checked.');
-});
+on('avatar-btn',openSyncModal);
+on('sync-pill',openSyncModal);
 
 /* ---------- Quick Search Command Palette (Ctrl/Cmd+K) ---------- */
 async function openCmd(){
@@ -993,16 +1218,18 @@ function yourDataCard(){
     <div class="sync-path"><span>data/progress.json</span><span class="sync-path-acts"><button class="icon-btn" id="bk-ico" title="Download progress.json">${ICO.dl}</button><button class="icon-btn" id="cp-path" title="Copy path">${ICO.copy}</button></span></div>
     ${note?`<div class="mute" style="color:var(--ok);font-size:.8rem;margin-bottom:8px"><b>${note}</b></div>`:''}
     <div class="sync-grid">
+      <button class="sync-act" id="fb-open">${ICO.refresh}<span>${FB.user?'Cloud Sync: Connected':'Cloud Sync (Firebase)'}</span></button>
       <button class="sync-act" id="wb" ${w?'':'disabled'}>${ICO.warn}<span>Wrong-Answer Bank (${w})</span></button>
       <button class="sync-act" id="bk">${ICO.dl}<span>Force Download JSON</span></button>
       <button class="sync-act" id="adl">${ICO.dl}<span>Auto-Download: ${autoDl?'ON':'OFF'}</span></button>
       <button class="sync-act" id="rt">${ICO.up}<span>Restore from Backup</span></button>
       <button class="sync-act" id="rscan">${ICO.search}<span>Rescan GitHub Files</span></button>
-      <button class="sync-act" id="rs">${ICO.refresh}<span>Reset Progress</span></button>
+      <button class="sync-act" id="rs" style="grid-column:1/-1;justify-content:center">${ICO.refresh}<span>Reset Progress</span></button>
     </div><input type="file" id="fi" accept=".json,application/json" hidden></div>`;
 }
 
 function bindYourData(){
+  on('fb-open',openSyncModal);
   on('wb',async()=>{const q=await allQ();const ids=new Set(wrongIds());const list=shuffle(q.filter(x=>ids.has(x.id)));clearQuizInk(list.map(x=>x.id));quiz(list,home,'wrong:all','Wrong-Answer Bank (All)')});
   on('bk',()=>backup(false));
   on('bk-ico',()=>backup(false));
