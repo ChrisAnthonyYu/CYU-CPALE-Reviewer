@@ -1,0 +1,1963 @@
+{
+ "schema": "cpale-recall/1",
+ "title": "Estate Tax – Recall",
+ "subject": "tax",
+ "topic": "Estate Tax",
+ "source": "estate-tax.md",
+ "sets": {
+  "gross-estate": {
+   "title": "In or out of the gross estate?",
+   "buckets": [
+    "IN",
+    "OUT"
+   ]
+  },
+  "regimes": {
+   "title": "Common or exclusive property? (ACP vs CPG)",
+   "buckets": [
+    "Common",
+    "Exclusive"
+   ]
+  },
+  "deductions": {
+   "title": "Deductible or not?",
+   "buckets": [
+    "Deductible",
+    "Not deductible"
+   ]
+  },
+  "old-vs-train": {
+   "title": "Old law or TRAIN?",
+   "buckets": [
+    "Before 2018",
+    "TRAIN (2018 on)"
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "tx-t001",
+   "type": "fact",
+   "chapter": "7.5",
+   "front": "Rate and effectivity of estate tax?",
+   "back": "6% flat; deaths on or after Jan 1, 2018",
+   "src": "6% flat; deaths on/after Jan 1, 2018"
+  },
+  {
+   "id": "tx-t002",
+   "type": "fact",
+   "chapter": "7.5",
+   "front": "Standard deduction?",
+   "back": "₱5M (non-resident alien ₱500k)",
+   "src": "₱5M (NRA ₱500k)"
+  },
+  {
+   "id": "tx-t003",
+   "type": "fact",
+   "chapter": "7.5",
+   "front": "Family home deduction cap?",
+   "back": "₱10M, one home",
+   "src": "₱10M, one home"
+  },
+  {
+   "id": "tx-t004",
+   "type": "fact",
+   "chapter": "7.5",
+   "front": "Formula for the surviving spouse's share (SOSS)?",
+   "back": "50% × common net estate before special deductions",
+   "src": "50% × common net estate before special deductions"
+  },
+  {
+   "id": "tx-t005",
+   "type": "fact",
+   "chapter": "7.5",
+   "front": "Vanishing deduction rates?",
+   "back": "100 / 80 / 60 / 40 / 20%; property previously taxed within 5 years",
+   "src": "100 / 80 / 60 / 40 / 20%; within 5 years"
+  },
+  {
+   "id": "tx-t006",
+   "type": "fact",
+   "chapter": "7.5",
+   "front": "Deadline to file the estate tax return?",
+   "back": "1 year from death; extension up to 30 days",
+   "src": "1 year from death; extension up to 30 days"
+  },
+  {
+   "id": "tx-t007",
+   "type": "fact",
+   "chapter": "7.5",
+   "front": "When is a CPA statement required?",
+   "back": "Gross estate over ₱5M",
+   "src": "Gross estate over ₱5M"
+  },
+  {
+   "id": "tx-t008",
+   "type": "fact",
+   "chapter": "7.5",
+   "front": "Extension of payment?",
+   "back": "Judicial settlement 5 years; extrajudicial 2 years",
+   "src": "Judicial 5 years; extrajudicial 2 years"
+  },
+  {
+   "id": "tx-t009",
+   "type": "fact",
+   "chapter": "7.5",
+   "front": "Installment payment of the tax?",
+   "back": "Only if cash is insufficient; within 2 years; no penalty or interest",
+   "src": "Only if cash is insufficient; within 2 years; no penalty/interest"
+  },
+  {
+   "id": "tx-t010",
+   "type": "fact",
+   "chapter": "7.5",
+   "front": "Notice of death?",
+   "back": "Repealed under TRAIN",
+   "src": "Repealed under TRAIN"
+  },
+  {
+   "id": "tx-t011",
+   "type": "fact",
+   "chapter": "7.5",
+   "front": "Who files the return first?",
+   "back": "Executor or administrator, then heirs (EAH)",
+   "src": "Executor/administrator, then heirs (EAH)"
+  },
+  {
+   "id": "tx-t012",
+   "type": "fact",
+   "chapter": "7.5",
+   "front": "When is life insurance included in the gross estate?",
+   "back": "When the beneficiary is revocable, or the estate, executor or administrator",
+   "src": "Revocable, or the estate/executor/administrator"
+  },
+  {
+   "id": "tx-t013",
+   "type": "fact",
+   "chapter": "7.5",
+   "front": "Bank account withdrawal without eCAR?",
+   "back": "6% final tax; only the withdrawn amount is excluded",
+   "src": "6% final; withdrawn amount excluded"
+  },
+  {
+   "id": "tx-t014",
+   "type": "fact",
+   "chapter": "7.5",
+   "front": "What about reciprocity?",
+   "back": "Not assumed; it excludes intangible PH property of non-resident aliens",
+   "src": "Not assumed; excludes intangible PH property of NRAs"
+  },
+  {
+   "id": "tx-t015",
+   "type": "fact",
+   "chapter": "7.5",
+   "front": "How are listed shares valued?",
+   "back": "(highest + lowest) ÷ 2",
+   "src": "(highest + lowest) ÷ 2"
+  },
+  {
+   "id": "tx-t016",
+   "type": "fact",
+   "chapter": "7.5",
+   "front": "How is land valued?",
+   "back": "Higher of assessed or zonal value (SMV under RPVARA)",
+   "src": "Higher of assessed or zonal (SMV under RPVARA)"
+  },
+  {
+   "id": "tx-t017",
+   "type": "fact",
+   "chapter": "7.5",
+   "front": "Pawn value rule?",
+   "back": "Pawn value × 3 for personal items not recently purchased",
+   "src": "Pawn value × 3 for not recently purchased personal items"
+  },
+  {
+   "id": "tx-t018",
+   "type": "fact",
+   "chapter": "7.5",
+   "front": "Window for deductible losses?",
+   "back": "Within 1 year after death; uninsured; not claimed for income tax",
+   "src": "Within 1 year after death; uninsured; not claimed for income tax"
+  },
+  {
+   "id": "tx-t019",
+   "type": "fact",
+   "chapter": "7.5",
+   "front": "Charity bequest cap?",
+   "back": "Not more than 30% used for administration",
+   "src": "30% for administration"
+  },
+  {
+   "id": "tx-t020",
+   "type": "fact",
+   "chapter": "7.5",
+   "front": "Estate tax amnesty status?",
+   "back": "Closed June 14, 2025; extension bills pending",
+   "src": "Closed June 14, 2025; extension bills pending"
+  },
+  {
+   "id": "tx-t021",
+   "type": "term",
+   "chapter": "1",
+   "front": "What is estate tax?",
+   "back": "An excise tax on the privilege of transmitting property at death; it accrues at death, and is not a tax on the property or on what each heir receives.",
+   "src": "Excise tax on the privilege of transmitting property at death; accrues at death"
+  },
+  {
+   "id": "tx-t022",
+   "type": "term",
+   "chapter": "Start",
+   "front": "Gross estate, in one line",
+   "back": "Everything the decedent owned or controlled at death, at fair market value at death.",
+   "src": "Everything he owned or controlled at death"
+  },
+  {
+   "id": "tx-t023",
+   "type": "term",
+   "chapter": "Start",
+   "front": "Net estate × rate",
+   "back": "Net estate × 6% = estate tax (file within 1 year).",
+   "src": "NET ESTATE  ×  6%  =  ESTATE TAX"
+  },
+  {
+   "id": "tx-t024",
+   "type": "fact",
+   "chapter": "Snapshot",
+   "front": "Which law applies: old or TRAIN?",
+   "back": "The law at the date of death. Death on or after Jan 1, 2018 → TRAIN; before 2018 → old graduated table.",
+   "src": "Date of death decides the law"
+  },
+  {
+   "id": "tx-t025",
+   "type": "fact",
+   "chapter": "1",
+   "front": "RC, NRC and RA: what is taxed, and what is the deduction?",
+   "back": "All property wherever situated; standard deduction ₱5M; family home up to ₱10M.",
+   "src": "All property wherever situated; standard deduction ₱5M; family home up to ₱10M"
+  },
+  {
+   "id": "tx-t026",
+   "type": "fact",
+   "chapter": "1",
+   "front": "NRA (non-resident alien): what is taxed?",
+   "back": "Philippine property only; standard deduction ₱500k; deductions are prorated.",
+   "src": "PH property only; standard deduction ₱500k; deductions prorated"
+  },
+  {
+   "id": "tx-t027",
+   "type": "fact",
+   "chapter": "1",
+   "front": "ACP vs CPG: which marriages?",
+   "back": "ACP: marriages on or after Aug 3, 1988. CPG: before. Inheritance and gifts are exclusive in both.",
+   "src": "ACP: marriages from Aug 3, 1988; CPG: before"
+  },
+  {
+   "id": "tx-t028",
+   "type": "fact",
+   "chapter": "1",
+   "front": "Old law before 2018?",
+   "back": "Graduated 5–20%, ₱1M standard deduction, ELITE deductions.",
+   "src": "Before 2018: graduated 5–20%, ₱1M standard deduction, ELITE deductions"
+  },
+  {
+   "id": "tx-t029",
+   "type": "fact",
+   "chapter": "1",
+   "front": "Who files the return when there is no executor or administrator?",
+   "back": "Heirs.",
+   "src": "Executor/administrator; heirs if none"
+  },
+  {
+   "id": "tx-t030",
+   "type": "list",
+   "chapter": "2",
+   "front": "Hook: RIP C3 CAReGiVeR (what is INCLUDED in the gross estate)",
+   "back": [
+    "Retirement proceeds",
+    "Insufficient consideration",
+    "Proceeds of insurance",
+    "Contemplation of death",
+    "Claims vs insolvent",
+    "Conjugal",
+    "Conditional",
+    "RA 4917",
+    "Revocable",
+    "General power",
+    "Void",
+    "Retention"
+   ],
+   "src": "Retirement proceeds · Insufficient consideration · Proceeds of insurance · Contemplation · Claims vs insolvent · Conjugal · Conditional · RA 4917 · Revocable · General power · Void · Retention"
+  },
+  {
+   "id": "tx-t031",
+   "type": "list",
+   "chapter": "2",
+   "front": "Hook: W2AVeS CUFFS (what is EXCLUDED from the gross estate)",
+   "back": [
+    "War",
+    "Withdrawals",
+    "Agrarian",
+    "Veterans",
+    "SSS/GSIS",
+    "Charity",
+    "Usufruct",
+    "Fiduciary",
+    "Foreign currency deposits",
+    "Special power"
+   ],
+   "src": "War · Withdrawals · Agrarian · Veterans · SSS/GSIS · Charity · Usufruct · Fiduciary · Foreign currency deposits · Special power"
+  },
+  {
+   "id": "tx-t032",
+   "type": "list",
+   "chapter": "3",
+   "front": "Hook: LITT + VD (ordinary deductions)",
+   "back": [
+    "Losses",
+    "Indebtedness",
+    "Taxes",
+    "TPU (transfers for public use)",
+    "Vanishing deduction"
+   ],
+   "src": "Losses · Indebtedness · Taxes · TPU · Vanishing"
+  },
+  {
+   "id": "tx-t033",
+   "type": "list",
+   "chapter": "3",
+   "front": "Hook: ShiFTERS (deductible losses)",
+   "back": [
+    "Shipwreck",
+    "Fire",
+    "Theft",
+    "Embezzlement",
+    "Robbery",
+    "Storms"
+   ],
+   "src": "Shipwreck · Fire · Theft · Embezzlement · Robbery · Storms"
+  },
+  {
+   "id": "tx-t034",
+   "type": "list",
+   "chapter": "3",
+   "front": "Hook: AVENGERS (claims against the estate)",
+   "back": [
+    "Adequate consideration",
+    "Valid",
+    "Enforceable",
+    "Not condoned",
+    "Good faith",
+    "Existing at death",
+    "Reglementary period",
+    "Substantiated"
+   ],
+   "src": "Adequate consideration · Valid · Enforceable · Not condoned · Good faith · Existing at death · Reglementary period · Substantiated"
+  },
+  {
+   "id": "tx-t035",
+   "type": "list",
+   "chapter": "3",
+   "front": "Hook: PAPING V (vanishing deduction requisites)",
+   "back": [
+    "Philippines",
+    "Ascertained",
+    "Payment of tax",
+    "Included",
+    "No prior vanishing deduction",
+    "Gratuitous",
+    "Within 5 years"
+   ],
+   "src": "Philippines · Ascertained · Payment of tax · Included · No prior VD · Gratuitous · Within 5 years"
+  },
+  {
+   "id": "tx-t036",
+   "type": "term",
+   "chapter": "3",
+   "front": "PALM",
+   "back": "Paid And assumed Lien or Mortgage (used in the vanishing deduction).",
+   "src": "Paid And assumed Lien or Mortgage"
+  },
+  {
+   "id": "tx-t037",
+   "type": "list",
+   "chapter": "3",
+   "front": "Hook: FaRS (special deductions)",
+   "back": [
+    "Family home",
+    "RA 4917",
+    "Standard deduction"
+   ],
+   "src": "Family home · RA 4917 · Standard"
+  },
+  {
+   "id": "tx-t038",
+   "type": "list",
+   "chapter": "5",
+   "front": "Hook: EAH (who files)",
+   "back": [
+    "Executor",
+    "Administrator",
+    "Heirs"
+   ],
+   "src": "Executor · Administrator · Heirs"
+  },
+  {
+   "id": "tx-t039",
+   "type": "steps",
+   "chapter": "1",
+   "front": "The 6-step solver",
+   "back": [
+    "Classify the decedent (RC / NRC / RA / NRA) and the date of death",
+    "List the gross estate: exclusive property + 100% of conjugal/community property, at FMV at death",
+    "Deduct ordinary deductions (claims, mortgages, taxes, losses, vanishing, public use)",
+    "Deduct special deductions (family home, standard deduction, RA 4917)",
+    "Deduct the net share of the surviving spouse",
+    "Net taxable estate × 6% − foreign estate tax credit = estate tax payable"
+   ],
+   "src": "Classify the decedent (RC / NRC / RA / NRA) and date of death"
+  },
+  {
+   "id": "tx-t040",
+   "type": "fact",
+   "chapter": "3",
+   "front": "Vanishing deduction formula?",
+   "back": "(initial value − PALM − proportionate [LIT × IB ÷ GE]) × 100/80/60/40/20%",
+   "src": "(initial value − PALM − proportionate [LIT × IB ÷ GE]) × 100/80/60/40/20%"
+  },
+  {
+   "id": "tx-t041",
+   "type": "fact",
+   "chapter": "3",
+   "front": "Family home: how much is deductible?",
+   "back": "The lower of the decedent's interest (common 50%, exclusive 100%) or ₱10M; one home only.",
+   "src": "Lower of decedent's interest (common 50%, exclusive 100%) or ₱10M; one home"
+  },
+  {
+   "id": "tx-t042",
+   "type": "fact",
+   "chapter": "3",
+   "front": "Which deductions does an NRA get?",
+   "back": "LIT pro-rata; no family home; no RA 4917; standard deduction ₱500k.",
+   "src": "LIT pro-rata; no family home; no RA 4917; standard ₱500k"
+  },
+  {
+   "id": "tx-t043",
+   "type": "fact",
+   "chapter": "3",
+   "front": "Claims against insolvent persons: how handled?",
+   "back": "The receivable is included in the gross estate in full; only the uncollectible part is deducted.",
+   "src": "Receivable in full; only uncollectible part deducted"
+  },
+  {
+   "id": "tx-t044",
+   "type": "fact",
+   "chapter": "3",
+   "front": "Unpaid mortgage: when deductible?",
+   "back": "Only if the property is included in the gross estate at full value.",
+   "src": "Property included at full value"
+  },
+  {
+   "id": "tx-t045",
+   "type": "fact",
+   "chapter": "3",
+   "front": "Which taxes are deductible?",
+   "back": "Income tax and real property tax accrued before death.",
+   "src": "Income and real property tax accrued before death"
+  },
+  {
+   "id": "tx-t046",
+   "type": "fact",
+   "chapter": "3",
+   "front": "Transfers for public use: when deductible?",
+   "back": "Transfers to the government or a political subdivision, exclusively for a public purpose.",
+   "src": "Government/political subdivision, exclusive public purpose"
+  },
+  {
+   "id": "tx-t047",
+   "type": "fact",
+   "chapter": "3",
+   "front": "What can the TRAIN law no longer deduct?",
+   "back": "Funeral, judicial and medical expenses (replaced by the bigger standard deduction).",
+   "src": "Funeral · judicial · medical expenses"
+  },
+  {
+   "id": "tx-t048",
+   "type": "fact",
+   "chapter": "4",
+   "front": "Net distributable estate (NDE) formula?",
+   "back": "Gross − LITT (no vanishing deduction) − expense share − SOSS − tax + exclusion share",
+   "src": "Gross − LITT (no VD) − expense share − SOSS − tax + exclusion share"
+  },
+  {
+   "id": "tx-t049",
+   "type": "fact",
+   "chapter": "4",
+   "front": "What if the net estate is negative?",
+   "back": "Tax is ₱0, but the return must still be filed.",
+   "src": "Negative net estate → ₱0 but still file"
+  },
+  {
+   "id": "tx-t050",
+   "type": "fact",
+   "chapter": "4",
+   "front": "Foreign estate tax credit?",
+   "back": "The lowest of limits 1, 2 and 3 (per-country lowers are totaled).",
+   "src": "Lowest of limits 1, 2, 3 (per-country lowers totaled)"
+  },
+  {
+   "id": "tx-t051",
+   "type": "fact",
+   "chapter": "2",
+   "front": "Estate insurance premiums: common or exclusive?",
+   "back": "The source of the premium decides: common funds → common; exclusive funds → exclusive; mixed → partly each.",
+   "src": "Premium source sets common vs exclusive"
+  },
+  {
+   "id": "tx-t052",
+   "type": "fact",
+   "chapter": "2",
+   "front": "Insufficient consideration: what is included?",
+   "back": "FMV at death − consideration (FMV at transfer tests; the death-date amount measures).",
+   "src": "FMV at transfer tests; FMV at death − consideration measures"
+  },
+  {
+   "id": "tx-t053",
+   "type": "fact",
+   "chapter": "2",
+   "front": "Bank account WITH an eCAR?",
+   "back": "The whole balance is excluded; the bank withholds nothing.",
+   "src": "ALL of the account balance is excluded; bank withholds nothing"
+  },
+  {
+   "id": "tx-t054",
+   "type": "fact",
+   "chapter": "2",
+   "front": "Joint bank account: survivor's withdrawal?",
+   "back": "Presumed to be her share; no withholding.",
+   "src": "Withdrawal by the survivor is presumed her share: no withholding"
+  },
+  {
+   "id": "tx-t055",
+   "type": "fact",
+   "chapter": "2",
+   "front": "Charity bequest where over 30% went to administration?",
+   "back": "It is INCLUDED in the gross estate.",
+   "src": "Over 30% used for administration"
+  },
+  {
+   "id": "tx-t056",
+   "type": "fact",
+   "chapter": "2",
+   "front": "General rule for valuing the gross estate?",
+   "back": "Fair market value at the time of death (Sec. 88).",
+   "src": "Fair market value at the time of death"
+  },
+  {
+   "id": "tx-t057",
+   "type": "fact",
+   "chapter": "2",
+   "front": "How are unlisted shares valued?",
+   "back": "Common: book value. Preferred: par value.",
+   "src": "Unlisted common ──► Book value"
+  },
+  {
+   "id": "tx-t058",
+   "type": "fact",
+   "chapter": "2",
+   "front": "How are receivables valued?",
+   "back": "At the discounted amount of the unpaid principal and interest.",
+   "src": "Discounted amount of unpaid principal and interest"
+  },
+  {
+   "id": "tx-t059",
+   "type": "fact",
+   "chapter": "2",
+   "front": "How are units of participation valued?",
+   "back": "At the bid price from a newspaper of general circulation.",
+   "src": "Bid price from a newspaper of general circulation"
+  },
+  {
+   "id": "tx-t060",
+   "type": "fact",
+   "chapter": "2",
+   "front": "Mortgaged property: how valued?",
+   "back": "Value is undiminished by the mortgage; the debt is a deduction.",
+   "src": "Value is undiminished by the mortgage; debt is a deduction"
+  },
+  {
+   "id": "tx-t061",
+   "type": "fact",
+   "chapter": "5",
+   "front": "Who is liable for the tax?",
+   "back": "Primary: the executor/administrator (pays before distributing). Subsidiary: the heirs, by their share. Several executors are severally liable.",
+   "src": "Primary: executor/administrator"
+  },
+  {
+   "id": "tx-t062",
+   "type": "fact",
+   "chapter": "5",
+   "front": "What does the CPA statement contain?",
+   "back": "Itemized assets and values, itemized deductions, and the tax due (paid or outstanding).",
+   "src": "Itemized assets and values · itemized deductions · tax due"
+  },
+  {
+   "id": "tx-t063",
+   "type": "fact",
+   "chapter": "5",
+   "front": "When must a return be filed?",
+   "back": "In all taxable transfers (gross estate over ₱5M), or where registered or registrable property needs an eCAR, regardless of amount.",
+   "src": "Return required"
+  },
+  {
+   "id": "tx-t064",
+   "type": "fact",
+   "chapter": "5",
+   "front": "Extension of payment: what bond may the CIR require?",
+   "back": "A bond not exceeding double the tax, and sureties.",
+   "src": "CIR may require a bond not exceeding double the tax, and sureties"
+  },
+  {
+   "id": "tx-t065",
+   "type": "fact",
+   "chapter": "5",
+   "front": "Within the payment extension but after the due date?",
+   "back": "Interest, but no surcharge.",
+   "src": "Within the extension but after the due date: interest, no surcharge"
+  },
+  {
+   "id": "tx-t066",
+   "type": "fact",
+   "chapter": "5",
+   "front": "Penalty for late filing?",
+   "back": "25% surcharge plus 12% interest.",
+   "src": "25% surcharge + 12% interest if late"
+  },
+  {
+   "id": "tx-t067",
+   "type": "fact",
+   "chapter": "Snapshot",
+   "front": "Amnesty laws, in order?",
+   "back": "RA 11213 (2019) → RA 11569 (2021) → RA 11956 (2023).",
+   "src": "RA 11213 (2019) → RA 11569 (2021) → RA 11956 (2023)"
+  },
+  {
+   "id": "tx-t068",
+   "type": "fact",
+   "chapter": "Snapshot",
+   "front": "What did CMEPA (RA 12214) change?",
+   "back": "It repealed the foreign currency deposit exclusion for NRAs; excluded now only by treaty or reciprocity (deaths on or after July 1, 2025).",
+   "src": "Exclusion repealed by CMEPA (RA 12214)"
+  },
+  {
+   "id": "tx-t069",
+   "type": "fact",
+   "chapter": "Snapshot",
+   "front": "What does RPVARA (RA 12001) change?",
+   "back": "The Schedule of Market Values (SMV) replaces zonal and assessed values once implemented locally.",
+   "src": "RPVARA (RA 12001)"
+  },
+  {
+   "id": "tx-t070",
+   "type": "fact",
+   "chapter": "2",
+   "front": "Trap: \"irrevocable\" beneficiary",
+   "back": "\"Irrevocable\" must be stated. Silence means revocable, so the proceeds are included. And an estate as beneficiary beats irrevocability.",
+   "src": "\"Irrevocable\" must be stated"
+  },
+  {
+   "id": "tx-t071",
+   "type": "fact",
+   "chapter": "2",
+   "front": "Trap: who beats whom in insurance?",
+   "back": "Estate, executor or administrator as beneficiary beats irrevocability: the proceeds are included.",
+   "src": "Estate as beneficiary beats irrevocability"
+  },
+  {
+   "id": "tx-s001",
+   "type": "sort",
+   "set": "gross-estate",
+   "chapter": "2",
+   "item": "House and lot in Syria, ₱2,000,000",
+   "bucket": "IN",
+   "why": "A resident citizen is taxed on property wherever it is.",
+   "src": "House and lot in Syria"
+  },
+  {
+   "id": "tx-s002",
+   "type": "sort",
+   "set": "gross-estate",
+   "chapter": "2",
+   "item": "Life insurance: wife is a revocable beneficiary",
+   "bucket": "IN",
+   "why": "Revocable beneficiary: included.",
+   "src": "Life insurance, wife revocable beneficiary"
+  },
+  {
+   "id": "tx-s003",
+   "type": "sort",
+   "set": "gross-estate",
+   "chapter": "2",
+   "item": "Life insurance: children are irrevocable beneficiaries",
+   "bucket": "OUT",
+   "why": "Irrevocable, so not part of the estate.",
+   "src": "Life insurance, children irrevocable beneficiaries"
+  },
+  {
+   "id": "tx-s004",
+   "type": "sort",
+   "set": "gross-estate",
+   "chapter": "2",
+   "item": "Life insurance: the estate is the irrevocable beneficiary",
+   "bucket": "IN",
+   "why": "Estate, executor or administrator as beneficiary beats irrevocability.",
+   "src": "Life insurance, the estate as irrevocable beneficiary"
+  },
+  {
+   "id": "tx-s005",
+   "type": "sort",
+   "set": "gross-estate",
+   "chapter": "2",
+   "item": "SSS death benefit",
+   "bucket": "OUT",
+   "why": "W2AVeS CUFFS: SSS/GSIS.",
+   "src": "SSS death benefit"
+  },
+  {
+   "id": "tx-s006",
+   "type": "sort",
+   "set": "gross-estate",
+   "chapter": "2",
+   "item": "Property donated mortis causa",
+   "bucket": "IN",
+   "why": "Transfer in contemplation of death.",
+   "src": "Property donated mortis causa"
+  },
+  {
+   "id": "tx-s007",
+   "type": "sort",
+   "set": "gross-estate",
+   "chapter": "2",
+   "item": "Property revocably transferred; revocability still alive at death",
+   "bucket": "IN",
+   "why": "Revocable transfer.",
+   "src": "Property revocably transferred, revocability still alive at death"
+  },
+  {
+   "id": "tx-s008",
+   "type": "sort",
+   "set": "gross-estate",
+   "chapter": "2",
+   "item": "Property revocably transferred; revocability waived before death",
+   "bucket": "OUT",
+   "why": "Waived before death is the exception.",
+   "src": "revocability waived before death"
+  },
+  {
+   "id": "tx-s009",
+   "type": "sort",
+   "set": "gross-estate",
+   "chapter": "2",
+   "item": "Residential lot under a special power of appointment",
+   "bucket": "OUT",
+   "why": "Pass-through only (Exclusion J).",
+   "src": "Residential lot under a special power of appointment"
+  },
+  {
+   "id": "tx-s010",
+   "type": "sort",
+   "set": "gross-estate",
+   "chapter": "2",
+   "item": "Property under a general power of appointment",
+   "bucket": "IN",
+   "why": "The decedent could appoint himself.",
+   "src": "Property under a general power of appointment"
+  },
+  {
+   "id": "tx-s011",
+   "type": "sort",
+   "set": "gross-estate",
+   "chapter": "2",
+   "item": "Bequest to a qualified charity; 20% spent on administration",
+   "bucket": "OUT",
+   "why": "Not more than 30% on administration: excluded.",
+   "src": "Bequest to a qualified charity; 20% spent on administration"
+  },
+  {
+   "id": "tx-s012",
+   "type": "sort",
+   "set": "gross-estate",
+   "chapter": "2",
+   "item": "Land transferred to agrarian reform beneficiaries",
+   "bucket": "OUT",
+   "why": "Agrarian reform (Exclusion C).",
+   "src": "Land transferred to agrarian reform beneficiaries"
+  },
+  {
+   "id": "tx-s013",
+   "type": "sort",
+   "set": "gross-estate",
+   "chapter": "2",
+   "item": "₱500,000 withdrawn from a bank account within 1 year, no eCAR",
+   "bucket": "OUT",
+   "why": "The withdrawn amount is excluded; 6% final tax is withheld.",
+   "src": "withdrawn from a bank account within 1 year, no eCAR"
+  },
+  {
+   "id": "tx-s014",
+   "type": "sort",
+   "set": "gross-estate",
+   "chapter": "2",
+   "item": "Wife's own paraphernal property",
+   "bucket": "OUT",
+   "why": "The surviving spouse's exclusive property.",
+   "src": "Wife's own paraphernal property"
+  },
+  {
+   "id": "tx-s015",
+   "type": "sort",
+   "set": "gross-estate",
+   "chapter": "2",
+   "item": "Charity bequest where over 30% was used for administration",
+   "bucket": "IN",
+   "why": "Over 30% used for administration: included.",
+   "src": "Over 30% used for administration"
+  },
+  {
+   "id": "tx-s016",
+   "type": "sort",
+   "set": "gross-estate",
+   "chapter": "2",
+   "item": "US Veterans Administration benefits",
+   "bucket": "OUT",
+   "why": "Exclusion D.",
+   "src": "US Veterans Administration benefits"
+  },
+  {
+   "id": "tx-s017",
+   "type": "sort",
+   "set": "gross-estate",
+   "chapter": "2",
+   "item": "War damage payments",
+   "bucket": "OUT",
+   "why": "Exclusion A.",
+   "src": "War damage payments are not part of the gross estate"
+  },
+  {
+   "id": "tx-s018",
+   "type": "sort",
+   "set": "gross-estate",
+   "chapter": "2",
+   "item": "Merger of usufruct when the usufructuary dies",
+   "bucket": "OUT",
+   "why": "No real transfer: the naked owner merges.",
+   "src": "The usufructuary died; the naked owner merges: no real transfer"
+  },
+  {
+   "id": "tx-s019",
+   "type": "sort",
+   "set": "gross-estate",
+   "chapter": "2",
+   "item": "Retirement benefits the decedent earned or was entitled to",
+   "bucket": "IN",
+   "why": "Included (RIP: retirement proceeds).",
+   "src": "Retirement proceeds the decedent earned or was entitled to"
+  },
+  {
+   "id": "tx-s020",
+   "type": "sort",
+   "set": "gross-estate",
+   "chapter": "2",
+   "item": "Claims against an insolvent person (receivable)",
+   "bucket": "IN",
+   "why": "Included at full value.",
+   "src": "Claims against insolvent persons (receivable at full value)"
+  },
+  {
+   "id": "tx-s021",
+   "type": "sort",
+   "set": "gross-estate",
+   "chapter": "2",
+   "item": "Conjugal or common property of a married decedent",
+   "bucket": "IN",
+   "why": "Included.",
+   "src": "Conjugal/common properties if decedent was married"
+  },
+  {
+   "id": "tx-s022",
+   "type": "sort",
+   "set": "gross-estate",
+   "chapter": "2",
+   "item": "Void transfers",
+   "bucket": "IN",
+   "why": "On the include list.",
+   "src": "Void transfers"
+  },
+  {
+   "id": "tx-s023",
+   "type": "sort",
+   "set": "gross-estate",
+   "chapter": "2",
+   "item": "Transfer where the decedent kept possession or enjoyment",
+   "bucket": "IN",
+   "why": "Retention or reservation of rights.",
+   "src": "Transfers with retention or reservation of rights"
+  },
+  {
+   "id": "tx-s024",
+   "type": "sort",
+   "set": "gross-estate",
+   "chapter": "2",
+   "item": "Conditional transfer whose condition was fulfilled before death",
+   "bucket": "OUT",
+   "why": "Included unless the condition was fulfilled or waived before death.",
+   "src": "unless the condition was fulfilled or waived before death"
+  },
+  {
+   "id": "tx-s025",
+   "type": "sort",
+   "set": "gross-estate",
+   "chapter": "2",
+   "item": "Fiduciary heir dies and the property passes to the fideicommissary heir",
+   "bucket": "OUT",
+   "why": "Pass-through; tax was already paid by the earlier owner.",
+   "src": "Fiduciary / first heir transfers"
+  },
+  {
+   "id": "tx-s026",
+   "type": "sort",
+   "set": "gross-estate",
+   "chapter": "2",
+   "item": "NRA foreign currency deposit, death on or after July 1, 2025, no treaty or reciprocity",
+   "bucket": "IN",
+   "why": "The exclusion was repealed by CMEPA.",
+   "src": "excluded only by treaty or reciprocity"
+  },
+  {
+   "id": "tx-s027",
+   "type": "sort",
+   "set": "gross-estate",
+   "chapter": "2",
+   "item": "Amounts heirs receive from the employer under RA 4917 because of his death",
+   "bucket": "IN",
+   "why": "Included, then deducted.",
+   "src": "included, then deducted"
+  },
+  {
+   "id": "tx-s028",
+   "type": "sort",
+   "set": "gross-estate",
+   "chapter": "2",
+   "item": "GSIS insurance proceeds",
+   "bucket": "OUT",
+   "why": "W2AVeS CUFFS: SSS/GSIS.",
+   "src": "SSS or GSIS benefits"
+  },
+  {
+   "id": "tx-s029",
+   "type": "sort",
+   "set": "regimes",
+   "chapter": "2",
+   "item": "CPG (married before Aug 3, 1988): House and lot acquired during marriage (onerous)",
+   "bucket": "Common",
+   "why": "CPG: before marriage exclusive; fruits always common; onerous = common; gratuitous = exclusive.",
+   "src": "House and lot acquired during marriage (onerous)"
+  },
+  {
+   "id": "tx-s030",
+   "type": "sort",
+   "set": "regimes",
+   "chapter": "2",
+   "item": "ACP (married on or after Aug 3, 1988): House and lot acquired during marriage (onerous)",
+   "bucket": "Common",
+   "why": "ACP: before marriage common; fruits follow the property; onerous = common; gratuitous = exclusive.",
+   "src": "House and lot acquired during marriage (onerous)"
+  },
+  {
+   "id": "tx-s031",
+   "type": "sort",
+   "set": "regimes",
+   "chapter": "2",
+   "item": "CPG (married before Aug 3, 1988): Apartment acquired before marriage",
+   "bucket": "Exclusive",
+   "why": "CPG: before marriage exclusive; fruits always common; onerous = common; gratuitous = exclusive.",
+   "src": "Apartment acquired before marriage"
+  },
+  {
+   "id": "tx-s032",
+   "type": "sort",
+   "set": "regimes",
+   "chapter": "2",
+   "item": "ACP (married on or after Aug 3, 1988): Apartment acquired before marriage",
+   "bucket": "Common",
+   "why": "ACP: before marriage common; fruits follow the property; onerous = common; gratuitous = exclusive.",
+   "src": "Apartment acquired before marriage"
+  },
+  {
+   "id": "tx-s033",
+   "type": "sort",
+   "set": "regimes",
+   "chapter": "2",
+   "item": "CPG (married before Aug 3, 1988): Income from that apartment",
+   "bucket": "Common",
+   "why": "CPG: before marriage exclusive; fruits always common; onerous = common; gratuitous = exclusive.",
+   "src": "Income from that apartment"
+  },
+  {
+   "id": "tx-s034",
+   "type": "sort",
+   "set": "regimes",
+   "chapter": "2",
+   "item": "ACP (married on or after Aug 3, 1988): Income from that apartment",
+   "bucket": "Common",
+   "why": "ACP: before marriage common; fruits follow the property; onerous = common; gratuitous = exclusive.",
+   "src": "Income from that apartment"
+  },
+  {
+   "id": "tx-s035",
+   "type": "sort",
+   "set": "regimes",
+   "chapter": "2",
+   "item": "CPG (married before Aug 3, 1988): Fishpond inherited during marriage",
+   "bucket": "Exclusive",
+   "why": "CPG: before marriage exclusive; fruits always common; onerous = common; gratuitous = exclusive.",
+   "src": "Fishpond inherited during marriage"
+  },
+  {
+   "id": "tx-s036",
+   "type": "sort",
+   "set": "regimes",
+   "chapter": "2",
+   "item": "ACP (married on or after Aug 3, 1988): Fishpond inherited during marriage",
+   "bucket": "Exclusive",
+   "why": "ACP: before marriage common; fruits follow the property; onerous = common; gratuitous = exclusive.",
+   "src": "Fishpond inherited during marriage"
+  },
+  {
+   "id": "tx-s037",
+   "type": "sort",
+   "set": "regimes",
+   "chapter": "2",
+   "item": "CPG (married before Aug 3, 1988): Income from the inherited fishpond",
+   "bucket": "Common",
+   "why": "CPG: before marriage exclusive; fruits always common; onerous = common; gratuitous = exclusive.",
+   "src": "Income from that fishpond"
+  },
+  {
+   "id": "tx-s038",
+   "type": "sort",
+   "set": "regimes",
+   "chapter": "2",
+   "item": "ACP (married on or after Aug 3, 1988): Income from the inherited fishpond",
+   "bucket": "Exclusive",
+   "why": "ACP: before marriage common; fruits follow the property; onerous = common; gratuitous = exclusive.",
+   "src": "Income from that fishpond"
+  },
+  {
+   "id": "tx-s039",
+   "type": "sort",
+   "set": "regimes",
+   "chapter": "2",
+   "item": "CPG (married before Aug 3, 1988): Property brought to the marriage",
+   "bucket": "Exclusive",
+   "why": "CPG: before marriage exclusive; fruits always common; onerous = common; gratuitous = exclusive.",
+   "src": "Property brought to marriage"
+  },
+  {
+   "id": "tx-s040",
+   "type": "sort",
+   "set": "regimes",
+   "chapter": "2",
+   "item": "ACP (married on or after Aug 3, 1988): Property brought to the marriage",
+   "bucket": "Common",
+   "why": "ACP: before marriage common; fruits follow the property; onerous = common; gratuitous = exclusive.",
+   "src": "Property brought to marriage"
+  },
+  {
+   "id": "tx-s041",
+   "type": "sort",
+   "set": "regimes",
+   "chapter": "2",
+   "item": "CPG (married before Aug 3, 1988): Personal property for exclusive use (not jewelry)",
+   "bucket": "Common",
+   "why": "CPG: before marriage exclusive; fruits always common; onerous = common; gratuitous = exclusive.",
+   "src": "Personal property for exclusive use (not jewelry)"
+  },
+  {
+   "id": "tx-s042",
+   "type": "sort",
+   "set": "regimes",
+   "chapter": "2",
+   "item": "ACP (married on or after Aug 3, 1988): Personal property for exclusive use (not jewelry)",
+   "bucket": "Exclusive",
+   "why": "ACP: before marriage common; fruits follow the property; onerous = common; gratuitous = exclusive.",
+   "src": "Personal property for exclusive use (not jewelry)"
+  },
+  {
+   "id": "tx-s043",
+   "type": "sort",
+   "set": "regimes",
+   "chapter": "2",
+   "item": "CPG (married before Aug 3, 1988): Property bought with exclusive money",
+   "bucket": "Exclusive",
+   "why": "CPG: before marriage exclusive; fruits always common; onerous = common; gratuitous = exclusive.",
+   "src": "Property bought with exclusive money"
+  },
+  {
+   "id": "tx-s044",
+   "type": "sort",
+   "set": "regimes",
+   "chapter": "2",
+   "item": "ACP (married on or after Aug 3, 1988): Property bought with exclusive money",
+   "bucket": "Common",
+   "why": "ACP: before marriage common; fruits follow the property; onerous = common; gratuitous = exclusive.",
+   "src": "Property bought with exclusive money"
+  },
+  {
+   "id": "tx-s045",
+   "type": "sort",
+   "set": "regimes",
+   "chapter": "2",
+   "item": "CPG (married before Aug 3, 1988): Jewelry bought during marriage",
+   "bucket": "Common",
+   "why": "CPG: before marriage exclusive; fruits always common; onerous = common; gratuitous = exclusive.",
+   "src": "Jewelry bought during marriage"
+  },
+  {
+   "id": "tx-s046",
+   "type": "sort",
+   "set": "regimes",
+   "chapter": "2",
+   "item": "ACP (married on or after Aug 3, 1988): Jewelry bought during marriage",
+   "bucket": "Common",
+   "why": "ACP: before marriage common; fruits follow the property; onerous = common; gratuitous = exclusive.",
+   "src": "Jewelry bought during marriage"
+  },
+  {
+   "id": "tx-s047",
+   "type": "sort",
+   "set": "regimes",
+   "chapter": "2",
+   "item": "CPG (married before Aug 3, 1988): Jewelry donated during marriage",
+   "bucket": "Exclusive",
+   "why": "CPG: before marriage exclusive; fruits always common; onerous = common; gratuitous = exclusive.",
+   "src": "Jewelry donated during marriage"
+  },
+  {
+   "id": "tx-s048",
+   "type": "sort",
+   "set": "regimes",
+   "chapter": "2",
+   "item": "ACP (married on or after Aug 3, 1988): Jewelry donated during marriage",
+   "bucket": "Exclusive",
+   "why": "ACP: before marriage common; fruits follow the property; onerous = common; gratuitous = exclusive.",
+   "src": "Jewelry donated during marriage"
+  },
+  {
+   "id": "tx-s049",
+   "type": "sort",
+   "set": "deductions",
+   "chapter": "3",
+   "item": "Funeral expenses",
+   "bucket": "Not deductible",
+   "why": "Under TRAIN they are replaced by the bigger standard deduction.",
+   "src": "Funeral · judicial · medical expenses"
+  },
+  {
+   "id": "tx-s050",
+   "type": "sort",
+   "set": "deductions",
+   "chapter": "3",
+   "item": "Judicial expenses",
+   "bucket": "Not deductible",
+   "why": "Ignored under TRAIN.",
+   "src": "Funeral · judicial · medical expenses"
+  },
+  {
+   "id": "tx-s051",
+   "type": "sort",
+   "set": "deductions",
+   "chapter": "3",
+   "item": "Medical expenses",
+   "bucket": "Not deductible",
+   "why": "Ignored under TRAIN.",
+   "src": "Funeral · judicial · medical expenses"
+  },
+  {
+   "id": "tx-s052",
+   "type": "sort",
+   "set": "deductions",
+   "chapter": "3",
+   "item": "Standard deduction of ₱5,000,000",
+   "bucket": "Deductible",
+   "why": "Special deduction for RC, NRC and RA.",
+   "src": "Standard deduction ──► ₱5,000,000"
+  },
+  {
+   "id": "tx-s053",
+   "type": "sort",
+   "set": "deductions",
+   "chapter": "3",
+   "item": "Family home, up to ₱10,000,000",
+   "bucket": "Deductible",
+   "why": "Special deduction (FaRS).",
+   "src": "Lower of decedent's interest (common 50%, exclusive 100%) or ₱10M"
+  },
+  {
+   "id": "tx-s054",
+   "type": "sort",
+   "set": "deductions",
+   "chapter": "3",
+   "item": "Unpaid mortgage on property included at full value",
+   "bucket": "Deductible",
+   "why": "Indebtedness.",
+   "src": "Only if the property is in the gross estate at full value"
+  },
+  {
+   "id": "tx-s055",
+   "type": "sort",
+   "set": "deductions",
+   "chapter": "3",
+   "item": "Fire loss within 1 year after death, uninsured",
+   "bucket": "Deductible",
+   "why": "ShiFTERS: within 1 year, uninsured.",
+   "src": "Within 1 year after death; uninsured; not claimed for income tax"
+  },
+  {
+   "id": "tx-s056",
+   "type": "sort",
+   "set": "deductions",
+   "chapter": "3",
+   "item": "Loss that is covered by insurance",
+   "bucket": "Not deductible",
+   "why": "Losses must be uninsured.",
+   "src": "uninsured"
+  },
+  {
+   "id": "tx-s057",
+   "type": "sort",
+   "set": "deductions",
+   "chapter": "3",
+   "item": "Loss already claimed as an income tax deduction",
+   "bucket": "Not deductible",
+   "why": "It cannot be claimed twice.",
+   "src": "not claimed for income tax"
+  },
+  {
+   "id": "tx-s058",
+   "type": "sort",
+   "set": "deductions",
+   "chapter": "3",
+   "item": "Income tax accrued before death",
+   "bucket": "Deductible",
+   "why": "Taxes accrued before death.",
+   "src": "Income tax and real property tax accrued BEFORE death"
+  },
+  {
+   "id": "tx-s059",
+   "type": "sort",
+   "set": "deductions",
+   "chapter": "3",
+   "item": "Real property tax accrued before death",
+   "bucket": "Deductible",
+   "why": "Taxes accrued before death.",
+   "src": "Income tax and real property tax accrued BEFORE death"
+  },
+  {
+   "id": "tx-s060",
+   "type": "sort",
+   "set": "deductions",
+   "chapter": "3",
+   "item": "Transfer to the government exclusively for a public purpose",
+   "bucket": "Deductible",
+   "why": "Transfers for public use (TPU).",
+   "src": "exclusively for public purpose"
+  },
+  {
+   "id": "tx-s061",
+   "type": "sort",
+   "set": "deductions",
+   "chapter": "3",
+   "item": "Property taxed within the last 5 years, passing again",
+   "bucket": "Deductible",
+   "why": "Vanishing deduction.",
+   "src": "Property previously taxed within 5 years"
+  },
+  {
+   "id": "tx-s062",
+   "type": "sort",
+   "set": "deductions",
+   "chapter": "3",
+   "item": "Amounts heirs received from the employer under RA 4917",
+   "bucket": "Deductible",
+   "why": "Special deduction (FaRS), when it was included.",
+   "src": "Amounts received by heirs from the employer at death"
+  },
+  {
+   "id": "tx-s063",
+   "type": "sort",
+   "set": "deductions",
+   "chapter": "3",
+   "item": "Share of the surviving spouse (SOSS)",
+   "bucket": "Deductible",
+   "why": "50% of the common net estate.",
+   "src": "SOSS = 50% × common net estate before special deductions"
+  },
+  {
+   "id": "tx-s064",
+   "type": "sort",
+   "set": "old-vs-train",
+   "chapter": "Snapshot",
+   "item": "Graduated rate of 5% to 20%",
+   "bucket": "Before 2018",
+   "why": "Check the date of death: it decides the law.",
+   "src": "Graduated 5% to 20% on net estate"
+  },
+  {
+   "id": "tx-s065",
+   "type": "sort",
+   "set": "old-vs-train",
+   "chapter": "Snapshot",
+   "item": "Flat 6% of the net estate",
+   "bucket": "TRAIN (2018 on)",
+   "why": "Check the date of death: it decides the law.",
+   "src": "Flat 6% of net estate"
+  },
+  {
+   "id": "tx-s066",
+   "type": "sort",
+   "set": "old-vs-train",
+   "chapter": "Snapshot",
+   "item": "Standard deduction of ₱1,000,000",
+   "bucket": "Before 2018",
+   "why": "Check the date of death: it decides the law.",
+   "src": "Standard deduction"
+  },
+  {
+   "id": "tx-s067",
+   "type": "sort",
+   "set": "old-vs-train",
+   "chapter": "Snapshot",
+   "item": "Standard deduction of ₱5,000,000",
+   "bucket": "TRAIN (2018 on)",
+   "why": "Check the date of death: it decides the law.",
+   "src": "Standard deduction"
+  },
+  {
+   "id": "tx-s068",
+   "type": "sort",
+   "set": "old-vs-train",
+   "chapter": "Snapshot",
+   "item": "Family home up to ₱1,000,000",
+   "bucket": "Before 2018",
+   "why": "Check the date of death: it decides the law.",
+   "src": "Up to ₱1,000,000; barangay certification needed"
+  },
+  {
+   "id": "tx-s069",
+   "type": "sort",
+   "set": "old-vs-train",
+   "chapter": "Snapshot",
+   "item": "Family home up to ₱10,000,000",
+   "bucket": "TRAIN (2018 on)",
+   "why": "Check the date of death: it decides the law.",
+   "src": "Up to ₱10,000,000"
+  },
+  {
+   "id": "tx-s070",
+   "type": "sort",
+   "set": "old-vs-train",
+   "chapter": "Snapshot",
+   "item": "Funeral and judicial expenses are deductible (ELITE)",
+   "bucket": "Before 2018",
+   "why": "Check the date of death: it decides the law.",
+   "src": "Deductible (ELITE)"
+  },
+  {
+   "id": "tx-s071",
+   "type": "sort",
+   "set": "old-vs-train",
+   "chapter": "Snapshot",
+   "item": "Medical expenses up to ₱500,000 are deductible",
+   "bucket": "Before 2018",
+   "why": "Check the date of death: it decides the law.",
+   "src": "Medical expenses (up to ₱500,000)"
+  },
+  {
+   "id": "tx-s072",
+   "type": "sort",
+   "set": "old-vs-train",
+   "chapter": "Snapshot",
+   "item": "Notice of death required if the gross estate is over ₱20,000",
+   "bucket": "Before 2018",
+   "why": "Check the date of death: it decides the law.",
+   "src": "Required if gross estate over ₱20,000"
+  },
+  {
+   "id": "tx-s073",
+   "type": "sort",
+   "set": "old-vs-train",
+   "chapter": "Snapshot",
+   "item": "Return due within 6 months",
+   "bucket": "Before 2018",
+   "why": "Check the date of death: it decides the law.",
+   "src": "6 months"
+  },
+  {
+   "id": "tx-s074",
+   "type": "sort",
+   "set": "old-vs-train",
+   "chapter": "Snapshot",
+   "item": "Return due within 1 year from death",
+   "bucket": "TRAIN (2018 on)",
+   "why": "Check the date of death: it decides the law.",
+   "src": "1 year from death"
+  },
+  {
+   "id": "tx-s075",
+   "type": "sort",
+   "set": "old-vs-train",
+   "chapter": "Snapshot",
+   "item": "CPA statement when the gross estate is over ₱2,000,000",
+   "bucket": "Before 2018",
+   "why": "Check the date of death: it decides the law.",
+   "src": "Gross estate over ₱2,000,000"
+  },
+  {
+   "id": "tx-s076",
+   "type": "sort",
+   "set": "old-vs-train",
+   "chapter": "Snapshot",
+   "item": "CPA statement when the gross estate is over ₱5,000,000",
+   "bucket": "TRAIN (2018 on)",
+   "why": "Check the date of death: it decides the law.",
+   "src": "Gross estate over ₱5,000,000"
+  },
+  {
+   "id": "tx-s077",
+   "type": "sort",
+   "set": "old-vs-train",
+   "chapter": "Snapshot",
+   "item": "Bank withdrawals limited to ₱20,000 without clearance",
+   "bucket": "Before 2018",
+   "why": "Check the date of death: it decides the law.",
+   "src": "₱20,000 without clearance"
+  },
+  {
+   "id": "tx-s078",
+   "type": "sort",
+   "set": "old-vs-train",
+   "chapter": "Snapshot",
+   "item": "Bank withdrawals allowed, subject to 6% final withholding tax",
+   "bucket": "TRAIN (2018 on)",
+   "why": "Check the date of death: it decides the law.",
+   "src": "subject to 6% final withholding tax"
+  },
+  {
+   "id": "tx-c001",
+   "type": "cloze",
+   "chapter": "1",
+   "text": "Estate tax is a flat {{6%}} of the net estate for deaths on or after Jan 1, 2018.",
+   "wrong": [
+    "5%",
+    "12%",
+    "20%"
+   ],
+   "why": "TRAIN replaced the old graduated 5–20% table.",
+   "src": "Flat 6% of net estate"
+  },
+  {
+   "id": "tx-c002",
+   "type": "cloze",
+   "chapter": "3",
+   "text": "The standard deduction for a resident citizen is {{₱5,000,000}}.",
+   "wrong": [
+    "₱1,000,000",
+    "₱500,000",
+    "₱10,000,000"
+   ],
+   "why": "It was ₱1,000,000 before 2018.",
+   "src": "₱5,000,000"
+  },
+  {
+   "id": "tx-c003",
+   "type": "cloze",
+   "chapter": "3",
+   "text": "The standard deduction for a non-resident alien is {{₱500,000}}.",
+   "wrong": [
+    "₱5,000,000",
+    "₱1,000,000",
+    "₱250,000"
+   ],
+   "why": "NRAs get only ₱500,000.",
+   "src": "₱500,000"
+  },
+  {
+   "id": "tx-c004",
+   "type": "cloze",
+   "chapter": "3",
+   "text": "The family home deduction is capped at {{₱10,000,000}}.",
+   "wrong": [
+    "₱1,000,000",
+    "₱5,000,000",
+    "₱20,000,000"
+   ],
+   "why": "Under TRAIN, up to ₱10M; one home only.",
+   "src": "₱10M"
+  },
+  {
+   "id": "tx-c005",
+   "type": "cloze",
+   "chapter": "5",
+   "text": "The estate tax return is due within {{one year}} from the decedent's death.",
+   "wrong": [
+    "six months",
+    "30 days",
+    "two years"
+   ],
+   "why": "It was 6 months under the old law.",
+   "src": "1 year from death"
+  },
+  {
+   "id": "tx-c006",
+   "type": "cloze",
+   "chapter": "5",
+   "text": "The filing deadline may be extended by not more than {{30 days}} in meritorious cases.",
+   "wrong": [
+    "15 days",
+    "60 days",
+    "six months"
+   ],
+   "why": "The CIR or an authorized officer may grant it.",
+   "src": "not exceeding 30 days"
+  },
+  {
+   "id": "tx-c007",
+   "type": "cloze",
+   "chapter": "5",
+   "text": "A CPA-certified statement is required when the gross estate exceeds {{₱5,000,000}}.",
+   "wrong": [
+    "₱2,000,000",
+    "₱10,000,000",
+    "₱500,000"
+   ],
+   "why": "It was ₱2,000,000 before TRAIN.",
+   "src": "Gross estate over ₱5M"
+  },
+  {
+   "id": "tx-c008",
+   "type": "cloze",
+   "chapter": "5",
+   "text": "For an estate settled through the courts, payment may be extended up to {{5 years}}.",
+   "wrong": [
+    "2 years",
+    "1 year",
+    "10 years"
+   ],
+   "why": "Court = 5 letters.",
+   "src": "Estate settled through courts ──► up to 5 years"
+  },
+  {
+   "id": "tx-c009",
+   "type": "cloze",
+   "chapter": "5",
+   "text": "For an estate settled extrajudicially, payment may be extended up to {{2 years}}.",
+   "wrong": [
+    "5 years",
+    "1 year",
+    "3 years"
+   ],
+   "why": "Kanya-kanya = 2 twice.",
+   "src": "Estate settled extrajudicially ──► up to 2 years"
+  },
+  {
+   "id": "tx-c010",
+   "type": "cloze",
+   "chapter": "5",
+   "text": "An installment is allowed within {{2 years}} from filing, with no penalty or interest, when cash is insufficient.",
+   "wrong": [
+    "1 year",
+    "5 years",
+    "6 months"
+   ],
+   "why": "Cash insufficiency cases only.",
+   "src": "within 2 years from filing"
+  },
+  {
+   "id": "tx-c011",
+   "type": "cloze",
+   "chapter": "3",
+   "text": "The surviving spouse's share is {{50%}} of the common net estate before special deductions.",
+   "wrong": [
+    "25%",
+    "100%",
+    "6%"
+   ],
+   "why": "SOSS = 50% × common net estate before special deductions.",
+   "src": "SOSS = 50% × common net estate before special deductions"
+  },
+  {
+   "id": "tx-c012",
+   "type": "cloze",
+   "chapter": "3",
+   "text": "A vanishing deduction applies to property previously taxed within {{5 years}}.",
+   "wrong": [
+    "1 year",
+    "3 years",
+    "10 years"
+   ],
+   "why": "Rates: 100 / 80 / 60 / 40 / 20%.",
+   "src": "within 5 years"
+  },
+  {
+   "id": "tx-c013",
+   "type": "cloze",
+   "chapter": "2",
+   "text": "Listed shares are valued at the arithmetic mean of the {{highest and lowest}} quotations.",
+   "wrong": [
+    "opening and closing",
+    "average of the year",
+    "book value and par value"
+   ],
+   "why": "(high + low) ÷ 2.",
+   "src": "Arithmetic mean of the highest and lowest quotations"
+  },
+  {
+   "id": "tx-c014",
+   "type": "cloze",
+   "chapter": "2",
+   "text": "Unlisted common shares are valued at {{book value}}.",
+   "wrong": [
+    "par value",
+    "market value",
+    "face value"
+   ],
+   "why": "Unlisted preferred is par value.",
+   "src": "Unlisted common ──► Book value"
+  },
+  {
+   "id": "tx-c015",
+   "type": "cloze",
+   "chapter": "2",
+   "text": "Unlisted preferred shares are valued at {{par value}}.",
+   "wrong": [
+    "book value",
+    "market value",
+    "discounted value"
+   ],
+   "why": "Unlisted common is book value.",
+   "src": "Unlisted preferred ──► Par value"
+  },
+  {
+   "id": "tx-c016",
+   "type": "cloze",
+   "chapter": "2",
+   "text": "Real property is valued at the higher of the assessed value or the {{zonal}} value.",
+   "wrong": [
+    "appraised",
+    "book",
+    "par"
+   ],
+   "why": "Independent appraisers' FMV is generally ignored.",
+   "src": "Higher of assessed value (LGU) or zonal value (BIR)"
+  },
+  {
+   "id": "tx-c017",
+   "type": "cloze",
+   "chapter": "2",
+   "text": "Personal property not recently purchased is valued at pawn value × {{3}}.",
+   "wrong": [
+    "2",
+    "5",
+    "10"
+   ],
+   "why": "Pawn value × 3.",
+   "src": "Pawn value × 3"
+  },
+  {
+   "id": "tx-c018",
+   "type": "cloze",
+   "chapter": "2",
+   "text": "Receivables are valued at the {{discounted}} amount of unpaid principal and interest.",
+   "wrong": [
+    "face",
+    "book",
+    "par"
+   ],
+   "why": "Discounted amount.",
+   "src": "Discounted amount of unpaid principal and interest"
+  },
+  {
+   "id": "tx-c019",
+   "type": "cloze",
+   "chapter": "3",
+   "text": "Deductible losses must occur within {{1 year}} after death.",
+   "wrong": [
+    "6 months",
+    "2 years",
+    "30 days"
+   ],
+   "why": "Also uninsured, and not claimed for income tax.",
+   "src": "Within 1 year after death"
+  },
+  {
+   "id": "tx-c020",
+   "type": "cloze",
+   "chapter": "2",
+   "text": "A bank withdrawal without an eCAR is subject to a {{6%}} final withholding tax.",
+   "wrong": [
+    "5%",
+    "10%",
+    "12%"
+   ],
+   "why": "Only the withdrawn amount is excluded.",
+   "src": "6% final withholding tax"
+  },
+  {
+   "id": "tx-c021",
+   "type": "cloze",
+   "chapter": "5",
+   "text": "Late filing adds a {{25%}} surcharge and 12% interest.",
+   "wrong": [
+    "10%",
+    "20%",
+    "5%"
+   ],
+   "why": "Roadmap, Chapter 5.",
+   "src": "25% surcharge + 12% interest if late"
+  },
+  {
+   "id": "tx-c022",
+   "type": "cloze",
+   "chapter": "5",
+   "text": "Late filing adds a 25% surcharge and {{12%}} interest.",
+   "wrong": [
+    "6%",
+    "10%",
+    "25%"
+   ],
+   "why": "Roadmap, Chapter 5.",
+   "src": "25% surcharge + 12% interest if late"
+  },
+  {
+   "id": "tx-c023",
+   "type": "cloze",
+   "chapter": "2",
+   "text": "A charity bequest is excluded if not more than {{30%}} is used for administration.",
+   "wrong": [
+    "10%",
+    "20%",
+    "50%"
+   ],
+   "why": "Over 30% → included.",
+   "src": "not more than 30% for administration"
+  },
+  {
+   "id": "tx-c024",
+   "type": "cloze",
+   "chapter": "2",
+   "text": "ACP applies to marriages celebrated on or after {{August 3, 1988}}.",
+   "wrong": [
+    "January 1, 1988",
+    "August 3, 1998",
+    "January 1, 2018"
+   ],
+   "why": "Before that date: CPG.",
+   "src": "ACP: marriages from Aug 3, 1988"
+  },
+  {
+   "id": "tx-c025",
+   "type": "cloze",
+   "chapter": "Snapshot",
+   "text": "The estate tax amnesty closed on {{June 14, 2025}}.",
+   "wrong": [
+    "December 31, 2028",
+    "May 31, 2022",
+    "January 1, 2018"
+   ],
+   "why": "Extension bills were pending.",
+   "src": "Expired June 14, 2025"
+  },
+  {
+   "id": "tx-c026",
+   "type": "cloze",
+   "chapter": "Snapshot",
+   "text": "The CMEPA is Republic Act No. {{12214}}.",
+   "wrong": [
+    "12001",
+    "11956",
+    "4917"
+   ],
+   "why": "It repealed the FCD exclusion for NRAs.",
+   "src": "CMEPA (RA 12214)"
+  },
+  {
+   "id": "tx-c027",
+   "type": "cloze",
+   "chapter": "Snapshot",
+   "text": "RPVARA is Republic Act No. {{12001}}.",
+   "wrong": [
+    "12214",
+    "11569",
+    "11213"
+   ],
+   "why": "It introduces the Schedule of Market Values.",
+   "src": "RPVARA (RA 12001)"
+  },
+  {
+   "id": "tx-c028",
+   "type": "cloze",
+   "chapter": "Snapshot",
+   "text": "TRAIN estate tax rules apply to deaths on or after {{January 1, 2018}}.",
+   "wrong": [
+    "January 1, 2019",
+    "June 14, 2025",
+    "August 3, 1988"
+   ],
+   "why": "Date of death decides the law.",
+   "src": "From Jan 1, 2018"
+  },
+  {
+   "id": "tx-c029",
+   "type": "cloze",
+   "chapter": "5",
+   "text": "The estate tax return is BIR Form {{1801}}.",
+   "wrong": [
+    "1701",
+    "2550",
+    "1604"
+   ],
+   "why": "File within 1 year from death.",
+   "src": "BIR 1801"
+  },
+  {
+   "id": "tx-c030",
+   "type": "cloze",
+   "chapter": "5",
+   "text": "The notice of death is {{repealed}} under TRAIN.",
+   "wrong": [
+    "required",
+    "optional",
+    "due in 30 days"
+   ],
+   "why": "It was required if the gross estate exceeded ₱20,000.",
+   "src": "Repealed"
+  },
+  {
+   "id": "tx-c031",
+   "type": "cloze",
+   "chapter": "3",
+   "text": "Funeral, judicial and medical expenses are {{not deductible}} under TRAIN.",
+   "wrong": [
+    "deductible up to ₱500,000",
+    "deductible in full",
+    "deductible only if notarized"
+   ],
+   "why": "The standard deduction replaced them.",
+   "src": "Funeral · judicial · medical expenses"
+  },
+  {
+   "id": "tx-c032",
+   "type": "cloze",
+   "chapter": "3",
+   "text": "Income tax and real property tax are deductible if accrued {{before}} death.",
+   "wrong": [
+    "after",
+    "within one year after",
+    "at any time"
+   ],
+   "why": "Taxes accrued before death.",
+   "src": "accrued BEFORE death"
+  },
+  {
+   "id": "tx-c033",
+   "type": "cloze",
+   "chapter": "3",
+   "text": "An unpaid mortgage is deductible only if the property is included in the gross estate at {{full value}}.",
+   "wrong": [
+    "net value",
+    "assessed value",
+    "half value"
+   ],
+   "why": "The mortgage does not reduce the property's value.",
+   "src": "Property included at full value"
+  },
+  {
+   "id": "tx-c034",
+   "type": "cloze",
+   "chapter": "3",
+   "text": "For claims against insolvent persons, only the {{uncollectible}} part is deducted.",
+   "wrong": [
+    "collectible",
+    "interest",
+    "principal"
+   ],
+   "why": "The receivable is included in full.",
+   "src": "only uncollectible part deducted"
+  },
+  {
+   "id": "tx-c035",
+   "type": "cloze",
+   "chapter": "5",
+   "text": "The primary liability for the tax falls on the {{executor or administrator}}.",
+   "wrong": [
+    "heirs",
+    "the surviving spouse",
+    "the BIR"
+   ],
+   "why": "Heirs are subsidiarily liable by their share.",
+   "src": "Primary: executor/administrator"
+  },
+  {
+   "id": "tx-c036",
+   "type": "cloze",
+   "chapter": "1",
+   "text": "Estate tax is an excise tax on the {{privilege}} of transmitting property at death.",
+   "wrong": [
+    "property itself",
+    "receipt",
+    "income"
+   ],
+   "why": "Not on the property and not on what each heir receives.",
+   "src": "privilege of transmitting property at death"
+  },
+  {
+   "id": "tx-c037",
+   "type": "cloze",
+   "chapter": "4",
+   "text": "A negative net estate gives a tax of {{₱0}}, but the return must still be filed.",
+   "wrong": [
+    "₱5,000",
+    "the standard deduction",
+    "₱500,000"
+   ],
+   "why": "Still file.",
+   "src": "Negative net estate → ₱0 but still file"
+  },
+  {
+   "id": "tx-c038",
+   "type": "cloze",
+   "chapter": "2",
+   "text": "Life insurance is included when the beneficiary is revocable, or when the {{estate}} is the beneficiary.",
+   "wrong": [
+    "spouse",
+    "child",
+    "employer"
+   ],
+   "why": "Irrevocable beneficiaries are excluded, unless it is the estate, executor or administrator.",
+   "src": "Revocable, or the estate/executor/administrator"
+  },
+  {
+   "id": "tx-c039",
+   "type": "cloze",
+   "chapter": "2",
+   "text": "For a mortgaged property, the property's value is {{undiminished}} by the mortgage.",
+   "wrong": [
+    "reduced",
+    "halved",
+    "ignored"
+   ],
+   "why": "The debt is a deduction.",
+   "src": "Value is undiminished by the mortgage"
+  }
+ ]
+}

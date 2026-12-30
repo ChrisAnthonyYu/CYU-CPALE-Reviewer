@@ -1,0 +1,31 @@
+# Local-only notes & living docs (never push to GitHub)
+personal-notes/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Environment & secrets
+.env
+.env.*
+*.pem
+*.key
+serviceAccountKey*.json
+
+# Local tooling & build artifacts
+.venv/
+venv/
+__pycache__/
+*.pyc
+node_modules/
+dist/
+build/
+
+# Live user progress backups (keep out of code repo)
+data/progress.json
+data/cpale-progress.json
+progress.json
