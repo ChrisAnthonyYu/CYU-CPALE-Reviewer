@@ -561,7 +561,7 @@ async function silentPrecacheAll(){
       navigator.serviceWorker.controller.postMessage({type:'PRECACHE_URLS',urls});
     }
     if('caches' in window){
-      const c=await caches.open('cpale-v19');
+      const c=await caches.open('cpale-v20');
       for(const u of urls){
         try{const hit=await c.match(u);if(!hit){const r=await fetch(u);if(r.ok)await c.put(u,r.clone());}}catch(e){}
       }
@@ -871,6 +871,7 @@ function mergeProgressPayload(d,sourceLabel=''){
   if(d.tools){T=Object.assign(T,d.tools.T||{});if(d.tools.tool)tool=d.tools.tool;if(typeof d.tools.touchDraw==='boolean')touchDraw=d.tools.touchDraw;if(typeof d.tools.straightLock==='boolean')straightLock=d.tools.straightLock;put('cpale-tools',{T,tool,touchDraw,straightLock})}
   if(d.notepos&&typeof d.notepos==='object'){for(const[nk,nv]of Object.entries(d.notepos)){const o=NPOS[nk];if(!o||(nv.t||0)>(o.t||0))NPOS[nk]=nv}put('cpale-notepos',NPOS)}
   if(d.recall&&typeof d.recall==='object'){for(const[rk,rv]of Object.entries(d.recall)){const o=RC[rk];if(!o||(rv.last||0)>(o.last||0))RC[rk]=rv}put('cpale-recall',RC)}
+  if(d.studyTime&&typeof d.studyTime==='object'&&typeof mergeStudyTime==='function')mergeStudyTime(d.studyTime);
   put('cpale-ink',INK);put('cpale-log',LOG);put('cpale-flags',FLAGS);
   applyRenames();
   if(RAWMAP)migrateLegacyIds();
@@ -964,7 +965,7 @@ const fbInkDocId=k=>{
 };
 const fbBuildState=()=>{
   let ex='',exMs=0,th='';try{ex=localStorage.getItem('cpale-exam')||'';exMs=Number(localStorage.getItem('cpale-exam-ms')||0);th=localStorage.getItem('cpale-theme')||''}catch(e){}
-  return{app:'cpale-reviewer',version:'2.0',saved:new Date().toISOString(),savedMs:Date.now(),exam:ex,examMs:exMs,theme:th,progress:P,attempts:ATTEMPTS,log:LOG.slice(-1500),flags:FLAGS,recall:RC,notepos:NPOS,sessions:SESSIONS,tools:{T,tool,touchDraw,straightLock}};
+  return{app:'cpale-reviewer',version:'2.0',saved:new Date().toISOString(),savedMs:Date.now(),exam:ex,examMs:exMs,theme:th,progress:P,attempts:ATTEMPTS,log:LOG.slice(-1500),flags:FLAGS,recall:RC,notepos:NPOS,sessions:SESSIONS,studyTime:typeof TIME==='object'?TIME:{},tools:{T,tool,touchDraw,straightLock}};
 };
 const fbLoadSdk=()=>new Promise((res,rej)=>{
   if(window.firebase&&window.firebase.auth&&window.firebase.firestore)return res(window.firebase);
@@ -1011,7 +1012,6 @@ async function fbPush(forceAll=false){
     }
     FB.lastSync=new Date().toISOString();
     try{localStorage.setItem('cpale-fb-meta',JSON.stringify({lastSync:FB.lastSync}))}catch(e){}
-    fbToastSynced('Progress synced to cloud');
     return true;
   }catch(e){
     FB.error=e&&e.message?e.message:'Sync failed';
@@ -1021,19 +1021,22 @@ async function fbPush(forceAll=false){
   }
 }
 async function fbPullAndMerge(){
-  if(!FB.user||!FB.db)return{ok:false,merged:0,inkChanged:false};
+  if(!FB.user||!FB.db)return{ok:false,merged:0,inkChanged:false,examChanged:false};
   FB.syncing=true;FB.error='';updateSyncPill();
   try{
     const uid=FB.user.uid;
     const snap=await FB.db.collection('users').doc(uid).collection('cpale').doc('state').get();
-    let merged=0;
+    let merged=0,examChanged=false;
     if(snap.exists){
       const d=snap.data();
       if(d&&d.progress){
+        let exBefore='';try{exBefore=localStorage.getItem('cpale-exam')||''}catch(e){}
         const savedPrev=FB.user;
         FB.user=null; // pause re-push during merge
         merged=mergeProgressPayload(d,'firebase');
         FB.user=savedPrev;
+        let exAfter='';try{exAfter=localStorage.getItem('cpale-exam')||''}catch(e){}
+        examChanged=exAfter!==exBefore;
       }
     }
     const inkSnap=await FB.db.collection('users').doc(uid).collection('ink_pages').get();
@@ -1049,10 +1052,10 @@ async function fbPullAndMerge(){
     if(inkChanged){try{localStorage.setItem('cpale-ink',JSON.stringify(INK))}catch(e){}}
     FB.lastSync=new Date().toISOString();
     try{localStorage.setItem('cpale-fb-meta',JSON.stringify({lastSync:FB.lastSync}))}catch(e){}
-    return{ok:true,merged,inkChanged};
+    return{ok:true,merged,inkChanged,examChanged};
   }catch(e){
     FB.error=e&&e.message?e.message:'Pull failed';
-    return{ok:false,merged:0,inkChanged:false};
+    return{ok:false,merged:0,inkChanged:false,examChanged:false};
   }finally{
     FB.syncing=false;updateSyncPill();
   }
@@ -1067,7 +1070,7 @@ async function fbSyncNow(quiet=false){
     return false;
   }
   await fbPush(true);
-  if(view==='dash'||res.merged>0||res.inkChanged){if(view==='dash')home()}
+  if(view==='dash'&&(res.merged>0||res.inkChanged||res.examChanged))home();
   return true;
 }
 async function fbInit(){
@@ -1085,7 +1088,7 @@ async function fbInit(){
     try{await FB.db.enablePersistence({synchronizeTabs:true})}catch(e){}
     FB.auth.onAuthStateChanged(async u=>{
       FB.user=u||null;updateSyncPill();
-      if(u){await fbSyncNow()}
+      if(u){await fbSyncNow(true)}
     });
     FB.ready=true;FB.error='';
     return true;
@@ -1188,8 +1191,9 @@ function openSyncModal(){
 
 window.addEventListener('online',()=>{updateSyncPill();if(fbCfg()&&!FB.ready)fbInit().catch(()=>{});else if(FB.user)fbSyncNow(true).catch(()=>{})});
 window.addEventListener('offline',updateSyncPill);
-const fbAutoRefresh=()=>{if(FB.user&&navigator.onLine&&Date.now()-fbLastAutoSync>30000)fbSyncNow(true).catch(()=>{})};
+const fbAutoRefresh=()=>{if(FB.user&&navigator.onLine&&Date.now()-fbLastAutoSync>15000)fbSyncNow(true).catch(()=>{})};
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')fbAutoRefresh()});
+window.addEventListener('pageshow',fbAutoRefresh);
 window.addEventListener('focus',fbAutoRefresh);
 ['gesturestart','gesturechange'].forEach(ev=>document.addEventListener(ev,e=>{if(e.target&&e.target.closest&&e.target.closest('.pw,.pad-vp'))return;e.preventDefault()},{passive:false}));
 on('avatar-btn',openSyncModal);
@@ -2123,6 +2127,86 @@ function drawTrend(el,X){
   el.innerHTML=`<div class="tools">${chips.map(c=>btn('tc-'+c,c.toUpperCase(),'tab'+(c===trendSub?' on':''))).join('')}</div>`+svg;
   chips.forEach(c=>on('tc-'+c,()=>{trendSub=c;drawTrend(el,X)}));
 }
+/* ---------- True Active Study Time Tracker (10m idle + background/sleep pause) ---------- */
+const TIME_IDLE_MS=10*60*1000;
+let DEV_ID='';
+try{DEV_ID=localStorage.getItem('cpale-dev-id')||'';if(!DEV_ID){DEV_ID='d'+Math.random().toString(36).slice(2,9);localStorage.setItem('cpale-dev-id',DEV_ID)}}catch(e){DEV_ID='d0'}
+let TIME={};try{TIME=JSON.parse(localStorage.getItem('cpale-time')||'{}')||{}}catch(e){TIME={}}
+const isoDay=(d=new Date())=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+function mergeStudyTime(rem){
+  if(!rem||typeof rem!=='object')return;
+  let ch=false;
+  for(const[day,devs]of Object.entries(rem)){
+    if(!devs||typeof devs!=='object')continue;
+    if(!TIME[day])TIME[day]={};
+    for(const[id,sec]of Object.entries(devs)){
+      const s=Math.max(0,Math.floor(Number(sec)||0));
+      if(s>(TIME[day][id]||0)){TIME[day][id]=s;ch=true}
+    }
+  }
+  if(ch)try{localStorage.setItem('cpale-time',JSON.stringify(TIME))}catch(e){}
+}
+function dayTotalSec(day){
+  const m=TIME[day];if(!m||typeof m!=='object')return 0;
+  return Object.values(m).reduce((a,b)=>a+(Number(b)||0),0);
+}
+function studyTimeTotals(){
+  const now=new Date(),today=isoDay(now),yr=String(now.getFullYear()),mo=yr+'-'+String(now.getMonth()+1).padStart(2,'0');
+  const wkStart=new Date(now.getFullYear(),now.getMonth(),now.getDate());
+  const dow=(wkStart.getDay()+6)%7;wkStart.setDate(wkStart.getDate()-dow);
+  const wkKey=isoDay(wkStart);
+  let tDay=0,tWk=0,tMo=0,tYr=0;
+  for(const day of Object.keys(TIME)){
+    const sec=dayTotalSec(day);if(!sec)continue;
+    if(day===today)tDay+=sec;
+    if(day>=wkKey&&day<=today)tWk+=sec;
+    if(day.startsWith(mo))tMo+=sec;
+    if(day.startsWith(yr+'-'))tYr+=sec;
+  }
+  return{day:tDay,week:tWk,month:tMo,year:tYr};
+}
+function fmtDur(sec){
+  sec=Math.max(0,Math.floor(sec||0));
+  if(sec<60)return sec+'s';
+  const h=Math.floor(sec/3600),m=Math.floor((sec%3600)/60);
+  if(h===0)return m+'m';
+  return h+'h '+m+'m';
+}
+let timeLastAct=Date.now(),timeLastTick=Date.now(),timeDirty=false,timeSinceSave=0,timeSincePush=0,timePaused=false;
+const markTimeAct=()=>{timeLastAct=Date.now();timePaused=false};
+['pointerdown','pointermove','touchstart','keydown','scroll','wheel'].forEach(ev=>window.addEventListener(ev,markTimeAct,{passive:true,capture:true}));
+function flushStudyTime(pushNow=false){
+  if(!timeDirty)return;
+  try{localStorage.setItem('cpale-time',JSON.stringify(TIME))}catch(e){}
+  timeDirty=false;timeSinceSave=0;
+  if(pushNow&&typeof fbSchedulePush==='function')fbSchedulePush('state');
+}
+function updateStudyTimeDom(){
+  const s=studyTimeTotals();
+  const map={'tm-day':s.day,'tm-wk':s.week,'tm-mo':s.month,'tm-yr':s.year};
+  for(const[id,val]of Object.entries(map)){const el=document.getElementById(id);if(el)el.textContent=fmtDur(val)}
+  const st=document.getElementById('tm-state');
+  if(st){st.textContent=timePaused?'Paused (idle 10m+)':'Tracking active time';st.style.color=timePaused?'var(--warm)':'var(--ok)'}
+}
+setInterval(()=>{
+  const now=Date.now();
+  const gap=now-timeLastTick;
+  timeLastTick=now;
+  if(document.visibilityState!=='visible'){timePaused=true;return}
+  if(gap>5000){timePaused=true;updateStudyTimeDom();return} // device slept while open; ignore gap
+  if(now-timeLastAct>=TIME_IDLE_MS){timePaused=true;updateStudyTimeDom();return}
+  timePaused=false;
+  const k=isoDay(new Date(now));
+  if(!TIME[k])TIME[k]={};
+  TIME[k][DEV_ID]=(TIME[k][DEV_ID]||0)+1;
+  timeDirty=true;timeSinceSave++;timeSincePush++;
+  if(timeSinceSave>=15)flushStudyTime(false);
+  if(timeSincePush>=60){timeSincePush=0;flushStudyTime(true)}
+  if(view==='an')updateStudyTimeDom();
+},1000);
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='hidden')flushStudyTime(true);else{timeLastTick=Date.now();timeLastAct=Date.now();timePaused=false}});
+window.addEventListener('pagehide',()=>flushStudyTime(true));
+
 async function analytics(){
   V().innerHTML='<div class="card mute">Crunching your numbers…</div>';
   const X=await metrics();if(view!=='an')return;
@@ -2130,6 +2214,7 @@ async function analytics(){
   const rcVals=Object.values(RC),rcNow=Date.now();
   const rcMastered=rcVals.filter(r=>r.box>=3).length,rcDue=rcVals.filter(r=>r.box>=0&&r.due<=rcNow).length;
   const floorRisk=C.subjects.filter(s=>{const sid=X.ids.filter(id=>X.m[id].s===s);const a=X.st(sid);return a.a>0&&a.acc!==null&&a.acc<65}).length;
+  const tm=studyTimeTotals();
   const bars=(()=>{const a=[];for(let i=13;i>=0;i--){const d=new Date();d.setDate(d.getDate()-i);a.push([d.getDate(),X.days[dayKey(d.getTime())]||0])}const mx=Math.max(1,...a.map(v=>v[1]));return `<div class="bars">${a.map(([d,cnt])=>`<div class="${cnt?'':'zero'}" title="${cnt} answered" style="height:${cnt?Math.max(8,cnt/mx*100):4}%"></div>`).join('')}</div><div class="bars lab">${a.map(([d])=>`<span>${d}</span>`).join('')}</div>`})();
   const subjHtml=C.subjects.map(s=>{
     const sid=X.ids.filter(id=>X.m[id].s===s);if(!sid.length)return'';
@@ -2155,6 +2240,15 @@ async function analytics(){
       <div class="an-kpi"><div class="an-kpi-l">Subject Floor Watch</div><div class="an-kpi-v" style="color:${floorRisk?'var(--bad)':'var(--ok)'}">${floorRisk?floorRisk+' At Risk':'All Safe'}</div><div class="an-kpi-s">No subject below 65%</div></div>
       <div class="an-kpi"><div class="an-kpi-l">Daily Study Pace</div><div class="an-kpi-v">${left?pace+' q/day':'Done!'}</div><div class="an-kpi-s">${n} days left · ${X.today.length} today (${X.mins}m)</div></div>
       <div class="an-kpi"><div class="an-kpi-l">Recall Mastery</div><div class="an-kpi-v">${rcMastered} <span class="mute" style="font-size:1rem">/ ${rcVals.length}</span></div><div class="an-kpi-s">${rcDue} card${rcDue===1?'':'s'} due for review</div></div>
+    </div>
+    <div class="an-panel" style="margin-bottom:16px">
+      <h2><span>Study Time</span><span id="tm-state" style="font-size:.78rem;font-weight:600;color:${timePaused?'var(--warm)':'var(--ok)'}">${timePaused?'Paused (idle 10m+)':'Tracking active time'}</span></h2>
+      <div class="an-hero" style="margin-bottom:0;grid-template-columns:repeat(4,minmax(0,1fr))">
+        <div class="an-kpi"><div class="an-kpi-l">Today</div><div class="an-kpi-v" id="tm-day">${fmtDur(tm.day)}</div><div class="an-kpi-s">Pauses after 10m idle or sleep</div></div>
+        <div class="an-kpi"><div class="an-kpi-l">This Week</div><div class="an-kpi-v" id="tm-wk">${fmtDur(tm.week)}</div><div class="an-kpi-s">Monday – Today</div></div>
+        <div class="an-kpi"><div class="an-kpi-l">This Month</div><div class="an-kpi-v" id="tm-mo">${fmtDur(tm.month)}</div><div class="an-kpi-s">${new Date().toLocaleString('en-US',{month:'long',year:'numeric'})}</div></div>
+        <div class="an-kpi"><div class="an-kpi-l">This Year</div><div class="an-kpi-v" id="tm-yr">${fmtDur(tm.year)}</div><div class="an-kpi-s">${new Date().getFullYear()} total (all devices)</div></div>
+      </div>
     </div>
     <div class="an-grid">
       <div>
