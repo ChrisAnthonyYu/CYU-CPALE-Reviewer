@@ -412,6 +412,48 @@ input[type=date]{font:inherit;color:var(--ink);background:var(--bg);border:1px s
 .nf-sel{font:inherit;font-size:.76rem;color:var(--ink);background:var(--bg);border:1px solid var(--line2);border-radius:7px;padding:4px 6px;max-width:160px}
 .note-card[draggable="true"]{cursor:grab}
 .note-card.dragging{opacity:.55}
+.yn-wrap{display:grid;grid-template-columns:265px minmax(0,1fr);gap:14px;align-items:start}
+@media(max-width:780px){.yn-wrap{grid-template-columns:1fr}}
+.yn-side{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px;display:flex;flex-direction:column;gap:8px}
+@media(min-width:781px){.yn-side{position:sticky;top:74px;max-height:calc(100vh - 96px)}}
+.yn-tree{overflow:auto;display:grid;gap:2px;flex:1;min-height:0}
+.yn-sec{font:700 .66rem/1.2 system-ui,sans-serif;text-transform:uppercase;letter-spacing:.08em;color:var(--mute);padding:10px 8px 4px;display:flex;justify-content:space-between;align-items:center}
+.yn-row-btn{width:100%;display:flex;align-items:center;justify-content:space-between;gap:6px;padding:7px 9px;min-height:34px;border:0;border-radius:9px;background:transparent;color:var(--ink);font-size:.86rem;font-weight:500;text-align:left;cursor:pointer}
+.yn-row-btn:hover{background:var(--card2)}
+.yn-row-btn.on{background:var(--acc);color:#fff;font-weight:600}
+.yn-row-btn.on .yn-cnt{color:rgba(255,255,255,.85)}
+.yn-row-btn.drag-over{outline:2px dashed var(--acc);background:var(--acc-soft)}
+.yn-row-l{display:flex;align-items:center;gap:6px;min-width:0;flex:1}
+.yn-row-l .yn-nm{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.yn-chev{width:16px;height:16px;display:inline-grid;place-items:center;flex:none;color:var(--mute);border-radius:4px}
+.yn-row-btn.on .yn-chev{color:rgba(255,255,255,.9)}
+.yn-cnt{font-size:.74rem;color:var(--mute);flex:none}
+.yn-foot{border-top:1px solid var(--line);padding-top:8px;display:grid;gap:6px}
+.yn-foot button{width:100%;min-height:34px;padding:5px 10px;font-size:.82rem;font-weight:600;border-radius:9px;background:var(--card2);border:1px solid var(--line2);color:var(--ink);display:flex;align-items:center;justify-content:center;gap:6px}
+.yn-foot button:hover:not(:disabled){border-color:var(--acc);color:var(--acc2)}
+.yn-foot button:disabled{opacity:.45;cursor:not-allowed}
+.yn-main{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;min-width:0}
+.yn-hd{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+.yn-hd-t{min-width:0}
+.yn-hd-t h2{margin:0;font-size:1.25rem;letter-spacing:-.01em}
+.yn-hd-acts{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.yn-hd-acts button{min-height:34px;padding:5px 10px;font-size:.8rem;border-radius:8px;background:var(--card2);border:1px solid var(--line2);color:var(--ink);display:inline-flex;align-items:center;gap:5px}
+.yn-hd-acts button.on{background:var(--acc-soft);border-color:var(--acc);color:var(--acc2);font-weight:600}
+.yn-search{width:100%;font:inherit;font-size:.88rem;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:8px 12px;margin-bottom:10px}
+.yn-selbar{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;padding:9px 12px;margin-bottom:10px;border-radius:10px;background:var(--acc-soft);border:1px solid rgba(59,130,246,.32)}
+.yn-selbar-l{font-size:.82rem;font-weight:600;color:var(--ink);display:flex;align-items:center;gap:8px}
+.yn-selbar-r{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.yn-selbar select{font:inherit;font-size:.8rem;color:var(--ink);background:var(--card);border:1px solid var(--line2);border-radius:8px;padding:5px 8px;min-height:32px}
+.yn-selbar button{min-height:32px;padding:4px 10px;font-size:.8rem;border-radius:8px}
+.yn-list{display:grid;gap:6px}
+.yn-note{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:11px 12px;border-radius:11px;border:1px solid var(--line);background:var(--card2);cursor:pointer;transition:border-color .12s,background .12s;-webkit-user-select:none;user-select:none}
+.yn-note:hover{border-color:var(--line2)}
+.yn-note.picked{border-color:var(--acc);background:var(--acc-soft)}
+.yn-note-l{display:flex;align-items:center;gap:10px;min-width:0;flex:1}
+.yn-note-body{min-width:0}
+.yn-note-title{font-weight:600;font-size:.92rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.yn-note-sub{font-size:.76rem;color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.yn-chk{width:19px;height:19px;accent-color:var(--acc);flex:none;cursor:pointer}
 .sync-pill.idle{background:var(--acc-soft);border-color:rgba(59,130,246,.3);color:var(--acc2)}
 .an-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start}
 @media(max-width:920px){.an-grid{grid-template-columns:1fr}}
@@ -587,7 +629,7 @@ async function silentPrecacheAll(){
       navigator.serviceWorker.controller.postMessage({type:'PRECACHE_URLS',urls});
     }
     if('caches' in window){
-      const c=await caches.open('cpale-v21');
+      const c=await caches.open('cpale-v22');
       for(const u of urls){
         try{const hit=await c.match(u);if(!hit){const r=await fetch(u);if(r.ok)await c.put(u,r.clone());}}catch(e){}
       }
@@ -979,7 +1021,7 @@ function renderTopNav(active){
   nav.innerHTML=NAV_ITEMS.map(([k,l,ic])=>`<button class="tnav${active===k?' on':''}" id="nv-${k}">${ic}<span>${l}</span></button>`).join('');
   NAV_ITEMS.forEach(([k])=>on('nv-'+k,()=>{if(view!==k){backStack.push(view);if(backStack.length>12)backStack.shift()}view=k;home()}));
 }
-const APP_UPDATED='Jan 2, 2027 · 5:35 AM PHT';
+const APP_UPDATED='Jan 2, 2027 · 6:45 AM PHT';
 const FB_VER='10.14.1';
 const FB_STATE_KEYS=['progress','attempts','log','flags','recall','notepos','sessions','tools','exam','theme'];
 let FB={ready:false,loading:false,app:null,auth:null,db:null,user:null,syncing:false,lastSync:null,error:''};
@@ -1595,152 +1637,224 @@ async function discoverAllNotes(){
   return list;
 }
 
-/* ---------- Custom Notes Folders (up to 3 layers, drag + tap move, cloud-synced) ---------- */
-let NF={folders:[],assign:{}};
-try{const raw=JSON.parse(localStorage.getItem('cpale-nfolders')||'null');if(raw&&Array.isArray(raw.folders))NF={folders:raw.folders,assign:raw.assign||{}}}catch(e){}
-const saveNoteFolders=()=>{try{localStorage.setItem('cpale-nfolders',JSON.stringify(NF))}catch(e){}if(typeof fbSchedulePush==='function')fbSchedulePush('state')};
+/* ---------- Custom Notes Folders (Apple Notes / YùNotes style, virtual-only, up to 3 layers, cloud-synced) ---------- */
+let NF={folders:[],assign:{},updatedMs:0};
+try{const raw=JSON.parse(localStorage.getItem('cpale-nfolders')||'null');if(raw&&Array.isArray(raw.folders))NF={folders:raw.folders,assign:raw.assign||{},updatedMs:Number(raw.updatedMs||0)}}catch(e){}
+const saveNoteFolders=()=>{NF.updatedMs=Date.now();try{localStorage.setItem('cpale-nfolders',JSON.stringify(NF))}catch(e){}if(typeof fbSchedulePush==='function')fbSchedulePush('state')};
 function mergeNoteFolders(rem){
-  if(!rem||typeof rem!=='object')return;
-  let ch=false;
-  const byId=Object.fromEntries(NF.folders.map(f=>[f.id,f]));
-  (rem.folders||[]).forEach(f=>{if(f&&f.id&&!byId[f.id]){NF.folders.push(f);byId[f.id]=f;ch=true}});
-  for(const[p,fid]of Object.entries(rem.assign||{})){if(!NF.assign[p]&&byId[fid]){NF.assign[p]=fid;ch=true}}
-  if(ch)try{localStorage.setItem('cpale-nfolders',JSON.stringify(NF))}catch(e){}
+  if(!rem||typeof rem!=='object'||!Array.isArray(rem.folders))return;
+  const remMs=Number(rem.updatedMs||0);
+  if(remMs>NF.updatedMs){
+    NF={folders:rem.folders,assign:rem.assign||{},updatedMs:remMs};
+    try{localStorage.setItem('cpale-nfolders',JSON.stringify(NF))}catch(e){}
+    return;
+  }
+  if(!remMs&&!NF.updatedMs){
+    let ch=false;
+    const byId=Object.fromEntries(NF.folders.map(f=>[f.id,f]));
+    rem.folders.forEach(f=>{if(f&&f.id&&!byId[f.id]){NF.folders.push(f);byId[f.id]=f;ch=true}});
+    for(const[p,fid]of Object.entries(rem.assign||{})){if(!NF.assign[p]&&byId[fid]){NF.assign[p]=fid;ch=true}}
+    if(ch)try{localStorage.setItem('cpale-nfolders',JSON.stringify(NF))}catch(e){}
+  }
 }
 const nfDepth=id=>{let d=0,cur=NF.folders.find(x=>x.id===id);while(cur&&d<5){d++;cur=cur.parentId?NF.folders.find(x=>x.id===cur.parentId):null}return d};
 const nfLabel=f=>{let p=f.name,par=f.parentId?NF.folders.find(x=>x.id===f.parentId):null,g=0;while(par&&g<4){p=par.name+' / '+p;par=par.parentId?NF.folders.find(x=>x.id===par.parentId):null;g++}return p};
+const nfSubIds=id=>{const out=new Set([id]);let added=true;while(added){added=false;NF.folders.forEach(f=>{if(f.parentId&&out.has(f.parentId)&&!out.has(f.id)){out.add(f.id);added=true}})}return out};
+let ynSel='ALL',ynSubjOpen=true,ynMyOpen=true,ynPickMode=false,ynPicked=new Set();
 
 async function notesHub(){
   const subList=C.subjects.length?C.subjects:[
     {id:'far',name:'FAR'},{id:'afar',name:'AFAR'},{id:'mas',name:'MAS'},
     {id:'at',name:'AT'},{id:'tax',name:'TAX'},{id:'rfbt',name:'RFBT'}
   ];
-  const ids=['ALL',...subList.map(s=>s.id)];
-  V().innerHTML=`<div class="tabs">${ids.map(id=>btn('ntab-'+id,id.toUpperCase(),'tab'+(id===nCur?' on':''))).join('')}</div>
-    <div class="wrap">
-      <aside class="side">
-        <input type="search" id="nflt" placeholder="Filter note topics" value="${nFilt}" aria-label="Filter note topics">
-        <div id="ntl"><div class="mute" style="padding:8px">Scanning data/notes/…</div></div>
-      </aside>
-      <section id="nmain"><div class="card mute">Loading notes…</div></section>
-    </div>`;
-  ids.forEach(id=>on('ntab-'+id,()=>{nCur=id;if(nSel&&nCur!=='ALL'&&nSel[0]!==nCur)nSel=null;notesHub()}));
-  document.getElementById('nflt').oninput=e=>{nFilt=e.target.value;renderNotesList()};
-
+  V().innerHTML=`<div class="yn-wrap">
+    <aside class="yn-side" id="yn-side"><div class="mute" style="padding:8px;font-size:.82rem">Loading folders…</div></aside>
+    <section class="yn-main" id="yn-main"><div class="mute">Loading notes…</div></section>
+  </div>`;
   const allNotes=await discoverAllNotes();
-  const topicMap={};
-  allNotes.forEach(n=>{
-    const k=n.subId+'::'+n.topicId;
-    if(!topicMap[k])topicMap[k]={subId:n.subId,topicId:n.topicId,topicName:n.topicName,files:[]};
-    topicMap[k].files.push(n);
-  });
-  const topics=Object.values(topicMap).sort((a,b)=>a.subId.localeCompare(b.subId)||a.topicName.localeCompare(b.topicName));
   const byPath=Object.fromEntries(allNotes.map(n=>[n.p,n]));
+  const noteMatchesSel=n=>{
+    if(ynSel==='ALL')return true;
+    if(ynSel.startsWith('subj:'))return n.subId===ynSel.slice(5);
+    if(ynSel.startsWith('fld:')){const ids=nfSubIds(ynSel.slice(4));return ids.has(NF.assign[n.p])}
+    return true;
+  };
+  const activeFolderObj=()=>ynSel.startsWith('fld:')?NF.folders.find(x=>x.id===ynSel.slice(4)):null;
+  const activeFolderTitle=()=>{
+    if(ynSel==='ALL')return'All Notes';
+    if(ynSel.startsWith('subj:'))return ynSel.slice(5).toUpperCase();
+    const f=activeFolderObj();return f?f.name:'All Notes';
+  };
+  const countForFolder=id=>{const ids=nfSubIds(id);return allNotes.filter(n=>ids.has(NF.assign[n.p])).length};
 
-  function noteCardHtml(d,idxPrefix,folderOpts){
-    const isPdf=/\.pdf$/i.test(d.name),cleanTitle=noteTitle(d.name);
-    const inkKeys=Object.keys(INK).filter(k=>k===('n:'+d.p)||k.startsWith('n:'+d.p+'#'));
-    const curF=NF.assign[d.p]||'';
-    return`<div class="note-card" draggable="true" data-np="${fx(d.p)}">
-      <div>
-        <div class="note-card-top"><span class="note-tag ${isPdf?'pdf':'md'}">${isPdf?'PDF':'Markdown'}</span></div>
-        <div class="note-card-title">${fx(cleanTitle)}</div>
-        <div class="mute">${inkKeys.length?'Has saved annotations':'Ready to study'}</div>
-      </div>
-      <div class="note-card-actions" style="justify-content:space-between;flex-wrap:wrap;gap:6px">
-        <button class="pri" id="${idxPrefix}">Open Note</button>
-        ${folderOpts.length?`<select class="nf-sel" data-mv="${fx(d.p)}" aria-label="Move to folder"><option value="">No folder</option>${folderOpts.map(f=>`<option value="${fx(f.id)}"${curF===f.id?' selected':''}>${fx(nfLabel(f))}</option>`).join('')}</select>`:''}
-      </div>
-    </div>`;
-  }
-
-  function renderFolderNode(f,scopeFolders,openBtns){
-    const depth=nfDepth(f.id);
-    const kids=scopeFolders.filter(x=>x.parentId===f.id);
-    const files=allNotes.filter(n=>NF.assign[n.p]===f.id&&(nCur==='ALL'||n.subId===nCur));
-    const isOpen=f.open!==false;
-    const bodyHtml=isOpen?`<div class="nf-body">
-      ${kids.length?`<div class="nf-sub">${kids.map(k=>renderFolderNode(k,scopeFolders,openBtns)).join('')}</div>`:''}
-      ${files.length?`<div class="note-grid">${files.map(d=>{const bid='nfo-'+openBtns.length;openBtns.push([bid,d]);return noteCardHtml(d,bid,scopeFolders)}).join('')}</div>`:(!kids.length?'<div class="mute" style="font-size:.8rem">Drag a note here or use its folder menu.</div>':'')}
-    </div>`:'';
-    return `<div class="nf-box" data-fid="${fx(f.id)}">
-      <div class="nf-hd" data-ftog="${fx(f.id)}">
-        <span class="nf-hd-l"><span>${isOpen?'▾':'▸'}</span><span>📁</span><span class="nf-nm">${fx(f.name)}</span><span class="mute" style="font-size:.74rem">(${files.length+kids.length})</span></span>
-        <span class="nf-acts">
-          ${depth<3?`<button type="button" data-fadd="${fx(f.id)}" title="Add subfolder">+ Sub</button>`:''}
-          <button type="button" data-fren="${fx(f.id)}" title="Rename folder">Rename</button>
-          <button type="button" data-fdel="${fx(f.id)}" title="Delete folder">Delete</button>
+  function renderSide(){
+    const el=document.getElementById('yn-side');if(!el)return;
+    const renderNode=(f,depth)=>{
+      const kids=NF.folders.filter(x=>x.parentId===f.id);
+      const isOpen=f.open!==false;
+      const isOn=ynSel==='fld:'+f.id;
+      const pad=8+depth*16;
+      return `<button type="button" class="yn-row-btn${isOn?' on':''}" data-sel="fld:${fx(f.id)}" data-drop="${fx(f.id)}" style="padding-left:${pad}px">
+        <span class="yn-row-l">
+          <span class="yn-chev" data-ftog="${fx(f.id)}">${kids.length?(isOpen?'▾':'▸'):'•'}</span>
+          <span>📁</span><span class="yn-nm">${fx(f.name)}</span>
         </span>
-      </div>${bodyHtml}
-    </div>`;
-  }
-
-  function bindFolderEvents(m,openBtns){
-    openBtns.forEach(([bid,d])=>on(bid,()=>openSingleNote(d,()=>{view='notes';home()})));
-    m.querySelectorAll('[data-ftog]').forEach(el=>el.onclick=e=>{if(e.target.closest('.nf-acts'))return;const f=NF.folders.find(x=>x.id===el.dataset.ftog);if(!f)return;f.open=f.open===false?true:false;saveNoteFolders();renderNotesMain()});
-    m.querySelectorAll('[data-fadd]').forEach(el=>el.onclick=e=>{e.stopPropagation();const par=NF.folders.find(x=>x.id===el.dataset.fadd);if(!par||nfDepth(par.id)>=3)return;const nm=(prompt('Subfolder name (inside '+par.name+'):')||'').trim();if(!nm)return;NF.folders.push({id:'f_'+Date.now().toString(36)+Math.random().toString(36).slice(2,5),name:nm,parentId:par.id,subId:par.subId||nCur,open:true});par.open=true;saveNoteFolders();renderNotesMain()});
-    m.querySelectorAll('[data-fren]').forEach(el=>el.onclick=e=>{e.stopPropagation();const f=NF.folders.find(x=>x.id===el.dataset.fren);if(!f)return;const nm=(prompt('Rename folder:',f.name)||'').trim();if(!nm)return;f.name=nm;saveNoteFolders();renderNotesMain()});
-    m.querySelectorAll('[data-fdel]').forEach(el=>el.onclick=e=>{e.stopPropagation();const f=NF.folders.find(x=>x.id===el.dataset.fdel);if(!f)return;if(!confirm('Delete folder "'+f.name+'"? Notes inside will move up (files are never deleted).'))return;NF.folders.forEach(x=>{if(x.parentId===f.id)x.parentId=f.parentId||null});for(const[p,fid]of Object.entries(NF.assign)){if(fid===f.id){if(f.parentId)NF.assign[p]=f.parentId;else delete NF.assign[p]}}NF.folders=NF.folders.filter(x=>x.id!==f.id);saveNoteFolders();renderNotesMain()});
-    m.querySelectorAll('[data-mv]').forEach(sel=>sel.onchange=()=>{const p=sel.dataset.mv,fid=sel.value;if(fid)NF.assign[p]=fid;else delete NF.assign[p];saveNoteFolders();renderNotesMain()});
-    m.querySelectorAll('.note-card[draggable="true"]').forEach(card=>{
-      card.ondragstart=e=>{card.classList.add('dragging');e.dataTransfer.setData('text/plain',card.dataset.np);e.dataTransfer.effectAllowed='move'};
-      card.ondragend=()=>card.classList.remove('dragging');
-    });
-    m.querySelectorAll('.nf-box[data-fid]').forEach(box=>{
-      box.ondragover=e=>{e.preventDefault();box.classList.add('drag-over')};
-      box.ondragleave=()=>box.classList.remove('drag-over');
-      box.ondrop=e=>{e.preventDefault();e.stopPropagation();box.classList.remove('drag-over');const p=e.dataTransfer.getData('text/plain');if(!p||!byPath[p])return;NF.assign[p]=box.dataset.fid;saveNoteFolders();renderNotesMain()};
-    });
-  }
-
-  function renderNotesList(){
-    const f=nFilt.toLowerCase();
-    const shown=topics.filter(t=>(nCur==='ALL'||t.subId===nCur)&&(!f||t.topicName.toLowerCase().includes(f)));
-    const el=document.getElementById('ntl');
-    if(!el)return;
-    el.innerHTML=shown.length
-      ? shown.map((t,i)=>{
-          const o=nSel&&nSel[0]===t.subId&&nSel[1]===t.topicId;
-          return`<button class="tp${o?' on':''}" id="ntp${i}"><span class="badge">${t.subId.toUpperCase()}</span><span>${fx(t.topicName)}</span></button>`;
-        }).join('')
-      : `<div class="mute" style="padding:8px">No notes found in <code>data/notes/${nCur==='ALL'?'':nCur+'/'}</code> yet.</div>`;
-    shown.forEach((t,i)=>on('ntp'+i,()=>{nSel=[t.subId,t.topicId];renderNotesList();renderNotesMain()}));
-  }
-
-  function renderNotesMain(){
-    const m=document.getElementById('nmain');if(!m)return;
-    const scopeFolders=NF.folders.filter(f=>nCur==='ALL'||!f.subId||f.subId==='ALL'||f.subId===nCur);
-    const roots=scopeFolders.filter(f=>!f.parentId||!scopeFolders.some(p=>p.id===f.parentId));
-    const openBtns=[];
-    const folderSection=`<div class="card" style="margin-bottom:12px">
-      <div class="nf-bar"><h3 style="margin:0;font-size:.98rem">My Folders <span class="mute" style="font-weight:400;font-size:.78rem">(up to 3 levels)</span></h3><button class="recent-btn" id="nf-new">+ New Folder</button></div>
-      ${roots.length?`<div class="nf-tree">${roots.map(f=>renderFolderNode(f,scopeFolders,openBtns)).join('')}</div>`:'<div class="mute" style="font-size:.82rem">Create folders like <b>Liabilities</b> or subfolders to organize your notes. Drag notes in or use the folder dropdown.</div>'}
-    </div>`;
-    if(!nSel){
-      m.innerHTML=`${folderSection}<div class="card">
-        <h2 style="margin:0 0 6px">Study Notes Library</h2>
-        <p class="mute" style="margin:0 0 10px">Found <b>${allNotes.length}</b> note file${allNotes.length===1?'':'s'} across <b>${topics.length}</b> topic${topics.length===1?'':'s'}.</p>
-        <p class="mute" style="margin:0">Pick a subject tab above and a topic on the left panel to open your reviewers or PDFs.</p>
-      </div>`;
-      on('nf-new',()=>{const nm=(prompt('New folder name (e.g. Liabilities):')||'').trim();if(!nm)return;NF.folders.push({id:'f_'+Date.now().toString(36)+Math.random().toString(36).slice(2,5),name:nm,parentId:null,subId:nCur,open:true});saveNoteFolders();renderNotesMain()});
-      bindFolderEvents(m,openBtns);
-      return;
-    }
-    const t=topics.find(x=>x.subId===nSel[0]&&x.topicId===nSel[1]);
-    if(!t){m.innerHTML=folderSection+'<div class="card mute">Topic not found.</div>';on('nf-new',()=>{const nm=(prompt('New folder name:')||'').trim();if(!nm)return;NF.folders.push({id:'f_'+Date.now().toString(36)+Math.random().toString(36).slice(2,5),name:nm,parentId:null,subId:nCur,open:true});saveNoteFolders();renderNotesMain()});bindFolderEvents(m,openBtns);return;}
-    const tBtns=[];
-    m.innerHTML=`${folderSection}<div class="card">
-      <span class="badge">${t.subId.toUpperCase()}</span>
-      <h2 style="margin:8px 0 4px">${fx(t.topicName)}</h2>
-      <div class="mute">${t.files.length} file${t.files.length===1?'':'s'}</div>
+        <span class="yn-cnt">${countForFolder(f.id)}</span>
+      </button>${isOpen&&kids.length?kids.map(k=>renderNode(k,depth+1)).join(''):''}`;
+    };
+    const roots=NF.folders.filter(f=>!f.parentId||!NF.folders.some(p=>p.id===f.parentId));
+    const curF=activeFolderObj();
+    const canSub=!!curF&&nfDepth(curF.id)<3;
+    el.innerHTML=`<div class="yn-tree">
+      <div class="yn-sec"><span>Folders</span></div>
+      <button type="button" class="yn-row-btn${ynSel==='ALL'?' on':''}" data-sel="ALL">
+        <span class="yn-row-l"><span>🗂</span><span class="yn-nm">All Notes</span></span>
+        <span class="yn-cnt">${allNotes.length}</span>
+      </button>
+      <div class="yn-sec" style="cursor:pointer" id="yn-tog-subj"><span>Subjects</span><span>${ynSubjOpen?'▾':'▸'}</span></div>
+      ${ynSubjOpen?subList.map(s=>{
+        const cnt=allNotes.filter(n=>n.subId===s.id).length;
+        return `<button type="button" class="yn-row-btn${ynSel==='subj:'+s.id?' on':''}" data-sel="subj:${fx(s.id)}" style="padding-left:14px">
+          <span class="yn-row-l"><span>📂</span><span class="yn-nm">${s.id.toUpperCase()}</span></span>
+          <span class="yn-cnt">${cnt}</span>
+        </button>`;
+      }).join(''):''}
+      <div class="yn-sec" style="cursor:pointer" id="yn-tog-my"><span>My Folders</span><span>${ynMyOpen?'▾':'▸'}</span></div>
+      ${ynMyOpen?(roots.length?roots.map(f=>renderNode(f,0)).join(''):'<div class="mute" style="font-size:.76rem;padding:4px 10px">No custom folders yet</div>'):''}
     </div>
-    <div class="note-grid">${t.files.map((d,idx)=>{const bid='nop-'+idx;tBtns.push([bid,d]);return noteCardHtml(d,bid,scopeFolders)}).join('')}</div>`;
-    on('nf-new',()=>{const nm=(prompt('New folder name (e.g. Liabilities):')||'').trim();if(!nm)return;NF.folders.push({id:'f_'+Date.now().toString(36)+Math.random().toString(36).slice(2,5),name:nm,parentId:null,subId:t.subId,open:true});saveNoteFolders();renderNotesMain()});
-    bindFolderEvents(m,[...openBtns,...tBtns]);
+    <div class="yn-foot">
+      <button type="button" id="yn-new-f">+ New Folder</button>
+      <button type="button" id="yn-new-sub" ${canSub?'':'disabled'} title="${canSub?'Add subfolder inside '+fx(curF.name):'Select a custom folder (depth 1–2) first'}">+ New Subfolder</button>
+    </div>`;
+
+    on('yn-tog-subj',()=>{ynSubjOpen=!ynSubjOpen;renderSide()});
+    on('yn-tog-my',()=>{ynMyOpen=!ynMyOpen;renderSide()});
+    el.querySelectorAll('[data-ftog]').forEach(ch=>ch.onclick=e=>{
+      e.stopPropagation();
+      const f=NF.folders.find(x=>x.id===ch.dataset.ftog);if(!f)return;
+      f.open=f.open===false?true:false;saveNoteFolders();renderSide();
+    });
+    el.querySelectorAll('[data-sel]').forEach(b=>b.onclick=()=>{
+      ynSel=b.dataset.sel;ynPicked.clear();ynPickMode=false;renderSide();renderMain();
+    });
+    el.querySelectorAll('[data-drop]').forEach(b=>{
+      b.ondragover=e=>{e.preventDefault();b.classList.add('drag-over')};
+      b.ondragleave=()=>b.classList.remove('drag-over');
+      b.ondrop=e=>{
+        e.preventDefault();b.classList.remove('drag-over');
+        const p=e.dataTransfer.getData('text/plain');if(!p||!byPath[p])return;
+        NF.assign[p]=b.dataset.drop;saveNoteFolders();renderSide();renderMain();nToast('Moved note to folder.');
+      };
+    });
+    on('yn-new-f',()=>{
+      const nm=(prompt('New folder name (e.g. Liabilities):')||'').trim();if(!nm)return;
+      const id='f_'+Date.now().toString(36)+Math.random().toString(36).slice(2,5);
+      NF.folders.push({id,name:nm,parentId:null,open:true});
+      ynMyOpen=true;ynSel='fld:'+id;saveNoteFolders();renderSide();renderMain();
+    });
+    on('yn-new-sub',()=>{
+      const par=activeFolderObj();if(!par||nfDepth(par.id)>=3)return;
+      const nm=(prompt('New subfolder inside "'+par.name+'":')||'').trim();if(!nm)return;
+      const id='f_'+Date.now().toString(36)+Math.random().toString(36).slice(2,5);
+      NF.folders.push({id,name:nm,parentId:par.id,open:true});
+      par.open=true;ynMyOpen=true;ynSel='fld:'+id;saveNoteFolders();renderSide();renderMain();
+    });
   }
 
-  renderNotesList();
-  renderNotesMain();
+  function renderMain(){
+    const m=document.getElementById('yn-main');if(!m)return;
+    const f=nFilt.trim().toLowerCase();
+    const list=allNotes.filter(n=>noteMatchesSel(n)&&(!f||noteTitle(n.name).toLowerCase().includes(f)||n.topicName.toLowerCase().includes(f)||n.subId.toLowerCase().includes(f)))
+      .sort((a,b)=>a.subId.localeCompare(b.subId)||noteTitle(a.name).localeCompare(noteTitle(b.name)));
+    const curF=activeFolderObj();
+    const selBar=ynPickMode?`<div class="yn-selbar">
+      <div class="yn-selbar-l"><span>${ynPicked.size} selected</span><button type="button" id="yn-all">Select All</button><button type="button" id="yn-clr">Clear</button></div>
+      <div class="yn-selbar-r">
+        <select id="yn-mv-dest" aria-label="Choose target folder">
+          <option value="">Remove from folder</option>
+          ${NF.folders.map(fl=>`<option value="${fx(fl.id)}">${fx(nfLabel(fl))}</option>`).join('')}
+        </select>
+        <button type="button" class="pri" id="yn-mv-go">Move</button>
+        <button type="button" id="yn-pick-done">Done</button>
+      </div>
+    </div>`:'';
+
+    m.innerHTML=`<div class="yn-hd">
+      <div class="yn-hd-t"><h2>${fx(activeFolderTitle())}</h2><div class="mute" style="font-size:.8rem">${list.length} note${list.length===1?'':'s'}${curF?' · In-app folder':''}</div></div>
+      <div class="yn-hd-acts">
+        ${curF?`<button type="button" id="yn-fren">Rename</button><button type="button" id="yn-fdel" style="color:var(--bad)">Delete</button>`:''}
+        <button type="button" id="yn-pick-tog" class="${ynPickMode?'on':''}">☑ ${ynPickMode?'Cancel':'Select'}</button>
+      </div>
+    </div>
+    <input class="yn-search" type="search" id="nflt" placeholder="Search notes in this folder…" value="${fx(nFilt)}" aria-label="Search notes">
+    ${selBar}
+    <div class="yn-list" id="yn-list">
+      ${list.length?list.map((d,i)=>{
+        const isPdf=/\.pdf$/i.test(d.name),picked=ynPicked.has(d.p);
+        const inkKeys=Object.keys(INK).filter(k=>k===('n:'+d.p)||k.startsWith('n:'+d.p+'#'));
+        const fObj=NF.assign[d.p]?NF.folders.find(x=>x.id===NF.assign[d.p]):null;
+        return `<div class="yn-note${picked?' picked':''}" draggable="${ynPickMode?'false':'true'}" data-idx="${i}" data-np="${fx(d.p)}">
+          <div class="yn-note-l">
+            ${ynPickMode?`<input type="checkbox" class="yn-chk" data-chk="${fx(d.p)}"${picked?' checked':''} aria-label="Select note">`:`<span class="note-tag ${isPdf?'pdf':'md'}" style="flex:none">${isPdf?'PDF':'MD'}</span>`}
+            <div class="yn-note-body">
+              <div class="yn-note-title">${fx(noteTitle(d.name))}</div>
+              <div class="yn-note-sub">${d.subId.toUpperCase()} · ${fx(d.topicName)}${fObj?' · 📁 '+fx(fObj.name):''}${inkKeys.length?' · Annotated':''}</div>
+            </div>
+          </div>
+          ${ynPickMode?'':'<span class="mute" style="font-size:.82rem;flex:none">Open ›</span>'}
+        </div>`;
+      }).join(''):`<div class="mute" style="padding:18px 8px;text-align:center">${curF?'This folder is empty. Go to <b>All Notes</b>, long-press a note (or tap <b>Select</b>), and move it here.':'No notes match your search.'}</div>`}
+    </div>`;
+
+    const flt=document.getElementById('nflt');
+    if(flt)flt.oninput=e=>{nFilt=e.target.value;const pos=e.target.selectionStart;renderMain();const nf=document.getElementById('nflt');if(nf){nf.focus();try{nf.setSelectionRange(pos,pos)}catch(x){}}};
+    on('yn-pick-tog',()=>{ynPickMode=!ynPickMode;if(!ynPickMode)ynPicked.clear();renderMain()});
+    on('yn-pick-done',()=>{ynPickMode=false;ynPicked.clear();renderMain()});
+    on('yn-all',()=>{list.forEach(d=>ynPicked.add(d.p));renderMain()});
+    on('yn-clr',()=>{ynPicked.clear();renderMain()});
+    on('yn-mv-go',()=>{
+      if(!ynPicked.size){nToast('Select at least one note first.');return}
+      const dest=document.getElementById('yn-mv-dest')?.value||'';
+      ynPicked.forEach(p=>{if(dest)NF.assign[p]=dest;else delete NF.assign[p]});
+      const cnt=ynPicked.size;ynPicked.clear();ynPickMode=false;
+      saveNoteFolders();renderSide();renderMain();
+      nToast(dest?'Moved '+cnt+' note'+(cnt===1?'':'s')+'.':'Removed '+cnt+' note'+(cnt===1?'':'s')+' from folder.');
+    });
+    if(curF){
+      on('yn-fren',()=>{const nm=(prompt('Rename folder:',curF.name)||'').trim();if(!nm)return;curF.name=nm;saveNoteFolders();renderSide();renderMain()});
+      on('yn-fdel',()=>{
+        if(!confirm('Delete folder "'+curF.name+'"? Notes inside stay safe (original files are never deleted).'))return;
+        NF.folders.forEach(x=>{if(x.parentId===curF.id)x.parentId=curF.parentId||null});
+        for(const[p,fid]of Object.entries(NF.assign)){if(fid===curF.id){if(curF.parentId)NF.assign[p]=curF.parentId;else delete NF.assign[p]}}
+        NF.folders=NF.folders.filter(x=>x.id!==curF.id);
+        ynSel=curF.parentId?'fld:'+curF.parentId:'ALL';saveNoteFolders();renderSide();renderMain();
+      });
+    }
+
+    m.querySelectorAll('.yn-note').forEach(row=>{
+      const p=row.dataset.np,d=byPath[p];
+      let lpTimer=0,lpFired=false;
+      const startLP=()=>{lpFired=false;clearTimeout(lpTimer);lpTimer=setTimeout(()=>{lpFired=true;ynPickMode=true;ynPicked.add(p);renderMain()},450)};
+      const cancelLP=()=>clearTimeout(lpTimer);
+      row.addEventListener('pointerdown',e=>{if(e.button&&e.button!==0)return;if(!ynPickMode)startLP()});
+      row.addEventListener('pointerup',cancelLP);
+      row.addEventListener('pointercancel',cancelLP);
+      row.addEventListener('pointermove',cancelLP);
+      row.ondragstart=e=>{cancelLP();e.dataTransfer.setData('text/plain',p);e.dataTransfer.effectAllowed='move'};
+      row.onclick=e=>{
+        if(lpFired){lpFired=false;return}
+        if(ynPickMode){
+          if(e.target.tagName!=='INPUT'){if(ynPicked.has(p))ynPicked.delete(p);else ynPicked.add(p)}
+          else{if(e.target.checked)ynPicked.add(p);else ynPicked.delete(p)}
+          renderMain();return;
+        }
+        if(d)openSingleNote(d,()=>{view='notes';home()});
+      };
+    });
+  }
+
+  renderSide();
+  renderMain();
 }
 
 /* ---------- Note Viewer (Markdown + PDF + GoodNotes Toolbar) ---------- */
@@ -2087,8 +2201,8 @@ function solHtml(q,ok){
   const s=q.solution||{steps:q.steps,layman:q.layman};
   return`<div class="sol"><b>${ok?'Correct.':'Not quite. The answer is '+q.answer+'.'}</b>${q.flag?`<div class="flag">${fx(q.flag)}</div>`:''}`+
     sec('Rationale and concepts',paras(s.rationale),true)+sec('Step-by-step solution',stTable(s.statement)+stepsHtml(s.steps),true)+sec('In simple terms',paras(s.layman),true)+
-    sec('Why the other choices fail',whyHtml(q))+sec('Board traps',ul(s.traps))+sec('Tips and tricks',ul(s.tips)+exTable(s.technique,true))+
-    sec('Calculator (AX-120ST)',(s.calc&&s.calc.length)?ul(s.calc)+'<p class="mute">Keystrokes are for Casio-style desktop calculators.</p>':'')+'</div>';
+    sec('Why the other choices fail',whyHtml(q),true)+sec('Board traps',ul(s.traps),true)+sec('Tips and tricks',ul(s.tips)+exTable(s.technique,true),true)+
+    sec('Calculator (AX-120ST)',(s.calc&&s.calc.length)?ul(s.calc)+'<p class="mute">Keystrokes are for Casio-style desktop calculators.</p>':'',true)+'</div>';
 }
 
 function renderQuizSummary(list,ansMap,sKey,sLabel,back){
