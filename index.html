@@ -361,8 +361,16 @@ input[type=date]{font:inherit;color:var(--ink);background:var(--bg);border:1px s
   .track-btn{width:100%;justify-content:center}
   .sess-info{flex:1 1 100%;align-items:flex-start}
   .sess-acts{width:100%;justify-content:flex-end}
-  .tnav{padding:5px 8px;font-size:.77rem;gap:4px}
-  .tnav svg{width:13px;height:13px}
+  .tnav{padding:5px 6px;font-size:.73rem;gap:4px}
+  .tnav svg{width:12px;height:12px}
+  .recent-row{flex-wrap:wrap;gap:9px;min-width:0;max-width:100%}
+  .recent-body{flex:1 1 100%;min-width:0}
+  .recent-btn{width:100%;min-height:34px}
+  .qhdr{padding:14px}
+  .qhdr-top{flex-direction:column;align-items:stretch;gap:10px}
+  .qhdr-sub{display:none}
+  .qgrid{gap:5px}
+  .qnum{width:32px;height:32px;font-size:.78rem}
 }
 .sess-acts .pri{min-height:32px;padding:5px 13px;font-size:.8rem;border-radius:8px}
 .sess-acts .dsc{min-height:32px;padding:5px 10px;font-size:.78rem;border-radius:8px;background:transparent;border:1px solid var(--line2);color:var(--mute)}
@@ -379,7 +387,7 @@ input[type=date]{font:inherit;color:var(--ink);background:var(--bg);border:1px s
 .sync-act span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 
 .recent-list{display:grid;gap:8px}
-.recent-row{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:11px 12px;border-radius:10px;border:1px solid var(--line);background:var(--card2)}
+.recent-row{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:11px 12px;border-radius:10px;border:1px solid var(--line);background:var(--card2);min-width:0;max-width:100%}
 .recent-body{min-width:0;flex:1}
 .recent-title{font-size:.88rem;font-weight:600;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .recent-sub{font-size:.76rem;color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:2px}
@@ -562,7 +570,11 @@ code{background:var(--code-bg);border:1px solid var(--line);border-radius:6px;pa
 .toc input{width:100%;margin-bottom:6px}
 .toc-i{display:block;width:100%;text-align:left;border:0;background:none;padding:8px 10px;border-radius:8px;min-height:38px;color:var(--ink)}
 .toc-i.on{background:var(--bg);font-weight:700}
-.toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:10px 14px;z-index:90;box-shadow:0 8px 24px rgba(0,0,0,.4);display:flex;gap:14px;align-items:center;max-width:calc(100vw - 24px)}
+.toast{position:fixed;bottom:calc(18px + env(safe-area-inset-bottom,0px));left:50%;transform:translateX(-50%);background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:9px 13px;z-index:90;box-shadow:0 8px 24px rgba(0,0,0,.4);display:flex;gap:10px;align-items:center;max-width:calc(100vw - 24px);font-size:.84rem}
+.toast button{white-space:nowrap;flex:none}
+.to-top{position:fixed;right:16px;bottom:calc(18px + env(safe-area-inset-bottom,0px));width:40px;height:40px;min-height:0;padding:0;border-radius:50%;background:var(--card);border:1px solid var(--line2);color:var(--ink);font-size:1rem;font-weight:700;display:grid;place-items:center;box-shadow:0 8px 22px rgba(0,0,0,.35);z-index:75;opacity:0;pointer-events:none;transform:translateY(8px);transition:opacity .18s,transform .18s}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+.to-top:hover{border-color:var(--acc);color:var(--acc2)}
 </style></head>
 <body>
 <header class="topbar">
@@ -650,7 +662,7 @@ async function silentPrecacheAll(){
       navigator.serviceWorker.controller.postMessage({type:'PRECACHE_URLS',urls});
     }
     if('caches' in window){
-      const c=await caches.open('cpale-v24');
+      const c=await caches.open('cpale-v25');
       for(const u of urls){
         try{const hit=await c.match(u);if(!hit){const r=await fetch(u);if(r.ok)await c.put(u,r.clone());}}catch(e){}
       }
@@ -920,7 +932,8 @@ const SZ={pen:[1.5,3,5,8],hl:[12,18,26,34],er:[12,24,40]};
 T.er={w:24};
 let lastWarn=0;
 const put=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v));if(typeof fbSchedulePush==='function'&&k!=='cpale-log'&&k!=='cpale-fb-config'&&k!=='cpale-fb-meta')fbSchedulePush(k==='cpale-ink'?'ink':'state');return true}catch(e){if(Date.now()-lastWarn>20000){lastWarn=Date.now();nToast('This device is out of storage, so your latest changes may not be saved. Back up your progress now.')}return false}};
-function nToast(msg,label,fn){const o=document.getElementById('ntoast');if(o)o.remove();const t=document.createElement('div');t.id='ntoast';t.className='toast';t.innerHTML='<span></span>'+(label?'<button class="lnk">'+label+'</button>':'');t.firstChild.textContent=msg;if(label)t.querySelector('button').onclick=()=>{t.remove();fn&&fn()};document.body.appendChild(t);setTimeout(()=>{if(t.isConnected)t.remove()},label?9000:7000)}
+function nToast(msg,label,fn){const o=document.getElementById('ntoast');if(o)o.remove();const t=document.createElement('div');t.id='ntoast';t.className='toast';t.innerHTML='<span></span>'+(label?'<button class="lnk">'+label+'</button>':'');t.firstChild.textContent=msg;if(label)t.querySelector('button').onclick=()=>{t.remove();fn&&fn()};document.body.appendChild(t);setTimeout(()=>{if(t.isConnected)t.remove()},label?4000:3200)}
+(()=>{const b=document.createElement('button');b.id='to-top';b.className='to-top';b.type='button';b.setAttribute('aria-label','Back to top');b.textContent='↑';b.onclick=()=>window.scrollTo({top:0,behavior:'smooth'});document.body.appendChild(b);window.addEventListener('scroll',()=>{b.classList.toggle('show',window.scrollY>300)},{passive:true})})();
 try{const o=JSON.parse(localStorage.getItem('cpale-tools')||'null');if(o){T=Object.assign({pen:{col:'#e5484d',w:3},hl:{col:'#ffd60a',w:18},er:{w:24}},o.T||{});tool=o.tool||tool;touchDraw=!!(o.touchDraw??o.finger);straightLock=!!o.straightLock}}catch(e){}
 try{
   INK=JSON.parse(localStorage.getItem('cpale-ink')||'{}');
@@ -1926,7 +1939,7 @@ async function openSingleNote(d,back){
     const it=items.find(x=>x.id===p.id);if(!it)return false;scrollToEl(it.el,p.off);restoredY=window.scrollY;return true};
   const finishNav=async(promise)=>{
     const had=!!NPOS[d.p]&&restore();ready=true;bar();
-    if(had)nToast('Resumed at “'+(NPOS[d.p].label||'where you stopped')+'”','Start from top',()=>{delete NPOS[d.p];put('cpale-notepos',NPOS);progAt=Date.now();window.scrollTo(0,0)});
+    if(had&&window.innerWidth>820)nToast('Resumed at “'+(NPOS[d.p].label||'where you stopped')+'”','Start from top',()=>{delete NPOS[d.p];put('cpale-notepos',NPOS);progAt=Date.now();window.scrollTo(0,0)});
     window.addEventListener('scroll',onScroll,{passive:true});window.addEventListener('pagehide',savePos);document.addEventListener('visibilitychange',onVis);NAVOFF=stopNav;
     if(promise){await promise;if(had&&restoredY>=0&&Math.abs(window.scrollY-restoredY)<4)restore();bar()}   // diagrams change the layout: re-anchor if you have not scrolled yet
   };
