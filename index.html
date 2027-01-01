@@ -64,8 +64,18 @@
   color-scheme:dark
 }
 *{box-sizing:border-box}
-html,body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 -apple-system,BlinkMacSystemFont,"Inter","Segoe UI",Roboto,system-ui,sans-serif;-webkit-font-smoothing:antialiased;-webkit-text-size-adjust:100%;text-size-adjust:100%;overscroll-behavior-y:none;touch-action:manipulation}
+html{margin:0;background:var(--bg);color:var(--ink);overflow-x:clip;width:100%;max-width:100%;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 -apple-system,BlinkMacSystemFont,"Inter","Segoe UI",Roboto,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip;width:100%;max-width:100%;overscroll-behavior:none;touch-action:pan-y}
 body{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+main,#app,.dash-wrap,.yn-wrap,.an-grid,.dash-grid{max-width:100%;overflow-x:clip}
+@media(max-width:560px){
+  .topbar-in{padding:8px 12px;gap:8px}
+  .brand-wrap{gap:6px}
+  .brand{font-size:.98rem;gap:7px}
+  .ver-pill{display:none}
+  .top-acts{gap:5px}
+  main{padding:14px 12px 28px}
+}
 button,a,.topbar,.kpi-head,.panel-head,.tnav,.sync-pill,.theme-btn,.avatar,.srch-btn{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent}
 @media(pointer:coarse){input,select,textarea,.cmd-in,.fb-ta{font-size:16px!important}}
 
@@ -629,7 +639,7 @@ async function silentPrecacheAll(){
       navigator.serviceWorker.controller.postMessage({type:'PRECACHE_URLS',urls});
     }
     if('caches' in window){
-      const c=await caches.open('cpale-v22');
+      const c=await caches.open('cpale-v23');
       for(const u of urls){
         try{const hit=await c.match(u);if(!hit){const r=await fetch(u);if(r.ok)await c.put(u,r.clone());}}catch(e){}
       }
@@ -1021,7 +1031,7 @@ function renderTopNav(active){
   nav.innerHTML=NAV_ITEMS.map(([k,l,ic])=>`<button class="tnav${active===k?' on':''}" id="nv-${k}">${ic}<span>${l}</span></button>`).join('');
   NAV_ITEMS.forEach(([k])=>on('nv-'+k,()=>{if(view!==k){backStack.push(view);if(backStack.length>12)backStack.shift()}view=k;home()}));
 }
-const APP_UPDATED='Jan 2, 2027 · 6:45 AM PHT';
+const APP_UPDATED='Jan 2, 2027 · 6:58 AM PHT';
 const FB_VER='10.14.1';
 const FB_STATE_KEYS=['progress','attempts','log','flags','recall','notepos','sessions','tools','exam','theme'];
 let FB={ready:false,loading:false,app:null,auth:null,db:null,user:null,syncing:false,lastSync:null,error:''};
@@ -1324,7 +1334,13 @@ const fbAutoRefresh=()=>{if(FB.user&&navigator.onLine&&Date.now()-fbLastAutoSync
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')fbAutoRefresh()});
 window.addEventListener('pageshow',fbAutoRefresh);
 window.addEventListener('focus',fbAutoRefresh);
-['gesturestart','gesturechange'].forEach(ev=>document.addEventListener(ev,e=>{if(e.target&&e.target.closest&&e.target.closest('.pw,.pad-vp'))return;e.preventDefault()},{passive:false}));
+['gesturestart','gesturechange','gestureend'].forEach(ev=>document.addEventListener(ev,e=>{if(e.target&&e.target.closest&&e.target.closest('.pw,.pad-vp'))return;e.preventDefault()},{passive:false}));
+document.addEventListener('touchmove',e=>{if(e.touches&&e.touches.length>1){if(e.target&&e.target.closest&&e.target.closest('.pw,.pad-vp'))return;e.preventDefault()}},{passive:false});
+let lastTouchEnd=0;
+document.addEventListener('touchend',e=>{
+  if(e.target&&e.target.closest&&e.target.closest('input,select,textarea,.pw,.pad-vp'))return;
+  const now=Date.now();if(now-lastTouchEnd<300)e.preventDefault();lastTouchEnd=now;
+},{passive:false});
 on('avatar-btn',openSyncModal);
 on('sync-pill',openSyncModal);
 
@@ -2516,7 +2532,7 @@ async function analytics(){
     </div>
     <div class="an-panel" style="margin-bottom:16px">
       <h2><span>Study Time</span><span id="tm-state" style="font-size:.78rem;font-weight:600;color:${timePaused?'var(--warm)':'var(--ok)'}">${timePaused?'Paused (idle 10m+)':'Tracking active time'}</span></h2>
-      <div class="an-hero" style="margin-bottom:0;grid-template-columns:repeat(4,minmax(0,1fr))">
+      <div class="an-hero" style="margin-bottom:0;grid-template-columns:repeat(auto-fit,minmax(140px,1fr))">
         <div class="an-kpi"><div class="an-kpi-l">Today</div><div class="an-kpi-v" id="tm-day">${fmtDur(tm.day)}</div><div class="an-kpi-s">Pauses after 10m idle or sleep</div></div>
         <div class="an-kpi"><div class="an-kpi-l">This Week</div><div class="an-kpi-v" id="tm-wk">${fmtDur(tm.week)}</div><div class="an-kpi-s">Monday – Today</div></div>
         <div class="an-kpi"><div class="an-kpi-l">This Month</div><div class="an-kpi-v" id="tm-mo">${fmtDur(tm.month)}</div><div class="an-kpi-s">${new Date().toLocaleString('en-US',{month:'long',year:'numeric'})}</div></div>
