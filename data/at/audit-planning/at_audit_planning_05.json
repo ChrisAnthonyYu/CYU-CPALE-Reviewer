@@ -1,0 +1,684 @@
+{
+  "title": "AT AUDIT PLANNING 05 – Audit Programs & Audit Risk Model",
+  "source": "REO CPA Review",
+  "questions": [
+    {
+      "id": "ap05-q01",
+      "topic": "Audit Program",
+      "q": "The procedures specifically outlined in an audit program are primarily designed to",
+      "choices": {
+        "A": "Protect the auditor in the event of litigation",
+        "B": "Detect errors or fraud",
+        "C": "Test internal evidence",
+        "D": "Gather evidence"
+      },
+      "answer": "D",
+      "solution": {
+        "rationale": [
+          "Audit programs contain procedures designed to enable the auditor to gather sufficient appropriate audit evidence.",
+          "That audit evidence serves as the reasonable basis for expressing the auditor's opinion on the financial statements (PSA 300 / PSA 500)."
+        ],
+        "layman": "Think of an audit program like a chef's prep checklist — every step on the list exists to gather the right ingredients (evidence) needed before serving the final dish (audit opinion).",
+        "steps": [
+          "Identify the primary objective of an audit program under PSA 300.",
+          "Recall that procedures target gathering sufficient appropriate audit evidence for assertions.",
+          "Eliminate secondary or overly narrow options (litigation defense, fraud detection alone, only internal evidence)."
+        ],
+        "traps": [
+          "Detecting errors or fraud (B) is a possible outcome of audit procedures, not the overarching primary purpose of the entire audit program."
+        ],
+        "tips": [
+          "Whenever a question asks the primary purpose of audit procedures or an audit program, anchor on 'gather sufficient appropriate audit evidence'."
+        ],
+        "why": {
+          "A": "Litigation protection is an indirect benefit of proper documentation, not the primary design objective of audit program procedures.",
+          "B": "Audit procedures are designed to obtain reasonable assurance about material misstatement overall, not solely to detect errors or fraud.",
+          "C": "Auditors gather both internal and external evidence (external evidence is generally more reliable); restricting to internal evidence is incorrect."
+        }
+      }
+    },
+    {
+      "id": "ap05-q02",
+      "topic": "Audit Program",
+      "q": "The auditor should design the written audit program, so that:",
+      "choices": {
+        "A": "All material transactions will be selected for substantive testing",
+        "B": "Substantive tests prior to the balance sheet date will be minimized",
+        "C": "The audit procedures selected will achieve specific audit objectives",
+        "D": "Each account balance will be tested under either tests of controls or tests of transactions"
+      },
+      "answer": "C",
+      "solution": {
+        "rationale": [
+          "Audit programs contain procedures designed to meet specified audit objectives for the different assertions presented in the financial statements.",
+          "This links risk assessments directly to responsive procedures so the auditor gathers sufficient appropriate audit evidence to support the opinion."
+        ],
+        "layman": "Every task on your to-do list should connect to a clear goal — otherwise you're just checking boxes without proving the financial statements are fair.",
+        "steps": [
+          "Recall the link between financial statement assertions, audit objectives, and audit procedures.",
+          "Evaluate each option for absolute/incorrect statements (all material transactions, minimizing interim tests, ignoring substantive tests of balances).",
+          "Select the option aligning procedures with specific audit objectives."
+        ],
+        "traps": [
+          "Auditors do not have to test 100% of all material transactions — sampling is permitted when appropriate."
+        ],
+        "tips": [
+          "Design principle: Risk → Assertion → Audit Objective → Audit Procedure."
+        ],
+        "why": {
+          "A": "Auditors generally use audit sampling rather than testing 100% of every material transaction.",
+          "B": "Interim substantive testing is permissible when control risk is low and roll-forward procedures cover the remaining period; it does not have to be minimized in every audit.",
+          "D": "Tests of controls evaluate operating effectiveness of controls, not account balances directly; material account balances still require substantive procedures."
+        }
+      }
+    },
+    {
+      "id": "ap05-q03",
+      "topic": "Audit Program",
+      "q": "One of the primary uses of an audit program is to",
+      "choices": {
+        "A": "Provide for a standardized approach to the audit engagement",
+        "B": "Serve as a tool for planning, directing and controlling the audit work",
+        "C": "Document an auditor's understanding of the internal control",
+        "D": "Delineate the audit risk accepted by the auditor"
+      },
+      "answer": "B",
+      "solution": {
+        "rationale": [
+          "The auditor may use standard audit programs or completion checklists, tailored as needed to reflect the particular engagement circumstances.",
+          "Audit programs list the nature, timing, and extent of procedures necessary to address assertions and are primarily used for planning, directing, supervising, and controlling the audit work."
+        ],
+        "layman": "An audit program is the team's game plan and scoreboard — it tells staff what to do, when to do it, and lets managers track progress.",
+        "steps": [
+          "Distinguish the role of an audit program from internal control documentation and risk assessment memos.",
+          "Recall PSA 300: the audit plan/program directs, supervises, and controls audit execution."
+        ],
+        "traps": [
+          "Standard audit programs exist, but they must always be tailored — providing a rigid standardized approach (A) is not their primary purpose."
+        ],
+        "tips": [
+          "Key buzzwords for audit programs: plan, direct, supervise, and control."
+        ],
+        "why": {
+          "A": "Programs must be tailored to each client's specific risks rather than applied as a one-size-fits-all template.",
+          "C": "Understanding internal control is documented in narratives, flowcharts, or questionnaires — not primarily in the audit program.",
+          "D": "Acceptable audit risk is determined during overall planning/risk assessment documentation, not delineated by the work-step checklist."
+        }
+      }
+    },
+    {
+      "id": "ap05-q04",
+      "topic": "Audit Program",
+      "q": "The audit program should contain the following, except:",
+      "choices": {
+        "A": "Audit objective",
+        "B": "Time budget for the various audit areas",
+        "C": "Set of planned audit procedures",
+        "D": "The combined assessed level of inherent and control risk"
+      },
+      "answer": "D",
+      "solution": {
+        "rationale": [
+          "Under PSA 300 (Planning an Audit of Financial Statements), the combined assessed level of inherent and control risk (RMM) belongs to the risk assessment documentation that drives the program, rather than the core list of work instructions inside the audit program itself.",
+          "Audit objectives, time budgets, and planned audit procedures are core components of an audit program."
+        ],
+        "layman": "The doctor's diagnosis (risk assessment) goes in the medical chart; the prescription steps (audit program) list what treatments to perform and for how long.",
+        "steps": [
+          "Separate 'inputs to the audit program' (risk assessment) from 'contents of the audit program' (objectives, procedures, time budgets).",
+          "Identify RMM (IR × CR) as a PSA 315 risk assessment output."
+        ],
+        "traps": [
+          "Risk assessments MUST be documented in the audit working papers — they just drive the program rather than being an executable line item in it."
+        ],
+        "tips": [
+          "Under PSA 315 (Revised 2019), inherent risk and control risk are assessed separately before considering their combined effect on RMM."
+        ],
+        "why": {
+          "A": "Audit objectives state what the planned procedures are intended to achieve and belong in the audit program.",
+          "B": "Time budgets help assign, manage, and control audit staff hours across engagement areas.",
+          "C": "The set of planned audit procedures specifies the exact work to perform and is the heart of the audit program."
+        }
+      }
+    },
+    {
+      "id": "ap05-q05",
+      "topic": "Audit Planning",
+      "q": "Which of the following is not a component of audit planning?",
+      "choices": {
+        "A": "Observing the client's annual physical inventory taking and making test counts of selected items",
+        "B": "Making arrangements with the client concerning the timing of audit field work and use of the client's staff in completing certain phases of the examination",
+        "C": "Obtaining an understanding of the business",
+        "D": "Developing audit programs"
+      },
+      "answer": "A",
+      "solution": {
+        "rationale": [
+          "Observing the client's physical inventory count and performing test counts is a substantive test of details (evidence-gathering execution phase under PSA 501), not an audit planning activity."
+        ],
+        "layman": "Planning is deciding *how* you will check the warehouse; actually putting on a hard hat and counting boxes is fieldwork execution.",
+        "steps": [
+          "Classify each activity as Planning vs. Fieldwork/Substantive Testing.",
+          "Identify physical inventory observation as substantive evidence gathering."
+        ],
+        "traps": [
+          "Inventory observation often happens near year-end, so candidates sometimes confuse it with planning — it is always a substantive procedure."
+        ],
+        "tips": [
+          "Planning includes: understanding the entity, risk assessment, timing/coordination, materiality, and developing the overall strategy and audit plan."
+        ],
+        "why": {
+          "B": "Coordinating fieldwork timing and client assistance (PBC lists) is a classic audit planning activity.",
+          "C": "Understanding the entity and its environment is a core planning/risk assessment requirement under PSA 315.",
+          "D": "Developing the audit program (audit plan) is a direct output of the audit planning phase under PSA 300."
+        }
+      }
+    },
+    {
+      "id": "ap05-q06",
+      "topic": "Materiality",
+      "q": "An auditor judged an item to be immaterial when planning an audit. However, the auditor may still include the item if it is subsequently determined that:",
+      "choices": {
+        "A": "Sufficient staff is available",
+        "B": "Adverse effects related to the item are likely to occur",
+        "C": "Related evidence is reliable",
+        "D": "Miscellaneous income is affected"
+      },
+      "answer": "B",
+      "solution": {
+        "rationale": [
+          "Under PSA 320 (Materiality in Planning and Performing an Audit), materiality has both quantitative and qualitative dimensions.",
+          "Even if an item is quantitatively small, it may become material if its nature or likely adverse effects (e.g., debt covenant breach, regulatory violation, fraud) could influence users' economic decisions."
+        ],
+        "layman": "A ₱500 bribe looks tiny compared to ₱100M in sales — quantitatively immaterial — but the legal and reputational fallout makes it hugely important!",
+        "steps": [
+          "Recall qualitative materiality factors under PSA 320 and PSA 450.",
+          "Select the option indicating potential adverse consequences regardless of peso size."
+        ],
+        "traps": [
+          "Never assume materiality is purely a percentage of net income or assets — qualitative factors always matter."
+        ],
+        "tips": [
+          "Qualitative materiality triggers: fraud, illegal acts, covenant violations, changing profit to loss, related-party concealment."
+        ],
+        "why": {
+          "A": "Having extra staff availability is a resourcing fact, not a basis for revising materiality.",
+          "C": "Reliability of evidence affects audit quality, not whether an item is material.",
+          "D": "Merely hitting miscellaneous income does not make a small item material unless adverse qualitative effects exist."
+        }
+      }
+    },
+    {
+      "id": "ap05-q07",
+      "topic": "Audit Risk",
+      "q": "The term \"audit risk\" refers to the risk:",
+      "choices": {
+        "A": "Of legal exposure and related costs should the auditor be charged with negligence in conducting an audit",
+        "B": "That the auditor may unknowingly fail to appropriately modify his opinion on financial statements that are materially misstated",
+        "C": "That errors or irregularities may cause financial statements not to be fairly presented",
+        "D": "That the auditor may fail to anticipate all circumstances which will influence his judgment in evaluating the audit findings upon completion of the audit"
+      },
+      "answer": "B",
+      "solution": {
+        "rationale": [
+          "Under PSA 200, audit risk is the risk that the auditor expresses an inappropriate audit opinion when the financial statements are materially misstated (i.e., unknowingly failing to appropriately modify the opinion)."
+        ],
+        "layman": "Audit risk is the chance the auditor accidentally stamps 'All Good!' on financial statements that actually have a major error.",
+        "steps": [
+          "Recall the exact PSA 200 definition of audit risk: AR = RMM × DR.",
+          "Distinguish audit risk from business/litigation risk (A) and RMM alone (C)."
+        ],
+        "traps": [
+          "Audit risk does NOT include engagement/litigation risk (risk of being sued even when the audit complied with PSAs)."
+        ],
+        "tips": [
+          "Look for the words 'inappropriate opinion' or 'fail to appropriately modify his opinion' when statements are materially misstated."
+        ],
+        "why": {
+          "A": "Legal exposure and litigation costs describe the auditor's business/engagement risk, not PSA 200 audit risk.",
+          "C": "The risk that errors or fraud cause misstatements before audit procedures is the risk of material misstatement (RMM), not total audit risk.",
+          "D": "Failing to anticipate every circumstance describes general judgment uncertainty rather than the formal audit risk definition."
+        }
+      }
+    },
+    {
+      "id": "ap05-q08",
+      "topic": "Audit Risk Components",
+      "q": "Audit risk consists of all but the following components:",
+      "choices": {
+        "A": "Inherent risk",
+        "B": "Detection risk",
+        "C": "Substantive risk",
+        "D": "Control risk"
+      },
+      "answer": "C",
+      "solution": {
+        "rationale": [
+          "Audit risk has two broad components: (1) Risk of Material Misstatement (Inherent Risk × Control Risk) and (2) Detection Risk.",
+          "'Substantive risk' is not a recognized component of the audit risk model."
+        ],
+        "layman": "The audit risk formula has only 3 ingredients: IR, CR, and DR. 'Substantive risk' is a made-up distractor.",
+        "steps": [
+          "Write out AR = IR × CR × DR.",
+          "Identify which choice is not in the equation."
+        ],
+        "traps": [
+          "Substantive procedures are used to reduce detection risk, which tricks students into thinking 'substantive risk' is an official term."
+        ],
+        "tips": [
+          "Memorize: AR = RMM × DR = (IR × CR) × DR."
+        ],
+        "why": {
+          "A": "Inherent risk is a component of RMM (susceptibility to misstatement before considering controls).",
+          "B": "Detection risk is the risk that substantive procedures fail to detect an existing material misstatement.",
+          "D": "Control risk is a component of RMM (risk that internal controls fail to prevent, detect, or correct a misstatement timely)."
+        }
+      }
+    },
+    {
+      "id": "ap05-q09",
+      "topic": "Risk of Material Misstatement",
+      "q": "The risk of material misstatement refers to:",
+      "choices": {
+        "A": "control risk and acceptable audit risk",
+        "B": "inherent risk",
+        "C": "the combination of inherent risk and control risk",
+        "D": "inherent risk and audit risk"
+      },
+      "answer": "C",
+      "solution": {
+        "rationale": [
+          "Under PSA 200 and PSA 315 (Revised 2019), the Risk of Material Misstatement (RMM) is the risk that the financial statements are materially misstated prior to audit.",
+          "It consists of two components at the assertion level: Inherent Risk (IR) and Control Risk (CR)."
+        ],
+        "layman": "RMM is the client's risk — before the auditor even shows up, how likely is there to be a big error (IR) and how likely is the client's own security system to miss it (CR)?",
+        "steps": [
+          "Recall the decomposition of Audit Risk: AR = RMM × DR.",
+          "Match RMM to IR × CR."
+        ],
+        "traps": [
+          "Remember: RMM belongs to the entity (auditor cannot change it, only assess it); DR belongs to the auditor."
+        ],
+        "tips": [
+          "Entity's side = RMM (IR + CR). Auditor's side = DR."
+        ],
+        "why": {
+          "A": "Acceptable audit risk is the overall risk the auditor is willing to accept — it is not part of RMM.",
+          "B": "Inherent risk alone ignores the client's internal controls (control risk).",
+          "D": "Audit risk is the overall model output, not a component of RMM."
+        }
+      }
+    },
+    {
+      "id": "ap05-q10",
+      "topic": "Audit Risk Components",
+      "q": "Which of the following components of audit risk may be assessed in quantitative terms?\nI. Inherent risk\nII. Control risk\nIII. Detection risk",
+      "choices": {
+        "A": "I and II only",
+        "B": "I and III only",
+        "C": "II and III only",
+        "D": "I, II and III"
+      },
+      "answer": "D",
+      "solution": {
+        "rationale": [
+          "All three components of audit risk — inherent risk, control risk, and detection risk — may be assessed in either quantitative terms (percentages/basis points) or qualitative terms (high, medium, low).",
+          "Roman numeral typo note: the third item was corrected from 'II.' to 'III.' for clean numbering."
+        ],
+        "layman": "Whether you describe risk with numbers (e.g., 5%, 40%) or words ('Low', 'High'), you can apply either scale to all three parts of the audit risk model.",
+        "steps": [
+          "Check each component: IR, CR, and DR can all be expressed as percentages (e.g., AR = 0.05 = 0.80 × 0.50 × 0.125) or qualitatively.",
+          "Select I, II and III."
+        ],
+        "traps": [
+          "In practice auditors often use qualitative labels, leading students to mistakenly assume IR/CR can't be quantified."
+        ],
+        "tips": [
+          "Under PSA 315 (Revised 2019), inherent risk is assessed on the 'spectrum of inherent risk' (qualitative or quantitative)."
+        ],
+        "why": {
+          "A": "Detection risk can also be expressed quantitatively (DR = AR / [IR × CR]).",
+          "B": "Control risk can also be expressed quantitatively (e.g., 50% or 100% if no reliance).",
+          "C": "Inherent risk can also be expressed quantitatively (e.g., 80% or 100%)."
+        }
+      }
+    },
+    {
+      "id": "ap05-q11",
+      "topic": "Detection Risk",
+      "q": "The probability of an auditor's procedures leading to the conclusion that a material error does not exist in an account balance when, in fact, such error does exist is referred to as",
+      "choices": {
+        "A": "Prevention risk",
+        "B": "Inherent risk",
+        "C": "Control risk",
+        "D": "Detection risk"
+      },
+      "answer": "D",
+      "solution": {
+        "rationale": [
+          "Under PSA 200, detection risk is the risk that the procedures performed by the auditor to reduce audit risk to an acceptably low level will not detect a misstatement that exists and that could be material."
+        ],
+        "layman": "Detection risk is the chance the auditor's own flashlight misses a crack that's actually sitting on the wall.",
+        "steps": [
+          "Focus on 'auditor's procedures' failing to find an existing material error.",
+          "Match that directly to detection risk."
+        ],
+        "traps": [
+          "Control risk is when the *client's* controls miss the error; detection risk is when the *auditor's* procedures miss it."
+        ],
+        "tips": [
+          "Look for 'auditor's procedures fail to detect' → Detection risk."
+        ],
+        "why": {
+          "A": "'Prevention risk' is not a defined component of the audit risk model.",
+          "B": "Inherent risk concerns susceptibility to misstatement before considering any controls.",
+          "C": "Control risk concerns the client's internal controls failing to prevent, detect, or correct a misstatement."
+        }
+      }
+    },
+    {
+      "id": "ap05-q12",
+      "topic": "Detection Risk & Substantive Testing",
+      "q": "There is an inverse relationship that exist between the acceptable level of detection risk and the",
+      "choices": {
+        "A": "Risk of failing to discover material misstatement",
+        "B": "Preliminary judgments about materiality levels",
+        "C": "Assurance provided by substantive tests",
+        "D": "Risk of misapplying audit process"
+      },
+      "answer": "C",
+      "solution": {
+        "rationale": [
+          "The auditor manages detection risk through the nature, timing, and extent of substantive procedures.",
+          "Lower acceptable DR → More effective procedures (nature), closer to year-end (timing), larger sample size (extent) → HIGHER assurance provided by substantive tests."
+        ],
+        "layman": "If you can afford almost zero chance of missing an error (low DR), you have to dig much deeper and gather way more proof (high substantive assurance).",
+        "steps": [
+          "Test the direction: Lower DR requires stronger, more extensive substantive testing.",
+          "Stronger testing = higher assurance from substantive tests → inverse relationship."
+        ],
+        "traps": [
+          "Detection risk itself *is* the risk of failing to discover a material misstatement — that's a direct/identical relationship, not inverse!"
+        ],
+        "tips": [
+          "Inverse pairs: RMM ↔ DR; DR ↔ Substantive Assurance / Evidence; Materiality ↔ Evidence."
+        ],
+        "why": {
+          "A": "Failing to discover a material misstatement is literally the definition of detection risk itself.",
+          "B": "Materiality and audit evidence are inversely related, not materiality and detection risk.",
+          "D": "Misapplying the audit process describes nonsampling risk, which auditors control via supervision and review rather than an inverse DR relationship."
+        }
+      }
+    },
+    {
+      "id": "ap05-q13",
+      "topic": "Acceptable Audit Risk",
+      "q": "A measure of how willing the auditor is to accept that the financial statements may be materially misstated after the audit is completed and an unmodified opinion has been issued is the",
+      "choices": {
+        "A": "Inherent risk",
+        "B": "Acceptable audit risk",
+        "C": "Control risk",
+        "D": "Detection risk"
+      },
+      "answer": "B",
+      "solution": {
+        "rationale": [
+          "Acceptable audit risk (AAR) is the auditor's judgment of how much overall risk of issuing an inappropriate unmodified opinion they are willing to accept once the audit is complete."
+        ],
+        "layman": "Acceptable audit risk is the auditor's personal comfort zone — 'How small must the chance of being wrong be before I sign my name?' (Usually 1%–5%.)" ,
+        "steps": [
+          "Identify the phrase 'how willing the auditor is to accept'.",
+          "Match directly to acceptable audit risk."
+        ],
+        "traps": [
+          "Don't confuse AAR (overall opinion risk chosen by the auditor) with DR (residual risk managed via substantive tests)."
+        ],
+        "tips": [
+          "High public reliance / heavy debt / IPO → LOWER acceptable audit risk → MORE evidence."
+        ],
+        "why": {
+          "A": "Inherent risk measures susceptibility to misstatement before considering controls, not the auditor's willingness to accept error.",
+          "C": "Control risk measures the risk that internal controls fail to prevent/detect misstatements.",
+          "D": "Detection risk is the risk substantive procedures miss an error; it is solved for after setting AAR and assessing RMM."
+        }
+      }
+    },
+    {
+      "id": "ap05-q14",
+      "topic": "Acceptable Audit Risk",
+      "q": "Which of the following is not a potential effect of an auditor's decision that a lower acceptable audit risk is appropriate?",
+      "choices": {
+        "A": "More evidence is accumulated",
+        "B": "Less evidence is accumulated",
+        "C": "Special care is required in assigning experienced staff",
+        "D": "Review of audit documentation is performed by personnel not assigned to the engagement"
+      },
+      "answer": "B",
+      "solution": {
+        "rationale": [
+          "When the auditor sets a lower acceptable audit risk (wants higher confidence/assurance), the auditor must accumulate MORE evidence, NOT less.",
+          "Lower AAR also drives assigning more experienced staff and performing independent/engagement quality reviews (PSQM 2 / PSA 220 Revised)."
+        ],
+        "layman": "If you need to be 99% sure instead of 90% sure, you never collect *fewer* clues!",
+        "steps": [
+          "Recall inverse relationship: Lower AAR → Higher assurance → MORE evidence.",
+          "Flag 'less evidence' as the clear contradiction."
+        ],
+        "traps": [
+          "Watch out for the word 'not' in the question stem!"
+        ],
+        "tips": [
+          "Lower AAR triggers: (1) more evidence, (2) more experienced staff, (3) tighter supervision & independent review."
+        ],
+        "why": {
+          "A": "More evidence is directly required to achieve a lower acceptable audit risk.",
+          "C": "Assigning more experienced staff reduces engagement execution errors when risk is sensitive.",
+          "D": "An engagement quality review (by personnel not on the engagement team) provides extra objectivity when AAR is set low."
+        }
+      }
+    },
+    {
+      "id": "ap05-q15",
+      "topic": "Inherent Risk",
+      "q": "A measure of the auditor's assessment of the likelihood that there are material misstatements in an account before considering the effectiveness of the client's internal control is called:",
+      "choices": {
+        "A": "control risk",
+        "B": "acceptable audit risk",
+        "C": "statistical risk",
+        "D": "inherent risk"
+      },
+      "answer": "D",
+      "solution": {
+        "rationale": [
+          "Under PSA 200 and PSA 315 (Revised 2019), inherent risk is the susceptibility of an assertion about a class of transaction, account balance, or disclosure to a misstatement that could be material, before consideration of any related controls."
+        ],
+        "layman": "Inherent risk asks: 'How easy is it for this account to be wrong *even before* we look at locks, passwords, or approvals?' Cash and complex estimates have high inherent risk." ,
+        "steps": [
+          "Key trigger phrase: 'before considering the effectiveness of internal control'.",
+          "Match directly to inherent risk."
+        ],
+        "traps": [
+          "If the question says 'will not be prevented or detected by controls', that's control risk — not inherent risk."
+        ],
+        "tips": [
+          "PSA 315 (Revised 2019) inherent risk factors: Complexity, Subjectivity, Change, Uncertainty, and Susceptibility to misstatement due to management bias/fraud."
+        ],
+        "why": {
+          "A": "Control risk explicitly considers the effectiveness (or failure) of internal controls.",
+          "B": "Acceptable audit risk is the overall opinion risk the auditor is willing to accept.",
+          "C": "'Statistical risk' is not a defined component of the audit risk model."
+        }
+      }
+    },
+    {
+      "id": "ap05-q16",
+      "topic": "Inherent Risk & Evidence",
+      "q": "When inherent risk is high, there will need to be:\nI. A lower assessment of audit risk\nII. More evidence accumulated by the auditor",
+      "choices": {
+        "A": "I only",
+        "B": "II only",
+        "C": "Both I and II",
+        "D": "Neither I nor II"
+      },
+      "answer": "B",
+      "solution": {
+        "rationale": [
+          "When inherent risk is high, RMM is higher — requiring a lower acceptable detection risk and therefore MORE audit evidence (Statement II is correct).",
+          "Statement I is incorrect because the acceptable overall audit risk is set based on professional judgment and external user reliance, not lowered simply because inherent risk is high."
+        ],
+        "layman": "If a neighborhood has more burglars (high IR), you don't change your safety goal (AAR stays the same) — you just install extra alarms and cameras (more evidence)!",
+        "steps": [
+          "Test Statement I: AAR is independent of assessed IR/CR → False.",
+          "Test Statement II: Higher IR → Lower DR → More evidence → True."
+        ],
+        "traps": [
+          "Students confuse 'audit risk' (stays constant) with 'detection risk' (must be lowered when IR increases)."
+        ],
+        "tips": [
+          "Hold AR constant! When IR or CR goes UP, DR goes DOWN and Evidence goes UP."
+        ],
+        "why": {
+          "A": "Statement I confuses overall acceptable audit risk with detection risk; Statement II is correct.",
+          "C": "Statement I is false because acceptable audit risk is a matter of judgment independent of inherent risk.",
+          "D": "Statement II is true — higher inherent risk requires gathering more audit evidence."
+        }
+      }
+    },
+    {
+      "id": "ap05-q17",
+      "topic": "Acceptable Audit Risk & Evidence",
+      "q": "The auditor is likely to accumulate more evidence when the audit is for a company:\nI. Which has large amounts of debt\nII. Which is to be sold in the near future",
+      "choices": {
+        "A": "I only",
+        "B": "II only",
+        "C": "Both I and II",
+        "D": "Neither I nor II"
+      },
+      "answer": "C",
+      "solution": {
+        "rationale": [
+          "Both heavy debt (external creditors relying heavily on financial statements and debt covenants) and an imminent sale of the company (heightened risk of earnings/valuation manipulation and buyer reliance) increase user reliance and engagement risk.",
+          "As a result, the auditor lowers acceptable audit risk and accumulates MORE evidence."
+        ],
+        "layman": "Whenever big lenders or potential buyers are staring closely at the financial statements, the stakes skyrocket — so the auditor double-checks everything even harder.",
+        "steps": [
+          "Evaluate I: Large debt = high creditor reliance + possible incentive to meet covenants → more evidence.",
+          "Evaluate II: Pending sale = buyer reliance + incentive to overstate value → more evidence.",
+          "Both apply → C."
+        ],
+        "traps": [
+          "Do not overlook that external user reliance (creditors/buyers) directly drives lower AAR and more evidence."
+        ],
+        "tips": [
+          "External reliance ↑ → AAR ↓ → Evidence ↑."
+        ],
+        "why": {
+          "A": "Statement II (company to be sold) also strongly increases external reliance and incentive for bias.",
+          "B": "Statement I (large amounts of debt) also heightens creditor reliance and covenant-pressure risk.",
+          "D": "Both conditions clearly increase the amount of audit evidence required."
+        }
+      }
+    },
+    {
+      "id": "ap05-q18",
+      "topic": "Risk of Material Misstatement",
+      "q": "Which of the following conditions and events may most likely indicate the existence of risks of material misstatements?",
+      "choices": {
+        "A": "Having personnel with appropriate accounting and financial reporting skills",
+        "B": "Accounting measurements that involve simple processes",
+        "C": "Significant amount of routine or systematic transactions",
+        "D": "Constraints on the availability of capital and credit"
+      },
+      "answer": "D",
+      "solution": {
+        "rationale": [
+          "Constraints on the availability of capital and credit create financial pressure that may motivate management to manipulate financial statements to satisfy lenders or raise funds.",
+          "As of April 1, 2026, this condition is also a key indicator evaluated under PSA 240 (Revised) (*Fraud — pressures/incentives*) and PSA 570 (Revised 2024) (*Going Concern — events or conditions casting significant doubt*)."
+        ],
+        "layman": "A company running low on cash and blocked from borrowing faces huge pressure to make its numbers look prettier than reality — a classic red flag!",
+        "steps": [
+          "Scan options for negative/pressure risk indicators vs. positive/low-risk traits.",
+          "Identify capital/credit constraints as a clear RMM indicator."
+        ],
+        "traps": [
+          "A, B, and C describe *favorable* conditions that generally *reduce* RMM."
+        ],
+        "tips": [
+          "Red flags for RMM: complex estimates, non-routine transactions, cash/credit crunches, high turnover, weak oversight."
+        ],
+        "why": {
+          "A": "Competent accounting personnel *reduce* the likelihood of errors and misstatements.",
+          "B": "Simple processes are less prone to misstatement than complex, judgmental measurements.",
+          "C": "Routine, systematic transactions are easier to control; non-routine transactions carry higher RMM."
+        }
+      }
+    },
+    {
+      "id": "ap05-q19",
+      "topic": "Audit Risk Model",
+      "q": "On the basis of audit evidence gathered and evaluated, an auditor decides to increase the assessed level of control risk, and therefore the risk of material misstatement, from that originally planned. To achieve an overall audit risk level that is substantially the same as the planned audit risk level, the auditor would:",
+      "choices": {
+        "A": "Increase inherent risk",
+        "B": "Decrease substantive testing",
+        "C": "Increase materiality levels",
+        "D": "Decrease detection risk"
+      },
+      "answer": "D",
+      "solution": {
+        "rationale": [
+          "The only component of audit risk directly controllable by the auditor is detection risk (DR).",
+          "From AR = IR × CR × DR: if CR (and thus RMM) increases while AR is held constant, the auditor must DECREASE detection risk (by performing more effective/extensive substantive testing)."
+        ],
+        "layman": "If the client's locks turn out weaker than you thought (CR goes up), you have to shine a brighter flashlight yourself (lower DR, more testing) to keep overall safety the same.",
+        "steps": [
+          "Write AR = IR × CR × DR (constant AR).",
+          "CR ↑ ⇒ RMM ↑ ⇒ DR must ↓ to keep AR unchanged."
+        ],
+        "traps": [
+          "The auditor cannot 'increase inherent risk' or casually 'increase materiality' just to offset weak controls."
+        ],
+        "tips": [
+          "RMM ↑ ⇒ DR ↓ ⇒ Nature (more effective), Timing (year-end), Extent (larger sample)."
+        ],
+        "why": {
+          "A": "Inherent risk is a characteristic of the entity/account — auditors assess it, they cannot alter it to balance AR.",
+          "B": "Decreasing substantive testing would *increase* detection risk and push overall audit risk too high.",
+          "C": "Materiality cannot be arbitrarily raised simply to avoid performing additional audit procedures."
+        }
+      }
+    },
+    {
+      "id": "ap05-q20",
+      "topic": "Audit Program",
+      "q": "The audit program usually cannot be finalized until the",
+      "choices": {
+        "A": "Consideration of the entity's internal control has been completed",
+        "B": "Engagement letter has been communicated to the audit committee",
+        "C": "Reportable conditions have been communicated to the audit committee",
+        "D": "Search for unrecorded liabilities has been performed and documented"
+      },
+      "answer": "A",
+      "solution": {
+        "rationale": [
+          "The initial audit program cannot be finalized until the auditor completes the understanding and consideration of internal control, because control risk assessment determines the appropriate nature, timing, and extent of substantive tests.",
+          "Note: even after initial finalization, the audit program remains subject to revision as audit procedures progress (PSA 300)."
+        ],
+        "layman": "You can't finalize your inspection checklist for a building until you've checked how strong its alarm and sprinkler systems are.",
+        "steps": [
+          "Trace sequence: Acceptance/Engagement Letter → Understand entity & internal control → Assess RMM → Finalize audit program → Execute substantive tests → Communicate deficiencies.",
+          "Pick consideration of internal control."
+        ],
+        "traps": [
+          "Search for unrecorded liabilities (D) is a substantive procedure executed *from* the audit program — not before it."
+        ],
+        "tips": [
+          "Sequence rule: Internal control understanding comes BEFORE finalizing the substantive audit program."
+        ],
+        "why": {
+          "B": "The engagement letter is agreed at acceptance/pre-engagement, long before substantive testing is designed.",
+          "C": "Reportable conditions (significant deficiencies) are communicated during or at the end of the audit, not before finalizing the program.",
+          "D": "Search for unrecorded liabilities is a substantive test performed after the audit program is finalized."
+        }
+      }
+    }
+  ]
+}

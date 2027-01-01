@@ -1,0 +1,955 @@
+{
+  "title": "TAX FINAL INCOME TAX 01 – Pre-CMEPA LTD Transitory Rules, Prizes, Winnings & FWT",
+  "source": "REO CPA Review",
+  "questions": [
+    {
+      "id": "fit01-q01",
+      "topic": "Final Income Tax – LTD Pre-Termination Transitory Rule",
+      "q": "A prominent Senator, navigating the 2026 budget hearings for the Maharlika Investment Fund, placed P50,000,000 into a 5-year tax-exempt time deposit on March 1, 2022. Due to a sudden geopolitical shift in the West Philippine Sea requiring immediate funding for maritime security, the Senator withdrew the entire amount on September 1, 2025. The bank had already paid annual interest for 2023 and 2024 without withholding tax.\nIn the final settlement upon pre-termination, which of the following best describes the bank's obligation regarding the previously paid interest?",
+      "choices": {
+        "A": "The bank is prohibited from recovering taxes already paid out to the Senator.",
+        "B": "The bank must ignore prior years and only tax the 2025 accrual at 20%.",
+        "C": "The bank must retroactively apply a 12% tax on all interest since 2022.",
+        "D": "The bank applies a 5% rate because the holding period exceeded three years."
+      },
+      "answer": "C",
+      "solution": {
+        "rationale": [
+          "Because the 5-year Long-Term Deposit (LTD) was placed on March 1, 2022 (BEFORE CMEPA, RA 12214 took effect on July 1, 2025), the pre-CMEPA transitory rules apply. Pre-termination on September 1, 2025 gives a holding period of **3.5 years** (3 to less than 4 years).",
+          "Under the 20–12–5% pre-termination schedule, the tax exemption is revoked retroactively and **12%** FWT applies to ALL interest accumulated since placement in 2022."
+        ],
+        "layman": "Break a pre-CMEPA 5-year tax-free deposit at 3.5 years and the BIR cancels the exemption retroactively—charging 12% on every year of interest from day one.",
+        "steps": [
+          "Confirm pre-CMEPA placement date (March 1, 2022 < July 1, 2025).",
+          "Compute elapsed holding period: Mar 1, 2022 to Sep 1, 2025 = 3.5 years.",
+          "Match bracket '3 to <4 years' → 12% retroactively on all interest (C)."
+        ],
+        "traps": [
+          "Applying the flat post-CMEPA 20% rate or only taxing the 2025 interest accrual."
+        ],
+        "tips": [
+          "Legacy LTD pre-termination schedule (individuals): `<3 yrs = 20%`, `3 to <4 yrs = 12%`, `4 to <5 yrs = 5%`, `≥5 yrs = Exempt`."
+        ],
+        "why": {
+          "A": "The bank is legally required to deduct deficiency FWT upon pre-termination.",
+          "B": "Pre-termination revokes exemption retroactively for all prior interest, not just the current year.",
+          "D": "5% applies only to holding periods of 4 to less than 5 years."
+        },
+        "statement": {},
+        "calc": []
+      }
+    },
+    {
+      "id": "fit01-q02",
+      "topic": "Final Income Tax – Pre-Termination Holding Period Rule",
+      "q": "A Silicon Valley expatriate living in BGC invested in a \"Green Bond\" long-term deposit on January 1, 2024. Following the 2026 global AI semiconductor crash that sent the PSEi into a tailspin, she liquidated her 6-year investment on April 1, 2026, to cover margin calls. The bank insists on a 20% final tax, while she argues that her \"intent\" was long-term.\nWhich factor strictly dictates the final tax rate applicable to her interest income?",
+      "choices": {
+        "A": "The \"Intent to Hold\" clause in her original notarized investment contract.",
+        "B": "The total amount of the principal regardless of the interest rate.",
+        "C": "The market volatility index at the time of the semiconductor crash.",
+        "D": "The actual elapsed duration of the investment."
+      },
+      "answer": "D",
+      "solution": {
+        "rationale": [
+          "Under Philippine tax law, the final tax rate on pre-terminated pre-CMEPA long-term deposits depends strictly on the **actual elapsed holding period**—never on the investor's original intent.",
+          "Jan 1, 2024 to Apr 1, 2026 is **2 years and 3 months** (<3 years), triggering the **20%** final tax."
+        ],
+        "layman": "The BIR checks the calendar, not your original promises—hold for less than 3 years and you pay 20%.",
+        "steps": [
+          "Compute actual holding period: 2.25 years (<3 years).",
+          "Select D (actual elapsed duration)."
+        ],
+        "traps": [
+          "Believing a written 'intent to hold 6 years' protects against pre-termination tax."
+        ],
+        "tips": [
+          "Substance over intent: always count exact elapsed years/months from deposit date to withdrawal date."
+        ],
+        "why": {
+          "A": "Original intent is irrelevant once pre-terminated.",
+          "B": "Principal size does not determine the FWT rate.",
+          "C": "Market volatility provides no tax exemption."
+        },
+        "statement": {},
+        "calc": []
+      }
+    },
+    {
+      "id": "fit01-q03",
+      "topic": "Final Income Tax – Retroactive 5% Pre-Termination Tax",
+      "q": "A globally renowned Filipina pop star, fresh off a record-breaking 2026 world tour, deposited P100,000,000 in a 5-year LTD on January 1, 2022. On January 1, 2025, she received her third annual interest payment tax-free. On August 1, 2026, she pre-terminated the fund to donate to the latest typhoon relief efforts.\nHow should the interest payment she received on January 1, 2025, be treated for tax purposes upon her 2026 withdrawal?",
+      "choices": {
+        "A": "It is subject to a 20% flat tax under the CMEPA transitory provisions.",
+        "B": "It remains tax-exempt as it was paid before the enactment of new tax laws.",
+        "C": "It is now subject to a 5% tax deficiency.",
+        "D": "It is taxed at 12% because the pre-termination occurred after 2025."
+      },
+      "answer": "C",
+      "solution": {
+        "rationale": [
+          "Holding period from Jan 1, 2022 to Aug 1, 2026 is **4 years and 7 months** (4 to less than 5 years).",
+          "Under the pre-CMEPA transitory schedule, the **5%** FWT rate applies retroactively to the entire duration, including the interest previously paid tax-free on Jan 1, 2025."
+        ],
+        "layman": "Quitting at 4 years and 7 months unlocks the 5% bracket—and the bank claws back 5% on every prior tax-free coupon she collected.",
+        "steps": [
+          "Elapsed period: Jan 2022 → Aug 2026 = 4.58 years.",
+          "Bracket '4 to <5 years' → 5% retroactive deficiency (C)."
+        ],
+        "traps": [
+          "Assuming the Jan 2025 payment stays permanently exempt (B)."
+        ],
+        "tips": [
+          "Remember the 3 breakpoints: `<3 yrs = 20%`, `3 to <4 yrs = 12%`, `4 to <5 yrs = 5%`."
+        ],
+        "why": {
+          "A": "Transitory rules preserve the 20–12–5% schedule for pre-July 2025 placements.",
+          "B": "Exemption is retroactively revoked upon pre-termination.",
+          "D": "12% applies to 3 to <4 years, not 4.58 years."
+        },
+        "statement": {},
+        "calc": []
+      }
+    },
+    {
+      "id": "fit01-q04",
+      "topic": "Final Income Tax – CMEPA Transitory Rule",
+      "q": "To curb 2026 inflation, the Bangko Sentral ng Pilipinas adjusted reserve requirements just as the CMEPA reached full maturity in the fiscal cycle. A corporate treasurer held an LTD from 2021 and pre-terminated it on July 15, 2026. He claims that since the new law imposes a flat 20% on all interest, the old graduated \"pre-termination\" penalties are no longer enforceable.\nUnder the legal framework for deposits made before the CMEPA effectivity, which rule prevails?",
+      "choices": {
+        "A": "The graduated 20-12-5% schedule remains.",
+        "B": "All pre-terminations after July 1, 2025, default to 20%.",
+        "C": "The interest is now taxed as regular income under the tiered system.",
+        "D": "The 0% exempt status is preserved if moved to a government bond."
+      },
+      "answer": "A",
+      "solution": {
+        "rationale": [
+          "Under CMEPA (RA 12214) transitory provisions respecting non-impairment of existing contracts, qualifying deposits placed **before July 1, 2025** remain governed by the legacy graduated **20%–12%–5%** pre-termination schedule for eligible individual depositors.",
+          "(Note: corporations themselves are always subject to a flat 20% FWT on interest and never enjoyed the 5-year exemption—the question tests the general transitory rule for pre-CMEPA LTDs.)"
+        ],
+        "layman": "Laws don't retroactively rewrite old deposit contracts—anything opened before July 1, 2025 keeps the legacy 20–12–5% rulebook.",
+        "steps": [
+          "Identify CMEPA effectivity date: July 1, 2025.",
+          "Confirm pre-July 2025 deposits retain the 20–12–5% transitory schedule (A)."
+        ],
+        "traps": [
+          "Thinking CMEPA immediately wiped out the 20–12–5% schedule for legacy instruments."
+        ],
+        "tips": [
+          "Always check **issue/placement date** vs. **July 1, 2025** (CMEPA effectivity)."
+        ],
+        "why": {
+          "B": "Only *new* instruments issued on or after July 1, 2025 default to the harmonized 20% FWT.",
+          "C": "Domestic bank deposit interest is subject to FWT, not regular tiered income tax.",
+          "D": "Rolling over into another bond does not preserve the LTD exemption."
+        },
+        "statement": {},
+        "calc": []
+      }
+    },
+    {
+      "id": "fit01-q05",
+      "topic": "Final Income Tax – Pre-Termination at Exactly 4 Years",
+      "q": "A legendary Filipino athlete, retiring after a final match in 2022, placed his winnings in a 7-year LTD. On January 1, 2026, he withdrew the funds to buy a franchise in the newly expanded PBA season. The bank calculates his holding period at exactly 4 years.\nWhat is the final tax impact on the athlete's interest income in the 2026 taxable year?",
+      "choices": {
+        "A": "20% tax due to the total amount exceeding P10 million.",
+        "B": "0% tax because the original term was over 5 years.",
+        "C": "12% tax because he failed to reach the 5-year mark.",
+        "D": "5% tax is due on total interest earned."
+      },
+      "answer": "D",
+      "solution": {
+        "rationale": [
+          "Under the legacy LTD pre-termination schedule, an elapsed holding period of **4 years to less than 5 years** is subject to **5% FWT** on total interest earned—even if the original term was 7 years."
+        ],
+        "layman": "Exactly 4 years lands cleanly inside the '4 to under 5 years' slot → 5% tax.",
+        "steps": [
+          "Match exact 4.0 years to '4 to <5 years' bracket → 5% (D)."
+        ],
+        "traps": [
+          "Confusing the 3-year bracket (12%) with the 4-year bracket (5%)."
+        ],
+        "tips": [
+          "Boundary check: `3.00 yrs = 12%`, `4.00 yrs = 5%`, `5.00 yrs = 0%` (legacy rule)."
+        ],
+        "why": {
+          "A": "Principal size does not trigger 20%.",
+          "B": "Original term length doesn't matter once pre-terminated before 5 years.",
+          "C": "12% applies to 3 to <4 years."
+        },
+        "statement": {},
+        "calc": []
+      }
+    },
+    {
+      "id": "fit01-q06",
+      "topic": "Final Income Tax – Pre-Termination at Exactly 3 Years",
+      "q": "A Filipino e-sports mogul invested P20,000,000 in a 5-year LTD on October 1, 2023, yielding 10% annual interest. To fund a 2026 expansion into the \"Global Metaverse League,\" the account was pre-terminated on October 1, 2026. The bank must now compute the final tax due on the total interest accumulated over the 3-year holding period.\nWhat is the total final withholding tax the bank must deduct from the proceeds?",
+      "choices": {
+        "A": "P1,200,000",
+        "B": "P720,000",
+        "C": "P400,000",
+          "D": "P300,000"
+      },
+      "answer": "B",
+      "solution": {
+        "rationale": [
+          "Total interest for 3 years = ₱20,000,000 × 10% × 3 = **₱6,000,000**.",
+          "Elapsed period = exactly 3 years ('3 to <4 years') → **12%** FWT = ₱6,000,000 × 12% = **₱720,000**."
+        ],
+        "layman": "₱2M interest per year × 3 years = ₱6M total interest; 12% of ₱6M = ₱720,000.",
+        "steps": [
+          "Total interest: ₱20M × 10% × 3 = ₱6,000,000.",
+          "Apply 12% rate (exact 3 years): ₱6,000,000 × 12% = ₱720,000."
+        ],
+        "traps": [
+          "Using 20% (₱1,200,000, Choice A) instead of 12%."
+        ],
+        "tips": [
+          "3.00 years enters the **12%** bracket, NOT the <3-year 20% bracket."
+        ],
+        "why": {
+          "A": "Applies 20% instead of 12%.",
+          "C": "Taxes only 1 year at 20%.",
+          "D": "Applies 5% instead of 12%."
+        },
+        "statement": {},
+        "calc": [
+          {"label": "Total 3-Year Interest (₱20M × 10% × 3)", "value": "₱6,000,000"},
+          {"label": "FWT Rate (3 years)", "value": "12%"},
+          {"label": "Total FWT", "value": "₱720,000"}
+        ]
+      }
+    },
+    {
+      "id": "fit01-q07",
+      "topic": "Final Income Tax – Pre-Termination Under 3 Years",
+      "q": "A 2024 Olympic gold medalist placed P10,000,000 of her incentive in a tax-exempt LTD on August 1, 2024, at 6% annual interest. Facing a liquidity crunch during the 2026–2027 Asian Games preparations, she pre-terminated the investment on February 1, 2026. The bank determines the holding period is 1.5 years.\nHow much final tax should be withheld from the athlete's total interest income?",
+      "choices": {
+        "A": "P180,000",
+        "B": "P120,000",
+        "C": "P108,000",
+        "D": "P90,000"
+      },
+      "answer": "A",
+      "solution": {
+        "rationale": [
+          "Total interest for 1.5 years = ₱10,000,000 × 6% × 1.5 = **₱900,000**.",
+          "Because 1.5 years < 3 years, the **20%** FWT applies: ₱900,000 × 20% = **₱180,000**."
+        ],
+        "layman": "₱600k (year 1) + ₱300k (half year) = ₱900k interest; 20% of ₱900k = ₱180,000.",
+        "steps": [
+          "Total interest: ₱10M × 6% × 1.5 = ₱900,000.",
+          "Apply 20% (<3 years): ₱900,000 × 20% = ₱180,000."
+        ],
+        "traps": [
+          "Applying 12% (₱108,000) or taxing only 1 year (₱120,000)."
+        ],
+        "tips": [
+          "Less than 3 years = **20%** FWT."
+        ],
+        "why": {
+          "B": "Taxes only 1 year of interest at 20%.",
+          "C": "Applies 12% instead of 20%.",
+          "D": "Applies 10% instead of 20%."
+        },
+        "statement": {},
+        "calc": [
+          {"label": "Total 1.5-Year Interest", "value": "₱900,000"},
+          {"label": "FWT Rate (<3 years)", "value": "20%"},
+          {"label": "Final Tax Withheld", "value": "₱180,000"}
+        ]
+      }
+    },
+    {
+      "id": "fit01-q08",
+      "topic": "Final Income Tax – Corporate LTD Pre-Termination",
+      "q": "A BPO firm placed P40,000,000 in an LTD on January 1, 2022, earning 8% interest annually. On January 1, 2026, the firm pre-terminated the fund to pivot toward AI-integrated customer service centers. The bank previously paid out the annual interest for 2022, 2023, 2024, and 2025 without tax.\nWhat is the net interest amount for the year 2026 that the firm will actually receive after the bank settles all tax deficiencies?",
+      "choices": {
+        "A": "P2,560,000",
+        "B": "P1,280,000",
+        "C": "P640,000",
+        "D": "P0"
+      },
+      "answer": "D",
+      "solution": {
+        "rationale": [
+          "First, because the deposit was pre-terminated on **January 1, 2026**, there is **₱0** accrued interest for 2026.",
+          "Second, domestic corporations NEVER qualified for the 5-year LTD exemption or the 20–12–5% schedule—their bank interest is always subject to a flat **20% FWT** (so unpaid prior-year taxes for 2022–2025 are charged against the principal)."
+        ],
+        "layman": "Zero days passed in 2026, so zero 2026 interest was earned—and unpaid corporate 20% FWT from prior years gets taken from the principal.",
+        "steps": [
+          "Note withdrawal date Jan 1, 2026 → 0 days accrued in 2026.",
+          "Net 2026 interest received = ₱0 (D)."
+        ],
+        "traps": [
+          "Computing 5% or 20% on 1 year of interest as if earned in 2026."
+        ],
+        "tips": [
+          "Always check **corporations vs. individuals**: Corporations = **flat 20% FWT**, zero 5-year exemption."
+        ],
+        "why": {
+          "A": "Represents 1 year of net interest at 80%, not 2026 accrued interest.",
+          "B": "Does not reflect the January 1, 2026 withdrawal date.",
+          "C": "Represents 1 year of 20% tax, not 2026 net interest."
+        },
+        "statement": {},
+        "calc": []
+      }
+    },
+    {
+      "id": "fit01-q09",
+      "topic": "Final Income Tax – Net Proceeds After 5% Pre-Termination",
+      "q": "A resident citizen investor placed P5,000,000 in a 5-year \"Blue Bond\" LTD on July 1, 2022, at 12% interest. Due to a 2026 shift in the Philippine energy policy favoring nuclear over wind, the investor pre-terminated on July 1, 2026. The bank must calculate the net proceeds.\nWhat are the total net proceeds payable to the investor on July 1, 2026?",
+      "choices": {
+        "A": "P7,280,000",
+        "B": "P7,285,000",
+        "C": "P7,400,000",
+        "D": "P6,950,000"
+      },
+      "answer": "A",
+      "solution": {
+        "rationale": [
+          "Total 4-year interest = ₱5,000,000 × 12% × 4 = **₱2,400,000**. Pre-termination at exact 4 years triggers **5% FWT** = ₱2,400,000 × 5% = **₱120,000**.",
+          "Total net proceeds = ₱5,000,000 (principal) + ₱2,400,000 (interest) − ₱120,000 (FWT) = **₱7,280,000**."
+        ],
+        "layman": "Principal (₱5M) + 4 years interest (₱2.4M) − 5% tax (₱120k) = ₱7,280,000 cash out.",
+        "steps": [
+          "4-year interest: ₱5M × 12% × 4 = ₱2,400,000.",
+          "FWT (5%): ₱2,400,000 × 5% = ₱120,000.",
+          "Net proceeds: ₱5,000,000 + ₱2,400,000 − ₱120,000 = ₱7,280,000."
+        ],
+        "traps": [
+          "Forgetting to subtract the ₱120,000 FWT (₱7,400,000, Choice C)."
+        ],
+        "tips": [
+          "Check: Net interest = `95% × ₱2,400,000 = ₱2,280,000` + `₱5,000,000 = ₱7,280,000`."
+        ],
+        "why": {
+          "B": "Arithmetic discrepancy above ₱7,280,000.",
+          "C": "Gross proceeds before subtracting the ₱120,000 FWT.",
+          "D": "Wrongly applies 18.75% or incorrect tax deduction."
+        },
+        "statement": {},
+        "calc": [
+          {"label": "Principal", "value": "₱5,000,000"},
+          {"label": "4-Year Interest (₱5M × 12% × 4)", "value": "₱2,400,000"},
+          {"label": "Less: 5% FWT", "value": "(₱120,000)"},
+          {"label": "Net Proceeds", "value": "₱7,280,000"}
+        ]
+      }
+    },
+    {
+      "id": "fit01-q10",
+      "topic": "Final Income Tax – Pre-Termination at 3.5 Years",
+      "q": "A celebrity couple, settling their 2026 annulment, divided a P30,000,000 LTD placed on May 1, 2023, at 5% interest. The account was pre-terminated on November 1, 2026, exactly 3.5 years later. The bank must remit the tax to the BIR before distributing the remainder to the parties.\nHow much total final tax is remitted to the BIR for this account?",
+      "choices": {
+        "A": "P220,000",
+        "B": "P900,000",
+        "C": "P630,000",
+        "D": "P315,000"
+      },
+      "answer": "C",
+      "solution": {
+        "rationale": [
+          "Total 3.5-year interest = ₱30,000,000 × 5% × 3.5 = **₱5,250,000**.",
+          "Holding period 3.5 years ('3 to <4 years') → **12% FWT** = ₱5,250,000 × 12% = **₱630,000**."
+        ],
+        "layman": "₱1.5M/year × 3.5 years = ₱5.25M interest; 12% goes straight to the BIR = ₱630,000.",
+        "steps": [
+          "Interest: ₱30M × 5% × 3.5 = ₱5,250,000.",
+          "FWT (12%): ₱5,250,000 × 12% = ₱630,000."
+        ],
+        "traps": [
+          "Dividing the tax in half for the annulment (₱315,000, Choice D) when the question asks for the *total* account tax."
+        ],
+        "tips": [
+          "Read the last line carefully: *total* tax for the account vs. *per spouse*."
+        ],
+        "why": {
+          "A": "Does not match 12% of ₱5,250,000.",
+          "B": "Does not match 12% of ₱5,250,000.",
+          "D": "₱315,000 is only *half* the total tax (one spouse's share)."
+        },
+        "statement": {},
+        "calc": [
+          {"label": "Total 3.5-Year Interest", "value": "₱5,250,000"},
+          {"label": "FWT Rate (3.5 years)", "value": "12%"},
+          {"label": "Total FWT Remitted", "value": "₱630,000"}
+        ]
+      }
+    },
+    {
+      "id": "fit01-q11",
+      "topic": "Final Income Tax – Corporate Accrued Interest",
+      "q": "A domestic AI-firm, seeking to hedge against 2026 market volatility, held a P100,000,000 long-term certificate yielding 12% annually. On October 1, 2026, nine months after the last interest credit, the board voted to liquidate the position to acquire a rival robotics startup. Unlike individual investors, the corporation had been taxed annually at the standard rate.\nWhat is the final tax withheld by the bank on the accrued interest at the point of liquidation?",
+      "choices": {
+        "A": "P2,400,000",
+        "B": "P1,080,000",
+        "C": "P900,000",
+        "D": "P1,800,000"
+      },
+      "answer": "D",
+      "solution": {
+        "rationale": [
+          "9 months accrued interest = ₱100,000,000 × 12% × (9/12) = **₱9,000,000**.",
+          "Domestic corporations are always subject to **20% FWT** on Philippine bank deposit interest (no retroactive adjustments): ₱9,000,000 × 20% = **₱1,800,000**."
+        ],
+        "layman": "₱9M accrued interest × 20% corporate FWT = ₱1.8M.",
+        "steps": [
+          "Accrued interest (9 mos): ₱100M × 12% × 9/12 = ₱9,000,000.",
+          "Corporate FWT (20%): ₱9,000,000 × 20% = ₱1,800,000."
+        ],
+        "traps": [
+          "Using 12% (₱1,080,000) or full-year 12 months (₱2,400,000)."
+        ],
+        "tips": [
+          "Corporations always pay flat **20% FWT** on Peso/FCDU interest."
+        ],
+        "why": {
+          "A": "Full 12 months at 20% instead of 9 months.",
+          "B": "Uses 12% individual pre-termination rate instead of 20%.",
+          "C": "Uses 10% instead of 20%."
+        },
+        "statement": {},
+        "calc": [
+          {"label": "Accrued Interest (9 mos)", "value": "₱9,000,000"},
+          {"label": "Corporate FWT (20%)", "value": "₱1,800,000"}
+        ]
+      }
+    },
+    {
+      "id": "fit01-q12",
+      "topic": "Final Income Tax – Non-Stock Domestic Corporation Net Proceeds",
+      "q": "The national basketball governing body, classified as a domestic non-stock corporation, placed P10,000,000 in a 5-year time deposit on January 1, 2024, at 10% interest. To fund the 2026 FIBA World Cup Qualifiers, they pre-terminated the account on July 1, 2026. The bank must calculate the proceeds for the final 6-month period.\nHow much are the net proceeds for the Federation on July 1, 2026?",
+      "choices": {
+        "A": "P10,000,000",
+        "B": "P10,400,000",
+        "C": "P10,500,000",
+        "D": "P10,080,000"
+      },
+      "answer": "B",
+      "solution": {
+        "rationale": [
+          "6-month accrued interest = ₱10,000,000 × 10% × (6/12) = **₱500,000**. Less **20% corporate FWT** (₱100,000) = ₱400,000 net interest.",
+          "Total net proceeds = ₱10,000,000 principal + ₱400,000 net interest = **₱10,400,000**."
+        ],
+        "layman": "Even non-stock corporations pay 20% FWT on bank interest: ₱500k interest − ₱100k tax = ₱400k net, plus ₱10M principal = ₱10.4M.",
+        "steps": [
+          "6-month interest: ₱10M × 10% × 6/12 = ₱500,000.",
+          "20% FWT: ₱100,000.",
+          "Net proceeds: ₱10M + ₱500k − ₱100k = ₱10,400,000."
+        ],
+        "traps": [
+          "Assuming non-stock/non-profit corporations are exempt from 20% FWT on bank interest (₱10,500,000, Choice C)."
+        ],
+        "tips": [
+          "Passive bank interest of non-profit/non-stock domestic corporations is still subject to **20% FWT**."
+        ],
+        "why": {
+          "A": "Omits the net 6-month interest.",
+          "C": "Fails to deduct the 20% FWT (₱100,000).",
+          "D": "Incorrect interest/tax calculation."
+        },
+        "statement": {},
+        "calc": [
+          {"label": "Principal", "value": "₱10,000,000"},
+          {"label": "6-Mo. Interest (Gross)", "value": "₱500,000"},
+          {"label": "Less: 20% FWT", "value": "(₱100,000)"},
+          {"label": "Net Proceeds", "value": "₱10,400,000"}
+        ]
+      }
+    },
+    {
+      "id": "fit01-q13",
+      "topic": "Final Income Tax – Corporate 3-Month Accrued Interest",
+      "q": "A domestic corporation representing the interests of local film workers placed P5,000,000 in a 5-year deposit on January 1, 2023, at 8% interest. On April 1, 2026, the union pre-terminated to support workers during the \"2026 Great Cinematic Strike.\" The bank must settle the tax for the 3-month period since the last annual payment.\nWhat is the final tax due on the interest earned in the 2026 taxable year?",
+      "choices": {
+        "A": "P100,000",
+        "B": "P40,000",
+        "C": "P80,000",
+        "D": "P20,000"
+      },
+      "answer": "D",
+      "solution": {
+        "rationale": [
+          "Annual interest = ₱5,000,000 × 8% = ₱400,000. For 3 months (Jan–Apr 2026): ₱400,000 × (3/12) = **₱100,000**.",
+          "20% corporate FWT = ₱100,000 × 20% = **₱20,000**."
+        ],
+        "layman": "₱100k earned in 3 months × 20% FWT = ₱20,000.",
+        "steps": [
+          "3-month interest: ₱5M × 8% × 3/12 = ₱100,000.",
+          "Corporate FWT (20%): ₱20,000."
+        ],
+        "traps": [
+          "Forgetting to multiply by 20% (₱100,000, Choice A) or using full-year interest (₱80,000, Choice C)."
+        ],
+        "tips": [
+          "Keep track of months since the *last interest payment*."
+        ],
+        "why": {
+          "A": "Gross 3-month interest before applying 20%.",
+          "B": "6 months of tax instead of 3 months.",
+          "C": "Full 12 months of tax instead of 3 months."
+        },
+        "statement": {},
+        "calc": [
+          {"label": "3-Month Interest", "value": "₱100,000"},
+          {"label": "Corporate FWT (20%)", "value": "₱20,000"}
+        ]
+      }
+    },
+    {
+      "id": "fit01-q14",
+      "topic": "Final Income Tax – Corporate LTD (Annual Interest)",
+      "q": "A solar energy provider, a domestic corporation, invested P50,000,000 on July 1, 2022, in a 5-year LTD at 6% interest. Interest is paid annually every July 1. Following a 2026 executive order prioritizing nuclear energy, the firm pre-terminated on July 1, 2026, to pivot its business model. The bank had already remitted final taxes for all prior years.\nHow much final tax is withheld in 2026?",
+      "choices": {
+        "A": "P600,000",
+        "B": "P150,000",
+        "C": "P300,000",
+        "D": "P450,000"
+      },
+      "answer": "A",
+      "solution": {
+        "rationale": [
+          "Annual interest for July 1, 2025 to July 1, 2026 = ₱50,000,000 × 6% = **₱3,000,000**.",
+          "Domestic corporations pay flat **20% FWT** (never exempt, no 5% pre-termination rate): ₱3,000,000 × 20% = **₱600,000**."
+        ],
+        "layman": "₱3M annual interest × 20% flat corporate rate = ₱600,000.",
+        "steps": [
+          "2026 annual interest: ₱50M × 6% = ₱3,000,000.",
+          "20% corporate FWT = ₱600,000."
+        ],
+        "traps": [
+          "Applying the individual 4-year 5% rate (₱150,000, Choice B)."
+        ],
+        "tips": [
+          "Prior-year taxes were already remitted, so only 2026's ₱600k is withheld now."
+        ],
+        "why": {
+          "B": "Applies the individual 5% pre-termination rate to a corporation.",
+          "C": "Applies 10% instead of 20%.",
+          "D": "Applies 15% instead of 20%."
+        },
+        "statement": {},
+        "calc": [
+          {"label": "Annual Interest (₱50M × 6%)", "value": "₱3,000,000"},
+          {"label": "Corporate FWT (20%)", "value": "₱600,000"}
+        ]
+      }
+    },
+    {
+      "id": "fit01-q15",
+      "topic": "Final Income Tax – Corporate Deposit Net Proceeds",
+      "q": "A domestic real estate corporation, capitalizing on the 2026 property boom in the New Clark City, pre-terminated a P20,000,000 deposit on October 1, 2026. The deposit, yielding 14% annually, was last paid interest on January 1, 2026.\nWhat total amount will the bank remit to the corporation as net proceeds?",
+      "choices": {
+        "A": "P21,680,000",
+        "B": "P22,100,000",
+        "C": "P18,490,000",
+        "D": "P20,420,000"
+      },
+      "answer": "A",
+      "solution": {
+        "rationale": [
+          "9-month interest = ₱20,000,000 × 14% × (9/12) = **₱2,100,000**. Less 20% FWT (₱420,000) = ₱1,680,000 net interest.",
+          "Total net proceeds = ₱20,000,000 + ₱1,680,000 = **₱21,680,000**."
+        ],
+        "layman": "₱20M principal + 80% of ₱2.1M interest (₱1.68M) = ₱21,680,000.",
+        "steps": [
+          "9-month interest: ₱20M × 14% × 9/12 = ₱2,100,000.",
+          "Less 20% FWT: (₱420,000) → Net interest ₱1,680,000.",
+          "Add principal ₱20M → ₱21,680,000."
+        ],
+        "traps": [
+          "Forgetting to deduct the 20% FWT (₱22,100,000, Choice B)."
+        ],
+        "tips": [
+          "Shortcut: `Net Proceeds = Principal + (Interest × 0.80)`."
+        ],
+        "why": {
+          "B": "Gross proceeds before deducting ₱420,000 FWT.",
+          "C": "Arithmetic error deducting below principal.",
+          "D": "Adds only the tax amount to principal instead of net interest."
+        },
+        "statement": {},
+        "calc": [
+          {"label": "Principal", "value": "₱20,000,000"},
+          {"label": "9-Mo. Interest (Gross)", "value": "₱2,100,000"},
+          {"label": "Less: 20% FWT", "value": "(₱420,000)"},
+          {"label": "Net Proceeds", "value": "₱21,680,000"}
+        ]
+      }
+    },
+    {
+      "id": "fit01-q16",
+      "topic": "Final Income Tax – Exempt Civic/Literary Award",
+      "q": "In early 2026, a celebrated Filipina journalist was awarded a \"Freedom of Press\" grant by a local foundation. The foundation announced that the P2,000,000 prize would be \"tax-free\" to ensure she receives the full amount for her advocacy work.\nHow much final withholding tax must the foundation remit to the BIR for this \"tax-free\" award?",
+      "choices": {
+        "A": "P400,000",
+        "B": "P0",
+        "C": "P250,000",
+        "D": "P500,000"
+      },
+      "answer": "B",
+      "solution": {
+        "rationale": [
+          "Under NIRC Sec. 32(B)(7)(c), prizes and awards made primarily in recognition of **religious, charitable, scientific, educational, artistic, literary, or civic achievement** are **exempt** from income tax provided: (1) recipient was selected without any action on their part to enter the contest/proceeding, AND (2) recipient is not required to render substantial future services.",
+          "Therefore, the foundation remits **₱0** FWT."
+        ],
+        "layman": "Awards like the Nobel Prize, Ramon Magsaysay, or this Freedom of Press civic award are truly tax-free (₱0)—unlike commercial raffle prizes where 'tax-free' means the sponsor has to gross it up!",
+        "steps": [
+          "Classify as civic/literary achievement award (no entry action, no future service).",
+          "Apply Sec. 32(B)(7)(c) exclusion → ₱0 FWT (B)."
+        ],
+        "traps": [
+          "Grossing up ₱2M ÷ 0.80 × 20% = ₱500,000 (Choice D) as if it were a commercial raffle prize."
+        ],
+        "tips": [
+          "Always check **why** it's 'tax-free': statutory **achievement award** (₱0) vs. commercial **promo prize** (gross-up required)."
+        ],
+        "why": {
+          "A": "Wrongly applies 20% directly without the Sec. 32(B)(7)(c) exclusion.",
+          "C": "Does not match statutory exclusion.",
+          "D": "Wrongly grosses up an exempt achievement award."
+        },
+        "statement": {},
+        "calc": []
+      }
+    },
+    {
+      "id": "fit01-q17",
+      "topic": "Final Income Tax – Prize ≤ ₱10,000",
+      "q": "A professional Filipino gamer won exactly P10,000 as a \"Consolation Excellence Award\" in the 2026 Manila E-Sports Open. The event was sponsored by a major telecommunications firm as part of a marketing campaign for 6G connectivity.\nWhat is the final tax required to be withheld by the tournament organizers from this specific prize?",
+      "choices": {
+        "A": "P2,000",
+        "B": "P0",
+        "C": "P1,000",
+        "D": "P500"
+      },
+      "answer": "B",
+      "solution": {
+        "rationale": [
+          "Under NIRC Sec. 24(B)(1), **prizes** (requiring skill/effort/competition) amounting to **₱10,000 or less** are NOT subject to the 20% FWT—instead, they are included in gross income subject to regular graduated income tax rates.",
+          "Therefore, the organizer withholds **₱0** final tax."
+        ],
+        "layman": "Prize of ₱10,000 *or less* skips the 20% FWT (report in regular tax); only ₱10,000.01+ triggers the 20% FWT!",
+        "steps": [
+          "Classify as *prize* (e-sports competition = skill/effort).",
+          "Check threshold: ₱10,000 ≤ ₱10,000 → ₱0 FWT (B)."
+        ],
+        "traps": [
+          "Confusing *prizes* (skill, ≤ ₱10k skips FWT) with *winnings* (chance/raffle, ALL amounts taxed at 20% FWT)."
+        ],
+        "tips": [
+          "Memorize the triple rule: **Prize ≤ ₱10k** = Regular tax; **Raffle/Winning (any amount)** = 20% FWT; **PCSO/Lotto ≤ ₱10k** = Exempt."
+        ],
+        "why": {
+          "A": "20% FWT applies only when a *prize* strictly exceeds ₱10,000.",
+          "C": "10% is not the prize FWT rate.",
+          "D": "5% is not the prize FWT rate."
+        },
+        "statement": {},
+        "calc": []
+      }
+    },
+    {
+      "id": "fit01-q18",
+      "topic": "Final Income Tax – PCSO Lotto Tickets (Per Ticket Rule)",
+      "q": "On March 15, 2026, a tech executive used a mobile app to purchase multiple PCSO tickets. One ticket for the \"6/42 Draw\" won P12,000, while another \"EZ-2\" ticket won P4,000.\nWhat is the total amount of withholding tax that the PCSO must deduct from these combined winnings?",
+      "choices": {
+        "A": "P2,400",
+        "B": "P1,600",
+        "C": "P3,200",
+        "D": "P0"
+      },
+      "answer": "A",
+      "solution": {
+        "rationale": [
+          "Under TRAIN Law (NIRC Sec. 24(B)(1)), PCSO and Lotto winnings are tested **per winning ticket**: winnings **exceeding ₱10,000** are subject to 20% FWT; winnings of ₱10,000 or less are exempt.",
+          "6/42 ticket (₱12,000 > ₱10,000) → ₱12,000 × 20% = **₱2,400**. EZ-2 ticket (₱4,000 ≤ ₱10,000) → **₱0**. Total = **₱2,400**."
+        ],
+        "layman": "Test each lotto ticket separately: ₱12k pays 20% (₱2,400), ₱4k stays exempt (₱0).",
+        "steps": [
+          "6/42 ticket: ₱12,000 > ₱10,000 → 20% = ₱2,400.",
+          "EZ-2 ticket: ₱4,000 ≤ ₱10,000 → Exempt (₱0).",
+          "Total FWT = ₱2,400."
+        ],
+        "traps": [
+          "Combining both tickets (`₱16,000 × 20% = ₱3,200`, Choice C)."
+        ],
+        "tips": [
+          "Also notice: once a PCSO win exceeds ₱10,000, the 20% applies to the **entire ₱12,000**, NOT just the ₱2,000 excess."
+        ],
+        "why": {
+          "B": "Erroneously applies 20% to ₱8,000.",
+          "C": "Wrongly aggregates both tickets (₱16,000 × 20%).",
+          "D": "The ₱12,000 ticket exceeds the ₱10,000 threshold."
+        },
+        "statement": {},
+        "calc": [
+          {"label": "6/42 Win (₱12,000 × 20%)", "value": "₱2,400"},
+          {"label": "EZ-2 Win (≤ ₱10,000 Exempt)", "value": "₱0"},
+          {"label": "Total FWT", "value": "₱2,400"}
+        ]
+      }
+    },
+    {
+      "id": "fit01-q19",
+      "topic": "Final Income Tax – Gross-Up for NRANETB Prize",
+      "q": "A popular Korean singer was a guest judge for a Philippine reality show in late 2026. As a surprise, she won a P2,000,000 cash prize in a \"Celebrity Raffle.\" The network stipulated that the prize should be \"net of all Philippine taxes.\"\nHow much must the television network remit as final tax for this prize?",
+      "choices": {
+        "A": "P400,000",
+        "B": "P200,000",
+        "C": "P666,667",
+        "D": "P500,000"
+      },
+      "answer": "C",
+      "solution": {
+        "rationale": [
+          "A foreign guest judge is an **NRA-NETB** subject to **25% FWT** on Philippine-source gross income.",
+          "Because the ₱2,000,000 is *net of tax*, gross it up: `₱2,000,000 / (1 − 0.25) = ₱2,666,666.67`. FWT = `₱2,666,666.67 × 25% = ₱666,666.67 ≈ ₱666,667`."
+        ],
+        "layman": "To hand a foreign guest ₱2M *after* a 25% tax bite, divide by 0.75 first to find the gross prize (₱2.67M), then take 25% = ₱666,667.",
+        "steps": [
+          "Identify NRA-NETB rate: 25%.",
+          "Gross up net prize: ₱2,000,000 / 0.75 = ₱2,666,666.67.",
+          "Compute FWT: ₱2,666,666.67 × 25% = ₱666,667."
+        ],
+        "traps": [
+          "Multiplying ₱2,000,000 by 25% directly (₱500,000, Choice D) without grossing up!"
+        ],
+        "tips": [
+          "Shortcut: `FWT = Net Prize × (25 / 75) = Net Prize / 3`."
+        ],
+        "why": {
+          "A": "Uses 20% directly without gross-up or NRA-NETB rate.",
+          "B": "Uses 10% directly.",
+          "D": "Applies 25% directly to ₱2M without grossing up."
+        },
+        "statement": {},
+        "calc": [
+          {"label": "Net Prize", "value": "₱2,000,000.00"},
+          {"label": "Grossed-Up Prize (÷ 0.75)", "value": "₱2,666,666.67"},
+          {"label": "Final Tax (25%)", "value": "₱666,667"}
+        ]
+      }
+    },
+    {
+      "id": "fit01-q20",
+      "topic": "Final Income Tax – Commercial Promo Prize",
+      "q": "To celebrate the 2027 anniversary of the National Government Administrative Center, a local shopping mall held a \"Spend and Win\" promotion. A shopper won a cash prize of P50,000.\nHow much should the mall management withhold from the prize before awarding it to the winner?",
+      "choices": {
+        "A": "P5,000",
+        "B": "P15,000",
+        "C": "P10,000",
+        "D": "P0"
+      },
+      "answer": "C",
+      "solution": {
+        "rationale": [
+          "Commercial raffle/promotional prizes exceeding ₱10,000 won by a resident individual are subject to **20% FWT**: `₱50,000 × 20% = ₱10,000`."
+        ],
+        "layman": "Standard 20% cut on mall raffle cash wins = ₱10,000.",
+        "steps": [
+          "Multiply ₱50,000 × 20% = ₱10,000."
+        ],
+        "traps": [
+          "Subtracting ₱10,000 before multiplying by 20% (not allowed under Philippine tax law)."
+        ],
+        "tips": [
+          "Once > ₱10,000, tax the **entire** ₱50,000."
+        ],
+        "why": {
+          "A": "Uses 10% instead of 20%.",
+          "B": "Uses 30% instead of 20%.",
+          "D": "Not exempt."
+        },
+        "statement": {},
+        "calc": [
+          {"label": "Gross Cash Prize", "value": "₱50,000"},
+          {"label": "FWT (20%)", "value": "₱10,000"}
+        ]
+      }
+    },
+    {
+      "id": "fit01-q21",
+      "topic": "Final Income Tax – NRA-NETB Gross Consultancy Fee",
+      "q": "A Singaporean legal expert (NRA-NETB) was flown to Manila in 2026 to arbitrate a dispute involving the Bataan-Cavite Interlink Bridge. For a three-day session, he was paid a gross consultancy fee of P4,000,000. The domestic corporation hiring him must ensure full tax compliance before his departure.\nHow much final tax must be withheld from the arbitrator's gross fees?",
+      "choices": {
+        "A": "P200,000",
+        "B": "P800,000",
+        "C": "P600,000",
+        "D": "P1,000,000"
+      },
+      "answer": "D",
+      "solution": {
+        "rationale": [
+          "An **NRA-NETB** performing services inside the Philippines is subject to **25% FWT** on gross Philippine-source income (absent a controlling tax-treaty exemption): `₱4,000,000 × 25% = ₱1,000,000`."
+        ],
+        "layman": "Non-resident foreigners not doing business in PH pay a flat 25% final tax on Philippine-source gross pay.",
+        "steps": [
+          "Gross fee: ₱4,000,000.",
+          "Apply NRA-NETB 25% FWT: ₱1,000,000."
+        ],
+        "traps": [
+          "Using the 15% domestic EWT rate (₱600,000, Choice C) or 20% (₱800,000, Choice B)."
+        ],
+        "tips": [
+          "Both **NRA-NETB** and **NRFC** general final tax rate = **25%**."
+        ],
+        "why": {
+          "A": "Uses 5% instead of 25%.",
+          "B": "Uses 20% instead of 25%.",
+          "C": "Uses 15% CWT instead of 25% FWT."
+        },
+        "statement": {},
+        "calc": [
+          {"label": "Gross Consultancy Fee", "value": "₱4,000,000"},
+          {"label": "NRA-NETB FWT (25%)", "value": "₱1,000,000"}
+        ]
+      }
+    },
+    {
+      "id": "fit01-q22",
+      "topic": "Creditable Withholding Tax – Real Property Rentals",
+      "q": "A domestic logistics firm, expanding its fleet to handle the 2026 \"Double-12\" digital shopping surge, leased a warehouse from a local REIT. The monthly rental was set at P500,000. The accountant is reviewing the mandatory creditable withholding tax (CWT) rate for rentals.\nWhat is the applicable CWT rate and amount to be withheld for one month's rent?",
+      "choices": {
+        "A": "1%; P5,000",
+        "B": "5%; P25,000",
+        "C": "15%; P75,000",
+        "D": "20%; P100,000"
+      },
+      "answer": "B",
+      "solution": {
+        "rationale": [
+          "Under RR No. 2-98 (as amended), the standard CWT/EWT rate on real property rentals is **5%**: `₱500,000 × 5% = ₱25,000`."
+        ],
+        "layman": "Commercial real estate rent in PH carries a standard 5% creditable withholding tax.",
+        "steps": [
+          "Multiply monthly rent (₱500,000) × 5% = ₱25,000."
+        ],
+        "traps": [
+          "Confusing rental EWT (5%) with goods (1%) or services (2%)."
+        ],
+        "tips": [
+          "Quick EWT card: Goods **1%**, Services **2%**, Rent **5%**, Prof. fees **5%/10%/15%**."
+        ],
+        "why": {
+          "A": "1% applies to purchases of goods, not rentals.",
+          "C": "15% applies to certain professional fees/rentals to non-residents, not standard domestic rent.",
+          "D": "20% is a final tax rate, not the rental CWT rate."
+        },
+        "statement": {},
+        "calc": [
+          {"label": "Monthly Rent", "value": "₱500,000"},
+          {"label": "Rental CWT (5%)", "value": "₱25,000"}
+        ]
+      }
+    },
+    {
+      "id": "fit01-q23",
+      "topic": "Final Income Tax – Winnings of Exact ₱10,000",
+      "q": "To support the 2027 National Nutrition Initiative, a major foundation held a raffle during a televised gala. A social media influencer won a cash prize of exactly P10,000. The foundation's legal counsel must determine if any withholding tax applies to this specific amount.\nWhich of the following describes the withholding tax treatment for the P10,000?",
+      "choices": {
+        "A": "Subject to 20% final withholding tax.",
+        "B": "Subject to 0% withholding tax.",
+        "C": "Subject to 15% creditable withholding tax.",
+        "D": "Subject to 10% final withholding tax."
+      },
+      "answer": "A",
+      "solution": {
+        "rationale": [
+          "Because a **raffle** is determined by *chance* rather than skill/effort, it is classified as a **winning** (not a prize) under NIRC Sec. 24(B)(1).",
+          "Non-PCSO **winnings** do NOT enjoy the ₱10,000 threshold—so even exactly ₱10,000 is entirely subject to **20% FWT** (₱2,000)."
+        ],
+        "layman": "Compare with Q17! Skill *prize* of ₱10,000 = skips FWT. Luck *raffle* of ₱10,000 = 20% FWT right from peso #1!",
+        "steps": [
+          "Identify raffle = *winning* (chance).",
+          "Confirm non-PCSO winning has NO ₱10,000 threshold → 20% FWT (A)."
+        ],
+        "traps": [
+          "Applying the ₱10,000 prize/PCSO threshold to a regular raffle (Choice B)."
+        ],
+        "tips": [
+          "Skill = **Prize** (₱10k cutoff → regular tax). Chance = **Winning** (no cutoff → 20% FWT). PCSO/Lotto = **Special** (₱10k cutoff → exempt)."
+        ],
+        "why": {
+          "B": "Applies only to PCSO/Lotto ≤ ₱10k (or skill prizes going to regular tax).",
+          "C": "CWT does not apply to raffle winnings.",
+          "D": "10% is not the FWT rate on raffle winnings."
+        },
+        "statement": {},
+        "calc": []
+      }
+    },
+    {
+      "id": "fit01-q24",
+      "topic": "Creditable Withholding Tax – Statutory Maximum Rate",
+      "q": "During the 2026 fiscal review, the Secretary of Finance proposed increasing the CWT rate on certain professional fees to maximize collection efficiency. The proposal was challenged by several professional guilds claiming the rate exceeds the legal ceiling.\nWhat is the maximum CWT rate the Secretary can legally prescribe under the current law?",
+      "choices": {
+        "A": "20%",
+        "B": "12%",
+        "C": "35%",
+        "D": "15%"
+      },
+      "answer": "D",
+      "solution": {
+        "rationale": [
+          "Under NIRC Sec. 57(B), as amended by the TRAIN Law (RA 10963), effective January 1, 2019, the Secretary of Finance may prescribe CWT rates of **not less than 1% and not more than 15%**."
+        ],
+        "layman": "TRAIN Law capped all CWT rates between 1% and 15% starting 2019—the Secretary can't bump it above 15% without Congress.",
+        "steps": [
+          "Recall statutory CWT band under Sec. 57(B): 1% to 15%.",
+          "Select 15% (D)."
+        ],
+        "traps": [
+          "Remembering the pre-2019 maximum CWT ceiling of 35%."
+        ],
+        "tips": [
+          "Memorize: **1% min – 15% max** (effective Jan 1, 2019)."
+        ],
+        "why": {
+          "A": "Exceeds the 15% statutory CWT ceiling.",
+          "B": "Below the 15% statutory maximum.",
+          "C": "The old pre-2019 ceiling (and top individual tax rate), not current CWT max."
+        },
+        "statement": {},
+        "calc": []
+      }
+    },
+    {
+      "id": "fit01-q25",
+      "topic": "Final Income Tax – Cash Dividends to Resident Individual",
+      "q": "A domestic real estate corporation declared dividends in late 2026 following record-breaking sales in the New Clark City residential sector. An individual Filipino shareholder is set to receive P100,000 in cash dividends.\nWhat is the tax treatment of this dividend payment?",
+      "choices": {
+        "A": "10% Final Withholding Tax.",
+        "B": "15% Creditable Withholding Tax.",
+        "C": "20% Final Withholding Tax.",
+        "D": "0% (Tax-Exempt)."
+      },
+      "answer": "A",
+      "solution": {
+        "rationale": [
+          "Under NIRC Sec. 24(B)(2) (unchanged under CMEPA, RA 12214), cash and/or property dividends received by a **resident citizen, non-resident citizen, or resident alien** from a domestic corporation are subject to **10% FWT** (₱10,000 here)."
+        ],
+        "layman": "Domestic corporate dividends paid to Filipino individuals (and resident aliens) carry a clean 10% final tax.",
+        "steps": [
+          "Domestic corp. → Individual Filipino shareholder → 10% FWT (A)."
+        ],
+        "traps": [
+          "Confusing domestic-to-individual dividends (10% FWT) with domestic-to-domestic intercorporate dividends (0% exempt)."
+        ],
+        "tips": [
+          "Dividend quick table: RC/NRC/RA = **10%**, NRA-ETB = **20%**, NRA-NETB = **25%**, DC/RFC = **0% (exempt)**, NRFC = **25% (or 15% tax sparing)**."
+        ],
+        "why": {
+          "B": "Dividends are subject to final tax, not 15% CWT.",
+          "C": "20% applies to NRA-ETB, not Filipino citizens.",
+          "D": "0% exemption applies to intercorporate dividends (DC/RFC), not individuals."
+        },
+        "statement": {},
+        "calc": []
+      }
+    }
+  ]
+}

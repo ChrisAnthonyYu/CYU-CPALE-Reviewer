@@ -1,79 +1,83 @@
 {
-  "title": "AT – Fundamentals of Assurance Services 02",
-  "source": "Philippine Framework for Assurance Engagements (PFAE)",
+  "title": "AT FUNDAMENTALS OF ASSURANCE SERVICES 02 – Evidence, Reports & Standards",
+  "source": "REO CPA Review",
   "questions": [
     {
-      "id": "at-fas02-q01",
-      "topic": "Sufficiency vs. appropriateness of evidence",
-      "q": "In evaluating evidence, what is the difference between \"sufficiency\" and \"appropriateness\"?",
+      "id": "assurance02-q01",
+      "topic": "Evidence – Sufficiency vs. Appropriateness",
+      "q": "In evaluating evidence, what is the difference between 'sufficiency' and 'appropriateness'?",
       "choices": {
-        "A": "Sufficiency is the quality of evidence; appropriateness is the quantity.",
+        "A": "Sufficiency is quality; appropriateness is quantity.",
         "B": "Sufficiency applies to oral evidence; appropriateness applies to written evidence.",
         "C": "Sufficiency is judged by management; appropriateness is judged by intended users.",
-        "D": "Sufficiency is the measure of the quantity of evidence; appropriateness is the measure of its quality (relevance and reliability)."
+        "D": "Sufficiency is the measure of quantity; appropriateness is the measure of quality (relevance and reliability)."
       },
       "answer": "D",
       "solution": {
         "rationale": [
-          "**Sufficiency** is the measure of the **quantity** of evidence (affected by the risk of material misstatement and the quality of the evidence).",
-          "**Appropriateness** is the measure of the **quality** of evidence—specifically its relevance to the conclusion and its reliability."
+          "Sufficiency asks 'how much evidence?' and depends on risk of material misstatement and evidence quality.",
+          "Appropriateness asks 'how good is the evidence?'—combining relevance to the assertion/objective and reliability of the source."
         ],
-        "layman": "Sufficiency = **how much** evidence you have. Appropriateness = **how good** (relevant + reliable) it is.",
+        "layman": "Sufficiency is the stack height of your evidence pile; appropriateness is whether the documents in that pile actually prove your point and can be trusted.",
         "steps": [
-          "Match sufficiency → quantity.",
-          "Match appropriateness → quality (relevance and reliability)."
+          "Pair Sufficiency → Quantity.",
+          "Pair Appropriateness → Quality (relevance + reliability).",
+          "Select D."
         ],
         "traps": [
-          "Flipping quantity and quality (A)."
+          "Reversing sufficiency and appropriateness (Option A)."
         ],
         "tips": [
-          "Sufficiency = Quantity. Appropriateness = Quality (Relevance + Reliability)."
+          "Sufficient = enough (quantity); Appropriate = relevant + reliable (quality)."
         ],
         "why": {
-          "A": "Reverses the two definitions.",
-          "B": "Both apply to all forms of evidence (oral, written, electronic).",
-          "C": "Both are judged by the practitioner/auditor, not management or users."
+          "A": "Flips quantity and quality.",
+          "B": "Both concepts apply to all forms of evidence (oral, documentary, electronic).",
+          "C": "Both are judged solely by the independent practitioner."
         }
       }
     },
     {
-      "id": "at-fas02-q02",
-      "topic": "Competence of audit evidence – relevance vs. reliability",
-      "q": "Which of the following statements is not true regarding the competence of audit evidence?",
+      "id": "assurance02-q02",
+      "topic": "Competence / Quality of Evidence",
+      "q": "Which statement is NOT true regarding the competence of audit evidence?",
       "choices": {
         "A": "Relevance is enhanced by an effective information system.",
         "B": "To be competent, evidence must be both valid and relevant.",
-        "C": "Validity is related to the quality of the client's information system.",
+        "C": "Validity relates to the quality of the client's information system.",
         "D": "Relevance must always relate to audit objectives."
       },
       "answer": "A",
       "solution": {
         "rationale": [
-          "The effectiveness of the client's information system (and related internal controls) enhances the **reliability/validity** of internally generated evidence—not its **relevance**. Relevance depends on whether the evidence logically relates to the audit objective being tested."
+          "An effective information system with strong internal controls strengthens the *reliability* (validity) of internally generated records—not their *relevance*.",
+          "Relevance depends on whether the evidence logically connects to the specific audit objective or assertion being tested."
         ],
-        "layman": "A good accounting system makes internal records more **reliable**, not more **relevant**.",
+        "layman": "A spotless accounting system makes a printout trustworthy, but it doesn't make a payroll report relevant for proving how much inventory sits in the warehouse.",
         "steps": [
-          "Distinguish reliability/validity (depends on internal controls/information system) from relevance (depends on the audit objective)."
+          "Separate internal-control strength (reliability/validity) from objective fit (relevance).",
+          "Flag A as mixing the two.",
+          "Select A."
         ],
         "traps": [
-          "Confusing relevance with reliability."
+          "Treating 'effective controls' as improving relevance instead of reliability."
         ],
         "tips": [
-          "Effective controls/info system → enhances **reliability** (not relevance)."
+          "Strong controls → higher Reliability; Logical link to objective → higher Relevance."
         ],
         "why": {
-          "B": "True statement (competence = validity/reliability + relevance).",
-          "C": "True statement.",
-          "D": "True statement."
+          "B": "True; competence/appropriateness requires both relevance and reliability (validity).",
+          "C": "True; stronger client systems yield more reliable internal evidence.",
+          "D": "True; evidence is relevant only if tied to the assertion or objective."
         }
       }
     },
     {
-      "id": "at-fas02-q03",
-      "topic": "Definition of professional judgment",
-      "q": "Professional judgment is the application of relevant training, knowledge and experience, within the context provided by __________, in making informed decisions about the courses of action that are appropriate in the circumstances of the audit engagement.",
+      "id": "assurance02-q03",
+      "topic": "Professional Judgment",
+      "q": "Professional judgment applies relevant training, knowledge, and experience within the context of __________ to make informed engagement decisions.",
       "choices": {
-        "A": "Auditing, accounting and ethical standards",
+        "A": "Auditing, accounting, and ethical standards",
         "B": "Philippine Standards on Auditing",
         "C": "Philippine Financial Reporting Standards",
         "D": "The Code of Ethics for Professional Accountants"
@@ -81,29 +85,31 @@
       "answer": "A",
       "solution": {
         "rationale": [
-          "Professional judgment is formally defined as the application of relevant training, knowledge, and experience, within the context provided by **auditing, accounting, and ethical standards**, in making informed decisions about appropriate courses of action."
+          "Under PSA 200 and PFAE, professional judgment operates within all three pillars together: auditing standards, accounting standards, and ethical standards.",
+          "Options B, C, and D each cover only one of those three pillars."
         ],
-        "layman": "Professional judgment combines your training/experience with **all three** rulebooks: auditing, accounting, and ethics.",
+        "layman": "Good judgment sits on a three-legged stool: how to audit, how to account, and how to stay ethical.",
         "steps": [
-          "Pick the complete set of standards: Auditing, accounting, and ethical standards (A)."
+          "Spot the complete trio of frameworks.",
+          "Select A."
         ],
         "traps": [
-          "Picking only one subset (B, C, or D) instead of all three."
+          "Picking only PSAs and forgetting accounting and ethical standards."
         ],
         "tips": [
-          "Professional judgment context = **Auditing + Accounting + Ethical** standards."
+          "Professional judgment = Training + Knowledge + Experience + (Auditing + Accounting + Ethics)."
         ],
         "why": {
-          "B": "Too narrow—omits accounting and ethical standards.",
-          "C": "Too narrow—omits auditing and ethical standards.",
-          "D": "Too narrow—omits auditing and accounting standards."
+          "B": "Incomplete; omits accounting and ethical standards.",
+          "C": "Incomplete; omits auditing and ethical standards.",
+          "D": "Incomplete; omits auditing and accounting standards."
         }
       }
     },
     {
-      "id": "at-fas02-q04",
-      "topic": "Professional skepticism",
-      "q": "Which mindset must a practitioner maintain when planning and performing an assurance engagement to obtain sufficient appropriate evidence?",
+      "id": "assurance02-q04",
+      "topic": "Professional Skepticism",
+      "q": "Which mindset must a practitioner maintain when planning and performing an assurance engagement?",
       "choices": {
         "A": "Professional skepticism",
         "B": "Commercial advocacy",
@@ -113,157 +119,163 @@
       "answer": "A",
       "solution": {
         "rationale": [
-          "Practitioners must plan and perform assurance engagements with an attitude of **professional skepticism**—a questioning mind and critical assessment of evidence—recognizing that circumstances may exist that cause the subject matter information to be materially misstated."
+          "Professional skepticism means keeping a questioning mind, staying alert to warning signs, and critically assessing evidence rather than taking assertions at face value."
         ],
-        "layman": "Don't blindly trust or assume bad faith—keep a **questioning mind** and critically assess the evidence.",
+        "layman": "Don't assume the client is lying—and don't blindly assume they're right either. Verify calmly and critically.",
         "steps": [
-          "Identify the required attitude under PFAE/PSA: Professional skepticism (A)."
+          "Identify the required attitude for critically evaluating evidence.",
+          "Select A (Professional skepticism)."
         ],
         "traps": [
-          "None—core concept."
+          "Equating skepticism with assuming dishonesty (it means neither honest nor dishonest without evidence)."
         ],
         "tips": [
-          "Professional skepticism = questioning mind + critical assessment of evidence."
+          "Questioning mind + critical assessment = Professional skepticism."
         ],
         "why": {
-          "B": "Advocacy impairs objectivity and independence.",
-          "C": "Opposite of professional skepticism.",
-          "D": "Not a recognized assurance mindset."
+          "B": "Advocacy threatens objectivity and independence.",
+          "C": "Assuming accuracy blinds the practitioner to errors or fraud.",
+          "D": "Cutting corners undermines sufficient appropriate evidence."
         }
       }
     },
     {
-      "id": "at-fas02-q05",
-      "topic": "Inherent limitations of assurance engagements",
-      "q": "Why is reducing assurance engagement risk to zero generally not achieved in practice under the assurance framework?",
+      "id": "assurance02-q05",
+      "topic": "Inherent Limitations",
+      "q": "Why is reducing assurance engagement risk to zero generally not achieved in practice?",
       "choices": {
-        "A": "Intended users do not require high confidence in subject matter information.",
-        "B": "Assurance standards prohibit practitioners from testing 100% of a population.",
-        "C": "Reducing engagement risk to zero is rarely attainable or cost-beneficial due to inherent limitations such as selective testing and persuasive rather than conclusive evidence.",
-        "D": "Responsible parties control the practitioner's evidence-gathering procedures."
+        "A": "Intended users do not want high confidence.",
+        "B": "Standards forbid testing 100% of a population.",
+        "C": "Zero risk is rarely attainable or cost-beneficial because of inherent limitations like selective testing and persuasive rather than conclusive evidence.",
+        "D": "Responsible parties dictate the practitioner's procedures."
       },
       "answer": "C",
       "solution": {
         "rationale": [
-          "Reasonable assurance is less than absolute assurance because reducing engagement risk to zero is rarely attainable or cost-beneficial due to inherent limitations—such as selective testing (sampling), internal control limitations, judgment, and the fact that most evidence is **persuasive rather than conclusive**."
+          "Reasonable assurance falls short of absolute assurance due to inherent limitations: sampling/selective testing, internal-control limits, management judgment/estimates, and the fact that most audit evidence is persuasive rather than conclusive."
         ],
-        "layman": "You can't hit 0% risk because of inherent limitations: sampling, judgment, and evidence that persuades rather than proves 100%.",
+        "layman": "Even the best detective rarely gets 100% video proof of every second of a transaction—they gather strong clues that point convincingly to the truth.",
         "steps": [
-          "Match \"not reducing risk to zero\" to inherent limitations (C)."
+          "Link non-zero risk to inherent limitations of assurance engagements.",
+          "Select C."
         ],
         "traps": [
-          "Thinking standards *prohibit* 100% testing (B)."
+          "Thinking standards ban 100% testing (they don't—it's just rarely feasible or cost-effective)."
         ],
         "tips": [
-          "Evidence is generally **persuasive, not conclusive**."
+          "Most evidence is persuasive, NOT conclusive."
         ],
         "why": {
-          "A": "Users generally do seek high confidence in reasonable assurance engagements.",
-          "B": "Standards do not prohibit 100% testing; it is simply impractical in most cases.",
-          "D": "The practitioner—not the responsible party—controls the procedures."
+          "A": "Users generally do value high confidence, just within practical limits.",
+          "B": "Standards permit 100% testing when appropriate, such as small high-value populations.",
+          "D": "The practitioner—not the responsible party—controls assurance procedures."
         }
       }
     },
     {
-      "id": "at-fas02-q06",
-      "topic": "Cost-benefit vs. sufficient appropriate evidence",
-      "q": "How does cost-benefit relate to obtaining evidence?",
+      "id": "assurance02-q06",
+      "topic": "Cost-Benefit & Evidence",
+      "q": "How does cost-benefit relate to obtaining sufficient appropriate evidence?",
       "choices": {
-        "A": "Cost and time are valid reasons to omit necessary evidence when testing is difficult.",
-        "B": "Difficulty and expense in themselves are not valid reasons for a practitioner to be satisfied with less than persuasive evidence when evidence is expected to exist.",
-        "C": "Practitioners may lower the level of assurance to limited assurance whenever obtaining evidence for reasonable assurance is expensive.",
-        "D": "Cost-benefit allows a practitioner to accept management representations in place of corroborative evidence."
+        "A": "Cost and time justify omitting needed evidence when testing is hard.",
+        "B": "Difficulty and expense alone are not valid reasons to accept less persuasive evidence when better evidence is expected to exist.",
+        "C": "Practitioners can drop from reasonable to limited assurance whenever evidence gets expensive.",
+        "D": "Cost-benefit lets management representations replace corroborative evidence."
       },
       "answer": "B",
       "solution": {
         "rationale": [
-          "While cost-benefit considerations affect the choice of alternative procedures, **difficulty, time, or expense in themselves** are not valid reasons to omit a procedure for which there is no alternative or to be satisfied with less than persuasive evidence."
+          "While cost-benefit matters in designing efficient procedures, high cost or effort by itself never excuses skipping necessary evidence or settling for weak proof when reliable evidence should exist.",
+          "Nor may a practitioner unilaterally downgrade an engagement from reasonable to limited assurance just because evidence is costly."
         ],
-        "layman": "\"It's too expensive or hard\" is **not** a valid excuse to skip necessary evidence when that evidence exists.",
+        "layman": "'That receipt check is too annoying and pricey' is never a valid excuse to skip it when the records actually exist.",
         "steps": [
-          "Apply the PFAE rule: difficulty and expense alone do not justify less than persuasive evidence."
+          "Eliminate cost-excuse options (A, C, D).",
+          "Choose B."
         ],
         "traps": [
-          "Thinking cost lets you downgrade from reasonable to limited assurance (C)."
+          "Thinking cost-benefit allows downgrading reasonable assurance to limited assurance."
         ],
         "tips": [
-          "Cost/difficulty ≠ valid excuse to omit necessary procedures."
+          "Cost/difficulty ≠ valid basis to omit required evidence."
         ],
         "why": {
           "A": "Directly contradicts assurance standards.",
-          "C": "Inability/cost to get evidence is not a valid basis to downgrade to limited assurance.",
-          "D": "Management representations alone do not substitute for corroborative evidence."
+          "C": "Downgrading requires valid justification and agreement—never mere expense.",
+          "D": "Written representations complement but never replace expected corroborative evidence."
         }
       }
     },
     {
-      "id": "at-fas02-q07",
-      "topic": "Materiality and evidence",
-      "q": "How does materiality interact with the sufficiency and appropriateness of evidence in an assurance engagement?",
+      "id": "assurance02-q07",
+      "topic": "Materiality & Evidence",
+      "q": "How does materiality interact with the sufficiency and appropriateness of evidence?",
       "choices": {
-        "A": "Materiality is a matter of professional judgment and affects the quantity and quality of evidence needed to support a conclusion.",
-        "B": "Higher materiality thresholds automatically eliminate the need for corroborative evidence.",
-        "C": "Materiality is fixed solely by the responsible party before the engagement begins.",
-        "D": "Materiality applies only when a misstatement is caused by fraud rather than error."
+        "A": "Materiality involves professional judgment and affects both the quantity and quality of evidence needed.",
+        "B": "Higher materiality eliminates any need for corroborative evidence.",
+        "C": "Materiality is set solely by the responsible party before starting.",
+        "D": "Materiality applies only to fraud, not error."
       },
       "answer": "A",
       "solution": {
         "rationale": [
-          "Materiality is a matter of professional judgment and is inversely related to evidence: it directly affects both the **quantity** (sufficiency) and **quality** (appropriateness) of evidence needed to support the practitioner's conclusion."
+          "Materiality guides how large an item or misstatement matters to users; lower materiality generally demands more evidence (sufficiency) and stronger evidence (appropriateness)."
         ],
-        "layman": "Lower materiality (stricter threshold) = you need more and better evidence. Higher materiality never eliminates the need for evidence.",
+        "layman": "A stricter grading threshold forces you to double-check more details and demand stronger proof.",
         "steps": [
-          "Link materiality → professional judgment + affects quantity and quality of evidence (A)."
+          "Link materiality to professional judgment and inverse evidence volume.",
+          "Select A."
         ],
         "traps": [
-          "Assuming materiality only applies to fraud (D) or is set by management (C)."
+          "Assuming materiality applies only to fraud or is chosen by management."
         ],
         "tips": [
-          "Materiality affects BOTH sufficiency and appropriateness of evidence."
+          "Lower materiality = More evidence needed (inverse relationship)."
         ],
         "why": {
-          "B": "Corroborative evidence is still required even with higher materiality.",
-          "C": "Determined by the practitioner, not the responsible party.",
-          "D": "Applies to misstatements from both fraud and error."
+          "B": "Higher materiality reduces—not eliminates—evidence needs.",
+          "C": "The practitioner sets materiality using professional judgment.",
+          "D": "Materiality applies to both fraud and error."
         }
       }
     },
     {
-      "id": "at-fas02-q08",
-      "topic": "Generalizations about reliability of evidence",
-      "q": "Which statement aligns with generalizations about the reliability of evidence in an assurance engagement?",
+      "id": "assurance02-q08",
+      "topic": "Reliability Generalizations",
+      "q": "Which statement matches standard generalizations about evidence reliability?",
       "choices": {
-        "A": "Evidence obtained directly by the practitioner is always less reliable than third-party summaries.",
-        "B": "Evidence in documentary form (paper or electronic) is generally more reliable than oral representations.",
-        "C": "Internally generated evidence is more reliable regardless of the effectiveness of related controls.",
-        "D": "Oral representations from management are conclusive evidence on their own."
+        "A": "Evidence gathered directly by the practitioner is always less reliable than third-party summaries.",
+        "B": "Documentary evidence (paper or electronic) is generally more reliable than oral representations.",
+        "C": "Internal evidence is always more reliable regardless of control strength.",
+        "D": "Management oral representations are conclusive on their own."
       },
       "answer": "B",
       "solution": {
         "rationale": [
-          "Under the PFAE's generalizations on reliability, evidence existing in **documentary form** (paper, electronic, or other media) is generally more reliable than oral representations."
+          "General reliability hierarchy: external independent > internal under strong controls; direct observation/recalculation > indirect; documentary (paper/electronic) > oral; originals > copies."
         ],
-        "layman": "Paper/electronic trails beat verbal promises.",
+        "layman": "A signed receipt or bank statement beats someone's verbal promise of 'trust me, we paid it.'",
         "steps": [
-          "Check each option against the standard reliability generalizations."
+          "Compare each choice against the reliability hierarchy.",
+          "Select B."
         ],
         "traps": [
-          "Thinking internal evidence is reliable even with weak controls (C)."
+          "Ignoring the word 'always' or 'conclusive' in wrong choices."
         ],
         "tips": [
-          "More reliable: Independent external > Internal (with good controls); Direct > Indirect; Documentary > Oral; Original > Photocopy."
+          "Remember E-D-D-O: External, Direct, Documentary, Original."
         ],
         "why": {
-          "A": "Reversed—evidence obtained directly by the practitioner is generally more reliable.",
-          "C": "Internal evidence is more reliable only when related controls are effective.",
-          "D": "Oral representations alone are never conclusive."
+          "A": "Reverses the rule—direct evidence is generally more reliable.",
+          "C": "Internal reliability strongly depends on effective related controls.",
+          "D": "Oral representations are among the weakest forms of evidence, never conclusive alone."
         }
       }
     },
     {
-      "id": "at-fas02-q09",
-      "topic": "Evaluating reliability: minutes vs. oral representation",
-      "q": "Evaluate the following sources of evidence:\nI. Minutes of the meeting of the Board of Directors\nII. Oral representation of one of the directors",
+      "id": "assurance02-q09",
+      "topic": "Comparing Evidence Reliability",
+      "q": "Evaluate these two sources of evidence:\nI. Minutes of a Board of Directors meeting\nII. Oral representation from one director",
       "choices": {
         "A": "More reliable, More reliable",
         "B": "Less reliable, Less reliable",
@@ -273,159 +285,165 @@
       "answer": "C",
       "solution": {
         "rationale": [
-          "A contemporaneously written record of a meeting (Board minutes — I) is **more reliable** than a subsequent oral representation of what was discussed (director's verbal statement — II)."
+          "Board minutes are contemporaneous documentary records (more reliable), whereas a single director's verbal statement later on is an oral representation (less reliable)."
         ],
-        "layman": "Written minutes = **more reliable**. Someone telling you later from memory = **less reliable**.",
+        "layman": "An official written record taken during the meeting beats one person recalling it from memory weeks later.",
         "steps": [
-          "I (written minutes): More reliable.",
-          "II (oral representation): Less reliable."
+          "Classify I (minutes): documentary → More reliable.",
+          "Classify II (oral remark): oral → Less reliable.",
+          "Select C."
         ],
         "traps": [
-          "None—classic documentary vs. oral comparison."
+          "Treating a director's title as overcoming the weakness of oral evidence."
         ],
         "tips": [
-          "Contemporaneous written minutes > subsequent oral statements."
+          "Documentary beats oral even when both come from the same organization."
         ],
         "why": {
-          "A": "Oral representations are less reliable than documentary evidence.",
-          "B": "Written minutes are more reliable.",
-          "D": "Reverses the two."
+          "A": "Oral remarks are less reliable than documentary minutes.",
+          "B": "Written board minutes are the more reliable item of the pair.",
+          "D": "Reverses the reliability ranking."
         }
       }
     },
     {
-      "id": "at-fas02-q10",
-      "topic": "Resolving inconsistent evidence",
-      "q": "A practitioner obtains evidence from an external independent source that conflicts with internal records produced by the responsible party. Under evidence evaluation principles, what should the practitioner do?",
+      "id": "assurance02-q10",
+      "topic": "Inconsistent Evidence",
+      "q": "External independent evidence conflicts with the client's internal records. What should the practitioner do?",
       "choices": {
-        "A": "Automatically disregard the external evidence because internal records reflect daily operations.",
-        "B": "Treat both sources as equally persuasive and average the results.",
-        "C": "Exercise professional skepticism, investigate the discrepancy, and obtain additional appropriate evidence to resolve it.",
-        "D": "Issue a qualified conclusion immediately without further investigation."
+        "A": "Disregard the external source since internal staff handle daily operations.",
+        "B": "Treat both equally and average them.",
+        "C": "Apply professional skepticism, investigate the gap, and gather additional appropriate evidence to resolve it.",
+        "D": "Issue a qualified conclusion right away without investigating."
       },
       "answer": "C",
       "solution": {
         "rationale": [
-          "When evidence from one source is inconsistent with that obtained from another, the practitioner must exercise **professional skepticism**, investigate the discrepancy, and determine what additional procedures/evidence are necessary to resolve the conflict."
+          "Whenever evidence from different sources conflicts, standards require investigating the discrepancy and performing extra procedures until the matter is resolved or its impact on the conclusion is clear."
         ],
-        "layman": "When two sources disagree, don't ignore one or average them—**investigate and get more evidence**.",
+        "layman": "If the bank says ₱500k and the client's ledger says ₱700k, you don't average them to ₱600k—you investigate the ₱200k difference.",
         "steps": [
-          "Spot conflicting evidence (external vs. internal).",
-          "Apply skepticism: investigate and gather additional appropriate evidence (C)."
+          "Spot conflicting evidence → trigger skepticism & follow-up procedures.",
+          "Select C."
         ],
         "traps": [
-          "Jumping straight to a qualified conclusion before investigating (D)."
+          "Jumping straight to a modified opinion before investigating."
         ],
         "tips": [
-          "Conflicting evidence → investigate + additional procedures."
+          "Conflicting evidence = investigate + gather additional evidence."
         ],
         "why": {
-          "A": "External independent evidence is generally more reliable than internal records.",
-          "B": "Averaging conflicting evidence violates professional judgment.",
-          "D": "Premature—must investigate first."
+          "A": "External independent evidence is typically *more* reliable than internal records.",
+          "B": "Averaging hides real misstatements rather than resolving them.",
+          "D": "Premature modification without investigating violates due care."
         }
       }
     },
     {
-      "id": "at-fas02-q11",
-      "topic": "Nature of an assurance report",
+      "id": "assurance02-q11",
+      "topic": "Assurance Report Basics",
       "q": "An assurance report:",
       "choices": {
         "A": "Provides reasonable assurance to the responsible party.",
         "B": "Is prepared by the responsible party.",
-        "C": "Provides a written report containing a conclusion that conveys the assurance obtained about the subject matter information.",
-        "D": "Has a format that is uniquely different from PSA audit opinions."
+        "C": "Conveys a written conclusion reflecting the assurance obtained on the subject matter information.",
+        "D": "Always looks completely different from PSA audit opinions."
       },
       "answer": "C",
       "solution": {
         "rationale": [
-          "The practitioner provides a **written report** containing a conclusion that conveys the assurance obtained about the subject matter information (covering both reasonable and limited assurance engagements, including PSA audit reports)."
+          "The practitioner issues a written report stating a conclusion about the subject matter information for the benefit of intended users.",
+          "Audit opinions issued under PSAs are themselves a specific type of assurance report."
         ],
-        "layman": "The assurance report is written by the **practitioner** for the **intended users** to convey the conclusion reached.",
+        "layman": "It's the CPA's official written verdict summarizing how confident users can be in the information checked.",
         "steps": [
-          "Eliminate false options: A (intended users, not just responsible party), B (prepared by practitioner), D (includes PSA audit opinions)."
+          "Verify C matches PFAE element #5.",
+          "Eliminate A (for intended users), B (written by practitioner), D (includes PSA reports)."
         ],
         "traps": [
-          "Thinking the responsible party prepares the assurance report."
+          "Thinking audit reports and assurance reports are mutually exclusive."
         ],
         "tips": [
-          "Assurance report = written report by the practitioner containing a conclusion."
+          "Report = prepared by practitioner, addressed to intended users, written conclusion."
         ],
         "why": {
-          "A": "Directed to intended users, and may provide either reasonable or limited assurance.",
-          "B": "Prepared by the practitioner, not the responsible party.",
-          "D": "PSA audit reports are themselves assurance reports."
+          "A": "Assurance reports serve intended users (and may be limited rather than reasonable).",
+          "B": "Prepared by the practitioner, never the responsible party.",
+          "D": "PSA audit reports are a subset of assurance reports."
         }
       }
     },
     {
-      "id": "at-fas02-q12",
-      "topic": "Forms of conclusion in an assurance engagement",
-      "q": "The forms of conclusion in an assurance engagement are:",
+      "id": "assurance02-q12",
+      "topic": "Forms of Conclusion",
+      "q": "The two forms of conclusion in an assurance engagement are:",
       "choices": {
         "A": "Positive and negative",
         "B": "High and low",
-        "C": "High, medium, low",
+        "C": "High, medium, and low",
         "D": "Reasonable and limited"
       },
       "answer": "A",
       "solution": {
         "rationale": [
-          "The two **forms of conclusion** are **positive** (used in reasonable assurance engagements, e.g., \"In our opinion, presents fairly...\") and **negative** (used in limited assurance engagements, e.g., \"Nothing has come to our attention...\")."
+          "Reasonable assurance uses a *positive* form ('In our opinion, X presents fairly...').",
+          "Limited assurance uses a *negative* form ('Nothing has come to our attention that causes us to believe...')."
         ],
-        "layman": "**Levels** of assurance = reasonable & limited. **Forms** of conclusion = **positive & negative**.",
+        "layman": "'Reasonable vs. limited' describes the *level* of confidence; 'positive vs. negative' describes how the *sentence* is worded.",
         "steps": [
-          "Distinguish levels of assurance (reasonable/limited) from forms of conclusion (positive/negative)."
+          "Distinguish *levels* of assurance (reasonable/limited) from *forms* of conclusion (positive/negative).",
+          "Select A."
         ],
         "traps": [
-          "Picking \"Reasonable and limited\" (D) — those are the *levels* of assurance, not the *forms* of conclusion."
+          "Picking D ('reasonable and limited')—those are the levels, not the conclusion wording forms."
         ],
         "tips": [
-          "Forms = Positive & Negative. Levels = Reasonable & Limited."
+          "Levels = Reasonable & Limited; Forms = Positive & Negative."
         ],
         "why": {
-          "B": "Not the forms of conclusion.",
-          "C": "Not the forms of conclusion.",
-          "D": "Those are the *levels* of assurance, not the *forms* of conclusion."
+          "B": "Informal labels, not conclusion forms.",
+          "C": "Not recognized assurance conclusion forms.",
+          "D": "These are the *levels* (types) of assurance engagement, not the *forms* of conclusion."
         }
       }
     },
     {
-      "id": "at-fas02-q13",
-      "topic": "Purpose of a written assurance report",
-      "q": "Why does an assurance engagement require a written assurance report rather than an oral conclusion?",
+      "id": "assurance02-q13",
+      "topic": "Purpose of Written Report",
+      "q": "Why does an assurance engagement require a written report instead of an oral conclusion?",
       "choices": {
-        "A": "Written reports are cheaper to produce than oral updates.",
-        "B": "A written report clearly conveys the practitioner's conclusion and reduces misunderstanding or misinterpretation by users.",
-        "C": "Oral conclusions are prohibited during planning meetings.",
-        "D": "Written reports eliminate the need for evidence documentation."
+        "A": "Written reports cost less than oral updates.",
+        "B": "A written report clearly conveys the conclusion and reduces misunderstanding or misinterpretation.",
+        "C": "Oral conclusions are illegal during planning meetings.",
+        "D": "Written reports replace the need to keep evidence documentation."
       },
       "answer": "B",
       "solution": {
         "rationale": [
-          "A written report provides a clear, formal, and verifiable expression of the practitioner's conclusion based on the evidence obtained, helping reduce ambiguity, misunderstanding, or misinterpretation by intended users."
+          "A formal written report ensures exact wording, clear scope/criteria disclosure, and a verifiable record so intended users don't misread the conclusion."
         ],
-        "layman": "Putting it in writing keeps the conclusion clear, official, and hard to misquote.",
+        "layman": "Putting it in writing prevents the game of telephone where users exaggerate or distort what the CPA actually concluded.",
         "steps": [
-          "Select the clarity/misinterpretation rationale (B)."
+          "Focus on clarity and avoiding misinterpretation.",
+          "Select B."
         ],
         "traps": [
-          "None—straightforward concept."
+          "Thinking a written report replaces audit working papers (it never does)."
         ],
         "tips": [
-          "Written report = clear, formal, reduces misinterpretation."
+          "Written report = clear, verifiable, less misinterpretation."
         ],
         "why": {
-          "A": "Cost is not the reason.",
-          "C": "Practitioners can still discuss preliminary matters orally.",
-          "D": "Documentation of evidence in working papers is always required."
+          "A": "Cost is not the rationale; formal drafting often takes more effort.",
+          "C": "Teams routinely discuss preliminary matters orally; only the final assurance conclusion must be written.",
+          "D": "Working papers are still mandatory to document evidence."
         }
       }
     },
     {
-      "id": "at-fas02-q14",
-      "topic": "Positive form of conclusion",
-      "q": "What type of assurance engagement is involved when the practitioner expresses a positive form of conclusion?",
+      "id": "assurance02-q14",
+      "topic": "Positive Form of Conclusion",
+      "q": "Which type of assurance engagement expresses a positive form of conclusion?",
       "choices": {
         "A": "Limited assurance engagement",
         "B": "Positive assurance engagement",
@@ -435,93 +453,97 @@
       "answer": "C",
       "solution": {
         "rationale": [
-          "In a **reasonable assurance engagement** (such as a financial statement audit), the practitioner expresses the conclusion in the **positive form** (e.g., \"In our opinion, internal control is effective, in all material respects...\")."
+          "A reasonable assurance engagement gathers enough evidence to reduce risk to an acceptably low level, enabling a positively worded opinion (e.g., 'fairly presented in all material respects')."
         ],
-        "layman": "Positive wording (\"In our opinion...\") = **reasonable assurance**.",
+        "layman": "Strong evidence lets you make a direct affirmative statement ('Yes, this is fairly stated')—that's reasonable assurance.",
         "steps": [
-          "Match positive form → Reasonable assurance engagement (C)."
+          "Pair positive conclusion → Reasonable assurance.",
+          "Select C."
         ],
         "traps": [
-          "Picking \"Positive assurance engagement\" (B), which is not the PFAE term."
+          "Picking 'Positive assurance engagement' (not the PFAE category name) or 'Absolute' (doesn't exist)."
         ],
         "tips": [
-          "Reasonable assurance = Positive form. Limited assurance = Negative form."
+          "Reasonable → Positive; Limited → Negative."
         ],
         "why": {
-          "A": "Uses the negative form of conclusion.",
-          "B": "Not the standard engagement classification under PFAE.",
-          "D": "Assurance engagements do not provide absolute assurance."
+          "A": "Uses a negative form of conclusion.",
+          "B": "Non-standard name; PFAE classifies engagements as reasonable or limited.",
+          "D": "Absolute assurance is unattainable in practice."
         }
       }
     },
     {
-      "id": "at-fas02-q15",
-      "topic": "Restricting the assurance report",
-      "q": "When should a practitioner consider including a restriction in the assurance report?",
+      "id": "assurance02-q15",
+      "topic": "Report Restriction",
+      "q": "When should a practitioner consider restricting the use or distribution of an assurance report?",
       "choices": {
-        "A": "Whenever the engagement covers more than one reporting period.",
+        "A": "Whenever the engagement covers more than one period.",
         "B": "When the engagement is designed for specific intended users or a specific purpose.",
         "C": "Whenever the responsible party disagrees with the criteria.",
-        "D": "Whenever evidence is obtained from external sources."
+        "D": "Whenever external evidence is used."
       },
       "answer": "B",
       "solution": {
         "rationale": [
-          "When criteria or engagement procedures are designed for **specific intended users or a specific purpose**, restricting the use or distribution of the assurance report alerts readers and helps prevent misuse by unintended parties."
+          "When criteria or procedures are tailored to specific users or a special purpose, restricting use/distribution prevents unrelated outsiders from misapplying the conclusion."
         ],
-        "layman": "If the report was tailor-made for a specific group or purpose, add a warning/restriction so outsiders don't misuse it.",
+        "layman": "A report built solely for a lender's special loan covenant should carry a 'for this bank only' label so investors don't mistake it for a general audit.",
         "steps": [
-          "Link restricted use/distribution to specific intended users or a specific purpose (B)."
+          "Link restriction to special-purpose or specific-user engagements.",
+          "Select B."
         ],
         "traps": [
-          "None—direct PFAE rule."
+          "Thinking multi-year audits or external evidence require restricted reports."
         ],
         "tips": [
-          "Special purpose / specific users → consider restricting report use/distribution."
+          "Special purpose / tailored criteria → consider restricting use."
         ],
         "why": {
-          "A": "Multi-period coverage alone does not require restriction.",
-          "C": "Criteria disagreement is an engagement acceptance/scope issue.",
-          "D": "External evidence is standard and does not require report restriction."
+          "A": "Multi-period comparative audits are normally general-use reports.",
+          "C": "Disagreement over suitable criteria affects acceptance or opinion—not routine distribution restriction.",
+          "D": "Using external evidence is standard practice and does not restrict the report."
         }
       }
     },
     {
-      "id": "at-fas02-q16",
-      "topic": "Contrasting reasonable vs. limited assurance",
-      "q": "Which statement accurately contrasts a \"reasonable assurance\" engagement with a \"limited assurance\" engagement regarding evidence and conclusion?",
+      "id": "assurance02-q16",
+      "topic": "Reasonable vs. Limited Assurance",
+      "q": "Which statement accurately contrasts reasonable and limited assurance regarding evidence and conclusion?",
       "choices": {
-        "A": "Reasonable assurance requires gathering sufficient appropriate evidence to reduce engagement risk to an acceptably low level for a positive conclusion, whereas limited assurance reduces risk to a level that is acceptable in the circumstances for a negatively worded conclusion (or stated conclusion based on limited procedures).",
-        "B": "Limited assurance requires no evidence, whereas reasonable assurance requires examining 100% of transactions.",
-        "C": "Reasonable assurance allows unverified management assertions, whereas limited assurance guarantees complete accuracy.",
-        "D": "Limited assurance has no three-party relationship, whereas reasonable assurance always has one."
+        "A": "Reasonable assurance gathers evidence to lower engagement risk to an acceptably low level for a positive conclusion; limited assurance lowers risk to an acceptable level in the circumstances for a negative conclusion.",
+        "B": "Limited assurance needs no evidence; reasonable assurance tests 100% of items.",
+        "C": "Reasonable assurance accepts unverified assertions; limited assurance guarantees complete accuracy.",
+        "D": "Limited assurance lacks a three-party relationship; reasonable assurance always has one."
       },
       "answer": "A",
       "solution": {
         "rationale": [
-          "Both are assurance engagements requiring sufficient appropriate evidence and a three-party relationship. **Reasonable assurance** reduces engagement risk to an **acceptably low level** (supporting a positive conclusion), while **limited assurance** reduces risk to a level **acceptable in the circumstances** (supporting a negative conclusion)."
+          "Both types require sufficient appropriate evidence and all five PFAE elements.",
+          "They differ in evidence depth (risk reduction level) and wording of the conclusion (positive vs. negative)."
         ],
-        "layman": "Both need evidence and 3 parties. Reasonable = more work, lower risk, positive conclusion. Limited = less work, higher residual risk, negative conclusion.",
+        "layman": "Reasonable assurance is a deep-dive check supporting a direct 'looks good' opinion; limited assurance is a lighter check supporting a 'nothing raised red flags' conclusion.",
         "steps": [
-          "Eliminate absurd claims in B, C, and D.",
-          "Confirm A accurately states risk reduction and conclusion form for both."
+          "Confirm both require evidence and all 5 elements.",
+          "Match reasonable = acceptably low risk + positive; limited = acceptable risk in circumstances + negative.",
+          "Select A."
         ],
         "traps": [
-          "Assuming limited assurance needs no evidence (B)."
+          "Assuming limited assurance requires zero evidence."
         ],
         "tips": [
-          "Reasonable = acceptably low risk + positive. Limited = acceptable in circumstances + negative."
+          "Risk threshold & wording differ; the 5 core elements do not."
         ],
         "why": {
-          "B": "Limited assurance still requires sufficient appropriate evidence; reasonable rarely examines 100%.",
-          "C": "Neither guarantees complete accuracy.",
-          "D": "Both require a three-party relationship."
+          "B": "Limited assurance still requires sufficient appropriate evidence; audits rarely test 100%.",
+          "C": "Reverses reality and falsely claims a guarantee.",
+          "D": "Both are assurance engagements sharing the exact same three-party structure."
         }
       }
     },
     {
-      "id": "at-fas02-q17",
-      "topic": "Auditing vs. attestation vs. assurance",
+      "id": "assurance02-q17",
+      "topic": "Auditing vs. Attestation vs. Assurance",
       "q": "The single feature that most clearly distinguishes auditing, attestation, and assurance is:",
       "choices": {
         "A": "Type of service.",
@@ -532,126 +554,132 @@
       "answer": "B",
       "solution": {
         "rationale": [
-          "Assurance, attestation, and auditing form a nested hierarchy distinguished by **scope of services**: Assurance (broadest) → Attestation (intermediate subset) → Auditing of historical FS (narrowest subset)."
+          "The three sit in nested circles by *scope*: Assurance is broadest (any service enhancing information quality), Attestation is narrower (written assertion evaluated in a written report), and Auditing is narrowest (primarily historical financial statements)."
         ],
-        "layman": "Think of nesting dolls by **scope**: Assurance is the biggest, Attestation fits inside it, and Auditing fits inside Attestation.",
+        "layman": "Picture three Russian nesting dolls: Assurance is the biggest doll, Attestation fits inside it, and Financial Statement Audit is the smallest doll inside both.",
         "steps": [
-          "Assurance (broadest) ⊃ Attestation (intermediate) ⊃ Auditing (narrowest)."
+          "Visualize Assurance ⊃ Attestation ⊃ Auditing.",
+          "Link that hierarchy to Scope of services (Option B)."
         ],
         "traps": [
-          "Picking \"Type of service\" (A)."
+          "Picking 'type of service' or 'approach'—all three share evidence-based evaluation."
         ],
         "tips": [
-          "Distinguished by **scope of services**."
+          "Assurance (broadest) → Attestation (middle) → Audit (narrowest) = differs by SCOPE."
         ],
         "why": {
-          "A": "All three are independent professional services enhancing information reliability.",
-          "C": "All three require CPA-level training and judgment.",
-          "D": "All three follow a similar evidence-gathering approach."
+          "A": "All three are independent professional services boosting credibility.",
+          "C": "All three call for CPA-level technical competence and judgment.",
+          "D": "All three objectively evaluate evidence against criteria."
         }
       }
     },
     {
-      "id": "at-fas02-q18",
-      "topic": "Review engagement characteristics",
+      "id": "assurance02-q18",
+      "topic": "Review Engagements",
       "q": "Which statement best describes how a review engagement relates to assurance engagements?",
       "choices": {
-        "A": "A review engagement is a non-assurance engagement that provides no conclusion on misstatements.",
-        "B": "A review engagement is a limited assurance engagement in which the practitioner performs primarily inquiry and analytical procedures to express a negative-form conclusion.",
-        "C": "A review engagement is a reasonable assurance engagement that provides a positive-form opinion on subject matter information.",
-        "D": "A review engagement is an agreed-upon procedures engagement where no level of assurance is provided."
+        "A": "A non-assurance engagement with no conclusion.",
+        "B": "A limited assurance engagement relying mainly on inquiry and analytical procedures to express a negative-form conclusion.",
+        "C": "A reasonable assurance engagement with a positive opinion.",
+        "D": "An agreed-upon procedures engagement giving zero assurance."
       },
       "answer": "B",
       "solution": {
         "rationale": [
-          "A **review engagement** is a **limited assurance** engagement. It relies primarily on **inquiry and analytical procedures** and expresses a **negative-form conclusion** (nothing has come to the practitioner's attention causing belief that the financial statements are materially misstated)."
+          "Reviews (governed by PSRE 2400 Revised / 2410) sit inside assurance engagements at the *limited assurance* tier.",
+          "Practitioners rely chiefly on inquiry and analytical procedures and issue a negatively worded conclusion."
         ],
-        "layman": "Review = limited assurance + mostly inquiry & analytical procedures + negative conclusion.",
+        "layman": "A review is a checkup based mostly on asking sharp questions and spotting weird trends—enough to say 'nothing looks wrong,' not enough for a full audit opinion.",
         "steps": [
-          "Match Review → Limited assurance + Inquiry & analytical + Negative conclusion (B)."
+          "Pair Review → Limited assurance + Inquiry & Analytics + Negative conclusion.",
+          "Select B."
         ],
         "traps": [
-          "Confusing a review with non-assurance engagements (A, D)."
+          "Mistaking a review for non-assurance (like a compilation) or for a full audit."
         ],
         "tips": [
-          "Review = Inquiry + Analytical Procedures → Negative conclusion."
+          "Review = Limited + Inquiry/Analytics + Negative conclusion."
         ],
         "why": {
-          "A": "A review *is* an assurance engagement.",
-          "C": "Describes an audit (reasonable assurance), not a review.",
-          "D": "AUP is non-assurance; review provides limited assurance."
+          "A": "Reviews *are* assurance engagements.",
+          "C": "Describes an audit, not a review.",
+          "D": "Describes AUP (non-assurance), not a review."
         }
       }
     },
     {
-      "id": "at-fas02-q19",
-      "topic": "Agreed-upon procedures report restriction",
-      "q": "Which of the following is true of the report based on agreed-upon procedures?",
+      "id": "assurance02-q19",
+      "topic": "Agreed-Upon Procedures Report",
+      "q": "Which of the following is true of a report based on agreed-upon procedures (AUP)?",
       "choices": {
         "A": "The report is restricted to those parties who have agreed to the procedures to be performed.",
-        "B": "The CPA provides the recipients of the report limited assurance as to the reasonableness of the assertion(s) presented in the financial information.",
-        "C": "The report states that the auditor has not recognized any basis that requires revision of financial statements.",
-        "D": "The report should state that the procedures performed are limited to analytical procedures only."
+        "B": "The CPA gives limited assurance on assertions in the financial information.",
+        "C": "The report states the auditor saw no basis requiring revision of the statements.",
+        "D": "The report must state procedures were limited to analytical procedures only."
       },
       "answer": "A",
       "solution": {
         "rationale": [
-          "In an agreed-upon procedures (AUP) engagement, the report of factual findings is **restricted** to those parties who have agreed to the procedures to be performed, because others unaware of the reasons for the procedures may misinterpret the results."
+          "Under the traditional rule (original PSRS 4400) tested by this question, AUP reports had to be restricted strictly to parties who agreed on the procedures so outsiders wouldn't misread them.",
+          "As of January 2027, under PSRS 4400 (Revised) (effective for engagements beginning on or after January 1, 2022), a restriction-of-use paragraph is no longer universally mandatory for every AUP report. Instead, the report must state the engagement's *purpose* and that it may not be suitable for another purpose; explicit restrictions on use/distribution are added at the practitioner's judgment or when required by law, regulation, or engagement terms."
         ],
-        "layman": "Only the parties who agreed on the AUP procedures get the report—no outsiders, no assurance.",
+        "layman": "Old rule: every AUP report had a 'members only' stamp. Updated rule (PSRS 4400 Revised): explain the report's purpose clearly, and add a 'members only' stamp when needed or required.",
         "steps": [
-          "Eliminate assurance statements (B, C) and false scope limit (D)."
+          "Eliminate B (no assurance), C (negative conclusion = review), D (AUP can use any agreed procedures).",
+          "Keep classic key A while remembering the PSRS 4400 (Revised) flexibility."
         ],
         "traps": [
-          "Thinking AUP provides limited assurance (B)."
+          "Forgetting that PSRS 4400 (Revised) replaced the blanket mandatory restriction rule."
         ],
         "tips": [
-          "AUP report = factual findings + restricted to agreeing parties."
+          "AUP = factual findings only, NO assurance, NO opinion/conclusion."
         ],
         "why": {
-          "B": "AUP provides NO assurance.",
-          "C": "Describes negative assurance (review), not AUP.",
-          "D": "Procedures depend on what the parties agree to perform."
+          "B": "AUP is non-assurance—zero assurance is provided.",
+          "C": "Describes a review engagement's negative conclusion, not AUP.",
+          "D": "AUP procedures can include inspection, recalculation, confirmation—whatever the parties agree upon."
         }
       }
     },
     {
-      "id": "at-fas02-q20",
-      "topic": "Compilation engagement – incomplete information",
-      "q": "Riel, CPA, is performing a compilation service for Pokemon Corporation. In the course of performing compilation procedures, Riel became aware that some of the information provided by Pokemon's management are incomplete. Client management refuses to comply with Riel's requests for additional information. In this case, Riel should:",
+      "id": "assurance02-q20",
+      "topic": "Compilation Engagements",
+      "q": "While compiling financial statements, a CPA learns management's data is incomplete, and management refuses to supply the missing info. The CPA should:",
       "choices": {
-        "A": "Issue a qualified opinion on the financial statements compiled.",
-        "B": "Issue an adverse opinion on the financial statements compiled.",
-        "C": "Issue a disclaimer of opinion on the financial statements compiled.",
+        "A": "Issue a qualified opinion on the compiled statements.",
+        "B": "Issue an adverse opinion on the compiled statements.",
+        "C": "Issue a disclaimer of opinion on the compiled statements.",
         "D": "Withdraw from the engagement."
       },
       "answer": "D",
       "solution": {
         "rationale": [
-          "Compilation engagements are non-assurance engagements and **do not express any opinion** (so qualified, adverse, and disclaimer opinions do not apply). If management refuses to supply necessary additional/corrected information, the practitioner should **withdraw from the engagement**."
+          "Compilations (PSRS 4410 Revised) do not express an audit opinion—so qualified, adverse, and disclaimer opinions never apply.",
+          "If management refuses to provide needed complete information, the practitioner cannot finish the engagement and must withdraw (communicating the reasons)."
         ],
-        "layman": "You never issue an audit opinion (qualified/adverse/disclaimer) on a compilation—if the client won't give you the info, walk away (**withdraw**).",
+        "layman": "If a chef refuses to give you half the ingredients and demands you serve the dish anyway, you walk out—you don't slap a restaurant review grade on it.",
         "steps": [
-          "Eliminate all opinion types (A, B, C) because compilation ≠ audit.",
-          "Select Withdraw from the engagement (D)."
+          "Spot 'compilation' → immediately rule out all audit opinions (A, B, C).",
+          "Select D (Withdraw)."
         ],
         "traps": [
-          "Picking \"disclaimer of opinion\" (C) out of habit from audit scope limitations."
+          "Picking 'disclaimer of opinion' out of habit from audit scope-limitation questions."
         ],
         "tips": [
-          "Compilation + client refuses to cooperate = **Withdraw** (no opinion ever)."
+          "Compilation = NO opinion ever (no qualified, adverse, or disclaimer)."
         ],
         "why": {
-          "A": "No opinion is expressed in a compilation.",
-          "B": "No opinion is expressed in a compilation.",
-          "C": "No opinion is expressed in a compilation."
+          "A": "Qualified opinions apply only to assurance/audit engagements.",
+          "B": "Adverse opinions apply only to assurance/audit engagements.",
+          "C": "Disclaimers of opinion apply only to assurance/audit engagements."
         }
       }
     },
     {
-      "id": "at-fas02-q21",
-      "topic": "Types of assurance services",
-      "q": "Which of the following statements is/are incorrect?\nI. Financial statements audit are assurance services\nII. Review of historical financial statements are assurance services",
+      "id": "assurance02-q21",
+      "topic": "Types of Assurance Services",
+      "q": "Which of the following statements is/are incorrect?\nI. Financial statement audits are assurance services.\nII. Reviews of historical financial statements are assurance services.",
       "choices": {
         "A": "I only",
         "B": "II only",
@@ -661,153 +689,155 @@
       "answer": "D",
       "solution": {
         "rationale": [
-          "Both audits of financial statements (reasonable assurance) and reviews of historical financial statements (limited assurance) are assurance services. Therefore, **neither** statement is incorrect."
+          "Both statements are accurate: financial statement audits provide reasonable assurance, and reviews provide limited assurance."
         ],
-        "layman": "Both audits and reviews are assurance services—so zero statements are wrong (**neither**).",
+        "layman": "Both audits and reviews belong on the assurance team—neither statement is wrong.",
         "steps": [
-          "I: Correct (assurance).",
-          "II: Correct (assurance).",
-          "Question asks for *incorrect* → Neither I nor II (D)."
+          "Check I: true.",
+          "Check II: true.",
+          "Asked for *incorrect* → Neither I nor II (Option D)."
         ],
         "traps": [
-          "Misreading \"incorrect\" as \"correct\"."
+          "Misreading 'incorrect' as 'correct' and picking C."
         ],
         "tips": [
-          "Watch out for \"incorrect\" in Roman numeral questions."
+          "Circle negative words like 'incorrect' or 'except' before choosing."
         ],
         "why": {
-          "A": "Statement I is correct.",
-          "B": "Statement II is correct.",
-          "C": "Both statements are correct."
+          "A": "Statement I is true.",
+          "B": "Statement II is true.",
+          "C": "Both statements are true."
         }
       }
     },
     {
-      "id": "at-fas02-q22",
-      "topic": "Mission of IFAC",
-      "q": "Its mission is the worldwide development and enhancement of an accountancy profession with harmonized standards, able to provide services of consistently high quality in the public interest.",
+      "id": "assurance02-q22",
+      "topic": "Standard-Setting Bodies – IFAC",
+      "q": "Which body's mission is the worldwide development and enhancement of an accountancy profession with harmonized standards delivering consistently high-quality services in the public interest?",
       "choices": {
-        "A": "International Federation of Accountants",
-        "B": "Philippine Institute of Certified Public Accountants",
-        "C": "International Auditing and Assurance Standards Board",
-        "D": "Auditing and Assurance Standards Council"
+        "A": "International Federation of Accountants (IFAC)",
+        "B": "Philippine Institute of Certified Public Accountants (PICPA)",
+        "C": "International Auditing and Assurance Standards Board (IAASB)",
+        "D": "Auditing and Assurance Standards Council (AASC)"
       },
       "answer": "A",
       "solution": {
         "rationale": [
-          "This is the mission statement of the **International Federation of Accountants (IFAC)**, the global organization for the accountancy profession."
+          "IFAC is the global organization representing the accountancy profession worldwide, advancing harmonized standards and public-interest quality."
         ],
-        "layman": "\"Worldwide development and enhancement... in the public interest\" = **IFAC**.",
+        "layman": "IFAC is the global umbrella club for accounting bodies worldwide; PICPA is the Philippine member, while IAASB/AASC focus specifically on audit/assurance standards.",
         "steps": [
-          "Match \"worldwide... accountancy profession with harmonized standards\" to IFAC (A)."
+          "Match 'worldwide' + 'accountancy profession' + 'harmonized standards' → IFAC (Option A)."
         ],
         "traps": [
-          "Confusing IFAC (global parent body) with IAASB (its auditing standard-setting board)."
+          "Picking IAASB (which focuses on auditing/assurance standards, not the whole global profession)."
         ],
         "tips": [
-          "IFAC = global umbrella organization."
+          "IFAC = global profession; IAASB = global audit/assurance standards; AASC = PH audit/assurance standards."
         ],
         "why": {
-          "B": "Philippine national professional organization (PICPA).",
-          "C": "Sets international auditing/assurance standards under IFAC.",
-          "D": "Philippine auditing standard-setting body."
+          "B": "National professional body for the Philippines, not worldwide.",
+          "C": "Focuses specifically on setting international auditing and assurance standards.",
+          "D": "Philippine national auditing and assurance standard-setter."
         }
       }
     },
     {
-      "id": "at-fas02-q23",
-      "topic": "IAASB pronouncements vs. local laws",
-      "q": "Which is incorrect concerning IAASB pronouncements?",
+      "id": "assurance02-q23",
+      "topic": "IAASB Pronouncements & Local Law",
+      "q": "Which statement is INCORRECT concerning IAASB pronouncements?",
       "choices": {
-        "A": "Governs audit, assurance, and related engagements that are conducted in accordance with International Standards",
-        "B": "In case of conflict with local laws, may in some instances override the latter",
-        "C": "Do not override local laws and regulations",
-        "D": "By nature, requires exercise of judgment"
+        "A": "They govern audit, assurance, and related engagements done under International Standards.",
+        "B": "When they conflict with local laws, they may in some instances override local laws.",
+        "C": "They do not override local laws and regulations.",
+        "D": "By nature, they require exercising professional judgment."
       },
       "answer": "B",
       "solution": {
         "rationale": [
-          "International standards issued by the IAASB **do not override** local laws and regulations. In case of conflict, **local laws prevail**."
+          "International auditing/assurance standards never override local laws or regulations. If a conflict occurs, local law always governs."
         ],
-        "layman": "Local law always beats international standards—IAASB pronouncements **never** override local laws.",
+        "layman": "International standards are global best practices, not laws—they can never outrank a country's actual statutes.",
         "steps": [
-          "Spot the contradiction between B and C.",
-          "Select B as the incorrect statement."
+          "Spot opposing choices B and C.",
+          "Confirm local law always wins → B is incorrect."
         ],
         "traps": [
-          "None—direct rule."
+          "Missing the word 'INCORRECT' and picking C."
         ],
         "tips": [
-          "Local laws & regulations > IAASB/international standards."
+          "Local laws ALWAYS trump international standards."
         ],
         "why": {
-          "A": "Correct statement.",
-          "C": "Correct statement.",
-          "D": "Correct statement."
+          "A": "Accurate scope of IAASB standards.",
+          "C": "Accurate rule—local laws prevail.",
+          "D": "Accurate; standards require professional judgment."
         }
       }
     },
     {
-      "id": "at-fas02-q24",
-      "topic": "AASC and BOA approval",
-      "q": "Which of the following is expected of AASC to do?",
+      "id": "assurance02-q24",
+      "topic": "Role of AASC & BOA",
+      "q": "Which of the following is expected of the Auditing and Assurance Standards Council (AASC)?",
       "choices": {
-        "A": "AASC should normally expose a proposed interpretation of statements.",
-        "B": "AASC should normally expose its opinion on specific queries from a practicing CPA.",
-        "C": "When it is deemed necessary to expose for comment on proposed interpretations of statements, the exposure period is understandably shorter than that of the regular drafts of standards.",
-        "D": "To make the statements on Philippine Standards on Auditing operative, the final statement shall be submitted to the Board of Accountancy for approval."
+        "A": "Normally expose proposed interpretations of statements.",
+        "B": "Normally expose its opinions on specific queries from practicing CPAs.",
+        "C": "When exposing interpretations, use a shorter period than regular draft standards.",
+        "D": "To make Philippine Standards on Auditing operative, submit the final statement to the Board of Accountancy (BOA) for approval."
       },
       "answer": "D",
       "solution": {
         "rationale": [
-          "The Auditing and Assurance Standards Council (AASC) submits final statements on Philippine Standards on Auditing (PSAs) to the **Board of Accountancy (BOA)** for approval (and PRC approval as required) to make them operative."
+          "Under Republic Act No. 9298 (Philippine Accountancy Act of 2004), the AASC drafts and recommends auditing standards, but final approval and promulgation rest with the Professional Regulatory Board of Accountancy (BOA) (and PRC) to make them legally operative."
         ],
-        "layman": "AASC drafts the PSAs, and the **Board of Accountancy (BOA)** approves them so they become official.",
+        "layman": "AASC writes the playbook; BOA signs off to make it official Philippine law/regulation.",
         "steps": [
-          "Match AASC standard-setting process to final submission to BOA for approval (D)."
+          "Identify the legal approval chain: AASC drafts → BOA approves.",
+          "Select D."
         ],
         "traps": [
-          "Confusing exposure drafts of interpretations/queries with official standard approval."
+          "Thinking AASC pronouncements take legal effect automatically without BOA approval."
         ],
         "tips": [
-          "AASC drafts → **BOA approves**."
+          "AASC = drafts/recommends; BOA = approves/promulgates."
         ],
         "why": {
-          "A": "Interpretations are not always normally exposed in the same manner as standards.",
-          "B": "AASC does not expose opinions on individual practitioner queries.",
-          "C": "Not the primary required step described in the source key."
+          "A": "Not the core approval requirement described in standard AASC operating rules.",
+          "B": "AASC does not issue public exposure drafts for individual practitioner queries.",
+          "C": "Not a standard rule describing AASC's required operative step."
         }
       }
     },
     {
-      "id": "at-fas02-q25",
-      "topic": "International non-assurance-engagement standards",
+      "id": "assurance02-q25",
+      "topic": "Non-Assurance Engagement Standards",
       "q": "Which of the following is an international non-assurance-engagement standard?",
       "choices": {
-        "A": "Philippine Standards on Auditing",
-        "B": "International Standards on Quality Management",
-        "C": "Philippine Standards on Quality Management",
-        "D": "International Standards on Related Services"
+        "A": "Philippine Standards on Auditing (PSAs)",
+        "B": "International Standards on Quality Management (ISQMs)",
+        "C": "Philippine Standards on Quality Management (PSQMs)",
+        "D": "International Standards on Related Services (ISRSs)"
       },
       "answer": "D",
       "solution": {
         "rationale": [
-          "**International Standards on Related Services (ISRS)** govern **non-assurance** engagements such as agreed-upon procedures (AUP) and compilation engagements."
+          "ISRSs (local equivalent: PSRSs) govern non-assurance related services such as agreed-upon procedures (4400 Revised) and compilations (4410 Revised).",
+          "Note on terminology: the related practice statements for ISRSs/PSRSs are IRSPs/PRSPs (not 'IREPSs,' which belong to review engagements). ISQMs/PSQMs are overarching firm-level quality management standards applying across all engagements."
         ],
-        "layman": "ISRS = **related services** (AUP, compilations) = **non-assurance**.",
+        "layman": "Audit = ISA, Review = ISRE, Other Assurance = ISAE/ISSA, Non-Assurance Related Services = ISRS.",
         "steps": [
-          "Identify which standard is *international* AND *non-assurance*: International Standards on Related Services (D)."
+          "Match 'non-assurance' + 'international' → ISRSs (Option D)."
         ],
         "traps": [
-          "Picking Quality Management standards (B or C), which apply across all firm engagements."
+          "Picking ISQMs (quality management standards, not non-assurance engagement standards)."
         ],
         "tips": [
-          "ISRS/PSRS = Related Services (Non-Assurance)."
+          "Related Services = Non-Assurance (ISRS / PSRS)."
         ],
         "why": {
-          "A": "Philippine (not international) and governs audits (assurance).",
-          "B": "Applies to quality management across all services, not a specific non-assurance engagement standard.",
-          "C": "Philippine (not international) quality management standard."
+          "A": "Philippine (not international) assurance standard for historical FS audits.",
+          "B": "Quality management standard covering firm-wide quality systems across engagements.",
+          "C": "Philippine quality management standard, not a non-assurance engagement standard."
         }
       }
     }

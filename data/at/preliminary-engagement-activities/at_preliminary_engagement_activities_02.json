@@ -1,0 +1,382 @@
+{
+  "title": "AT PRELIMINARY ENGAGEMENT ACTIVITIES 02 – Engagement Letters & Understanding the Client",
+  "source": "REO CPA Review",
+  "questions": [
+    {
+      "id": "pea02-q01",
+      "topic": "Preliminary Engagement Activities – Engagement Letter Contents",
+      "q": "Arrangements concerning with which of the following are least likely to be included in the engagement letter?",
+      "choices": {
+        "A": "Fees and billing",
+        "B": "A previous auditor",
+        "C": "CPA investment in client securities",
+        "D": "Other services to be provided in addition to audit"
+      },
+      "answer": "C",
+      "solution": {
+        "rationale": [
+          "Under PSA 210 (Agreeing the Terms of Audit Engagements), an engagement letter documents the agreed commercial and professional terms between the auditor and the client, including fee basis, billing schedules, predecessor-auditor transition arrangements, and any separate non-audit services.",
+          "Whether the CPA invests in client securities is an ethical independence restriction governed by the Code of Ethics for Professional Accountants in the Philippines (a direct financial interest generally creates a self-interest threat that prohibits the engagement). It is never a negotiable contract term placed inside an engagement letter."
+        ],
+        "layman": "Think of the engagement letter as the service contract: you write down pricing, deliverables, and transition steps—not a clause asking the client if it is okay for you to buy their stock.",
+        "steps": [
+          "Identify which items belong in a PSA 210 engagement letter (scope, responsibilities, fees, reporting, predecessor coordination, other agreed services).",
+          "Flag 'CPA investment in client securities' as an independence matter outside client negotiation.",
+          "Select C."
+        ],
+        "traps": [
+          "Do not confuse 'other services' (allowed to reference if agreed and compliant with ethics) with independence prohibitions."
+        ],
+        "tips": [
+          "Rule of thumb: Ethical compliance and independence determinations are the auditor's own responsibility, not items negotiated with management in the engagement letter."
+        ],
+        "why": {
+          "A": "Fees, computation basis, and billing arrangements are standard, commonly included items in an engagement letter.",
+          "B": "Arrangements involving a predecessor auditor (such as access to prior working papers on initial audits) may properly be included.",
+          "D": "Describing additional agreed services alongside the audit helps clarify scope and deliverables."
+        },
+        "statement": {},
+        "calc": []
+      }
+    },
+    {
+      "id": "pea02-q02",
+      "topic": "Preliminary Engagement Activities – Management Responsibilities",
+      "q": "An auditor's engagement letter most likely would include:",
+      "choices": {
+        "A": "Management's acknowledgment of its responsibility for maintaining effective internal control",
+        "B": "The auditor's preliminary assessment of the risk factors relating to misstatements arising from fraudulent financial reporting",
+        "C": "A reminder that management is responsible for illegal acts committed by employees",
+        "D": "A request for permission to contact the client's lawyer for assistance in identifying litigation, claims, and assessments"
+      },
+      "answer": "A",
+      "solution": {
+        "rationale": [
+          "Under PSA 210, one of the core preconditions for accepting an audit is management's written acknowledgment of its responsibility for designing, implementing, and maintaining internal control necessary to prepare financial statements free from material misstatement due to fraud or error.",
+          "That acknowledgment is explicitly included in the engagement letter so both parties share the same understanding before fieldwork begins."
+        ],
+        "layman": "Before inspecting a building, the inspector makes the owner sign a note saying 'keeping this building structurally sound is my job, not the inspector's.' That is the internal control acknowledgment in the engagement letter.",
+        "steps": [
+          "Recall the mandatory PSA 210 engagement letter elements: objective/scope, auditor responsibilities, management responsibilities (FS prep, internal control, unrestricted access), reporting framework, and expected report form.",
+          "Match Choice A directly to the internal control precondition.",
+          "Confirm B, C, and D belong to later audit phases or other communications."
+        ],
+        "traps": [
+          "Choice D sounds plausible because auditors do send legal inquiry letters, but those are executed during substantive testing/fieldwork under PSA 501, not inside the initial engagement letter."
+        ],
+        "tips": [
+          "Look for the three management pillars under PSA 210: (1) Fair FS prep, (2) Internal control, (3) Unrestricted access to records and people."
+        ],
+        "why": {
+          "B": "Preliminary fraud risk assessment is an internal planning activity by the auditor under PSA 240 (Revised) and PSA 315, not a standard term in the engagement letter.",
+          "C": "The letter emphasizes management's responsibility for internal controls and compliance generally rather than issuing a blanket reminder about all employee illegal acts.",
+          "D": "Permission to contact external legal counsel is obtained later through a specific letter of audit inquiry during evidence gathering (PSA 501), not typically as a core engagement letter clause."
+        },
+        "statement": {},
+        "calc": []
+      }
+    },
+    {
+      "id": "pea02-q03",
+      "topic": "Preliminary Engagement Activities – Scope vs. Specific Procedures",
+      "q": "An audit engagement letter least likely include:",
+      "choices": {
+        "A": "A reference to the inherent limitations of an audit that there is an unavoidable risk that some material misstatements may remain undiscovered",
+        "B": "Description of any letters or reports that the auditor expects to submit to the client",
+        "C": "Identification of specific audit procedures that the auditor needs to undertake",
+        "D": "Basis on which fees are computed and any billing arrangements"
+      },
+      "answer": "C",
+      "solution": {
+        "rationale": [
+          "Under PSA 210, the engagement letter outlines the overall scope and objective of the audit and may mention general aspects of the process, but it does not list specific detailed audit procedures.",
+          "Detailed audit procedures belong in the auditor's internal audit plan/program (PSA 300) and should stay flexible so the auditor can adapt to risks discovered during fieldwork—and remain unpredictable where needed for fraud detection."
+        ],
+        "layman": "A mechanic's work order says 'full engine diagnostic and tune-up,' not an itemized script of which wrench to pick up at 10:14 AM.",
+        "steps": [
+          "Check each choice against standard PSA 210 illustrative engagement letter clauses.",
+          "Notice A (inherent limitations), B (expected reports/letters), and D (fee basis) are all routine items.",
+          "Select C because specific audit procedures are kept in the audit plan, not disclosed in the engagement letter."
+        ],
+        "traps": [
+          "Do not confuse 'overview of scope' with 'specific audit procedures.'"
+        ],
+        "tips": [
+          "Specific audit procedures = Audit Program / Plan (PSA 300). General scope = Engagement Letter (PSA 210)."
+        ],
+        "why": {
+          "A": "Standard engagement letters explain inherent audit limitations (testing, internal control limits, persuasive evidence) so clients do not expect absolute assurance.",
+          "B": "Form and content of expected reports or other communications to management/TCWG are core engagement letter items.",
+          "D": "Fee structure and billing schedule are routine commercial terms included in the letter."
+        },
+        "statement": {},
+        "calc": []
+      }
+    },
+    {
+      "id": "pea02-q04",
+      "topic": "Preliminary Engagement Activities – Form of Agreement & Statutory Audits",
+      "q": "Which of the following statements is/are correct?",
+      "choices": {
+        "A": "Only statement 1 is correct",
+        "B": "Only statement 2 is correct",
+        "C": "Both statements are correct",
+        "D": "Both statements are incorrect"
+      },
+      "answer": "C",
+      "solution": {
+        "rationale": [
+          "Under PSA 210, the agreed terms of an audit engagement must be documented in an audit engagement letter or another suitable form of written agreement.",
+          "Even where law or regulation prescribes the objective, scope, and responsibilities of the audit in sufficient detail, issuing an engagement letter can still be helpful and informative to remind the client of each party's duties."
+        ],
+        "layman": "Even if the law already says what an audit covers, sending a short written memo keeps everyone on the same page and prevents awkward misunderstandings later.",
+        "steps": [
+          "Evaluate Statement 1: Must terms be agreed in an engagement letter or suitable written contract? Yes (True).",
+          "Evaluate Statement 2: Can an engagement letter still be informative when law sets audit scope? Yes (True).",
+          "Select C (Both statements are correct)."
+        ],
+        "traps": [
+          "Students sometimes assume that when a statute mandates the audit scope, an engagement letter is forbidden. In reality, it is simply optional to repeat the statutory wording, and it remains informative."
+        ],
+        "tips": [
+          "Under PSA 210, the key is documenting written agreement—an engagement letter is the classic form, though another suitable written contract also works."
+        ],
+        "why": {
+          "A": "Incorrect because Statement 2 is also true under PSA 210.",
+          "B": "Incorrect because Statement 1 accurately states the requirement to agree on terms in writing.",
+          "D": "Incorrect because both statements align with PSA 210."
+        },
+        "statement": {
+          "S1": "The auditor and the client should agree on the terms of the engagement. Such an agreement may be in the form of audit engagement letter or other suitable form of contract.",
+          "S2": "Even in those countries where the scope of the audit is established by law, an engagement letter may be informative for the client."
+        },
+        "calc": []
+      }
+    },
+    {
+      "id": "pea02-q05",
+      "topic": "Preliminary Engagement Activities – Separate Engagement Letters for Components",
+      "q": "The group audit team, who is also the appointed component audit team, may consider the following factors on deciding whether to send a separate engagement letter to the component, except for:",
+      "choices": {
+        "A": "Legal requirements in relation to audit components",
+        "B": "Degree of ownership by component",
+        "C": "Whether a separate auditor's report is to be issued on the component",
+        "D": "Degree of independence of the component's management from the parent entity"
+      },
+      "answer": "B",
+      "solution": {
+        "rationale": [
+          "Under PSA 210, when the auditor of a parent entity also audits a component (subsidiary, branch, or division), the factors considered in deciding whether to send a separate engagement letter include: (1) who appoints the component auditor, (2) whether a separate auditor's report will be issued on the component, (3) legal requirements for audit appointments, (4) degree of ownership by the parent, and (5) degree of independence of component management from the parent.",
+          "Choice B twists the fourth factor to 'degree of ownership by component' instead of 'degree of ownership by parent.'"
+        ],
+        "layman": "What matters is how much the parent owns the subsidiary—not the other way around! A tiny branch 100% controlled by head office usually doesn't need its own separate contract, while a partly owned subsidiary with independent bosses might.",
+        "steps": [
+          "Recall the 5 PSA 210 component engagement letter factors (Who appoints, Separate report, Legal requirements, Ownership by parent, Management independence).",
+          "Spot the word swap in Choice B: 'by component' instead of 'by parent.'",
+          "Select B."
+        ],
+        "traps": [
+          "Classic one-word swap trap! Read 'by component' vs. 'by parent' slowly on the CPALE."
+        ],
+        "tips": [
+          "Memory hook: 'Who Separate Legal Parent Independent' (Who appoints, Separate report, Legal requirements, Ownership by Parent, Independence of component management)."
+        ],
+        "why": {
+          "A": "Legal requirements regarding audit appointments are an explicit PSA 210 factor.",
+          "C": "Whether a separate auditor's report is issued on the component directly affects the need for a separate letter.",
+          "D": "The degree of independence of the component's management from the parent is an explicit PSA 210 factor."
+        },
+        "statement": {},
+        "calc": []
+      }
+    },
+    {
+      "id": "pea02-q06",
+      "topic": "Preliminary Engagement Activities – Written Representations in Engagement Letter",
+      "q": "An auditor's engagement letter most likely would include a statement regarding:",
+      "choices": {
+        "A": "Management's responsibility to provide certain written representations to the auditor",
+        "B": "Conditions under which the auditor may modify the preliminary judgment about materiality",
+        "C": "Internal control activities that would reduce the auditor's assessment of risk",
+        "D": "Materiality matters that could modify the auditor's preliminary assessment of fraud risk"
+      },
+      "answer": "A",
+      "solution": {
+        "rationale": [
+          "Illustrative audit engagement letters under PSA 210 routinely include a statement confirming that management will provide written representations requested by the auditor in connection with the audit (cross-referenced to PSA 580).",
+          "The remaining choices deal with internal audit planning judgments, materiality revisions, and specific risk-assessment evaluations that do not belong in an engagement letter."
+        ],
+        "layman": "It is like telling a client upfront: 'At the end of the job, I will need you to sign a letter confirming you gave me complete and honest info.'",
+        "steps": [
+          "Separate engagement-letter terms (agreed responsibilities, written representations) from internal auditor judgments (materiality, risk assessment).",
+          "Match Choice A directly to the standard engagement letter representation clause.",
+          "Select A."
+        ],
+        "traps": [
+          "Any choice mentioning how the auditor will revise materiality or fraud-risk assessments is an internal planning matter (PSA 320 / PSA 315 / PSA 240), not a client agreement term."
+        ],
+        "tips": [
+          "Remember: Management's promise to provide written representations is confirmed early in the engagement letter (PSA 210) and fulfilled near completion (PSA 580)."
+        ],
+        "why": {
+          "B": "Preliminary materiality and conditions for revising it are internal audit planning judgments under PSA 320.",
+          "C": "Specific control activities that reduce assessed risk are identified during risk assessment and testing under PSA 315 and PSA 330.",
+          "D": "Fraud risk assessments and related materiality impacts are internal auditor evaluations under PSA 240 (Revised)."
+        },
+        "statement": {},
+        "calc": []
+      }
+    },
+    {
+      "id": "pea02-q07",
+      "topic": "Preliminary Engagement Activities – Auditor Independence",
+      "q": "In making arrangements for an audit, there should be a clear understanding between the auditor and the client as to the following except:",
+      "choices": {
+        "A": "The type of audit to be performed",
+        "B": "Assurance of auditor's independence",
+        "C": "Terms of settlement for audit services",
+        "D": "Official to whom audit report shall be addressed"
+      },
+      "answer": "B",
+      "solution": {
+        "rationale": [
+          "Whether the auditor is independent is an ethical and regulatory determination made unilaterally by the auditor and the firm under the Code of Ethics and PSQM 1—not a matter negotiated or contractually assured with the client during engagement arrangements.",
+          "By contrast, the type/scope of engagement, fee/settlement terms, and the addressee of the report are all legitimate matters on which both parties should have a clear understanding."
+        ],
+        "layman": "A referee does not sit down with a team before the game to negotiate how impartial they will be. Either the referee is independent and can work the game, or they cannot.",
+        "steps": [
+          "Test each choice: Is this a proper bilateral agreement item between auditor and client?",
+          "A (type of audit), C (fee settlement), and D (report addressee) are all bilateral scope/logistics items.",
+          "B (independence) is strictly the auditor's own ethical obligation, so select B."
+        ],
+        "traps": [
+          "For listed entities/PIEs, auditors do communicate independence compliance to those charged with governance (PSA 260 / Code of Ethics), which is different from negotiating 'assurance of independence' as an engagement arrangement."
+        ],
+        "tips": [
+          "Watch out for independence choices in 'EXCEPT' engagement-letter questions—they are very common right answers."
+        ],
+        "why": {
+          "A": "Agreeing on the type and scope of the audit is central to avoiding expectation gaps.",
+          "C": "Fee basis and billing/settlement terms are standard terms agreed before fieldwork.",
+          "D": "Confirming the intended addressee of the auditor's report (e.g., Shareholders or Board of Directors) clarifies reporting expectations."
+        },
+        "statement": {},
+        "calc": []
+      }
+    },
+    {
+      "id": "pea02-q08",
+      "topic": "Preliminary Engagement Activities – Recurring Audits",
+      "q": "Which of the following statements is/are correct?",
+      "choices": {
+        "A": "Only statement 1 is correct",
+        "B": "Only statement 2 is correct",
+        "C": "Both statements are correct",
+        "D": "Both statements are incorrect"
+      },
+      "answer": "A",
+      "solution": {
+        "rationale": [
+          "Under PSA 210, for recurring audits, the auditor must assess whether circumstances require revising the terms of engagement and whether the entity needs to be reminded of existing terms.",
+          "However, the auditor is NOT required to send a brand-new engagement letter every year to an established client unless trigger factors indicate a need to revise or remind."
+        ],
+        "layman": "Think of a gym membership that auto-renews: the gym only asks you to sign a new contract if rates change, rules change, or you forget what you signed up for.",
+        "steps": [
+          "Evaluate Statement 1: On recurring audits, consider whether terms need revision or a reminder. True (matches PSA 210).",
+          "Evaluate Statement 2: Must send a new letter every year to an established client. False (not mandatory every period).",
+          "Select A (Only statement 1 is correct)."
+        ],
+        "traps": [
+          "Absolute wording like 'each year' is a classic indicator that a recurring-audit rule may be overstated."
+        ],
+        "tips": [
+          "PSA 210 requires annual *assessment* of whether a new letter or reminder is needed—not necessarily an annual *new letter*."
+        ],
+        "why": {
+          "B": "Incorrect because Statement 1 is true and Statement 2 overstates the requirement.",
+          "C": "Incorrect because Statement 2 is false; a new letter is not required every year.",
+          "D": "Incorrect because Statement 1 accurately states the recurring-audit requirement."
+        },
+        "statement": {
+          "S1": "On recurring audits, the auditor should consider whether circumstances require the terms of the engagement to be revised and whether there is a need to remind the client of the existing terms of engagement.",
+          "S2": "The auditor should send a new engagement letter each year to an established client."
+        },
+        "calc": []
+      }
+    },
+    {
+      "id": "pea02-q09",
+      "topic": "Preliminary Engagement Activities – Triggers for New Engagement Letter",
+      "q": "On recurring audit engagements, the auditor may decide not to send a new engagement letter each period. In which of the following situations will there be no need to send a new letter?",
+      "choices": {
+        "A": "Revisions or special terms of the engagement",
+        "B": "Significant change in nature or size of the client's business",
+        "C": "Indications of misunderstanding of the objective and scope of the audit",
+        "D": "Recent change of middle management and rank and file organizational structure"
+      },
+      "answer": "D",
+      "solution": {
+        "rationale": [
+          "Under PSA 210, factors that typically trigger a revised engagement letter or reminder include: indications of misunderstanding the objective/scope, revised or special terms, a recent change of *senior* management, significant change in ownership, significant change in nature or size of the business, or changes in legal, regulatory, financial reporting, or other reporting requirements.",
+          "A routine turnover in middle management or rank-and-file staff does not normally require re-issuing the engagement letter, because those individuals are not responsible for agreeing to the audit terms."
+        ],
+        "layman": "If the CEO or owners change, the new leaders need to sign off on the contract. If a few supervisors or clerks rotate, the existing contract still stands.",
+        "steps": [
+          "Check each choice against the PSA 210 recurring-audit trigger list.",
+          "Identify A, B, and C as explicit triggers for revising or reminding the client.",
+          "Notice D specifies 'middle management and rank and file' rather than 'senior management' or 'ownership,' so select D."
+        ],
+        "traps": [
+          "Skimming too fast and seeing 'change of management' in Choice D without noticing the qualifier 'middle management and rank and file.'"
+        ],
+        "tips": [
+          "Memory hook for recurring-audit triggers: only **Senior** management, **Ownership**, **Scope/Terms**, **Size/Nature**, **Law/Framework**, or **Misunderstanding** justify a new letter."
+        ],
+        "why": {
+          "A": "Any revised or special engagement terms explicitly justify issuing a new or amended letter.",
+          "B": "A significant change in the nature or size of the client's business alters audit scope and risk, justifying a new letter.",
+          "C": "Any indication that the client misunderstands the audit objective or scope requires clarifying or re-sending the terms."
+        },
+        "statement": {},
+        "calc": []
+      }
+    },
+    {
+      "id": "pea02-q10",
+      "topic": "Preliminary Engagement Activities – Obtaining Understanding of New Client",
+      "q": "An understanding of a client's business and industry and knowledge about operations are essential for performing an adequate audit. For a new client, most of this information is obtained:",
+      "choices": {
+        "A": "From the predecessor auditor",
+        "B": "From the securities and exchange commission",
+        "C": "From the permanent file",
+        "D": "At the client's premises"
+      },
+      "answer": "D",
+      "solution": {
+        "rationale": [
+          "When accepting a new client, the auditor gathers most of the detailed understanding of operations, business model, facilities, and industry practices directly at the client's premises—through inquiries of management, walkthroughs, observation, and inspection of internal records.",
+          "Management and the client's own operations serve as the primary source of information; external filings and predecessor inquiries supplement but do not replace on-site understanding."
+        ],
+        "layman": "To really understand how a restaurant or factory runs, you visit the kitchen or factory floor and talk to the people running it—reading old tax filings from afar only tells part of the story.",
+        "steps": [
+          "Recall the key distinction: for a *new* client, the auditor does not yet have a permanent file of its own.",
+          "Compare external/secondary sources (predecessor auditor, SEC) with the primary source (client's own management and operations on-site).",
+          "Select D (At the client's premises)."
+        ],
+        "traps": [
+          "Choice C ('permanent file') is a trap because a new client has no existing permanent file with the incoming auditor."
+        ],
+        "tips": [
+          "Always prioritize primary, direct evidence (client management, plant tour, on-site observation) when learning a new client's business under PSA 315."
+        ],
+        "why": {
+          "A": "The predecessor auditor is useful for integrity, disagreements, and opening balances, but provides less comprehensive day-to-day operational knowledge than the client itself.",
+          "B": "SEC filings provide public financial and regulatory data, which is supplemental rather than the richest operational source.",
+          "C": "An incoming auditor does not yet have a permanent file for a brand-new client."
+        },
+        "statement": {},
+        "calc": []
+      }
+    }
+  ]
+}

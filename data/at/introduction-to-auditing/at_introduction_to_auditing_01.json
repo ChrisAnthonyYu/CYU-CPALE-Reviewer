@@ -1,0 +1,836 @@
+{
+  "title": "AT INTRODUCTION TO AUDITING 01 – Types of Audits & Auditors",
+  "source": "REO CPA Review",
+  "questions": [
+    {
+      "id": "intro01-q01",
+      "topic": "Classification of Audits",
+      "q": "Which of the following is NOT among the types of audits classified by the nature of assertions?",
+      "choices": {
+        "A": "Compliance audit",
+        "B": "Internal audit",
+        "C": "Operational audit",
+        "D": "Financial statements audit"
+      },
+      "answer": "B",
+      "solution": {
+        "rationale": [
+          "Grouped by *nature of assertions* (what is being evaluated), audits fall into three categories: Financial statement, Compliance, and Operational.",
+          "Internal audit is classified by *who performs the audit* (alongside external and government audits)."
+        ],
+        "layman": "Financial/compliance/operational tell you *what* is checked; external/internal/government tell you *who* holds the clipboard.",
+        "steps": [
+          "Sort options into 'what' vs. 'who'.",
+          "Spot B ('Internal audit') = 'who'.",
+          "Select B."
+        ],
+        "traps": [
+          "Mixing the two classification schemes."
+        ],
+        "tips": [
+          "By assertion: F-C-O. By auditor: E-I-G."
+        ],
+        "why": {
+          "A": "Classified by nature of assertions (adherence to rules/laws).",
+          "C": "Classified by nature of assertions (efficiency/effectiveness).",
+          "D": "Classified by nature of assertions (fair presentation of FS)."
+        }
+      }
+    },
+    {
+      "id": "intro01-q02",
+      "topic": "Financial Statements Audit",
+      "q": "Which type of audit evaluates whether a company's balance sheet and income statement are fairly presented under GAAP or IFRS/PFRS?",
+      "choices": {
+        "A": "Financial statements audit",
+        "B": "Compliance audit",
+        "C": "Tax return audit",
+        "D": "Operational audit"
+      },
+      "answer": "A",
+      "solution": {
+        "rationale": [
+          "A financial statements audit checks whether historical financial statements follow an applicable financial reporting framework (such as PFRS/IFRS or GAAP)."
+        ],
+        "layman": "Checking if the company's report card follows the official grading rubric (PFRS/IFRS) is a financial statements audit.",
+        "steps": [
+          "Spot 'balance sheet & income statement' + 'GAAP/IFRS'.",
+          "Select A."
+        ],
+        "traps": [
+          "None—straightforward definition."
+        ],
+        "tips": [
+          "Criteria = PFRS/IFRS/GAAP → Financial statements audit."
+        ],
+        "why": {
+          "B": "Checks adherence to laws, regulations, or contracts—not reporting fairness.",
+          "C": "Verifies tax filings under tax statutes (a type of compliance audit).",
+          "D": "Reviews efficiency and effectiveness of operations."
+        }
+      }
+    },
+    {
+      "id": "intro01-q03",
+      "topic": "Operational Audit",
+      "q": "An auditor reviews warehouse picking routes and order-packing times to suggest ways to cut shipping delays. Which audit type is this?",
+      "choices": {
+        "A": "Financial statements audit",
+        "B": "Operational audit",
+        "C": "Compliance audit",
+        "D": "Forensic audit"
+      },
+      "answer": "B",
+      "solution": {
+        "rationale": [
+          "Operational audits examine workflows and processes to evaluate economy, efficiency, and effectiveness and recommend improvements."
+        ],
+        "layman": "Looking for bottlenecks in a warehouse to ship faster and waste less effort is a classic operational audit.",
+        "steps": [
+          "Identify goal: improve process speed/efficiency.",
+          "Select B (Operational audit)."
+        ],
+        "traps": [
+          "Picking compliance when no law or rule is being checked."
+        ],
+        "tips": [
+          "Economy + Efficiency + Effectiveness (3 Es) = Operational audit."
+        ],
+        "why": {
+          "A": "Tests fairness of financial reporting, not picking routes.",
+          "C": "Tests obedience to laws/rules/contracts.",
+          "D": "Investigates suspected fraud or legal disputes."
+        }
+      }
+    },
+    {
+      "id": "intro01-q04",
+      "topic": "Operational Audit",
+      "q": "A company assesses its customer-support call center to cut average handle time without hurting resolution quality. Which audit type is this?",
+      "choices": {
+        "A": "Regulatory audit",
+        "B": "Operational audit",
+        "C": "Compliance audit",
+        "D": "Financial statements audit"
+      },
+      "answer": "B",
+      "solution": {
+        "rationale": [
+          "Measuring handle time (efficiency) alongside resolution quality (effectiveness) evaluates operational performance."
+        ],
+        "layman": "Checking if a team works both faster and smarter is an operational audit.",
+        "steps": [
+          "Match 'handle time + quality' to efficiency & effectiveness.",
+          "Select B."
+        ],
+        "traps": [
+          "Confusing internal performance targets with regulatory compliance."
+        ],
+        "tips": [
+          "Faster/cheaper/better processes = Operational audit."
+        ],
+        "why": {
+          "A": "Reviews adherence to regulator mandates.",
+          "C": "Tests compliance with laws, rules, or contracts.",
+          "D": "Examines financial statements."
+        }
+      }
+    },
+    {
+      "id": "intro01-q05",
+      "topic": "Compliance Audit",
+      "q": "A university checks whether research grant spending followed government funding rules and grant terms. Which audit type is this?",
+      "choices": {
+        "A": "Financial statements audit",
+        "B": "Operational audit",
+        "C": "Compliance audit",
+        "D": "Cost audit"
+      },
+      "answer": "C",
+      "solution": {
+        "rationale": [
+          "Checking whether funds were spent strictly according to external laws, rules, or grant agreements defines a compliance audit."
+        ],
+        "layman": "Making sure you followed every rule in the rulebook or contract is a compliance audit.",
+        "steps": [
+          "Spot criteria: government funding rules & grant terms.",
+          "Select C (Compliance audit)."
+        ],
+        "traps": [
+          "Picking financial statements audit just because money/spending is involved."
+        ],
+        "tips": [
+          "Rules/laws/contracts = Compliance audit."
+        ],
+        "why": {
+          "A": "Evaluates general-purpose financial statements under PFRS/GAAP.",
+          "B": "Evaluates workflow efficiency and effectiveness.",
+          "D": "Focuses on validating cost-accounting records rather than grant rule compliance."
+        }
+      }
+    },
+    {
+      "id": "intro01-q06",
+      "topic": "Compliance Audit",
+      "q": "An auditor verifies whether a factory obeys environmental discharge limits set by law. Which audit type is this?",
+      "choices": {
+        "A": "Operational audit",
+        "B": "Compliance audit",
+        "C": "Quality control inspection",
+        "D": "Financial statements audit"
+      },
+      "answer": "B",
+      "solution": {
+        "rationale": [
+          "Testing conformity with statutory environmental regulations is a compliance audit."
+        ],
+        "layman": "Checking if a factory stays under the legal pollution cap is a compliance check.",
+        "steps": [
+          "Spot criteria: limits set by law.",
+          "Select B (Compliance audit)."
+        ],
+        "traps": [
+          "Thinking compliance audits cover only financial/tax laws."
+        ],
+        "tips": [
+          "Any legal limit tested = Compliance audit."
+        ],
+        "why": {
+          "A": "Measures efficiency and effectiveness, not statutory limits.",
+          "C": "A production check, not a formal audit category.",
+          "D": "Examines financial statement presentation."
+        }
+      }
+    },
+    {
+      "id": "intro01-q07",
+      "topic": "Compliance Audit Criteria",
+      "q": "Which type of audit uses laws and regulations as its criteria?",
+      "choices": {
+        "A": "Operational audit",
+        "B": "Financial statement audit",
+        "C": "Compliance audit",
+        "D": "Financial audit"
+      },
+      "answer": "C",
+      "solution": {
+        "rationale": [
+          "Compliance audits benchmark actions against laws, regulations, rules, contracts, or policies set by a higher authority."
+        ],
+        "layman": "Lawbook as the yardstick = compliance audit.",
+        "steps": [
+          "Match criteria 'laws and regulations' → Compliance audit (C)."
+        ],
+        "traps": [
+          "Notice B and D are near-synonyms—eliminating both quickly points to C."
+        ],
+        "tips": [
+          "PFRS = Financial; Laws/Rules = Compliance; Efficiency/Effectiveness = Operational."
+        ],
+        "why": {
+          "A": "Uses management-set efficiency/effectiveness benchmarks.",
+          "B": "Uses accounting frameworks like PFRS/GAAP.",
+          "D": "Same as B; uses financial reporting frameworks."
+        }
+      }
+    },
+    {
+      "id": "intro01-q08",
+      "topic": "Operational Audit Criteria",
+      "q": "Which audit type uses management-defined benchmarks for economy, efficiency, and effectiveness?",
+      "choices": {
+        "A": "Compliance audit",
+        "B": "Operational audit",
+        "C": "Financial statements audit",
+        "D": "Tax verification"
+      },
+      "answer": "B",
+      "solution": {
+        "rationale": [
+          "Operational audits measure processes against objectives and benchmarks for economy, efficiency, and effectiveness."
+        ],
+        "layman": "Comparing a department against management's own speed, cost, and goal targets is an operational audit.",
+        "steps": [
+          "Match the '3 Es' directly to Operational audit (Option B)."
+        ],
+        "traps": [
+          "None—classic textbook pairing."
+        ],
+        "tips": [
+          "Management benchmarks + 3 Es = Operational audit."
+        ],
+        "why": {
+          "A": "Uses external laws, regulations, or contracts.",
+          "C": "Uses GAAP/PFRS.",
+          "D": "Checks compliance with tax laws."
+        }
+      }
+    },
+    {
+      "id": "intro01-q09",
+      "topic": "Operational Audit Scenario",
+      "q": "A reviewer checks whether a regional service center hits its target call-resolution time at a reasonable cost per ticket, without opining on financial statements or tax filings. Which audit type is this?",
+      "choices": {
+        "A": "Attestation audit",
+        "B": "Compliance audit",
+        "C": "Operational audit",
+        "D": "Financial statements audit"
+      },
+      "answer": "C",
+      "solution": {
+        "rationale": [
+          "Assessing target resolution time (effectiveness) and cost per ticket (economy/efficiency) tests operational performance assertions."
+        ],
+        "layman": "Checking if you hit your service goal without overspending is an operational audit.",
+        "steps": [
+          "Spot 'target time' + 'cost per ticket'.",
+          "Select C (Operational audit)."
+        ],
+        "traps": [
+          "Overthinking 'attestation audit'—this is squarely operational."
+        ],
+        "tips": [
+          "Time + cost + performance target = Operational audit."
+        ],
+        "why": {
+          "A": "Too broad/imprecise for an efficiency-and-effectiveness review.",
+          "B": "No legal or regulatory rule is being tested.",
+          "D": "Financial statements are explicitly excluded."
+        }
+      }
+    },
+    {
+      "id": "intro01-q10",
+      "topic": "Compliance Audit Scenario",
+      "q": "A municipality receives a national grant requiring a separate ledger and quarterly expenditure reports. An audit verifies funds were spent strictly under the grant's allowable-cost rules. Which audit type is this?",
+      "choices": {
+        "A": "Compliance audit",
+        "B": "Performance audit",
+        "C": "Financial statements audit",
+        "D": "Operational audit"
+      },
+      "answer": "A",
+      "solution": {
+        "rationale": [
+          "Confirming expenditures strictly match grant terms and allowable-cost rules tests compliance assertions."
+        ],
+        "layman": "Checking if every peso of a grant was spent only on what the agreement allows is a compliance audit.",
+        "steps": [
+          "Spot 'strictly according to allowable-cost rules'.",
+          "Select A."
+        ],
+        "traps": [
+          "Picking performance/operational audit because a government grant is involved."
+        ],
+        "tips": [
+          "Allowable-cost rule check = Compliance audit."
+        ],
+        "why": {
+          "B": "Evaluates program efficiency and outcomes (operational).",
+          "C": "Tests overall financial statement fairness under PPSAS/GAAP.",
+          "D": "Focuses on economy, efficiency, and effectiveness."
+        }
+      }
+    },
+    {
+      "id": "intro01-q11",
+      "topic": "Operational Audit Objectives",
+      "q": "One objective of an operational audit is to:",
+      "choices": {
+        "A": "Determine whether financial statements fairly present operations.",
+        "B": "Evaluate whether strategic operational goals are feasible.",
+        "C": "Make recommendations for improving performance.",
+        "D": "Report on relative success in maximizing profits."
+      },
+      "answer": "C",
+      "solution": {
+        "rationale": [
+          "Unlike financial audits that stop at an opinion, operational audits typically culminate in actionable recommendations to improve efficiency and effectiveness."
+        ],
+        "layman": "An operational auditor doesn't just grade the workflow—they hand you a playbook on how to make it run better.",
+        "steps": [
+          "Eliminate financial-audit wording (A) and overly broad strategy goals (B, D).",
+          "Select C."
+        ],
+        "traps": [
+          "Picking B ('feasibility of objectives') or D ('profit maximization')."
+        ],
+        "tips": [
+          "Operational audit output = recommendations to improve performance."
+        ],
+        "why": {
+          "A": "Objective of a financial statements audit.",
+          "B": "Strategic feasibility lies outside typical operational audit scope.",
+          "D": "Profit maximization depends on broader market and pricing forces."
+        }
+      }
+    },
+    {
+      "id": "intro01-q12",
+      "topic": "Compliance Audit Statements",
+      "q": "Which of the following is/are correct?\nS1: A compliance audit's primary purpose is checking whether FS follow GAAP.\nS2: Compliance audit results are usually reported within the audited unit rather than broadly to outsiders.",
+      "choices": {
+        "A": "Only Statement 1 is correct.",
+        "B": "Only Statement 2 is correct.",
+        "C": "Both statements are correct.",
+        "D": "Both statements are incorrect."
+      },
+      "answer": "B",
+      "solution": {
+        "rationale": [
+          "Statement 1 is false: checking FS compliance with GAAP defines a *financial statements audit*, not a compliance audit.",
+          "Statement 2 is true: compliance audit findings are commonly reported to internal management or the specific authority overseeing the rule, rather than the general public."
+        ],
+        "layman": "FS audits go out to investors worldwide; compliance audits usually go to the boss or agency that wrote the rule.",
+        "steps": [
+          "Test S1: false (that's FS audit).",
+          "Test S2: true (narrower reporting audience).",
+          "Select B."
+        ],
+        "traps": [
+          "Thinking GAAP compliance turns a financial audit into a 'compliance audit' in AT classification."
+        ],
+        "tips": [
+          "FS audit = GAAP/PFRS; Compliance audit = laws/rules/policies."
+        ],
+        "why": {
+          "A": "S1 is false and S2 is true.",
+          "C": "S1 misstates the purpose of a compliance audit.",
+          "D": "S2 is true."
+        }
+      }
+    },
+    {
+      "id": "intro01-q13",
+      "topic": "Independent External Auditor",
+      "q": "An outside public accounting firm examines a corporation's annual financial statements and reports to shareholders and creditors. Which type of auditor is this?",
+      "choices": {
+        "A": "Independent external auditor",
+        "B": "Financial statements auditor",
+        "C": "Government auditor",
+        "D": "Internal auditor"
+      },
+      "answer": "A",
+      "solution": {
+        "rationale": [
+          "An independent external auditor is an outside practitioner engaged to issue an objective opinion on financial statements for external users."
+        ],
+        "layman": "Outside CPA firm serving shareholders and banks = independent external auditor.",
+        "steps": [
+          "Note 'which type of auditor' (not type of audit).",
+          "Match outside CPA firm → A."
+        ],
+        "traps": [
+          "Picking B (describes the *audit* focus rather than the standard *auditor* category)."
+        ],
+        "tips": [
+          "Three auditor types: Independent External, Internal, Government."
+        ],
+        "why": {
+          "B": "Not the standard category label for who performs the audit.",
+          "C": "Works in the public sector auditing government entities.",
+          "D": "Employed inside the organization."
+        }
+      }
+    },
+    {
+      "id": "intro01-q14",
+      "topic": "Internal Auditor",
+      "q": "Which auditor is employed inside an organization primarily to monitor internal controls and operations rather than issue an external FS opinion?",
+      "choices": {
+        "A": "Internal auditor",
+        "B": "Financial analyst",
+        "C": "Independent external auditor",
+        "D": "Government auditor"
+      },
+      "answer": "A",
+      "solution": {
+        "rationale": [
+          "Internal auditors are employees who continuously evaluate risk management, internal controls, and operational effectiveness for leadership."
+        ],
+        "layman": "Internal auditors are the company's built-in checkup team watching controls and operations year-round.",
+        "steps": [
+          "Spot 'employed inside' + 'internal controls & operations'.",
+          "Select A."
+        ],
+        "traps": [
+          "None."
+        ],
+        "tips": [
+          "Inside employee = Internal auditor."
+        ],
+        "why": {
+          "B": "Analyzes performance/valuations, not an audit role.",
+          "C": "Outside independent contractor.",
+          "D": "Employed by a government audit agency."
+        }
+      }
+    },
+    {
+      "id": "intro01-q15",
+      "topic": "Government Auditor",
+      "q": "Which auditor belongs to a public-sector audit agency examining government departments, public grants, and regulatory compliance?",
+      "choices": {
+        "A": "Internal auditor",
+        "B": "Independent external auditor",
+        "C": "Bookkeeper",
+        "D": "Government auditor"
+      },
+      "answer": "D",
+      "solution": {
+        "rationale": [
+          "Government auditors (e.g., COA in the Philippines) work within public audit bodies to audit public funds, agencies, and legal compliance."
+        ],
+        "layman": "Think of the Commission on Audit (COA) checking how taxpayer money is spent.",
+        "steps": [
+          "Match 'public-sector audit agency' → Government auditor (D)."
+        ],
+        "traps": [
+          "None."
+        ],
+        "tips": [
+          "Public funds / government agency = Government auditor."
+        ],
+        "why": {
+          "A": "Works inside a specific company/entity.",
+          "B": "Public accounting firm serving private/listed clients.",
+          "C": "Records accounting entries rather than auditing."
+        }
+      }
+    },
+    {
+      "id": "intro01-q16",
+      "topic": "Internal Auditing Scope",
+      "q": "Internal auditing extends beyond financial presentation to include audits of efficiency, effectiveness, and:",
+      "choices": {
+        "A": "Internal control.",
+        "B": "Evaluation.",
+        "C": "Accuracy.",
+        "D": "Compliance."
+      },
+      "answer": "D",
+      "solution": {
+        "rationale": [
+          "Internal auditing spans financial fairness, operational efficiency/effectiveness, and compliance with laws, regulations, and internal policies."
+        ],
+        "layman": "Internal auditors check the books, check if teams work well, and check if everyone follows the rules.",
+        "steps": [
+          "Complete the trio: efficiency, effectiveness, and compliance.",
+          "Select D."
+        ],
+        "traps": [
+          "Picking 'internal control' (which is evaluated *to achieve* efficiency, effectiveness, and compliance)."
+        ],
+        "tips": [
+          "Internal audit classic trio: Efficiency, Effectiveness, and Compliance."
+        ],
+        "why": {
+          "A": "Controls are evaluated as a means to achieve those goals, not the third leg of the classic trio.",
+          "B": "Generic action word, not an audit type.",
+          "C": "Too narrow; part of financial reliability."
+        }
+      }
+    },
+    {
+      "id": "intro01-q17",
+      "topic": "Scope of Internal Auditing",
+      "q": "The best description of the scope of internal auditing is that it covers:",
+      "choices": {
+        "A": "Primarily operational auditing.",
+        "B": "Primarily financial auditing.",
+        "C": "Both financial and operational auditing.",
+        "D": "Primarily safeguarding and verifying assets."
+      },
+      "answer": "C",
+      "solution": {
+        "rationale": [
+          "Modern internal auditing spans both financial and operational areas (plus compliance and governance/risk reviews)."
+        ],
+        "layman": "Internal auditors wear both hats—financial watchdog and operational coach.",
+        "steps": [
+          "Reject overly narrow 'primarily' options (A, B, D).",
+          "Select C."
+        ],
+        "traps": [
+          "Assuming internal auditors only do operational audits."
+        ],
+        "tips": [
+          "Internal audit scope = Financial + Operational (+ Compliance)."
+        ],
+        "why": {
+          "A": "Omits financial auditing.",
+          "B": "Omits operational auditing.",
+          "D": "Describes only one narrow control activity."
+        }
+      }
+    },
+    {
+      "id": "intro01-q18",
+      "topic": "Objectivity of Audit Criteria",
+      "q": "Which of the following is MORE difficult to evaluate objectively?",
+      "choices": {
+        "A": "Presentation of FS under GAAP/PFRS.",
+        "B": "Compliance with government regulations.",
+        "C": "Efficiency and effectiveness of operations.",
+        "D": "All three are equally difficult."
+      },
+      "answer": "C",
+      "solution": {
+        "rationale": [
+          "Operational efficiency and effectiveness rely on specifically developed, judgment-heavy benchmarks set by management—making objective evaluation harder than using established criteria like PFRS/GAAP or statutes."
+        ],
+        "layman": "It's much easier to check if a form meets a written law than to debate what counts as the 'most efficient' way to run a department.",
+        "steps": [
+          "Compare criteria type: A and B = established; C = specifically developed/subjective.",
+          "Select C."
+        ],
+        "traps": [
+          "Thinking GAAP/PFRS is harder just because accounting rules are long."
+        ],
+        "tips": [
+          "Hardest to quantify objectively = Operational efficiency & effectiveness."
+        ],
+        "why": {
+          "A": "Uses established, codified accounting standards.",
+          "B": "Uses established, explicit laws and regulations.",
+          "D": "Criteria objectivity varies clearly across the three."
+        }
+      }
+    },
+    {
+      "id": "intro01-q19",
+      "topic": "External vs. Internal Auditors",
+      "q": "Which statement is NOT a valid distinction between independent external auditing and internal auditing?",
+      "choices": {
+        "A": "External auditors serve external third parties; internal auditors report to management/board.",
+        "B": "External auditors seek both validity and relevance of evidence, while internal auditors care almost only about validity.",
+        "C": "Internal auditors are employees; external auditors are independent contractors.",
+        "D": "Internal audit scope extends beyond financial audits to operational and performance audits."
+      },
+      "answer": "B",
+      "solution": {
+        "rationale": [
+          "Both external and internal auditors require evidence that is both *valid (reliable)* and *relevant* to the objective.",
+          "Choices A, C, and D accurately contrast the two roles."
+        ],
+        "layman": "Whether you're hired from outside or on payroll inside, useless irrelevant evidence helps nobody.",
+        "steps": [
+          "Spot the false claim about evidence quality in B.",
+          "Select B."
+        ],
+        "traps": [
+          "Missing 'NOT' in the question stem."
+        ],
+        "tips": [
+          "ALL auditors need BOTH reliable (valid) AND relevant evidence."
+        ],
+        "why": {
+          "A": "Accurate distinction on primary users/reporting lines.",
+          "C": "Accurate distinction on employment status.",
+          "D": "Accurate distinction on typical scope breadth."
+        }
+      }
+    },
+    {
+      "id": "intro01-q20",
+      "topic": "Stakeholders of Three Audit Types",
+      "q": "Comparing primary accountability and end users across the three audit types, which is most accurate?",
+      "choices": {
+        "A": "External serves investors/creditors; internal serves board/management; government serves legislatures and the public.",
+        "B": "Internal serves bondholders; external focuses only on departmental cost savings.",
+        "C": "Government advises agency heads on profit maximization; external checks municipal budgets.",
+        "D": "External serves management; internal serves market regulators; government serves private creditors."
+      },
+      "answer": "A",
+      "solution": {
+        "rationale": [
+          "Each audit type aligns with its core stakeholder group: external = capital providers/third parties; internal = governance & management; government = lawmakers & taxpayers."
+        ],
+        "layman": "Follow who relies on the report: markets (external), bosses/board (internal), taxpayers/Congress (government).",
+        "steps": [
+          "Match E → investors/creditors, I → board/management, G → legislature/public.",
+          "Select A."
+        ],
+        "traps": [
+          "Mixing the three pairings under exam speed."
+        ],
+        "tips": [
+          "E = Investors/Creditors; I = Board/Management; G = Legislature/Public."
+        ],
+        "why": {
+          "B": "Scrambles internal and external roles.",
+          "C": "Government agencies do not pursue profit maximization.",
+          "D": "Reverses all three stakeholder pairs."
+        }
+      }
+    },
+    {
+      "id": "intro01-q21",
+      "topic": "Report Distribution & Confidentiality",
+      "q": "How do report distribution and confidentiality compare across external, internal, and government auditors?",
+      "choices": {
+        "A": "Government shares only with accounting staff; external reports all IC notes to tax authorities.",
+        "B": "External publishes full working papers with FS; internal sends reports to retail shareholders.",
+        "C": "Internal reports must be filed on securities registries; government reports stay strictly secret.",
+        "D": "External issues public audit reports while keeping working papers confidential; internal restricts reports to management/board; government generally publishes reports publicly."
+      },
+      "answer": "D",
+      "solution": {
+        "rationale": [
+          "External auditors release the audit opinion externally while protecting client-related working papers.",
+          "Internal audit reports stay within the organization (management/audit committee).",
+          "Government audit reports are generally public to uphold transparency over public funds."
+        ],
+        "layman": "External shows the grade but hides the scratch paper; internal keeps notes in-house; government posts findings publicly for taxpayers.",
+        "steps": [
+          "Verify all three prongs in D.",
+          "Select D."
+        ],
+        "traps": [
+          "Confusing public audit *reports* with confidential *working papers*."
+        ],
+        "tips": [
+          "Working papers = confidential; Government audit reports = generally public."
+        ],
+        "why": {
+          "A": "Contradicts public transparency of government audits and external auditor confidentiality.",
+          "B": "Working papers are never published alongside FS.",
+          "C": "Flips internal confidentiality with government transparency."
+        }
+      }
+    },
+    {
+      "id": "intro01-q22",
+      "topic": "Core Process of Auditing",
+      "q": "Which core process best defines auditing as an assurance discipline?",
+      "choices": {
+        "A": "Obtaining and evaluating evidence about assertions on economic actions/events to test correspondence with established criteria and report results.",
+        "B": "Drafting tax laws and imposing penalties.",
+        "C": "Preparing financial statements and designing accounting records for management.",
+        "D": "Approving daily transactions and guaranteeing zero fraud."
+      },
+      "answer": "A",
+      "solution": {
+        "rationale": [
+          "Auditing is a systematic process of objectively obtaining and evaluating evidence on assertions against criteria and communicating results to interested users (AAA definition)."
+        ],
+        "layman": "Gather proof, compare claims against the rulebook, and report how well they match.",
+        "steps": [
+          "Spot the three steps: gather evidence → compare to criteria → communicate results.",
+          "Select A."
+        ],
+        "traps": [
+          "Confusing auditing with bookkeeping (C) or management approvals (D)."
+        ],
+        "tips": [
+          "Evidence + Assertions + Criteria + Communicate = Auditing."
+        ],
+        "why": {
+          "B": "Legislative/regulatory enforcement, not auditing.",
+          "C": "Accounting/bookkeeping function performed by management.",
+          "D": "Management control duties plus an impossible zero-fraud guarantee."
+        }
+      }
+    },
+    {
+      "id": "intro01-q23",
+      "topic": "Auditors vs. Accountants",
+      "q": "The key trait distinguishing auditors from accountants is the:",
+      "choices": {
+        "A": "Ability to interpret GAAP/PFRS.",
+        "B": "Education beyond a bachelor's degree.",
+        "C": "Ability to interpret accounting and auditing standards.",
+        "D": "Accumulation and interpretation of evidence related to a company's financial statements."
+      },
+      "answer": "D",
+      "solution": {
+        "rationale": [
+          "Both accountants and auditors understand accounting rules; what sets auditors apart is gathering, evaluating, and interpreting objective evidence to verify assertions."
+        ],
+        "layman": "Accountants write the story in the books; auditors gather the proof to check if the story is true.",
+        "steps": [
+          "Focus on evidence gathering & evaluation.",
+          "Select D."
+        ],
+        "traps": [
+          "Picking A or C—interpreting standards alone isn't the core distinguishing trait."
+        ],
+        "tips": [
+          "Accountant = prepares; Auditor = accumulates & evaluates evidence."
+        ],
+        "why": {
+          "A": "Shared by accountants and auditors alike.",
+          "B": "Not a defining professional distinction.",
+          "C": "Audit's hallmark is evidence work, not merely interpreting standards."
+        }
+      }
+    },
+    {
+      "id": "intro01-q24",
+      "topic": "Overall Objective of FS Audit",
+      "q": "An auditor's overall objective in a financial statement audit is to:",
+      "choices": {
+        "A": "Verify every single account and footnote is fairly presented.",
+        "B": "Apply the audit risk model.",
+        "C": "Express an opinion on the fair presentation of the financial statements under applicable accounting standards.",
+        "D": "Detect all errors and fraud."
+      },
+      "answer": "C",
+      "solution": {
+        "rationale": [
+          "The audit aims to let the auditor express an opinion on whether the financial statements *as a whole* are fairly presented, in all material respects, under the applicable reporting framework.",
+          "As of January 2027, note that the source explanation cites superseded PSA 120. The governing standard is PSA 200 (Overall Objectives of the Independent Auditor), reinforced by PSA 240 (Revised) on fraud effective for periods beginning on or after April 1, 2026."
+        ],
+        "layman": "The goal isn't catching every tiny typo—it's giving an overall opinion on whether the big picture is fairly presented.",
+        "steps": [
+          "Match overall objective to expressing an opinion on fair presentation.",
+          "Select C."
+        ],
+        "traps": [
+          "Picking D ('detect all errors and fraud')—that's impossible under reasonable assurance."
+        ],
+        "tips": [
+          "Audit objective = PSA 200 (NOT superseded PSA 120)."
+        ],
+        "why": {
+          "A": "Focuses on FS *taken as a whole* with materiality, not guaranteeing every individual footnote line.",
+          "B": "A tool used during the audit, not its end objective.",
+          "D": "Audits provide reasonable assurance against *material* misstatement, not detection of all errors/fraud."
+        }
+      }
+    },
+    {
+      "id": "intro01-q25",
+      "topic": "Overall Objective – PSA 200",
+      "q": "The overall objective of the independent auditor in conducting financial statement audits is:",
+      "choices": {
+        "A": "To prove accuracy and reliability of financial statements.",
+        "B": "To prepare and present financial statements under PFRS.",
+        "C": "To obtain reasonable assurance about whether the financial statements are free from material misstatements due to fraud and error.",
+        "D": "To report on the financial statements and communicate as required by PAS."
+      },
+      "answer": "C",
+      "solution": {
+        "rationale": [
+          "Under PSA 200, the auditor obtains reasonable assurance on whether the financial statements as a whole are free from material misstatement (whether from fraud or error), then reports and communicates as required by the *PSAs* (note choice D wrongly says 'PAS'—Philippine Accounting Standards—instead of 'PSAs')."
+        ],
+        "layman": "Reasonable assurance—not 100% proof—that the financial statements have no big mistakes from accidents or cheating.",
+        "steps": [
+          "Spot 'reasonable assurance' + 'material misstatements' + 'fraud and error'.",
+          "Select C."
+        ],
+        "traps": [
+          "Picking D without noticing 'PAS' (accounting) instead of 'PSAs' (auditing)."
+        ],
+        "tips": [
+          "PSA 200 has 2 prongs: (1) reasonable assurance on FS free of material misstatement, (2) report/communicate per PSAs."
+        ],
+        "why": {
+          "A": "Audits give reasonable assurance, never absolute proof of accuracy.",
+          "B": "Preparing financial statements is management's responsibility.",
+          "D": "Incorrectly cites 'PAS' (accounting standards) instead of 'PSAs' (auditing standards)."
+        }
+      }
+    }
+  ]
+}

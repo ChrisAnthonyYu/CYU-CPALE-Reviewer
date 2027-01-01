@@ -71,7 +71,7 @@
     {
      "id": "final-income-tax",
      "name": "Final Income Tax",
-     "dir": "tax/final income tax"
+     "dir": "tax/fit-final-income-tax"
     }
    ]
   },

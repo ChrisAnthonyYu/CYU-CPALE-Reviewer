@@ -1,0 +1,809 @@
+{
+  "title": "AT INTRODUCTION TO AUDITING 02 – Process, Assertions & Opinions",
+  "source": "REO CPA Review",
+  "questions": [
+    {
+      "id": "intro02-q01",
+      "topic": "Complete Set of Financial Statements",
+      "q": "An audit of historical financial statements most commonly includes the:",
+      "choices": {
+        "A": "Statement of Cash Flows, Statement of Financial Position, and Retained Earnings Statement.",
+        "B": "Statement of Financial Position, Statement of Comprehensive Income, and Statement of Cash Flows.",
+        "C": "Statement of Comprehensive Income, Statement of Cash Flows, and Statement of Net Working Capital.",
+        "D": "Statement of Financial Position, Statement of Comprehensive Income, Statement of Cash Flows, and Statement of Changes in Equity."
+      },
+      "answer": "D",
+      "solution": {
+        "rationale": [
+          "A standard historical financial statements audit covers the complete set of financial statements (plus explanatory notes).",
+          "As of January 2027, under PFRS 18 (effective January 1, 2027, replacing PAS 1), the complete set still includes these four primary statements plus notes, with updated presentation categories (Operating, Investing, Financing) in the statement of profit or loss."
+        ],
+        "layman": "Think of the complete set like a four-part medical chart—skipping Equity Changes leaves out part of the story.",
+        "steps": [
+          "Identify the complete four-statement set (SFP, SOCI, SCF, SCE).",
+          "Select D."
+        ],
+        "traps": [
+          "Picking A or B (each omits one primary statement) or C (Net Working Capital is not a primary statement)."
+        ],
+        "tips": [
+          "Complete set = SFP + SOCI + SCF + SCE + Notes."
+        ],
+        "why": {
+          "A": "Omits Statement of Comprehensive Income and uses a narrower retained earnings statement.",
+          "B": "Omits Statement of Changes in Equity.",
+          "C": "Includes a non-standard 'Statement of Net Working Capital' and omits SFP and SCE."
+        }
+      }
+    },
+    {
+      "id": "intro02-q02",
+      "topic": "Purpose of Historical FS Audit",
+      "q": "An audit of historical financial statements is most often performed to determine whether:\nI. the organization operates efficiently and effectively.\nII. the entity follows specific rules set by a higher authority.\nIII. management fulfills its fiduciary duties to shareholders.",
+      "choices": {
+        "A": "I and II",
+        "B": "II and III",
+        "C": "I, II, and III",
+        "D": "None of these items."
+      },
+      "answer": "D",
+      "solution": {
+        "rationale": [
+          "A historical FS audit determines whether the financial statements are fairly presented in all material respects under an applicable reporting framework.",
+          "Item I describes an operational audit, Item II describes a compliance audit, and Item III relates more broadly to governance/internal audit."
+        ],
+        "layman": "None of the three matches the real goal of an FS audit—checking whether the financial statements fairly follow PFRS/IFRS.",
+        "steps": [
+          "Map I → operational, II → compliance, III → broader stewardship/internal audit.",
+          "Select D (None of these items)."
+        ],
+        "traps": [
+          "Assuming an FS audit directly tests efficiency, legal compliance, or stewardship."
+        ],
+        "tips": [
+          "FS audit = fair presentation under PFRS/GAAP."
+        ],
+        "why": {
+          "A": "Operational and compliance goals, not FS audit.",
+          "B": "Compliance and stewardship goals, not FS audit.",
+          "C": "None of the three defines the primary goal of a historical FS audit."
+        }
+      }
+    },
+    {
+      "id": "intro02-q03",
+      "topic": "FS Audit Criteria",
+      "q": "Against which benchmark does a financial statements audit evaluate fair presentation?",
+      "choices": {
+        "A": "Industry average ratios from trade groups.",
+        "B": "An applicable financial reporting framework such as GAAP or IFRS/PFRS.",
+        "C": "Tax filing deadlines set by revenue agencies.",
+        "D": "Management's internal profit budgets and sales targets."
+      },
+      "answer": "B",
+      "solution": {
+        "rationale": [
+          "Historical financial statements are evaluated against an applicable financial reporting framework such as PFRS/IFRS or GAAP."
+        ],
+        "layman": "The official accounting rulebook is the yardstick—not industry gossip or internal wish-list budgets.",
+        "steps": [
+          "Match FS audit criteria → GAAP/IFRS/PFRS.",
+          "Select B."
+        ],
+        "traps": [
+          "Confusing analytical benchmarks (industry ratios/budgets) with formal reporting criteria."
+        ],
+        "tips": [
+          "FS audit benchmark = applicable financial reporting framework."
+        ],
+        "why": {
+          "A": "Useful for analytical procedures, not formal reporting criteria.",
+          "C": "Relates to tax compliance, not fair presentation.",
+          "D": "Internal management benchmarks used for planning/operations."
+        }
+      }
+    },
+    {
+      "id": "intro02-q04",
+      "topic": "Communicating Audit Results",
+      "q": "The auditor communicates the results of the audit through the:",
+      "choices": {
+        "A": "Engagement letter.",
+        "B": "Management letter.",
+        "C": "Audit report.",
+        "D": "Financial statements."
+      },
+      "answer": "C",
+      "solution": {
+        "rationale": [
+          "The independent auditor's report is the formal document conveying the audit opinion to intended users.",
+          "Engagement letters set terms upfront, management letters note control recommendations, and financial statements belong to management."
+        ],
+        "layman": "The audit report is the auditor's official signed grade; the engagement letter is the syllabus, and the management letter is coaching feedback.",
+        "steps": [
+          "Match each document to its purpose.",
+          "Select C (Audit report)."
+        ],
+        "traps": [
+          "Mixing up the management letter (internal control tips) with the audit report (formal opinion)."
+        ],
+        "tips": [
+          "Results/opinion → Audit report."
+        ],
+        "why": {
+          "A": "Documents agreed engagement terms before the audit starts.",
+          "B": "Communicates internal control observations and improvement tips.",
+          "D": "Prepared by management, not the auditor."
+        }
+      }
+    },
+    {
+      "id": "intro02-q05",
+      "topic": "Management Responsibility",
+      "q": "Primary responsibility for the assertions in the financial statements rests with:",
+      "choices": {
+        "A": "The assigned audit partner.",
+        "B": "The senior auditor in charge of fieldwork.",
+        "C": "The staff auditor who drafts the statements.",
+        "D": "Client's management."
+      },
+      "answer": "D",
+      "solution": {
+        "rationale": [
+          "Under PSA 200, audits are premised on management (and TCWG) owning the preparation and fair presentation of financial statements, related internal controls, and providing the auditor unrestricted access to records and staff."
+        ],
+        "layman": "Management owns the car and the odometer reading; the auditor just inspects it independently.",
+        "steps": [
+          "Remember the premise of an audit: management owns FS assertions.",
+          "Select D."
+        ],
+        "traps": [
+          "Assuming the auditor owns the statements just because they may assist with formatting or note drafting."
+        ],
+        "tips": [
+          "Management = FS + assertions + internal controls. Auditor = opinion."
+        ],
+        "why": {
+          "A": "Responsible for the audit opinion and engagement quality, not FS assertions.",
+          "B": "Executes fieldwork under supervision.",
+          "C": "Auditors cannot assume ownership of management's statements."
+        }
+      }
+    },
+    {
+      "id": "intro02-q06",
+      "topic": "Inherent Limitations of an Audit",
+      "q": "Which statement does NOT properly describe a limitation of an audit?",
+      "choices": {
+        "A": "Many financial statement assertions cannot be audited.",
+        "B": "Fatigue and carelessness can cause auditors to miss key evidence.",
+        "C": "Many conclusions rely on examining a sample of evidence.",
+        "D": "Some evidence relies on oral or written representations from management."
+      },
+      "answer": "A",
+      "solution": {
+        "rationale": [
+          "Financial statement assertions *are* auditable—auditors gather evidence through procedures tailored to each assertion.",
+          "Human judgment/error (B), sampling (C), and persuasive rather than conclusive evidence including representations (D) are genuine limitations."
+        ],
+        "layman": "Auditing isn't 100% foolproof because people get tired, we sample instead of checking every receipt, and some evidence comes from management—not because assertions are impossible to audit.",
+        "steps": [
+          "Spot the false statement: claiming assertions can't be audited.",
+          "Select A."
+        ],
+        "traps": [
+          "Missing 'NOT' in the stem."
+        ],
+        "tips": [
+          "4 classic audit limitations: judgment, sampling, internal control limits, persuasive evidence."
+        ],
+        "why": {
+          "B": "Reflects human/judgment limitation.",
+          "C": "Reflects sampling limitation.",
+          "D": "Reflects the nature of audit evidence."
+        }
+      }
+    },
+    {
+      "id": "intro02-q07",
+      "topic": "Demand for Auditing",
+      "q": "The market for auditing services is driven primarily by:",
+      "choices": {
+        "A": "The regulatory authority of the SEC.",
+        "B": "A demand by external users of financial statements.",
+        "C": "Pronouncements issued by auditing standard-setters.",
+        "D": "Laws enacted by Congress and legislative bodies."
+      },
+      "answer": "B",
+      "solution": {
+        "rationale": [
+          "Even without statutory mandates, investors, creditors, and lenders demand independent assurance so they can make confident economic decisions using reliable financial statements."
+        ],
+        "layman": "Regulators require audits, but external users wanting trustworthy numbers are what truly created the demand for audits.",
+        "steps": [
+          "Trace the economic root of auditing: information risk reduction for external users.",
+          "Select B."
+        ],
+        "traps": [
+          "Picking A (SEC mandates enforce audits, they aren't the underlying economic driver)."
+        ],
+        "tips": [
+          "Market driver = external user demand for credible financial info."
+        ],
+        "why": {
+          "A": "Regulatory enforcement supports—not creates—the core economic demand.",
+          "C": "Standards govern audit quality rather than driving market demand.",
+          "D": "Statutes mandate compliance but external users drive the underlying need."
+        }
+      }
+    },
+    {
+      "id": "intro02-q09",
+      "topic": "Need for Independent Audit",
+      "q": "Which best explains why an independent auditor reports on financial statements?",
+      "choices": {
+        "A": "Poorly designed internal controls may exist.",
+        "B": "Management fraud may exist and is best caught by external auditors.",
+        "C": "Different interests may exist between the company preparing the statements and the people using them.",
+        "D": "Account misstatements may exist and are generally corrected by the auditor."
+      },
+      "answer": "C",
+      "solution": {
+        "rationale": [
+          "Four classic conditions drive the need for independent FS audits (C-E-R-F): Conflict of interest, Expertise needed, Remoteness of users, and Financial consequence.",
+          "Divergent interests between preparers and users illustrate conflict of interest."
+        ],
+        "layman": "Management naturally wants the company to look great; investors want the unvarnished truth—an independent referee bridges that gap.",
+        "steps": [
+          "Match choice C to Conflict of Interest (one of C-E-R-F).",
+          "Select C."
+        ],
+        "traps": [
+          "Picking D—management, not the auditor, corrects misstatements."
+        ],
+        "tips": [
+          "Mnemonic for why audits are needed: C-E-R-F (Conflict, Expertise, Remoteness, Financial consequence)."
+        ],
+        "why": {
+          "A": "Not one of the four fundamental economic drivers.",
+          "B": "Primary fraud prevention/detection rests with management and governance, not external auditors.",
+          "D": "Management is responsible for adjusting the statements, not the auditor."
+        }
+      }
+    },
+    {
+      "id": "intro02-q10",
+      "topic": "Need for Audit – Consequence",
+      "q": "Four conditions create the need for independent FS audits, one of which is 'consequence.' In this context, consequence means:",
+      "choices": {
+        "A": "Users may not fully grasp the consequences of their actions.",
+        "B": "The auditor must predict every consequence of the report.",
+        "C": "Users may not understand the effect of different accounting methods.",
+        "D": "Financial statements are used for important decisions."
+      },
+      "answer": "D",
+      "solution": {
+        "rationale": [
+          "Financial consequence means stakeholders rely on financial statements for high-stakes lending, investing, and contracting decisions—so misstatements carry major economic impact."
+        ],
+        "layman": "Big money rides on these numbers—getting them wrong hurts real investors and banks.",
+        "steps": [
+          "Link 'consequence' to major economic decisions relying on FS.",
+          "Select D."
+        ],
+        "traps": [
+          "Confusing consequence (high-stakes decisions) with complexity/expertise (Option C)."
+        ],
+        "tips": [
+          "Consequence = high-stakes decisions; Complexity/Expertise = accounting rules hard for users to verify."
+        ],
+        "why": {
+          "A": "Not the auditing definition of consequence.",
+          "B": "Auditors cannot foresee every possible user outcome.",
+          "C": "Illustrates complexity/expertise, not consequence."
+        }
+      }
+    },
+    {
+      "id": "intro02-q11",
+      "topic": "Theoretical Framework of Auditing",
+      "q": "Which statement does NOT properly describe an element of the theoretical framework of auditing?",
+      "choices": {
+        "A": "Financial data to be audited can be verified.",
+        "B": "Short-term conflicts may exist between managers and auditors.",
+        "C": "Auditors act on behalf of management.",
+        "D": "An audit benefits the public."
+      },
+      "answer": "C",
+      "solution": {
+        "rationale": [
+          "Core auditing postulates hold that data is verifiable, short-term conflicts may arise (no *long-term* conflict), auditors remain independent, and audits serve the public interest.",
+          "Saying auditors 'act on behalf of management' violates independence and the public-interest duty."
+        ],
+        "layman": "If an auditor worked *for* management like a cheerleader, nobody outside the company would trust the audit.",
+        "steps": [
+          "Spot C contradicting auditor independence.",
+          "Select C."
+        ],
+        "traps": [
+          "Confusing short-term conflict (allowed/expected) with long-term conflict (assumed absent)."
+        ],
+        "tips": [
+          "Auditors act in the PUBLIC interest—never as management's agent."
+        ],
+        "why": {
+          "A": "Valid postulate (verifiability).",
+          "B": "Valid postulate (short-term conflicts occur; long-term conflict is absent).",
+          "D": "Valid postulate (public benefit)."
+        }
+      }
+    },
+    {
+      "id": "intro02-q12",
+      "topic": "Primary Objective of Audit Process",
+      "q": "Which best describes the primary objective of the audit process?",
+      "choices": {
+        "A": "To detect all errors and fraud by management and staff.",
+        "B": "To obtain reasonable assurance that the financial statements as a whole are free from material misstatement due to fraud or error.",
+        "C": "To guarantee total accuracy and full compliance with every law.",
+        "D": "To evaluate operational efficiency of all business activities."
+      },
+      "answer": "B",
+      "solution": {
+        "rationale": [
+          "Under PSA 200 (reinforced by PSA 240 Revised on fraud, effective in PH for periods beginning on or after December 15, 2026 via PRBOA Res. No. 03, s. 2026), the auditor seeks reasonable assurance that the FS as a whole are free from material misstatement from fraud or error, then reports per PSAs."
+        ],
+        "layman": "Reasonable comfort—not a 100% guarantee—that there are no big mistakes from accidents or cheating.",
+        "steps": [
+          "Spot 'reasonable assurance' + 'material misstatement' + 'fraud or error'.",
+          "Select B."
+        ],
+        "traps": [
+          "Picking A ('detect all') or C ('completely accurate')."
+        ],
+        "tips": [
+          "Reject absolutes like 'all' or 'completely accurate' in PSA 200 questions."
+        ],
+        "why": {
+          "A": "Impossible due to inherent limitations and materiality.",
+          "C": "Audits never guarantee complete accuracy or universal legal compliance.",
+          "D": "Describes an operational audit, not an FS audit."
+        }
+      }
+    },
+    {
+      "id": "intro02-q13",
+      "topic": "Audit Process Sequence",
+      "q": "Put the four major audit steps in proper order:\nI. Testing internal controls\nII. Audit report\nIII. Planning\nIV. Testing transactions and balances",
+      "choices": {
+        "A": "III, I, IV, II",
+        "B": "III, IV, I, II",
+        "C": "II, III, IV, I",
+        "D": "I, IV, III, II"
+      },
+      "answer": "A",
+      "solution": {
+        "rationale": [
+          "Audits progress logically: Planning (III) → Risk assessment & testing internal controls (I) → Substantive testing of transactions and balances (IV) → Forming an opinion and issuing the audit report (II)."
+        ],
+        "layman": "Plan the trip, check the car's brakes, drive the route, and write the travel log at the end.",
+        "steps": [
+          "Start with Planning (III) and end with Audit report (II).",
+          "Test controls (I) before finalizing substantive testing (IV).",
+          "Sequence: III, I, IV, II (Option A)."
+        ],
+        "traps": [
+          "Putting substantive testing before testing controls (Option B)."
+        ],
+        "tips": [
+          "Plan → Controls → Substantive → Report."
+        ],
+        "why": {
+          "B": "Reverses controls testing and substantive testing.",
+          "C": "Starts with issuing the report.",
+          "D": "Starts with controls testing before planning."
+        }
+      }
+    },
+    {
+      "id": "intro02-q14",
+      "topic": "Investigative vs. Reporting Process",
+      "q": "Which best distinguishes the investigative process from the reporting process in an FS audit?",
+      "choices": {
+        "A": "Investigative checks tax laws; reporting detects fraud.",
+        "B": "Investigative prepares FS; reporting checks internal controls.",
+        "C": "Investigative expresses the opinion; reporting assesses risks.",
+        "D": "Investigative gathers and evaluates sufficient appropriate evidence; reporting evaluates findings, forms an opinion, and communicates results."
+      },
+      "answer": "D",
+      "solution": {
+        "rationale": [
+          "Investigative = gathering and evaluating evidence (risk assessment, tests of controls, substantive tests).",
+          "Reporting = weighing overall findings, forming the opinion, and issuing the auditor's report."
+        ],
+        "layman": "Investigative is detective work collecting clues; reporting is presenting the final verdict to the jury.",
+        "steps": [
+          "Match investigative → evidence gathering; reporting → opinion & communication.",
+          "Select D."
+        ],
+        "traps": [
+          "Reversing the two stages (Option C)."
+        ],
+        "tips": [
+          "Investigate = gather proof; Report = conclude & communicate."
+        ],
+        "why": {
+          "A": "Misstates both processes.",
+          "B": "Management prepares FS, not the auditor.",
+          "C": "Swaps investigative and reporting."
+        }
+      }
+    },
+    {
+      "id": "intro02-q15",
+      "topic": "Assertions – Occurrence",
+      "q": "Which assertion addresses whether recorded or disclosed transactions and events actually happened and pertain to the entity?",
+      "choices": {
+        "A": "Existence",
+        "B": "Occurrence",
+        "C": "Completeness",
+        "D": "Accuracy"
+      },
+      "answer": "B",
+      "solution": {
+        "rationale": [
+          "Under PSA 315 (Revised 2019), *Occurrence* applies to classes of transactions and events (e.g., sales, expenses)—confirming they truly took place and belong to the entity.",
+          "*Existence* applies to period-end account balances (assets, liabilities, equity)."
+        ],
+        "layman": "Transactions *occur*; account balances *exist*.",
+        "steps": [
+          "Spot 'transactions and events'.",
+          "Pick Occurrence (Option B)."
+        ],
+        "traps": [
+          "Picking Existence (which belongs to balance-sheet account balances)."
+        ],
+        "tips": [
+          "Transactions = Occurrence; Balances = Existence."
+        ],
+        "why": {
+          "A": "Applies to account balances at period-end, not transactions/events.",
+          "C": "Addresses unrecorded/omitted items, not fictitious ones.",
+          "D": "Addresses whether amounts and details are recorded at correct figures."
+        }
+      }
+    },
+    {
+      "id": "intro02-q16",
+      "topic": "Assertions – Cutoff",
+      "q": "Sales recorded in December were actually shipped in January of the next year, recognizing revenue too early. Which assertion is most directly affected?",
+      "choices": {
+        "A": "Occurrence",
+        "B": "Accuracy",
+        "C": "Classification",
+        "D": "Cutoff"
+      },
+      "answer": "D",
+      "solution": {
+        "rationale": [
+          "Cutoff ensures transactions and events are recorded in the proper accounting period. Pushing January sales into December violates cutoff."
+        ],
+        "layman": "Recording next year's sales in this year's books is like stuffing January receipts into December's envelope—wrong period = cutoff error.",
+        "steps": [
+          "Spot period-boundary shift: December vs. January.",
+          "Select D (Cutoff)."
+        ],
+        "traps": [
+          "Picking Occurrence when the sale genuinely happened, just in the wrong period."
+        ],
+        "tips": [
+          "Wrong year / wrong month around year-end = Cutoff."
+        ],
+        "why": {
+          "A": "The shipment actually occurred—it's simply recorded in the wrong period.",
+          "B": "Focuses on dollar amount correctness, not timing.",
+          "C": "Focuses on which account is used, not which period."
+        }
+      }
+    },
+    {
+      "id": "intro02-q17",
+      "topic": "Assertions – Existence",
+      "q": "Physically inspecting items listed on the year-end inventory sheet to verify they are truly there primarily tests:",
+      "choices": {
+        "A": "Rights and obligations",
+        "B": "Existence",
+        "C": "Completeness",
+        "D": "Valuation and allocation"
+      },
+      "answer": "B",
+      "solution": {
+        "rationale": [
+          "Starting from the accounting record (inventory listing) and vouching to the physical item tests *Existence*—making sure recorded assets aren't overstated or fictitious."
+        ],
+        "layman": "Books → Floor = Existence ('Is the listed item actually sitting on the shelf?').",
+        "steps": [
+          "Trace direction: Listing → Physical count.",
+          "Match direction to Existence (Option B)."
+        ],
+        "traps": [
+          "Confusing Existence (Books → Floor) with Completeness (Floor → Books)."
+        ],
+        "tips": [
+          "Books to Floor = Existence; Floor to Books = Completeness."
+        ],
+        "why": {
+          "A": "Checks legal ownership/title, not physical presence.",
+          "C": "Starts on the warehouse floor and traces *into* the listing.",
+          "D": "Checks carrying amounts, cost, and write-downs to NRV."
+        }
+      }
+    },
+    {
+      "id": "intro02-q18",
+      "topic": "Assertions – Completeness (Balances)",
+      "q": "A company omits several supplier invoices for goods received before year-end, understating accounts payable and expenses. Which assertion is most directly affected?",
+      "choices": {
+        "A": "Existence",
+        "B": "Completeness",
+        "C": "Rights and obligations",
+        "D": "Accuracy, valuation and allocation"
+      },
+      "answer": "B",
+      "solution": {
+        "rationale": [
+          "Completeness ensures all liabilities, assets, equity, and transactions that should be recorded are actually recorded. Omitted payables understate balances and violate completeness."
+        ],
+        "layman": "Forgetting to write down bills you already owe leaves your ledger incomplete.",
+        "steps": [
+          "Spot 'failed to record' / 'understated'.",
+          "Select B (Completeness)."
+        ],
+        "traps": [
+          "Picking Existence (which deals with fictitious/overstated items)."
+        ],
+        "tips": [
+          "Omitted / understated = Completeness."
+        ],
+        "why": {
+          "A": "Addresses overstatement/fictitious recorded items, not omissions.",
+          "C": "Addresses legal ownership or obligation terms.",
+          "D": "Addresses measurement accuracy of recorded items."
+        }
+      }
+    },
+    {
+      "id": "intro02-q19",
+      "topic": "Assertions – Completeness (Disclosures)",
+      "q": "A long-term bank loan is properly recorded, but a material loan-covenant breach is omitted from the notes. Which assertion is most directly affected?",
+      "choices": {
+        "A": "Completeness",
+        "B": "Existence",
+        "C": "Rights and obligations",
+        "D": "Accuracy, valuation and allocation"
+      },
+      "answer": "A",
+      "solution": {
+        "rationale": [
+          "Under PSA 315 (Revised 2019), completeness covers disclosures as well as balances—leaving out a required covenant-breach note means disclosures are incomplete."
+        ],
+        "layman": "Even if the loan balance is right, leaving a big warning out of the footnotes hides part of the story—that's incomplete disclosure.",
+        "steps": [
+          "Spot 'not disclosed in the notes'.",
+          "Select A (Completeness)."
+        ],
+        "traps": [
+          "Assuming completeness applies only to dollar amounts, not footnote disclosures."
+        ],
+        "tips": [
+          "Missing footnote disclosure = Completeness."
+        ],
+        "why": {
+          "B": "The loan itself exists and is recorded properly.",
+          "C": "Concerns whether the debt belongs to the entity, not missing note text.",
+          "D": "Concerns numerical measurement of recorded amounts."
+        }
+      }
+    },
+    {
+      "id": "intro02-q20",
+      "topic": "Risk Assessment Procedures",
+      "q": "Audit procedures performed to understand the entity, its environment, and internal controls to assess risks of material misstatement at the FS and assertion levels are:",
+      "choices": {
+        "A": "Risk assessment procedures",
+        "B": "Tests of control",
+        "C": "Substantive procedures",
+        "D": "Analytical procedures"
+      },
+      "answer": "A",
+      "solution": {
+        "rationale": [
+          "Under PSA 315 (Revised 2019), risk assessment procedures gather knowledge of the entity, reporting framework, and system of internal control to identify and assess risks of material misstatement."
+        ],
+        "layman": "Scouting the field and checking where mistakes are most likely to happen before doing deep testing.",
+        "steps": [
+          "Spot 'understand entity' + 'assess risks of material misstatement'.",
+          "Select A."
+        ],
+        "traps": [
+          "Picking Analytical procedures (which are just one *type* of risk assessment procedure, alongside inquiry, observation, and inspection)."
+        ],
+        "tips": [
+          "Understand & assess RMM = Risk assessment procedures (PSA 315 Revised)."
+        ],
+        "why": {
+          "B": "Evaluate operating effectiveness of controls, not initial risk assessment.",
+          "C": "Detect material misstatements at the assertion level.",
+          "D": "One technique used within risk assessment or substantive testing, not the umbrella category."
+        }
+      }
+    },
+    {
+      "id": "intro02-q21",
+      "topic": "Substantive Procedures",
+      "q": "Audit procedures designed specifically to detect material misstatements at the assertion level are:",
+      "choices": {
+        "A": "Risk assessment procedures",
+        "B": "Tests of control",
+        "C": "Substantive procedures",
+        "D": "Analytical procedures"
+      },
+      "answer": "C",
+      "solution": {
+        "rationale": [
+          "Substantive procedures (consisting of tests of details and substantive analytical procedures) directly detect material misstatements at the assertion level."
+        ],
+        "layman": "Checking the actual numbers and supporting proof to catch real peso misstatements.",
+        "steps": [
+          "Spot 'detect material misstatements at the assertion level'.",
+          "Select C (Substantive procedures)."
+        ],
+        "traps": [
+          "Picking Analytical procedures alone (omits tests of details)."
+        ],
+        "tips": [
+          "Detect misstatements = Substantive (Details + Substantive Analytics)."
+        ],
+        "why": {
+          "A": "Identify and assess risk—not directly detect assertion misstatements.",
+          "B": "Test whether controls operate effectively.",
+          "D": "Only one subset of substantive procedures (and also used in risk assessment/review)."
+        }
+      }
+    },
+    {
+      "id": "intro02-q22",
+      "topic": "Understanding the Client's Business",
+      "q": "An auditor understands the client's business primarily to:",
+      "choices": {
+        "A": "Suggest improvements to internal control.",
+        "B": "Assess the level of control risk.",
+        "C": "Develop a questioning attitude.",
+        "D": "Identify transactions that may impact the financial statements."
+      },
+      "answer": "D",
+      "solution": {
+        "rationale": [
+          "Knowing how a client earns revenue, buys inputs, and operates helps the auditor spot the transactions, events, and balances that affect the financial statements and warrant audit focus."
+        ],
+        "layman": "You can't tell which numbers matter on a restaurant's books unless you understand how a restaurant actually runs.",
+        "steps": [
+          "Link business understanding directly to identifying FS-impacting transactions/events.",
+          "Select D."
+        ],
+        "traps": [
+          "Picking A (side benefit) or C (skepticism applies regardless)."
+        ],
+        "tips": [
+          "Understand business → spot transactions/events affecting FS."
+        ],
+        "why": {
+          "A": "A helpful byproduct, not the primary purpose.",
+          "B": "Too narrow; business understanding goes beyond control risk alone.",
+          "C": "Skepticism is a required mindset independent of business understanding."
+        }
+      }
+    },
+    {
+      "id": "intro02-q23",
+      "topic": "Audit Evidence Procedure – Reperformance",
+      "q": "Which best describes reperformance?",
+      "choices": {
+        "A": "Getting written confirmation directly from a third party.",
+        "B": "The auditor independently executing procedures or controls originally performed as part of the client's internal control.",
+        "C": "Evaluating financial data by studying plausible relationships.",
+        "D": "Checking the mathematical accuracy of documents or records."
+      },
+      "answer": "B",
+      "solution": {
+        "rationale": [
+          "Reperformance means repeating a control or procedure yourself (like re-running a bank reconciliation or aging classification) to verify it operates properly."
+        ],
+        "layman": "Doing the client's control step yourself to see if you get the same result.",
+        "steps": [
+          "Match A → confirmation, C → analytical procedures, D → recalculation, B → reperformance.",
+          "Select B."
+        ],
+        "traps": [
+          "Confusing reperformance (repeating a control/procedure) with recalculation (re-checking math)."
+        ],
+        "tips": [
+          "Math only = Recalculation; Control/process step = Reperformance."
+        ],
+        "why": {
+          "A": "Defines external confirmation.",
+          "C": "Defines analytical procedures.",
+          "D": "Defines recalculation."
+        }
+      }
+    },
+    {
+      "id": "intro02-q24",
+      "topic": "Audit Report Title",
+      "q": "Auditing standards require the audit report to carry a title that must:",
+      "choices": {
+        "A": "Include the word 'independent.'",
+        "B": "State whether the auditor is a CPA.",
+        "C": "State the firm's legal form (proprietorship, partnership, corporation).",
+        "D": "State the type of opinion issued."
+      },
+      "answer": "A",
+      "solution": {
+        "rationale": [
+          "Under PSA 700 (Revised), the title must clearly indicate it is the report of an *independent* auditor (e.g., 'Independent Auditor's Report')."
+        ],
+        "layman": "Putting 'Independent' right at the top signals to readers that an unbiased outsider wrote the report.",
+        "steps": [
+          "Recall required report title element under PSA 700 (Revised).",
+          "Select A."
+        ],
+        "traps": [
+          "Assuming the opinion type appears in the title (it appears in the Opinion section)."
+        ],
+        "tips": [
+          "Standard title = 'Independent Auditor's Report'."
+        ],
+        "why": {
+          "B": "Not required in the report title.",
+          "C": "Not required in the report title.",
+          "D": "Appears inside the Opinion section heading, not the report title."
+        }
+      }
+    },
+    {
+      "id": "intro02-q25",
+      "topic": "Modified Opinions – Material Misstatement",
+      "q": "Based on sufficient appropriate evidence, an auditor concludes a material misstatement exists. Which opinion choice comes next?",
+      "choices": {
+        "A": "Qualified vs. Disclaimer",
+        "B": "Unmodified vs. Disclaimer",
+        "C": "Qualified vs. Adverse",
+        "D": "Adverse vs. Disclaimer"
+      },
+      "answer": "C",
+      "solution": {
+        "rationale": [
+          "Under PSA 705 (Revised), when the FS contain a *material misstatement* (known from sufficient evidence), the choice depends on pervasiveness: material but NOT pervasive → **Qualified**; material AND pervasive → **Adverse**.",
+          "A *Disclaimer* arises only when the auditor lacks sufficient appropriate evidence (scope limitation)."
+        ],
+        "layman": "Bad numbers you proved: small-ish area = Qualified ('except for...'); everywhere = Adverse ('does not present fairly').",
+        "steps": [
+          "Identify trigger: material misstatement (NOT scope limitation).",
+          "Test pervasiveness → Qualified (no) vs. Adverse (yes).",
+          "Select C."
+        ],
+        "traps": [
+          "Confusing material misstatement (Q/A) with inability to obtain evidence (Q/D)."
+        ],
+        "tips": [
+          "Misstatement → Q or A; Scope limitation → Q or D."
+        ],
+        "why": {
+          "A": "Disclaimer is for scope limitations, not proven material misstatements.",
+          "B": "Unmodified cannot be issued with a material misstatement; Disclaimer is for scope limitations.",
+          "D": "Disclaimer applies only when sufficient evidence cannot be obtained."
+        }
+      }
+    }
+  ]
+}

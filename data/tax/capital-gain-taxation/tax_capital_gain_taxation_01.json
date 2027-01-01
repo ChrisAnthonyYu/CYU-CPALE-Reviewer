@@ -1,0 +1,1014 @@
+{
+  "title": "TAX CAPITAL GAIN TAXATION 01 – Capital Assets, Shares of Stock, Real Property & Special Rules",
+  "source": "REO CPA Review",
+  "questions": [
+    {
+      "id": "cgt01-q01",
+      "topic": "Capital Gains Tax – Unlisted Domestic Shares",
+      "q": "A famous P-Pop idol sold 5,000 shares in a private local cafe for P1,000,000. The shares were purchased in 2023 for P400,000. What is the Capital Gains Tax (CGT)?",
+      "choices": {
+        "A": "P90,000",
+        "B": "P60,000",
+        "C": "P150,000",
+        "D": "P75,000"
+      },
+      "answer": "A",
+      "solution": {
+        "rationale": [
+          "Under the NIRC (as amended by TRAIN Law and retained under CMEPA, RA 12214 effective July 1, 2025), net capital gains from the sale of shares of stock in a domestic corporation NOT listed and traded through a local stock exchange are subject to a flat 15% final CGT.",
+          "Selling Price (₱1,000,000) minus Cost (₱400,000) = ₱600,000 net capital gain. Multiplying by 15% yields ₱90,000."
+        ],
+        "layman": "Selling private company shares is taxed on your profit, not the whole check—so the BIR takes 15% of the ₱600,000 gain.",
+        "steps": [
+          "Verify the shares are unlisted domestic shares (private local cafe) → 15% CGT on net capital gain.",
+          "Compute net capital gain: ₱1,000,000 − ₱400,000 = ₱600,000.",
+          "Multiply by 15%: ₱600,000 × 15% = ₱90,000."
+        ],
+        "traps": [
+          "Do not apply 15% to the gross selling price of ₱1,000,000 (which gives the distractor ₱150,000) or to the cost of ₱400,000 (₱60,000)."
+        ],
+        "tips": [
+          "Unlisted shares = 15% × Net Capital Gain. Note: Under CMEPA (RA 12214, eff. July 1, 2025), unlisted *foreign* shares sold by RC/DC are also now subject to this 15% CGT."
+        ],
+        "why": {
+          "B": "Incorrectly applies 15% to the ₱400,000 purchase cost instead of the ₱600,000 net gain.",
+          "C": "Incorrectly applies 15% to the ₱1,000,000 gross selling price without deducting cost.",
+          "D": "Does not match the 15% rate on ₱600,000 (₱90,000)."
+        },
+        "statement": {},
+        "calc": [
+          {"label": "Gross Selling Price", "value": "₱1,000,000"},
+          {"label": "Less: Cost Basis", "value": "(₱400,000)"},
+          {"label": "Net Capital Gain", "value": "₱600,000"},
+          {"label": "CGT Rate (Unlisted Shares)", "value": "15%"},
+          {"label": "Capital Gains Tax Due", "value": "₱90,000"}
+        ]
+      }
+    },
+    {
+      "id": "cgt01-q02",
+      "topic": "Capital Gains Tax – Real Property",
+      "q": "A Gilas Pilipinas player sold his condominium in BGC for P20,000,000. The zonal value is P25,000,000, and the assessed value is P18,000,000. Compute the CGT.",
+      "choices": {
+        "A": "P1,200,000",
+        "B": "P1,080,000",
+        "C": "P1,500,000",
+        "D": "P1,320,000"
+      },
+      "answer": "C",
+      "solution": {
+        "rationale": [
+          "For Philippine real property classified as a capital asset, the final CGT is 6% of the HIGHER of: (1) Gross Selling Price (₱20,000,000), (2) BIR Zonal Value (₱25,000,000), or (3) Assessor's Fair Market Value (₱18,000,000).",
+          "The highest value is the zonal value of ₱25,000,000. Therefore, CGT = ₱25,000,000 × 6% = ₱1,500,000."
+        ],
+        "layman": "For real estate, the BIR never lets you pay 6% on a bargain contract price when the government's valuation says the property is worth more—it always picks the biggest number.",
+        "steps": [
+          "Compare Gross Selling Price (₱20M), Zonal Value (₱25M), and Assessed Value (₱18M).",
+          "Select the highest amount: ₱25,000,000.",
+          "Multiply by 6%: ₱25,000,000 × 6% = ₱1,500,000."
+        ],
+        "traps": [
+          "Using the gross selling price (₱20M × 6% = ₱1,200,000) ignores the higher zonal value."
+        ],
+        "tips": [
+          "CGT on real property is a presumed gains tax—actual cost and whether you gained or lost cash do not matter."
+        ],
+        "why": {
+          "A": "Uses the ₱20,000,000 selling price (6% = ₱1,200,000) instead of the higher ₱25,000,000 zonal value.",
+          "B": "Uses the ₱18,000,000 assessed value (6% = ₱1,080,000), which is the lowest of the three values.",
+          "D": "Uses an incorrect ₱22,000,000 base (6% = ₱1,320,000)."
+        },
+        "statement": {},
+        "calc": [
+          {"label": "Gross Selling Price", "value": "₱20,000,000"},
+          {"label": "BIR Zonal Value (Highest)", "value": "₱25,000,000"},
+          {"label": "Assessed Value", "value": "₱18,000,000"},
+          {"label": "Tax Base (Higher Of)", "value": "₱25,000,000"},
+          {"label": "CGT (6%)", "value": "₱1,500,000"}
+        ]
+      }
+    },
+    {
+      "id": "cgt01-q03",
+      "topic": "Capital Gains Tax – Capital Loss Limitation Rule",
+      "q": "A social media influencer sold her personal car for P2,000,000 (cost: P3,000,000) and her luxury watch for P1,500,000 (cost: P500,000). What is the net taxable capital gain?",
+      "choices": {
+        "A": "P1,000,000",
+        "B": "P500,000",
+        "C": "P1,500,000",
+        "D": "P0"
+      },
+      "answer": "D",
+      "solution": {
+        "rationale": [
+          "Following the source problem's application of the capital loss limitation rule (NIRC Sec. 39(C)), the capital loss on the car (₱2,000,000 − ₱3,000,000 = −₱1,000,000) offsets the capital gain on the luxury watch (₱1,500,000 − ₱500,000 = +₱1,000,000), resulting in a net taxable capital gain of ₱0.",
+          "As of January 2027, important NIRC nuance: strictly speaking, under NIRC Sec. 36(A)(1), losses on strictly personal-use assets (like a personal car not held for trade, business, or investment) are nondeductible personal expenses and generally cannot offset capital gains from other property. Keep the source key D (₱0) for problems framed strictly under the general capital loss limitation offset rule, but watch for explicit 'nondeductible personal loss' phrasing in exam questions."
+        ],
+        "layman": "Under the textbook capital-loss rule used here, a ₱1M loss on one capital asset cancels out a ₱1M gain on another—just keep in mind that in strict BIR practice, losses on purely personal items like a family car are disallowed.",
+        "steps": [
+          "Compute gain on luxury watch: ₱1,500,000 − ₱500,000 = ₱1,000,000 gain.",
+          "Compute loss on personal car: ₱2,000,000 − ₱3,000,000 = (₱1,000,000) loss.",
+          "Under the problem's capital loss limitation rule, offset ₱1,000,000 gain − ₱1,000,000 loss = ₱0."
+        ],
+        "traps": [
+          "Watch out for the strict Sec. 36(A)(1) distinction between personal-use capital losses (nondeductible) and investment/other capital losses (deductible up to capital gains)."
+        ],
+        "tips": [
+          "Capital losses can never exceed capital gains under NIRC Sec. 39(C)—they cannot reduce ordinary compensation or business income."
+        ],
+        "why": {
+          "A": "Would result if the ₱1,000,000 loss on the personal car were completely disallowed under a strict NIRC Sec. 36(A)(1) interpretation; the source applies the general capital loss limitation offset instead.",
+          "B": "Does not match either the offset result (₱0) or the unoffset watch gain (₱1,000,000).",
+          "C": "Mistakenly uses the watch's gross selling price (₱1,500,000) without deducting its cost."
+        },
+        "statement": {},
+        "calc": [
+          {"label": "Luxury Watch Gain (₱1.5M − ₱0.5M)", "value": "₱1,000,000"},
+          {"label": "Personal Car Loss (₱2.0M − ₱3.0M)", "value": "(₱1,000,000)"},
+          {"label": "Net Taxable Capital Gain (Source Key)", "value": "₱0"}
+        ]
+      }
+    },
+    {
+      "id": "cgt01-q04",
+      "topic": "Capital Gains Tax – Wash Sale Rule",
+      "q": "An investor sold shares in a tech startup on February 1, 2025, at a loss of P100,000. On February 15, 2025, he bought the same shares. On March 20, 2025, he sold the new shares for a gain of P300,000. How is the February loss treated?",
+      "choices": {
+        "A": "Deducted from the March gain",
+        "B": "Ignored completely",
+        "C": "Added to the cost basis of the new shares",
+        "D": "Refunded by the BIR"
+      },
+      "answer": "C",
+      "solution": {
+        "rationale": [
+          "Under the wash sale rule (NIRC Sec. 38), if a taxpayer (not a dealer in securities) sells shares at a loss and acquires substantially identical shares within 30 days before or after the sale (a 61-day window), the loss is disallowed immediately.",
+          "However, the disallowed loss is not permanently lost—it is added to the cost basis of the newly acquired shares, effectively deferring the tax benefit until those replacement shares are later sold."
+        ],
+        "layman": "You cannot create a fake tax loss by selling stock at a dip on Monday and buying it right back on Friday. The BIR makes you tuck that loss into the price tag of your replacement shares.",
+        "steps": [
+          "Check the time gap: Feb 1 to Feb 15 is 14 days (within the 30-day window).",
+          "Classify as a wash sale → immediate loss deduction is disallowed.",
+          "Add the ₱100,000 disallowed loss to the cost basis of the new shares purchased Feb 15."
+        ],
+        "traps": [
+          "Saying the loss is 'ignored completely' (B) misses the crucial deferral step—it increases the new shares' basis."
+        ],
+        "tips": [
+          "Wash sale rule applies only to LOSSES, never to GAINS, and does NOT apply to dealers in securities."
+        ],
+        "why": {
+          "A": "The February loss is disallowed as an immediate deduction against the March gain because of the 14-day repurchase; it only reduces the later gain indirectly via the higher cost basis of the replacement shares.",
+          "B": "The loss is deferred, not permanently wiped out—it is capitalized into the new shares' cost basis.",
+          "D": "The BIR does not issue cash refunds for stock trading losses."
+        },
+        "statement": {},
+        "calc": []
+      }
+    },
+    {
+      "id": "cgt01-q05",
+      "topic": "Capital Gains Tax – Principal Residence (Partial Utilization)",
+      "q": "A retiring Senator sold his principal residence for P15,000,000 (cost: P5,000,000) to move to his home province. He bought a new house for P12,000,000 within 18 months. What is the taxable CGT?",
+      "choices": {
+        "A": "P900,000",
+        "B": "P180,000",
+        "C": "P720,000",
+        "D": "P0"
+      },
+      "answer": "B",
+      "solution": {
+        "rationale": [
+          "Under NIRC Sec. 24(D)(2), the sale of a natural person's principal residence is exempt from the 6% CGT to the extent the proceeds are fully utilized to acquire or build a new principal residence within 18 calendar months (once every 10 years, with BIR notice within 30 days).",
+          "Because only ₱12,000,000 of the ₱15,000,000 proceeds were reinvested, the unutilized portion is ₱3,000,000 (20%). The taxable CGT is (₱3,000,000 / ₱15,000,000) × (₱15,000,000 × 6%) = 0.20 × ₱900,000 = ₱180,000."
+        ],
+        "layman": "If you roll over 80% of your house sale money into your next home, the BIR exempts 80% of the tax and only charges you 6% on the 20% cash you kept in your pocket.",
+        "steps": [
+          "Compute total potential CGT (assuming GSP = FMV): ₱15,000,000 × 6% = ₱900,000.",
+          "Compute unutilized proceeds: ₱15,000,000 − ₱12,000,000 = ₱3,000,000.",
+          "Compute taxable CGT: (₱3,000,000 / ₱15,000,000) × ₱900,000 = ₱180,000."
+        ],
+        "traps": [
+          "₱720,000 (C) is the *exempt* portion (80% × ₱900,000), not the taxable CGT."
+        ],
+        "tips": [
+          "Notice the shortcut when GSP ≥ FMV: Unutilized Proceeds × 6% = ₱3,000,000 × 6% = ₱180,000."
+        ],
+        "why": {
+          "A": "₱900,000 is the full 6% CGT with zero rollover exemption.",
+          "C": "₱720,000 is the exempt portion corresponding to the ₱12,000,000 reinvested.",
+          "D": "Full exemption (₱0) applies only if all ₱15,000,000 of proceeds are utilized."
+        },
+        "statement": {},
+        "calc": [
+          {"label": "Gross Selling Price", "value": "₱15,000,000"},
+          {"label": "Less: Reinvested Proceeds", "value": "(₱12,000,000)"},
+          {"label": "Unutilized Proceeds (20%)", "value": "₱3,000,000"},
+          {"label": "Full CGT (₱15M × 6%)", "value": "₱900,000"},
+          {"label": "Taxable CGT (20% × ₱900,000)", "value": "₱180,000"}
+        ]
+      }
+    },
+    {
+      "id": "cgt01-q06",
+      "topic": "Capital Gains Tax – Principal Residence (New Cost Basis)",
+      "q": "A retiring Senator sold his principal residence for P15,000,000 (cost: P5,000,000) to move to his home province. He bought a new house for P12,000,000 within 18 months.\n\nWhat is the cost basis of the new house?",
+      "choices": {
+        "A": "P12,000,000",
+        "B": "P5,000,000",
+        "C": "P4,000,000",
+        "D": "P9,000,000"
+      },
+      "answer": "C",
+      "solution": {
+        "rationale": [
+          "When proceeds from selling a principal residence are partially reinvested, the historical cost basis of the old residence carries over to the new residence in proportion to the utilized proceeds: (Utilized Proceeds / Gross Selling Price) × Old Cost.",
+          "Here, (₱12,000,000 / ₱15,000,000) × ₱5,000,000 = 0.80 × ₱5,000,000 = ₱4,000,000."
+        ],
+        "layman": "Because you rolled over 80% of the sale money tax-free, 80% of the old house's original price tag moves with you onto the new house's tax record.",
+        "steps": [
+          "Compute utilization ratio: ₱12,000,000 / ₱15,000,000 = 80%.",
+          "Multiply old cost basis by utilization ratio: 80% × ₱5,000,000 = ₱4,000,000."
+        ],
+        "traps": [
+          "Do not simply use the ₱12,000,000 purchase price of the new house when rollover exemption applies—that would wipe out the deferred gain."
+        ],
+        "tips": [
+          "If the new house costs *more* than the old selling price, the new basis equals Old Cost + Excess Cash Paid above the old selling price."
+        ],
+        "why": {
+          "A": "₱12,000,000 is the cash paid for the new house, not its carryover tax basis after a partial tax-free rollover.",
+          "B": "₱5,000,000 would be the new basis only if 100% of the ₱15,000,000 proceeds were reinvested.",
+          "D": "Does not follow the statutory rollover basis formula."
+        },
+        "statement": {},
+        "calc": [
+          {"label": "Utilization Ratio (₱12M / ₱15M)", "value": "80%"},
+          {"label": "Old Residence Cost Basis", "value": "₱5,000,000"},
+          {"label": "New Residence Cost Basis (80% × ₱5M)", "value": "₱4,000,000"}
+        ]
+      }
+    },
+    {
+      "id": "cgt01-q07",
+      "topic": "Capital Gains Tax – Domestic Corporation Real Property",
+      "q": "A domestic corporation sold a vacant lot (capital asset) for P10,000,000. The cost was P6,000,000. The zonal value is P12,000,000. Compute the CGT.",
+      "choices": {
+        "A": "P600,000",
+        "B": "P720,000",
+        "C": "P1,500,000",
+        "D": "P1,800,000"
+      },
+      "answer": "B",
+      "solution": {
+        "rationale": [
+          "Under NIRC Sec. 27(D)(5), domestic corporations are subject to the same 6% final CGT as individuals on the sale or exchange of land and/or buildings held as capital assets.",
+          "Tax base is the higher of Gross Selling Price (₱10,000,000) or Fair Market Value/Zonal Value (₱12,000,000). CGT = ₱12,000,000 × 6% = ₱720,000."
+        ],
+        "layman": "Whether a Filipino individual or a domestic corporation sells a spare capital-asset lot, the BIR charges the same 6% on whichever is bigger between the contract price and zonal value.",
+        "steps": [
+          "Confirm domestic corporation + land/building + capital asset → 6% final CGT.",
+          "Pick higher of SP (₱10M) or Zonal Value (₱12M) = ₱12,000,000.",
+          "Compute CGT: ₱12,000,000 × 6% = ₱720,000."
+        ],
+        "traps": [
+          "Do not apply the 25% corporate regular income tax rate (₱1,500,000 or ₱1,800,000) because the lot is explicitly a capital asset of a domestic corporation."
+        ],
+        "tips": [
+          "Foreign corporations (RFC/NRFC) are NOT subject to the 6% CGT on real property—they are taxed under regular corporate income tax instead."
+        ],
+        "why": {
+          "A": "Applies 6% to the ₱10,000,000 selling price instead of the higher ₱12,000,000 zonal value.",
+          "C": "Incorrectly applies 25% RCIT to the ₱6M cost or misapplies a regular corporate rate.",
+          "D": "Applies 15% (the unlisted-share CGT rate) to ₱12,000,000 instead of 6%."
+        },
+        "statement": {},
+        "calc": [
+          {"label": "Gross Selling Price", "value": "₱10,000,000"},
+          {"label": "Zonal Value (Higher)", "value": "₱12,000,000"},
+          {"label": "CGT (6% × ₱12,000,000)", "value": "₱720,000"}
+        ]
+      }
+    },
+    {
+      "id": "cgt01-q08",
+      "topic": "Capital Gains Tax – Ordinary vs. Capital Asset",
+      "q": "A real estate developer sold a house and lot in a subdivision for P5,000,000. The asset is classified as:",
+      "choices": {
+        "A": "Capital Asset",
+        "B": "Liquid Asset",
+        "C": "Intangible Asset",
+        "D": "Ordinary Asset"
+      },
+      "answer": "D",
+      "solution": {
+        "rationale": [
+          "Under NIRC Sec. 39(A)(1) and RR 7-2003, properties held primarily for sale to customers in the ordinary course of trade or business—such as subdivision lots and houses sold by a real estate developer—are ordinary assets.",
+          "Sales of ordinary assets are subject to regular income tax, creditable withholding tax, and applicable business tax (VAT/percentage tax), not the 6% CGT."
+        ],
+        "layman": "For a real estate developer, houses are inventory—just like loaves of bread for a bakery.",
+        "steps": [
+          "Identify the seller's business: real estate developer.",
+          "Check the statutory exclusions from 'capital asset' under Sec. 39(A)(1).",
+          "Classify the house and lot as an ordinary asset (D)."
+        ],
+        "traps": [
+          "Even if a developer stops selling a unit or leaves it idle, under RR 7-2003 it stays an ordinary asset permanently."
+        ],
+        "tips": [
+          "Always ask: 'What business is the seller in?' before deciding Capital vs. Ordinary."
+        ],
+        "why": {
+          "A": "Capital assets exclude inventory and property held primarily for sale in business.",
+          "B": "Liquid asset is a financial-accounting liquidity label, not a tax asset classification under Sec. 39.",
+          "C": "Real estate is tangible property, not an intangible asset."
+        },
+        "statement": {},
+        "calc": []
+      }
+    },
+    {
+      "id": "cgt01-q09",
+      "topic": "Capital Gains Tax – Cost Basis of Inherited Property",
+      "q": "A taxpayer inherited a lot in 2020 when the FMV was P2,000,000. The decedent bought it for P1,000,000. The taxpayer sold it in 2025 for P5,000,000. What is the cost basis for computing the gain if it were a share of stock?",
+      "choices": {
+        "A": "P1,000,000",
+        "B": "P2,000,000",
+        "C": "P5,000,000",
+        "D": "P0"
+      },
+      "answer": "B",
+      "solution": {
+        "rationale": [
+          "Under NIRC Sec. 40(B)(2), for property acquired by inheritance (transmission on death), the cost basis to the heir is the fair market value of the property at the date of acquisition (the decedent's death)—here, ₱2,000,000.",
+          "This stepped-up basis applies whether the inherited property is real estate or shares of stock, because the estate already paid (or accounted for) estate tax based on FMV at death."
+        ],
+        "layman": "When you inherit property, the tax clock resets at its value on the day the previous owner passed away—because estate tax already covered the growth up to that day.",
+        "steps": [
+          "Identify mode of acquisition: inheritance.",
+          "Apply Sec. 40(B)(2): basis = FMV at the date of the decedent's death.",
+          "Select ₱2,000,000 (B)."
+        ],
+        "traps": [
+          "Do not confuse *inheritance* (FMV at death) with *gift/donation* (generally donor's cost basis, or lower FMV at gift date if the property dropped in value)."
+        ],
+        "tips": [
+          "Inherited = Stepped-up FMV at death. Gifted = Carryover basis from donor (with the lower-FMV loss rule)."
+        ],
+        "why": {
+          "A": "₱1,000,000 is the decedent's original purchase cost, which would be used for a gift at a gain, not inheritance.",
+          "C": "₱5,000,000 is the 2025 selling price, not the cost basis.",
+          "D": "Inherited property does not carry a zero cost basis under Philippine tax law."
+        },
+        "statement": {},
+        "calc": []
+      }
+    },
+    {
+      "id": "cgt01-q10",
+      "topic": "Capital Gains Tax – Comprehensive 2027 Securities CGT",
+      "q": "In 2027, Mr. Lorenzo, a resident citizen, had the following transactions involving various securities:\nJan 15: Sold 1,000 shares of San Miguel Corp. (SMC) directly to a private buyer for P250,000 (Cost: P150,000).\nMar 10: Sold P500,000 worth of Treasury Bonds for P580,000.\nJun 05: Sold 500 shares of Ayala Land (ALI) through the Philippine Stock Exchange (PSE) for P100,000 (Cost: P70,000).\nAug 20: Sold 2,000 shares of Villar Corp. (a domestic corp.) directly to a buyer for P300,000. He originally bought these for P400,000.\nSep 01: To replace the Villar Corp. shares, he bought 2,000 shares of the same Villar Corp. for P310,000.\nNov 12: Sold 500 shares of Meralco (domestic corp.) directly to a buyer for P120,000 (Cost: P90,000).\nCompute the total Final Capital Gains Tax (CGT) due for the year 2027.",
+      "choices": {
+        "A": "P15,000",
+        "B": "P19,500",
+        "C": "P21,000",
+        "D": "P31,500"
+      },
+      "answer": "B",
+      "solution": {
+        "rationale": [
+          "Only net capital gains on domestic (or under CMEPA, unlisted foreign) shares sold *outside* the local stock exchange are subject to the 15% Final CGT. Even though SMC and Meralco are publicly listed companies, selling them *directly to a private buyer* (over-the-counter, outside the PSE) puts them inside the 15% CGT regime.",
+          "Treasury Bonds (Mar 10) are debt instruments, not shares of stock, so they are excluded from the 15% CGT on shares. Ayala Land (Jun 05) was sold *through the PSE*, so under CMEPA (RA 12214, effective July 1, 2025) it is subject to the 0.1% Stock Transaction Tax (₱100,000 × 0.1% = ₱100), not the 15% CGT.",
+          "Villar Corp. (Aug 20) generated a ₱100,000 loss, but Mr. Lorenzo repurchased the exact same shares 12 days later (Sep 01). Because that falls inside the 30-day wash sale window, the ₱100,000 loss is disallowed (₱0) and added to the replacement shares' basis (₱310,000 + ₱100,000 = ₱410,000).",
+          "Net capital gain subject to 15% CGT = ₱100,000 (SMC) + ₱30,000 (Meralco) = ₱130,000. Total Final CGT = ₱130,000 × 15% = ₱19,500."
+        ],
+        "layman": "Three traps in one problem: private sales of even famous stocks trigger 15% CGT, bonds are not stocks, PSE trades pay the tiny 0.1% STT under CMEPA, and buying back a loser within 30 days cancels the tax loss.",
+        "steps": [
+          "Jan 15 SMC (direct sale): ₱250,000 − ₱150,000 = ₱100,000 gain.",
+          "Mar 10 Treasury Bonds: Exclude (debt instrument, not shares).",
+          "Jun 05 ALI (via PSE): Exclude from CGT (subject to 0.1% STT under RA 12214 CMEPA = ₱100).",
+          "Aug 20 Villar Corp. (direct sale, ₱100,000 loss): Repurchased Sep 01 (12 days ≤ 30 days) → wash sale loss disallowed (₱0).",
+          "Nov 12 Meralco (direct sale): ₱120,000 − ₱90,000 = ₱30,000 gain.",
+          "Total net capital gain = ₱100,000 + ₱30,000 = ₱130,000; × 15% = ₱19,500."
+        ],
+        "traps": [
+          "Thinking SMC or Meralco automatically uses STT just because they are big PSE-listed companies—it depends on *how* you sold them (through the PSE vs. directly to a buyer)."
+        ],
+        "tips": [
+          "Check every share sale for two switches: (1) Traded *through* PSE? (0.1% STT under CMEPA). (2) Sold at a loss with repurchase within 30 days? (Wash sale = disallowed)."
+        ],
+        "why": {
+          "A": "₱15,000 taxes only the ₱100,000 SMC gain and omits the ₱30,000 Meralco gain.",
+          "C": "₱21,000 mistakenly includes the ₱80,000 gain on Treasury Bonds or miscalculates total net gains as ₱140,000.",
+          "D": "₱31,500 mistakenly taxes ₱210,000 (adding the ₱80,000 bond gain to ₱130,000)."
+        },
+        "statement": {},
+        "calc": [
+          {"label": "SMC Shares (direct sale)", "value": "₱100,000"},
+          {"label": "Meralco Shares (direct sale)", "value": "₱30,000"},
+          {"label": "Villar Corp. (wash sale disallowed)", "value": "₱0"},
+          {"label": "Total Net Capital Gain", "value": "₱130,000"},
+          {"label": "Final CGT (15%)", "value": "₱19,500"}
+        ]
+      }
+    },
+    {
+      "id": "cgt01-q11",
+      "topic": "Capital Gains Tax – NRANETB Unlisted Domestic Shares",
+      "q": "A non-resident alien not engaged in trade or business (NRANETB) sold shares in a domestic corporation for a gain of P500,000. What is the CGT?",
+      "choices": {
+        "A": "P25,000",
+        "B": "P30,000",
+        "C": "P125,000",
+        "D": "P75,000"
+      },
+      "answer": "D",
+      "solution": {
+        "rationale": [
+          "Under TRAIN Law (retained under CMEPA, RA 12214), NRANETBs are subject to the same flat 15% Final CGT on net capital gains from selling unlisted domestic shares of stock (instead of the general 25% final withholding tax on other Philippine-source income).",
+          "₱500,000 × 15% = ₱75,000."
+        ],
+        "layman": "Even foreign non-residents pay the same 15% flat CGT rate on private Philippine company share gains—not their usual 25% blanket rate.",
+        "steps": [
+          "Identify taxpayer: NRANETB selling unlisted domestic corporate shares.",
+          "Apply special 15% CGT rate (overrides general 25% FWT).",
+          "Compute: ₱500,000 × 15% = ₱75,000."
+        ],
+        "traps": [
+          "Applying the general 25% NRANETB rate gives the wrong distractor ₱125,000 (C)."
+        ],
+        "tips": [
+          "Remember: CGT on unlisted domestic shares is uniformly 15% across RC, NRC, RA, NRAETB, NRANETB, DC, RFC, and NRFC (subject to applicable tax treaties)."
+        ],
+        "why": {
+          "A": "Uses a 5% rate (the first bracket of the old pre-TRAIN 5%/10% schedule).",
+          "B": "Uses a 6% rate (the CGT rate for real property, not shares).",
+          "C": "Incorrectly applies the general 25% NRANETB final tax rate instead of the specific 15% CGT."
+        },
+        "statement": {},
+        "calc": [
+          {"label": "Net Capital Gain", "value": "₱500,000"},
+          {"label": "CGT Rate (Unlisted Domestic Shares)", "value": "15%"},
+          {"label": "Capital Gains Tax Due", "value": "₱75,000"}
+        ]
+      }
+    },
+    {
+      "id": "cgt01-q12",
+      "topic": "Capital Gains Tax – Installment Method Eligibility",
+      "q": "A taxpayer sold a lot for P4,000,000. The buyer assumed a mortgage of P1,000,000. The cost is P2,000,000. Initial payments in the year of sale were P800,000. Can the taxpayer use the installment method?",
+      "choices": {
+        "A": "Yes, because initial payments are 20% of SP",
+        "B": "No, because initial payments exceed 25% of SP",
+        "C": "Yes, because initial payments are 25% of SP",
+        "D": "No, because it is a capital asset"
+      },
+      "answer": "A",
+      "solution": {
+        "rationale": [
+          "Under NIRC Sec. 49 and implementing regulations, a seller may pay CGT on the installment method if the initial payments in the year of sale do not exceed 25% of the Selling Price.",
+          "First check if the mortgage assumed (₱1,000,000) exceeds the cost (₱2,000,000): it does not, so there is no excess mortgage added to initial payments. Thus, Initial Payments / Selling Price = ₱800,000 / ₱4,000,000 = 20% ≤ 25%."
+        ],
+        "layman": "To spread out your tax bill over the years you collect cash, your first-year collections must stay at or below 25% of the total price tag.",
+        "steps": [
+          "Check excess mortgage: max(₱0, ₱1,000,000 − ₱2,000,000) = ₱0.",
+          "Total initial payments = ₱800,000.",
+          "Divide by Selling Price (NOT Contract Price): ₱800,000 / ₱4,000,000 = 20% ≤ 25% → Qualifies."
+        ],
+        "traps": [
+          "Dividing ₱800,000 by the ₱3,000,000 Contract Price gives 26.67% (> 25%), wrongly leading to Choice B! Always use *Selling Price* for the 25% test."
+        ],
+        "tips": [
+          "Memory hook: **SP** to **S**creen (**25% test** uses Selling Price); **CP** to **C**ompute (**installment tax** uses Contract Price)."
+        ],
+        "why": {
+          "B": "Incorrectly uses Contract Price (₱3M) instead of Selling Price (₱4M) in the denominator, yielding 26.67%.",
+          "C": "The exact ratio is 20%, not 25%.",
+          "D": "Installment CGT payment is specifically permitted for qualifying capital-asset real property sales."
+        },
+        "statement": {},
+        "calc": [
+          {"label": "Selling Price", "value": "₱4,000,000"},
+          {"label": "Initial Payments", "value": "₱800,000"},
+          {"label": "Ratio (₱800,000 / ₱4,000,000)", "value": "20% (≤ 25%)"}
+        ]
+      }
+    },
+    {
+      "id": "cgt01-q13",
+      "topic": "Capital Gains Tax – Contract Price Computation",
+      "q": "A taxpayer sold a lot for P4,000,000. The buyer assumed a mortgage of P1,000,000. The cost is P2,000,000. Initial payments in the year of sale were P800,000.\nWhat is the Contract Price?",
+      "choices": {
+        "A": "P4,000,000",
+        "B": "P5,000,000",
+        "C": "P2,000,000",
+        "D": "P3,000,000"
+      },
+      "answer": "D",
+      "solution": {
+        "rationale": [
+          "Contract Price equals Selling Price minus Mortgage Assumed by the buyer, plus any excess of mortgage assumed over cost.",
+          "Since the mortgage assumed (₱1,000,000) is less than cost (₱2,000,000), excess mortgage is ₱0. Therefore, Contract Price = ₱4,000,000 − ₱1,000,000 = ₱3,000,000."
+        ],
+        "layman": "Contract Price is simply the cash the buyer will actually pay directly to you (skipping the debt they take over from your bank).",
+        "steps": [
+          "Start with Selling Price: ₱4,000,000.",
+          "Subtract Mortgage Assumed: −₱1,000,000.",
+          "Add Excess Mortgage over Cost: +₱0 (since ₱1M < ₱2M).",
+          "Contract Price = ₱3,000,000."
+        ],
+        "traps": [
+          "Do not subtract the ₱2,000,000 cost from the selling price—that gives gross gain (₱2M), not Contract Price."
+        ],
+        "tips": [
+          "Formula: Contract Price = SP − Mortgage Assumed + Excess (if Mortgage > Cost)."
+        ],
+        "why": {
+          "A": "₱4,000,000 is the Selling Price before deducting the assumed mortgage.",
+          "B": "Incorrectly adds the ₱1,000,000 mortgage to the selling price instead of subtracting it.",
+          "C": "₱2,000,000 is the cost (and also the gross profit SP − Cost), not the Contract Price."
+        },
+        "statement": {},
+        "calc": [
+          {"label": "Selling Price", "value": "₱4,000,000"},
+          {"label": "Less: Mortgage Assumed", "value": "(₱1,000,000)"},
+          {"label": "Plus: Excess Mortgage over Cost", "value": "₱0"},
+          {"label": "Contract Price", "value": "₱3,000,000"}
+        ]
+      }
+    },
+    {
+      "id": "cgt01-q14",
+      "topic": "Capital Gains Tax – Holding Period Rule (Individual)",
+      "q": "A taxpayer sold a painting (held for 2 years) for a gain of P200,000. How much is the taxable gain?",
+      "choices": {
+        "A": "P100,000",
+        "B": "P200,000",
+        "C": "P150,000",
+        "D": "P0"
+      },
+      "answer": "A",
+      "solution": {
+        "rationale": [
+          "Under NIRC Sec. 39(B), for individual (non-corporate) taxpayers selling capital assets other than real property or shares of stock, only 50% of the capital gain or loss is recognized if the asset was held for more than 12 months (long-term).",
+          "Because the painting was held for 2 years (> 12 months), taxable gain = ₱200,000 × 50% = ₱100,000."
+        ],
+        "layman": "Hold onto a personal collectible like a painting for more than a year, and the tax code cuts the taxable gain in half for individuals.",
+        "steps": [
+          "Confirm taxpayer is an individual and asset is an 'other' capital asset (painting).",
+          "Check holding period: 2 years > 12 months → 50% recognition.",
+          "Compute: ₱200,000 × 50% = ₱100,000."
+        ],
+        "traps": [
+          "Do not apply the 50% holding period rule to corporations, real property under 6% CGT, or shares of stock under 15% CGT."
+        ],
+        "tips": [
+          "≤ 12 months = 100% recognized. > 12 months = 50% recognized (individuals only)."
+        ],
+        "why": {
+          "B": "₱200,000 applies if held 12 months or less, or if the seller were a corporation.",
+          "C": "75% is not a statutory holding-period percentage under NIRC Sec. 39(B).",
+          "D": "Gains on selling collectibles like paintings are taxable, not exempt."
+        },
+        "statement": {},
+        "calc": [
+          {"label": "Actual Capital Gain", "value": "₱200,000"},
+          {"label": "Long-Term Recognition Rate (> 12 mos.)", "value": "50%"},
+          {"label": "Taxable Capital Gain", "value": "₱100,000"}
+        ]
+      }
+    },
+    {
+      "id": "cgt01-q15",
+      "topic": "Capital Gains Tax – Holding Period Rule (Corporation)",
+      "q": "A corporation sold a machine (held for 5 years) for a gain of P500,000. How much is the taxable gain?",
+      "choices": {
+        "A": "P0",
+        "B": "P250,000",
+        "C": "P500,000",
+        "D": "P375,000"
+      },
+      "answer": "C",
+      "solution": {
+        "rationale": [
+          "Under NIRC Sec. 39(B), the 50% long-term holding period reduction applies ONLY to individual taxpayers (other than corporations). Corporations always recognize 100% of capital gains regardless of holding period.",
+          "Additionally, if the machine was depreciable property used in business, it is an ordinary asset anyway—so either way, the entire ₱500,000 gain is taxable."
+        ],
+        "layman": "Corporations never get the 'held over a year, pay half' discount—they always report 100% of the gain.",
+        "steps": [
+          "Identify taxpayer: corporation.",
+          "Confirm holding period rule does not apply to corporations (100% recognition).",
+          "Select ₱500,000 (C)."
+        ],
+        "traps": [
+          "Getting distracted by 'held for 5 years' and multiplying ₱500,000 by 50% (₱250,000)."
+        ],
+        "tips": [
+          "Holding period 50% rule = Individuals ONLY, and NOT for CGT-covered shares or real property."
+        ],
+        "why": {
+          "A": "Gains on the sale of corporate property are taxable, not exempt.",
+          "B": "Wrongly applies the individual 50% holding period rule to a corporation.",
+          "D": "75% is not a valid holding-period rate."
+        },
+        "statement": {},
+        "calc": []
+      }
+    },
+    {
+      "id": "cgt01-q16",
+      "topic": "Capital Gains Tax – Expropriation Sale to Government",
+      "q": "A taxpayer sold a lot to the government for a new highway for P10,000,000 (cost: P4,000,000). The taxpayer can choose between:",
+      "choices": {
+        "A": "6% CGT or 15% CGT",
+        "B": "No choice, 6% CGT is mandatory",
+        "C": "15% CGT or 35% Income Tax",
+        "D": "6% CGT or Progressive Income Tax"
+      },
+      "answer": "D",
+      "solution": {
+        "rationale": [
+          "Under NIRC Sec. 24(D)(1), when an individual sells real property classified as a capital asset to the government, any of its political subdivisions, agencies, or GOCCs (e.g., for a new highway / right-of-way expropriation), the individual taxpayer has the OPTION to be taxed either at the 6% final CGT or under the regular progressive income tax rates.",
+          "Corporations do not get this option—only individuals."
+        ],
+        "layman": "If the government buys your land to build a road, the tax law softens the blow by letting an individual pick whichever is cheaper: the flat 6% CGT or the regular graduated income tax table.",
+        "steps": [
+          "Recognize buyer = government (for a new highway) and seller = individual.",
+          "Recall the statutory option under Sec. 24(D)(1): 6% CGT OR graduated/progressive income tax.",
+          "Select D."
+        ],
+        "traps": [
+          "Do not pick B ('mandatory 6% CGT')—that is true for normal private sales, not sales to the government by an individual."
+        ],
+        "tips": [
+          "Compare the actual tax: 6% × ₱10M = ₱600,000 vs. graduated tax on the ₱6M net gain (often higher than ₱600k, so most taxpayers choose 6% CGT unless they have little gain or losses)."
+        ],
+        "why": {
+          "A": "15% CGT applies to unlisted shares of stock, not real property.",
+          "B": "An individual explicitly gets an option when selling capital-asset real property to the government.",
+          "C": "15% CGT applies to shares, and 35% is only the top marginal individual income tax bracket."
+        },
+        "statement": {},
+        "calc": []
+      }
+    },
+    {
+      "id": "cgt01-q17",
+      "topic": "Capital Gains Tax – Net Capital Loss Carry-Over (NCLCO)",
+      "q": "A taxpayer has a net capital loss carry-over (NCLCO) from 2024 of P50,000. In 2025, he had a capital gain of P100,000 and net income of P30,000.\nHow much NCLCO can he use?",
+      "choices": {
+        "A": "P50,000",
+        "B": "P100,000",
+        "C": "P30,000",
+        "D": "P0"
+      },
+      "answer": "A",
+      "solution": {
+        "rationale": [
+          "Under NIRC Sec. 39(D), an individual (not a corporation) may carry over a net capital loss for only ONE succeeding taxable year, capped at the **net income of the year the loss was sustained** (2024)—not the net income of the succeeding year (2025)—and deductible only against capital gains of that succeeding year.",
+          "Because the 2024 net income is not given in the problem, the ₱30,000 net income of 2025 is ignored. Comparing the ₱50,000 NCLCO against the ₱100,000 capital gain in 2025, the entire ₱50,000 can be used."
+        ],
+        "layman": "Your carry-over cap is based on *last year's* net income (the year you lost money)—never *this year's* net income. Since last year's income isn't stated, all ₱50,000 fits easily inside this year's ₱100,000 capital gain.",
+        "steps": [
+          "Ignore 2025 net income (₱30,000) because the statutory cap uses 2024 net income (year loss occurred).",
+          "Check available 2025 capital gain: ₱100,000.",
+          "Compare NCLCO (₱50,000) vs. 2025 capital gain (₱100,000) → Use ₱50,000."
+        ],
+        "traps": [
+          "Picking ₱30,000 (C) by mistakenly using *2025* net income instead of *2024* net income!"
+        ],
+        "tips": [
+          "NCLCO rules: (1) Individuals only, (2) 1-year carry-over only, (3) Capped at net income of the *loss year*, (4) Applies only as a short-term capital loss."
+        ],
+        "why": {
+          "B": "₱100,000 is the 2025 capital gain; you cannot deduct more NCLCO than the ₱50,000 loss available.",
+          "C": "Mistakenly uses the 2025 net income (₱30,000) as the cap instead of the 2024 loss-year net income.",
+          "D": "Since the 2024 net income is omitted, the available ₱50,000 NCLCO is allowed against the ₱100,000 gain."
+        },
+        "statement": {},
+        "calc": [
+          {"label": "NCLCO from 2024", "value": "₱50,000"},
+          {"label": "2025 Net Capital Gain", "value": "₱100,000"},
+          {"label": "2025 Net Income (Ignored)", "value": "₱30,000"},
+          {"label": "Allowable NCLCO Used", "value": "₱50,000"}
+        ]
+      }
+    },
+    {
+      "id": "cgt01-q18",
+      "topic": "Capital Gains Tax – Dealer in Securities",
+      "q": "A security dealer sold shares held for trading. The gain is P1,000,000. This gain is:",
+      "choices": {
+        "A": "Subject to 15% CGT",
+        "B": "Subject to 6% CGT",
+        "C": "Subject to RIT",
+        "D": "Exempt"
+      },
+      "answer": "C",
+      "solution": {
+        "rationale": [
+          "For a licensed dealer in securities, shares held primarily for sale to customers (trading inventory) are ordinary assets, not capital assets.",
+          "Consequently, the ₱1,000,000 gain is part of ordinary gross income subject to Regular Income Tax (RIT), not the 15% final CGT or stock transaction tax."
+        ],
+        "layman": "Stocks in a broker-dealer's trading account are merchandise on a shelf—profits go into regular business income tax.",
+        "steps": [
+          "Identify seller: dealer in securities selling shares held for trading.",
+          "Classify shares as ordinary inventory assets.",
+          "Apply Regular Income Tax (RIT) → Select C."
+        ],
+        "traps": [
+          "Assuming *every* sale of domestic shares gets 15% CGT or 0.1% STT—dealers in securities are the classic exception."
+        ],
+        "tips": [
+          "Remember: Real estate dealers/developers and dealers in securities pay RIT (and VAT/business tax) on inventory sales."
+        ],
+        "why": {
+          "A": "15% CGT applies only to unlisted shares held as capital assets (not trading inventory of a dealer).",
+          "B": "6% CGT applies to real property capital assets, not shares.",
+          "D": "Trading profits of a securities dealer are fully taxable business income."
+        },
+        "statement": {},
+        "calc": []
+      }
+    },
+    {
+      "id": "cgt01-q19",
+      "topic": "Capital Gains Tax – Abandoned Business Real Property",
+      "q": "A taxpayer sold his old warehouse which was abandoned 3 years ago. The asset is now classified as:",
+      "choices": {
+        "A": "Capital Asset",
+        "B": "Ordinary Asset",
+        "C": "Fixed Asset",
+        "D": "Current Asset"
+      },
+      "answer": "A",
+      "solution": {
+        "rationale": [
+          "Under BIR Revenue Regulations (RR) No. 7-2003, real property previously used in trade or business by a taxpayer NOT engaged in the real estate business automatically converts from an ordinary asset to a capital asset if there is proof it has not been used in business for more than 2 years prior to the taxable sale.",
+          "Because the warehouse was abandoned for 3 years (> 2 years), it is now classified as a capital asset (assuming the taxpayer is not a real estate dealer, developer, or lessor)."
+        ],
+        "layman": "If a regular business parks an old warehouse and leaves it untouched for over 2 years, it loses its 'active business tool' label and turns back into a capital asset.",
+        "steps": [
+          "Note asset type: old warehouse (real property previously used in business).",
+          "Check idle/abandoned period: 3 years > 2 years.",
+          "Apply RR 7-2003 conversion rule → Capital Asset (A)."
+        ],
+        "traps": [
+          "Real estate dealers, developers, and lessors NEVER get this 2-year conversion—their properties stay ordinary assets permanently."
+        ],
+        "tips": [
+          "RR 7-2003 threshold: **More than 2 years** idle before sale converts a non-real-estate company's business realty into a capital asset."
+        ],
+        "why": {
+          "B": "An ordinary asset would apply only if idle for 2 years or less, or if the owner is in the real estate business.",
+          "C": "Fixed asset is a financial-accounting term, not the NIRC tax classification here.",
+          "D": "Current asset is a balance-sheet presentation category, not a tax classification."
+        },
+        "statement": {},
+        "calc": []
+      }
+    },
+    {
+      "id": "cgt01-q20",
+      "topic": "Capital Gains Tax – Documentary Stamp Tax on Real Property",
+      "q": "Compute the DST on a sale of land for P10,000,000 (Zonal Value: P12,000,000).",
+      "choices": {
+        "A": "P150,000",
+        "B": "P120,000",
+        "C": "P200,000",
+        "D": "P180,000"
+      },
+      "answer": "D",
+      "solution": {
+        "rationale": [
+          "Under NIRC Sec. 196 (unchanged through 2026–2027), the Documentary Stamp Tax (DST) on deeds of sale and conveyances of real property is ₱15 for every ₱1,000 (or 1.5%) of the HIGHER of the gross selling price/consideration or fair market value (zonal value or assessed value).",
+          "Using the higher zonal value of ₱12,000,000: ₱12,000,000 × 1.5% = ₱180,000."
+        ],
+        "layman": "Think of DST as the 1.5% stamp fee on the deed of sale, computed on the same 'whichever is higher' value the BIR uses for CGT.",
+        "steps": [
+          "Compare Selling Price (₱10M) vs. Zonal Value (₱12M) → Select ₱12,000,000.",
+          "Apply Sec. 196 DST rate: ₱15 per ₱1,000 = 1.5%.",
+          "Compute: ₱12,000,000 × 1.5% = ₱180,000."
+        ],
+        "traps": [
+          "Applying 1.5% to the ₱10,000,000 selling price gives the distractor ₱150,000 (A)."
+        ],
+        "tips": [
+          "DST on real property (BIR Form 2000-OT) is due within **5 days after the close of the month** the deed is executed, whereas CGT (Form 1706) is due within **30 days** from sale."
+        ],
+        "why": {
+          "A": "Applies 1.5% to the ₱10,000,000 selling price instead of the higher ₱12,000,000 zonal value.",
+          "B": "Uses 1% of ₱12,000,000 instead of 1.5%.",
+          "C": "Does not match the 1.5% DST rate on ₱12,000,000."
+        },
+        "statement": {},
+        "calc": [
+          {"label": "Gross Selling Price", "value": "₱10,000,000"},
+          {"label": "Zonal Value (Higher)", "value": "₱12,000,000"},
+          {"label": "DST Rate (Sec. 196: ₱15 / ₱1,000)", "value": "1.5%"},
+          {"label": "DST Due", "value": "₱180,000"}
+        ]
+      }
+    },
+    {
+      "id": "cgt01-q21",
+      "topic": "Capital Gains Tax – Tax-Free Exchange (Control Test)",
+      "q": "A taxpayer exchanged his land (cost P5M) for shares in a corporation (FMV P10M). He now owns 51% of the corporation. This is a:",
+      "choices": {
+        "A": "Taxable sale",
+        "B": "Tax-free exchange",
+        "C": "Wash sale",
+        "D": "Deferred sale"
+      },
+      "answer": "B",
+      "solution": {
+        "rationale": [
+          "Under NIRC Sec. 40(C)(2) (as modernized by the CREATE Law, RA 11534), no gain or loss is recognized when a person (alone or together with up to four others) transfers property to a corporation in exchange for stock and, as a result, gains *control* of the corporation.",
+          "Control means ownership of stocks possessing at least 51% of the total voting power of all classes of stock entitled to vote. Because the taxpayer now owns 51%, this qualifies as a tax-free exchange. (Under CREATE, a prior BIR confirmatory ruling is no longer required.)"
+        ],
+        "layman": "Putting your own land into a company you control (51%+) in exchange for shares is just changing the wrapper on what you already own, so the BIR doesn't tax it yet.",
+        "steps": [
+          "Check transaction: property (land) exchanged solely for corporate shares.",
+          "Check control threshold: 51% ≥ 51% voting control.",
+          "Classify as a tax-free exchange under Sec. 40(C)(2) → Select B."
+        ],
+        "traps": [
+          "Forgetting that up to 5 transferors combined can meet the 51% control test together."
+        ],
+        "tips": [
+          "Tax-free exchange = *tax-deferred*, not permanently tax-exempt: your old land's ₱5M cost basis carries over to the new shares."
+        ],
+        "why": {
+          "A": "Would apply only if the transferor failed to achieve at least 51% control (or received non-qualifying property beyond exempt thresholds).",
+          "C": "Wash sale involves selling stock at a loss and repurchasing within 30 days.",
+          "D": "'Deferred sale' is a colloquial term (e.g., installment or deferred payment sale), not the statutory classification under Sec. 40(C)(2)."
+        },
+        "statement": {},
+        "calc": []
+      }
+    },
+    {
+      "id": "cgt01-q22",
+      "topic": "Capital Gains Tax – Tax-Free Exchange with Boot",
+      "q": "A taxpayer exchanged his land (cost P5M) for shares in a corporation (FMV P10M). He now owns 51% of the corporation.\nIf the taxpayer also received P1,000,000 cash (boot), the gain recognized is:",
+      "choices": {
+        "A": "P1,000,000",
+        "B": "P5,000,000",
+        "C": "P0",
+        "D": "P6,000,000"
+      },
+      "answer": "A",
+      "solution": {
+        "rationale": [
+          "Under NIRC Sec. 40(C)(3), when a qualifying tax-free exchange also includes cash or other property ('boot'), gain is recognized ONLY up to the extent of the boot received (capped at the total realized gain).",
+          "Realized gain = (₱10,000,000 shares + ₱1,000,000 cash) − ₱5,000,000 cost = ₱6,000,000. Recognized gain = lesser of ₱6,000,000 realized gain or ₱1,000,000 boot = ₱1,000,000."
+        ],
+        "layman": "Everything stays tax-free except the cash ('boot') you walked away with in your pocket—you are taxed on that ₱1M cash because it didn't stay inside the shares.",
+        "steps": [
+          "Compute total realized gain: (₱10M FMV shares + ₱1M cash) − ₱5M cost = ₱6,000,000.",
+          "Identify boot received: ₱1,000,000 cash.",
+          "Recognize lesser of realized gain (₱6M) or boot (₱1M) = ₱1,000,000."
+        ],
+        "traps": [
+          "Do not recognize the full ₱6M realized gain (D)—that happens only when the exchange fails the 51% control test."
+        ],
+        "tips": [
+          "In a tax-free exchange with boot, *loss* is never recognized, and *gain* is recognized up to `min(Realized Gain, Boot)`."
+        ],
+        "why": {
+          "B": "₱5,000,000 is the gain on the shares alone before considering the cash boot.",
+          "C": "₱0 applies only when no boot (cash or other property) is received.",
+          "D": "₱6,000,000 is the total *realized* gain, not the *recognized* gain limited to boot."
+        },
+        "statement": {},
+        "calc": [
+          {"label": "FMV of Shares Received", "value": "₱10,000,000"},
+          {"label": "Plus: Cash Boot Received", "value": "₱1,000,000"},
+          {"label": "Less: Cost Basis of Land", "value": "(₱5,000,000)"},
+          {"label": "Total Realized Gain", "value": "₱6,000,000"},
+          {"label": "Recognized Gain (Limited to Boot)", "value": "₱1,000,000"}
+        ]
+      }
+    },
+    {
+      "id": "cgt01-q23",
+      "topic": "Capital Gains Tax – Non-Resident Citizen Real Property",
+      "q": "A Filipino nurse in London sold her lot in Davao for P3,000,000. She is a Non-Resident Citizen. The CGT is:",
+      "choices": {
+        "A": "P180,000",
+        "B": "P0",
+        "C": "P450,000",
+        "D": "P90,000"
+      },
+      "answer": "A",
+      "solution": {
+        "rationale": [
+          "Non-resident citizens (NRCs) are taxable on income from sources within the Philippines. Real property located in Davao is Philippine-situs property.",
+          "Therefore, the sale of a capital-asset lot in the Philippines is subject to the 6% final CGT: ₱3,000,000 × 6% = ₱180,000."
+        ],
+        "layman": "Living abroad exempts a Filipino's *foreign* income, not land sitting right in Davao—Philippine soil is always taxed in the Philippines.",
+        "steps": [
+          "Confirm situs of real property: Davao (Philippines) → Philippine-source income.",
+          "Confirm taxpayer: Non-Resident Citizen (taxed on PH-source income).",
+          "Compute CGT: ₱3,000,000 × 6% = ₱180,000."
+        ],
+        "traps": [
+          "Mistakenly thinking NRCs are exempt from CGT on Philippine properties just because they live overseas (B)."
+        ],
+        "tips": [
+          "Location of the *land* (situs), not the owner's residence, governs the 6% real-property CGT."
+        ],
+        "why": {
+          "B": "Exemption applies to foreign-source income of NRCs, not Philippine-situs real property.",
+          "C": "Uses 15% (the unlisted-share CGT rate) instead of 6%.",
+          "D": "Uses 3% instead of the 6% real-property CGT rate."
+        },
+        "statement": {},
+        "calc": [
+          {"label": "Gross Selling Price (Davao Lot)", "value": "₱3,000,000"},
+          {"label": "CGT Rate (PH Real Property)", "value": "6%"},
+          {"label": "Capital Gains Tax Due", "value": "₱180,000"}
+        ]
+      }
+    },
+    {
+      "id": "cgt01-q24",
+      "topic": "Capital Gains Tax – Stock Transaction Tax (CMEPA RA 12214)",
+      "q": "A taxpayer sold shares of a domestic corporation through the Philippine Stock Exchange (PSE). The tax is:",
+      "choices": {
+        "A": "15%",
+        "B": "0.6%",
+        "C": "0.1%",
+        "D": "Exempt"
+      },
+      "answer": "C",
+      "solution": {
+        "rationale": [
+          "Under Republic Act No. 12214 (Capital Markets Efficiency Promotion Act, or CMEPA), effective July 1, 2025, the Stock Transaction Tax (STT) on shares of domestic corporations listed and traded through the Philippine Stock Exchange (PSE) was reduced from 0.6% (6/10 of 1%) to **0.1%** (1/10 of 1%) of the gross selling price or gross value in money.",
+          "This final percentage tax applies in lieu of CGT and income tax, and listed-share transfers on the exchange are also exempt from DST."
+        ],
+        "layman": "CMEPA slashed the PSE selling fee from ₱6 per ₱1,000 down to just ₱1 per ₱1,000 starting July 1, 2025—making the Philippine stock market much cheaper to trade.",
+        "steps": [
+          "Confirm shares are listed and traded *through* the PSE.",
+          "Apply the post-July 1, 2025 CMEPA (RA 12214) STT rate: 0.1% of gross selling price.",
+          "Select C."
+        ],
+        "traps": [
+          "Picking 0.6% (B), which was the OLD rate from 2018 (TRAIN Law) through June 30, 2025!"
+        ],
+        "tips": [
+          "Historical STT timeline: 0.5% (pre-TRAIN) → 0.6% (TRAIN, Jan 2018–Jun 2025) → **0.1% (CMEPA, July 1, 2025 onward)**."
+        ],
+        "why": {
+          "A": "15% CGT applies only to unlisted shares or listed shares sold *outside* the local stock exchange.",
+          "B": "0.6% was the prior TRAIN Law STT rate before CMEPA (RA 12214) cut it to 0.1% effective July 1, 2025.",
+          "D": "PSE trades are not exempt; they remain subject to the 0.1% STT."
+        },
+        "statement": {},
+        "calc": []
+      }
+    },
+    {
+      "id": "cgt01-q25",
+      "topic": "Capital Gains Tax – Excess Mortgage Over Cost",
+      "q": "A taxpayer sold a capital asset on installment. The mortgage assumed (P3M) exceeds the cost (P2M). The excess (P1M) is treated as:",
+      "choices": {
+        "A": "Non-taxable",
+        "B": "Ignored",
+        "C": "Reduction of selling price",
+        "D": "Part of the initial payment"
+      },
+      "answer": "D",
+      "solution": {
+        "rationale": [
+          "In an installment sale where the buyer assumes a mortgage exceeding the seller's adjusted cost basis (₱3M − ₱2M = ₱1M), the excess mortgage is treated as constructive cash received by the seller—so it is included as **part of the initial payments** in the year of sale (for the 25% test) and added back when computing Contract Price.",
+          "Conceptually, the seller already extracted more debt cash from the property than its cost, so the excess represents immediate gain realized upon relief of that debt."
+        ],
+        "layman": "If your buyer takes over a ₱3M bank loan on a lot that only cost you ₱2M, that extra ₱1M of debt wiped off your shoulders feels just like ₱1M of cash handed to you on day one.",
+        "steps": [
+          "Compare Mortgage Assumed (₱3M) with Cost (₱2M).",
+          "Compute excess mortgage: ₱3M − ₱2M = ₱1M.",
+          "Add the ₱1M excess to Initial Payments (and add it back to Contract Price).",
+          "Select D."
+        ],
+        "traps": [
+          "Do not forget that excess mortgage affects *both* Initial Payments (for the 25% screen) AND Contract Price (making Contract Price = Gross Profit when no other adjustments apply)."
+        ],
+        "tips": [
+          "Remember: Whenever Mortgage Assumed > Cost, Contract Price simplifies to `SP − Cost` (which equals Gross Profit, making the GP ratio 100%)."
+        ],
+        "why": {
+          "A": "The excess mortgage triggers immediate gain recognition as part of initial payments, so it is taxable.",
+          "B": "Only the portion of mortgage up to cost is excluded from initial payments; the excess cannot be ignored.",
+          "C": "Mortgage assumed reduces *Contract Price* (up to cost), never *Selling Price*."
+        },
+        "statement": {},
+        "calc": [
+          {"label": "Mortgage Assumed", "value": "₱3,000,000"},
+          {"label": "Less: Cost Basis", "value": "(₱2,000,000)"},
+          {"label": "Excess (Part of Initial Payment)", "value": "₱1,000,000"}
+        ]
+      }
+    }
+  ]
+}

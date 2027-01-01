@@ -1,0 +1,344 @@
+{
+  "title": "AT AUDIT PLANNING 04 – Materiality & Audit Program",
+  "source": "REO CPA Review",
+  "questions": [
+    {
+      "id": "auditplan04-q01",
+      "topic": "Audit Planning",
+      "q": "When setting a preliminary judgment about materiality:",
+      "choices": {
+        "A": "more evidence is required for a low peso amount than for a high peso amount",
+        "B": "less evidence is required for a low peso amount than for a high peso amount",
+        "C": "the same amount of evidence is required for either low or high peso amounts",
+        "D": "there is no relationship between it and the peso amount of evidence needed"
+      },
+      "answer": "A",
+      "solution": {
+        "rationale": [
+          "Under PSA 320, there is an **inverse relationship** between materiality and audit evidence (and between materiality and audit risk).",
+          "A **lower** materiality peso threshold means the auditor is looking for smaller potential misstatements, which requires **more** audit evidence."
+        ],
+        "layman": "It's like fishing with a tighter net: if you want to catch tiny fish (low materiality), you have to work much harder and gather more evidence.",
+        "steps": [
+          "Apply the inverse relationship: ↓ Materiality → ↑ Evidence needed.",
+          "Select A."
+        ],
+        "traps": [
+          "Thinking a bigger peso threshold means more work—in fact, a higher threshold makes more items immaterial, reducing the required evidence."
+        ],
+        "tips": [
+          "Memorize: Materiality ↑ = Evidence ↓ (Inverse). Audit Risk ↓ = Evidence ↑."
+        ],
+        "why": {
+          "B": "Incorrect because it reverses the inverse relationship between materiality and evidence.",
+          "C": "Incorrect because changing materiality directly affects the extent of planned audit procedures.",
+          "D": "Incorrect because materiality and the amount of audit evidence are inversely related."
+        }
+      }
+    },
+    {
+      "id": "auditplan04-q02",
+      "topic": "Audit Planning",
+      "q": "Which of the following statements concerning materiality is not correct?",
+      "choices": {
+        "A": "When establishing the overall audit strategy, the auditor shall determine materiality for the financial statements as a whole",
+        "B": "If, in the specific circumstances of the entity, there is one or more particular classes of transactions, account balances or disclosures for which misstatements of lesser amounts than materiality for the financial statements as a whole could reasonably be expected to influence the economic decisions of users taken on the basis of the financial statements, the auditor shall also determine the materiality level or levels to those particular classes of transactions, account balances or disclosures",
+        "C": "Determining materiality involves the exercise of professional judgment",
+        "D": "The materiality level for the financial statements as a whole determined in the planning stage of the audit should not be affected by changes in the circumstances of the engagement"
+      },
+      "answer": "D",
+      "solution": {
+        "rationale": [
+          "Under PSA 320.12, the auditor **shall revise** materiality for the financial statements as a whole (and, if applicable, materiality levels for particular classes of transactions, account balances, or disclosures) if the auditor becomes aware of information during the audit that would have caused the auditor to determine a different amount initially.",
+          "When revising overall materiality, the auditor also considers whether performance materiality and the nature, timing, and extent of further audit procedures remain appropriate (PSA 320.13)."
+        ],
+        "layman": "Materiality isn't locked in cement on day one. If the client's actual profit or circumstances turn out very different from what you expected, you update your materiality number.",
+        "steps": [
+          "Verify A (PSA 320.10), B (PSA 320.10 specific materiality), and C (PSA 320.4 professional judgment) are correct.",
+          "Select D as the incorrect statement because materiality *may* need to be revised."
+        ],
+        "traps": [
+          "Assuming revising materiality downward mid-audit looks inconsistent—in reality, PSA 320 requires it when new facts change the benchmark."
+        ],
+        "tips": [
+          "Three materiality levels under PSA 320: Overall Materiality, Specific Materiality (particular items), and Performance Materiality (always lower than overall)."
+        ],
+        "why": {
+          "A": "Incorrect because PSA 320.10 explicitly requires determining overall materiality when establishing the overall audit strategy.",
+          "B": "Incorrect because PSA 320.10 requires determining specific materiality for sensitive accounts/disclosures where lesser amounts influence users.",
+          "C": "Incorrect because PSA 320.4 states that determining materiality involves the exercise of professional judgment."
+        }
+      }
+    },
+    {
+      "id": "auditplan04-q03",
+      "topic": "Audit Planning",
+      "q": "Which of the following is least likely to be appropriate as the basis for determining the preliminary judgment about materiality in the audit of financial statements?",
+      "choices": {
+        "A": "Net income before taxes",
+        "B": "Current assets",
+        "C": "Owners' equity",
+        "D": "Inventory"
+      },
+      "answer": "D",
+      "solution": {
+        "rationale": [
+          "Under PSA 320.A4, common benchmarks for determining materiality for the financial statements as a whole are broad financial statement totals or subtotals such as profit before tax (net income before taxes), total revenue, gross profit, total assets, current assets, or equity.",
+          "A single individual account line item like **Inventory** is generally too narrow to represent the financial statements as a whole and is least likely to be an appropriate overall materiality base."
+        ],
+        "layman": "Materiality benchmarks are big-picture totals (profit, equity, total assets, current assets)—not one single line item like inventory.",
+        "steps": [
+          "Compare broad benchmarks (A, B, C) against a single line-item account (D).",
+          "Select Inventory (D)."
+        ],
+        "traps": [
+          "Thinking inventory works because it's often a large account for merchandisers or manufacturers."
+        ],
+        "tips": [
+          "For profit-oriented entities, profit before tax from continuing operations is the most common benchmark; if volatile or near zero, auditors switch to revenue, gross profit, total assets, or equity."
+        ],
+        "why": {
+          "A": "Incorrect because net income before taxes (profit before tax) is one of the most common materiality benchmarks under PSA 320.",
+          "B": "Incorrect because current assets is a recognized broad balance-sheet benchmark when appropriate for the entity.",
+          "C": "Incorrect because owners' equity is a recognized broad benchmark, especially for asset-holding or non-profit/stable-equity entities."
+        }
+      }
+    },
+    {
+      "id": "auditplan04-q04",
+      "topic": "Audit Planning",
+      "q": "Which of the following statements is not correct?",
+      "choices": {
+        "A": "Materiality is a relative rather than an absolute concept",
+        "B": "The most important base used as the criterion for deciding materiality is total assets",
+        "C": "Qualitative factors as well as quantitative factors affect materiality",
+        "D": "Given equal peso amounts, fraudulent activities are usually considered more important than errors"
+      },
+      "answer": "B",
+      "solution": {
+        "rationale": [
+          "Under PSA 320, there is **no single 'most important' base** that applies to all entities—selecting a benchmark depends on professional judgment and the entity's specific circumstances (for profit-oriented entities, profit before tax is frequently used; for others, revenue, equity, or total assets may be more relevant).",
+          "Claiming that total assets is universally 'the most important base' is therefore incorrect."
+        ],
+        "layman": "There's no one-size-fits-all yardstick for materiality. For a profitable business you usually look at profit; for a holding company you might look at assets. Total assets isn't automatically #1.",
+        "steps": [
+          "Verify A (relative concept), C (quantitative + qualitative), and D (fraud is qualitatively more sensitive than error) are true.",
+          "Select B as the false statement."
+        ],
+        "traps": [
+          "Forgetting that total assets is only one possible benchmark among several (profit before tax, revenue, gross margin, equity, total/current assets)."
+        ],
+        "tips": [
+          "Qualitative factors matter: an intentional ₱10,000 fraud by management can be more material than an accidental ₱10,000 clerical error."
+        ],
+        "why": {
+          "A": "Incorrect because materiality is always relative to the entity's size and circumstances, not a fixed absolute peso figure.",
+          "C": "Incorrect because both quantitative (size) and qualitative (nature) factors affect materiality.",
+          "D": "Incorrect because fraud involves intent/integrity issues, making it qualitatively more important than an equal-sized unintentional error."
+        }
+      }
+    },
+    {
+      "id": "auditplan04-q05",
+      "topic": "Audit Planning",
+      "q": "Regardless of how the preliminary judgment about materiality is allocated, the auditor must be confident that total combined misstatements in all accounts are:",
+      "choices": {
+        "A": "less than the preliminary judgment",
+        "B": "equal to the preliminary judgment",
+        "C": "more than the preliminary judgment",
+        "D": "less than or equal to the preliminary judgment"
+      },
+      "answer": "D",
+      "solution": {
+        "rationale": [
+          "The preliminary judgment about materiality represents the **maximum aggregate misstatement** that the auditor believes can exist without causing the financial statements to be materially misstated.",
+          "Therefore, regardless of how materiality is allocated across individual accounts (performance materiality / tolerable misstatement), the auditor must be confident that total combined misstatements in all accounts are **less than or equal to** the preliminary judgment about materiality."
+        ],
+        "layman": "If your safety limit for total errors across the whole company is ₱500,000, then adding up the errors in every account must stay at or below ₱500,000.",
+        "steps": [
+          "Interpret the preliminary judgment about materiality as the upper bound (≤).",
+          "Select 'less than or equal to the preliminary judgment' (D)."
+        ],
+        "traps": [
+          "Picking A ('less than') and forgetting that hitting *exactly* the threshold is still acceptable (less than or equal to)."
+        ],
+        "tips": [
+          "In textbook audit terms: tolerable misstatement = allocation of preliminary materiality to accounts; combined errors must stay ≤ overall preliminary materiality."
+        ],
+        "why": {
+          "A": "Incorrect because it is overly narrow; total combined misstatements may equal the preliminary judgment without exceeding it.",
+          "B": "Incorrect because misstatements are acceptable if they are *less than* the preliminary judgment, not only exactly equal to it.",
+          "C": "Incorrect because total combined misstatements exceeding materiality render the financial statements materially misstated."
+        }
+      }
+    },
+    {
+      "id": "auditplan04-q06",
+      "topic": "Audit Planning",
+      "q": "Which of the following statements concerning materiality thresholds is incorrect?",
+      "choices": {
+        "A": "Materiality thresholds may change between the planning and review stages of the audit. These changes may be due to quantitative and/or qualitative factors",
+        "B": "The smallest aggregate level of errors or fraud that could be considered material to any of the financial statements is referred to as a materiality threshold",
+        "C": "In general, the more misstatements the auditor expects, the higher should be the aggregate materiality threshold",
+        "D": "Aggregate materiality thresholds are a function of the auditor's preliminary judgment concerning audit risk"
+      },
+      "answer": "C",
+      "solution": {
+        "rationale": [
+          "Under PSA 320, **lower** materiality leads to obtaining **more** audit evidence (inverse relationship).",
+          "If the auditor **expects more misstatements**, the risk of material misstatement is higher, so the auditor must gather *more* evidence—which corresponds to setting a **lower** (not higher) materiality/performance materiality threshold."
+        ],
+        "layman": "If you expect lots of mistakes in a client's books, you tighten your threshold (lower materiality) so you test more—you never raise the bar to ignore more errors.",
+        "steps": [
+          "Check relationship: Expect more misstatements → Need more evidence → Set LOWER materiality threshold.",
+          "Identify C as incorrect because it says 'higher'."
+        ],
+        "traps": [
+          "Confusing 'expecting more misstatements' with 'tolerating bigger misstatements'."
+        ],
+        "tips": [
+          "Higher risk / more expected misstatements → Lower performance materiality → More audit work."
+        ],
+        "why": {
+          "A": "Incorrect because PSA 320.12 specifically contemplates revising materiality between planning and review based on new quantitative or qualitative factors.",
+          "B": "Incorrect because materiality is commonly defined as the smallest aggregate misstatement that could be material to any of the financial statements.",
+          "D": "Incorrect because materiality thresholds are inversely linked to audit risk assessments during planning."
+        }
+      }
+    },
+    {
+      "id": "auditplan04-q07",
+      "topic": "Audit Planning",
+      "q": "When allocating materiality, most practitioners choose to allocate to:",
+      "choices": {
+        "A": "the income statement accounts because they are more important",
+        "B": "the statement of financial position accounts because there are fewer",
+        "C": "both statement of financial position and income statement accounts because there could be errors on either",
+        "D": "all of the financial statements because there could be errors on other statements besides the income statement and statement of financial position"
+      },
+      "answer": "B",
+      "solution": {
+        "rationale": [
+          "Because of double-entry bookkeeping, most misstatements affecting the statement of profit or loss (income statement) also affect a statement of financial position (balance sheet) account.",
+          "Practitioners generally allocate materiality to **statement of financial position accounts because there are fewer of them**, which simplifies allocation and avoids double-counting while still capturing most profit-or-loss misstatements.",
+          "Note on 2027 PH reporting terminology: Under PFRS 18 (*Presentation and Disclosure in Financial Statements*, effective January 1, 2027, replacing PAS 1), the primary income statement title is the **statement of profit or loss**; this does not change the audit practice of allocating materiality to statement of financial position accounts."
+        ],
+        "layman": "Thanks to double-entry accounting, checking the fewer balance-sheet accounts usually catches income-statement errors at the same time—saving a lot of duplicate work.",
+        "steps": [
+          "Recall double-entry link: most P&L errors also hit a balance-sheet account.",
+          "Select statement of financial position accounts because there are fewer (B)."
+        ],
+        "traps": [
+          "Picking C because it sounds safest and most thorough, forgetting why auditors avoid allocating to both."
+        ],
+        "tips": [
+          "Classic CPALE theory question: Allocate to **SFP (balance sheet) accounts** because there are fewer accounts."
+        ],
+        "why": {
+          "A": "Incorrect because there are typically more income statement accounts, and most P&L misstatements also impact SFP accounts.",
+          "C": "Incorrect because allocating to both duplicates effort given double-entry accounting.",
+          "D": "Incorrect because practitioners do not practically allocate materiality separately across all financial statements."
+        }
+      }
+    },
+    {
+      "id": "auditplan04-q08",
+      "topic": "Audit Planning",
+      "q": "This serves as the set of instructions to assistants involved in the audit and as a means to control and record the proper execution of the work of the personnel involved in the service:",
+      "choices": {
+        "A": "Audit procedures",
+        "B": "Audit plan",
+        "C": "Audit program",
+        "D": "Audit risk model"
+      },
+      "answer": "C",
+      "solution": {
+        "rationale": [
+          "An **audit program** serves as the detailed set of instructions to assistants involved in the audit and as a means to control and record the proper execution of the work.",
+          "In current PSA 300 terminology, the detailed list of planned audit procedures (historically called the *audit program*) is encompassed within the **audit plan**, while the broader direction document is the **overall audit strategy**. Traditional CPALE questions continue to key this exact phrasing to **audit program (C)**."
+        ],
+        "layman": "Think of the audit program as the detailed step-by-step recipe card handed to audit staff—with checkboxes to sign off as each task gets done.",
+        "steps": [
+          "Match the classic phrasing ('set of instructions to assistants... control and record proper execution') to Audit program (C)."
+        ],
+        "traps": [
+          "Confusing 'audit plan' with 'audit program'—under older PSA phrasing, 'audit program' was explicitly defined with this sentence."
+        ],
+        "tips": [
+          "Key clue phrase: 'set of instructions to assistants' = Audit program."
+        ],
+        "why": {
+          "A": "Incorrect because audit procedures are the individual actions performed, not the organized instruction set and control record.",
+          "B": "Incorrect because in traditional phrasing tested here, 'audit plan' refers to the broader plan rather than the specific instructions/sign-off record for assistants.",
+          "D": "Incorrect because the audit risk model (AR = IR × CR × DR) analyzes risk rather than instructing assistants on tasks."
+        }
+      }
+    },
+    {
+      "id": "auditplan04-q09",
+      "topic": "Audit Planning",
+      "q": "Which of the following concepts is most useful in assessing the scope of an auditor's program relating to various accounts?",
+      "choices": {
+        "A": "Attribute sampling",
+        "B": "Materiality",
+        "C": "The reliability of information",
+        "D": "Management fraud"
+      },
+      "answer": "B",
+      "solution": {
+        "rationale": [
+          "Under PSA 320, **materiality** is the primary concept used to assess the scope of the audit program across various accounts—determining which accounts are significant enough to audit and how much evidence to gather."
+        ],
+        "layman": "Materiality decides how big a magnifying glass you put on each account—tiny accounts get light checks, big/material accounts get full testing.",
+        "steps": [
+          "Match 'assessing the scope of an auditor's program relating to various accounts' to Materiality (B)."
+        ],
+        "traps": [
+          "Picking attribute sampling (a narrow testing tool) or management fraud (a specific risk source) over the overarching scoping concept."
+        ],
+        "tips": [
+          "Scope across accounts = Materiality (PSA 320)."
+        ],
+        "why": {
+          "A": "Incorrect because attribute sampling is a specific sampling technique used mainly in tests of controls, not the overarching scoping concept.",
+          "C": "Incorrect because information reliability affects evidence persuasiveness rather than overall scoping significance.",
+          "D": "Incorrect because management fraud is one specific risk of misstatement, not the general scoping concept across accounts."
+        }
+      }
+    },
+    {
+      "id": "auditplan04-q10",
+      "topic": "Audit Planning",
+      "q": "How can the audit program best be described at the beginning of the audit process?",
+      "choices": {
+        "A": "Tentative",
+        "B": "Conclusive",
+        "C": "Comprehensive",
+        "D": "Optional"
+      },
+      "answer": "A",
+      "solution": {
+        "rationale": [
+          "Under PSA 300.2, planning is **not a discrete phase** of an audit, but rather a **continual and iterative process** that begins shortly after (or in connection with) the completion of the previous audit and continues until the completion of the current engagement.",
+          "Because conditions, risks, and findings may change as the audit progresses, the initial audit program at the beginning of the audit is **tentative** and subject to revision (PSA 300.10)."
+        ],
+        "layman": "At the start of an audit, your checklist is written in pencil, not permanent marker—it's tentative until fieldwork tells you if you need to adjust.",
+        "steps": [
+          "Recall PSA 300.2 & 300.10: Planning is iterative and updated as needed.",
+          "Select Tentative (A)."
+        ],
+        "traps": [
+          "Picking 'comprehensive' or 'conclusive'—at the beginning of the audit, you haven't even finished testing yet."
+        ],
+        "tips": [
+          "Audit strategy, audit plan, and audit program are all **tentative** at the start and updated whenever significant unexpected findings appear."
+        ],
+        "why": {
+          "B": "Incorrect because a conclusive program would contradict PSA 300.10's requirement to update the plan as necessary.",
+          "C": "Incorrect because it may not yet be complete/final at the start before evidence is gathered.",
+          "D": "Incorrect because documenting an audit plan/program is mandatory under PSA 300.9 and 300.12, never optional."
+        }
+      }
+    }
+  ]
+}

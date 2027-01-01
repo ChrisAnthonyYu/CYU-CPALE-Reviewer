@@ -1,0 +1,822 @@
+{
+  "title": "TAX COMPENSATION INCOME & FRINGE BENEFITS TAX 08-1 – MWE, De Minimis & Taxable Compensation (Q1–Q20)",
+  "source": "REO CPA Review",
+  "questions": [
+    {
+      "id": "comp08-q01",
+      "topic": "Compensation Income – MWE Exempt Bundle",
+      "q": "Ms. Clarize is employed in BBC Corporation. She received the following for the current year:\n- Statutory minimum wage, inclusive of the 13th month pay: P200,000\n- Overtime pay: P40,000\n- Hazard Pay: P10,000\n- Night-shift differential: P25,000\n- Commission from the same employer: P20,000\n- Total amount received: P295,000\nHow much is the exempt compensation income?",
+      "choices": {
+        "A": "295,000",
+        "B": "275,000",
+        "C": "250,000",
+        "D": "210,000"
+      },
+      "answer": "B",
+      "solution": {
+        "rationale": [
+          "Under NIRC Sec. 22(HH) and Sec. 24(A)(2)(a), a Minimum Wage Earner (MWE) is exempt on basic statutory minimum wage (including 13th-month pay up to ₱90,000), overtime pay, holiday pay, night-shift differential, and hazard pay.",
+          "Total exempt = ₱200,000 + ₱40,000 + ₱10,000 + ₱25,000 = **₱275,000**. The ₱20,000 commission is supplementary taxable compensation outside the MWE bundle."
+        ],
+        "layman": "Think of the MWE shield as covering 5 core items (Minimum wage, OT, Holiday, NSD, Hazard)—commissions slip past the shield.",
+        "steps": [
+          "Add exempt MWE bundle: ₱200,000 + ₱40,000 + ₱10,000 + ₱25,000 = ₱275,000.",
+          "Exclude commission (₱20,000) as taxable supplementary income."
+        ],
+        "traps": [
+          "Assuming earning a ₱20,000 commission cancels the entire MWE exemption."
+        ],
+        "tips": [
+          "Under RR 11-2018 (post-TRAIN), earning taxable commissions does NOT disqualify an MWE from exemption on basic/OT/holiday/NSD/hazard pay."
+        ],
+        "why": {
+          "A": "Wrongly exempts the ₱20,000 taxable commission.",
+          "C": "Confuses the ₱250,000 graduated-tax zero bracket with the actual exempt MWE total.",
+          "D": "Omits overtime (₱40k) and night-shift differential (₱25k)."
+        },
+        "statement": {},
+        "calc": [
+          {"label": "Statutory Min. Wage (incl. 13th mo.)", "value": "₱200,000"},
+          {"label": "Overtime + Hazard + NSD", "value": "₱75,000"},
+          {"label": "Total Exempt", "value": "₱275,000"}
+        ]
+      }
+    },
+    {
+      "id": "comp08-q02",
+      "topic": "Compensation Income – MWE Taxable Commission",
+      "q": "Ms. Clarize is employed in BBC Corporation. She received the following for the current year:\n- Statutory minimum wage, inclusive of the 13th month pay: P200,000\n- Overtime pay: P40,000\n- Hazard Pay: P10,000\n- Night-shift differential: P25,000\n- Commission from the same employer: P20,000\n- Total amount received: P295,000\nHow much is her taxable income?",
+      "choices": {
+        "A": "20,000",
+        "B": "45,000",
+        "C": "85,000",
+        "D": "295,000"
+      },
+      "answer": "A",
+      "solution": {
+        "rationale": [
+          "Using the same data as Q1, only the **₱20,000 commission** falls outside the statutory MWE exemption bundle and is taxable as supplementary compensation under RR No. 11-2018."
+        ],
+        "layman": "Everything in the ₱295k total is protected except the ₱20k commission.",
+        "steps": [
+          "Total received: ₱295,000.",
+          "Less exempt MWE bundle: (₱275,000).",
+          "Taxable income: ₱20,000."
+        ],
+        "traps": [
+          "Taxing the NSD (₱25k) or OT (₱40k) alongside the commission."
+        ],
+        "tips": [
+          "Actual tax *due* on ₱20,000 taxable income is ₱0 under the ₱250,000 zero bracket."
+        ],
+        "why": {
+          "B": "Wrongly taxes the exempt ₱25,000 night-shift differential.",
+          "C": "Wrongly taxes both OT (₱40k) and NSD (₱25k).",
+          "D": "Ignores the entire MWE statutory exemption."
+        },
+        "statement": {},
+        "calc": [
+          {"label": "Total Received", "value": "₱295,000"},
+          {"label": "Less: Exempt MWE Bundle", "value": "(₱275,000)"},
+          {"label": "Taxable Income", "value": "₱20,000"}
+        ]
+      }
+    },
+    {
+      "id": "comp08-q03",
+      "topic": "Compensation Income – GOCC Exempt Benefits (RR 29-2025)",
+      "q": "Ms. Ruby, a rank and file employee of a GOCC received the following benefits from her employer:\n- 13th month pay: 50,000\n- 14th month pay: 30,000\n- Christmas bonus: 25,000\n- Loyalty award: 16,000\n- Additional Compensation Allowance (ACA): 30,000\n- Total 13th month and other benefits: 141,000\nHow much are the tax-exempt benefits?",
+      "choices": {
+        "A": "P102,000",
+        "B": "95,000",
+        "C": "65,000",
+        "D": "60,000"
+      },
+      "answer": "A",
+      "solution": {
+        "rationale": [
+          "Under **RR No. 29-2025** (effective January 6, 2026), employee achievement/loyalty awards are exempt de minimis up to **₱12,000/year** (the ₱4,000 excess flows into the ₱90,000 pool).",
+          "Total pool = ₱50k (13th) + ₱30k (14th) + ₱25k (Xmas) + ₱4k (excess award) + ₱30k (ACA) = ₱139,000, capped at **₱90,000** exempt. (Note: the source table summed ₱141,000 total instead of ₱151,000.) Total tax-exempt = ₱90,000 cap + ₱12,000 de minimis = **₱102,000**."
+        ],
+        "layman": "De minimis first (₱12k loyalty award under RR 29-2025), then the ₱90k bonus cap = ₱102k total tax-free.",
+        "steps": [
+          "Loyalty award de minimis (RR 29-2025): ₱12,000.",
+          "Statutory 13th-month & other benefits cap: ₱90,000.",
+          "Total tax-exempt: ₱90,000 + ₱12,000 = ₱102,000."
+        ],
+        "traps": [
+          "Forgetting to separate the ₱12,000 de minimis award from the ₱90,000 cap."
+        ],
+        "tips": [
+          "Always check whether RR 29-2025 (**₱12,000** award cap) applies instead of the old ₱10,000 cap."
+        ],
+        "why": {
+          "B": "Does not match ₱90,000 + ₱12,000.",
+          "C": "Understates the statutory ₱90,000 cap.",
+          "D": "Omits both part of the cap and the de minimis award."
+        },
+        "statement": {},
+        "calc": [
+          {"label": "13th Month & Other Benefits Cap", "value": "₱90,000"},
+          {"label": "Loyalty Award (RR 29-2025 De Minimis)", "value": "₱12,000"},
+          {"label": "Total Tax-Exempt Benefits", "value": "₱102,000"}
+        ]
+      }
+    },
+    {
+      "id": "comp08-q04",
+      "topic": "Compensation Income – GOCC Taxable Benefits",
+      "q": "Ms. Ruby, a rank and file employee of a GOCC received the following benefits from her employer:\n- 13th month pay: 50,000\n- 14th month pay: 30,000\n- Christmas bonus: 25,000\n- Loyalty award: 16,000\n- Additional Compensation Allowance (ACA): 30,000\n- Total 13th month and other benefits: 141,000\nHow much are the taxable benefits?",
+      "choices": {
+        "A": "56,000",
+        "B": "96,000",
+        "C": "P39,000",
+        "D": "91,000"
+      },
+      "answer": "C",
+      "solution": {
+        "rationale": [
+          "Using the stated total of ₱141,000 less the ₱102,000 tax-exempt benefits from Q3 (₱90,000 cap + ₱12,000 RR 29-2025 loyalty award) yields **₱39,000** taxable benefits.",
+          "Audit note: Adding the individual line items literally sums to ₱151,000 (which would leave ₱49,000 taxable), so the problem's stated subtotal of ₱141,000 governs the published key C (₱39,000)."
+        ],
+        "layman": "Total benefits minus the ₱102k exempt shield leaves ₱39k taxable.",
+        "steps": [
+          "Take stated total benefits: ₱141,000.",
+          "Subtract exempt benefits (Q3): (₱102,000).",
+          "Taxable benefits: ₱39,000."
+        ],
+        "traps": [
+          "Missing the ₱10,000 arithmetic gap between the individual items (₱151k) and the printed total (₱141k)."
+        ],
+        "tips": [
+          "Always verify: `Exempt + Taxable = Total Benefits`."
+        ],
+        "why": {
+          "A": "Does not equal ₱141,000 − ₱102,000.",
+          "B": "Overstates taxable benefits by ignoring the ₱90,000 cap.",
+          "D": "Does not match the stated total minus ₱102,000."
+        },
+        "statement": {},
+        "calc": [
+          {"label": "Total Benefits (Stated)", "value": "₱141,000"},
+          {"label": "Less: Tax-Exempt (Q3)", "value": "(₱102,000)"},
+          {"label": "Taxable Benefits", "value": "₱39,000"}
+        ]
+      }
+    },
+    {
+      "id": "comp08-q05",
+      "topic": "Compensation Income – Exempt Pool + Mandatory Contributions (RR 29-2025)",
+      "q": "Based on the following current year data, compute the tax exempt 13th month and other benefits and contributions of an employee:\n- Salary, gross of withholding tax: 500,000\n- Allowance: 30,000\n- 13th month pay: 40,000\n- Christmas gifts: 55,000\n- Laundry allowance: 4,800\n- Employee achievement award, tangible property, orally promised by the company: 11,000\n- Medical Assistance: 6,000\n- SSS Contributions (mandatory = 4,000): 7,000\n- PhilHealth contributions (mandatory = 3,000): 6,000\n- Pag-IBIG contributions (mandatory = 2,400): 5,000\n- Charitable contributions by employee to employer's outreach program: 4,000\n- Loan payment: 20,000",
+      "choices": {
+        "A": "90,000",
+        "B": "P98,400",
+        "C": "114,000",
+        "D": "135,000"
+      },
+      "answer": "B",
+      "solution": {
+        "rationale": [
+          "13th month & other benefits pool (RR 29-2025 caps): 13th month (₱40,000) + excess Christmas gift (₱55,000 − ₱6,000 = ₱49,000) = **₱89,000** (≤ ₱90,000 cap). Laundry (₱4,800) and medical assistance (₱6,000) are entirely within RR 29-2025 limits (₱4,800 and ₱12,000). The orally promised award is NOT yet received (no written plan either), so exclude it.",
+          "Mandatory employee contributions: SSS ₱4,000 + PhilHealth ₱3,000 + Pag-IBIG ₱2,400 = **₱9,400** (voluntary excess, charitable outreach donations, and loan payments are NOT excludible). Grand total = ₱89,000 + ₱9,400 = **₱98,400**."
+        ],
+        "layman": "Only count what was actually received and legally mandatory: ₱89k under the bonus cap + ₱9.4k mandatory government contributions = ₱98.4k.",
+        "steps": [
+          "13th month & excess gift: ₱40,000 + (₱55,000 − ₱6,000) = ₱89,000.",
+          "Mandatory contributions: ₱4,000 + ₱3,000 + ₱2,400 = ₱9,400.",
+          "Ignore orally promised award, voluntary contributions, charity, and loan payment.",
+          "Total = ₱89,000 + ₱9,400 = ₱98,400."
+        ],
+        "traps": [
+          "Adding the *total* SSS/PhilHealth/Pag-IBIG payments instead of only the *mandatory* share."
+        ],
+        "tips": [
+          "Only **mandatory** SSS/PhilHealth/Pag-IBIG contributions are excludible—voluntary top-ups are taxable."
+        ],
+        "why": {
+          "A": "Omits the ₱9,400 mandatory contributions (or uses full ₱90,000 without summing ₱89k + ₱9.4k).",
+          "C": "Includes non-excludible voluntary contributions or promised awards.",
+          "D": "Includes loan payments, allowances, or full de minimis items beyond the asked total."
+        },
+        "statement": {},
+        "calc": [
+          {"label": "13th Month Pay", "value": "₱40,000"},
+          {"label": "Excess Christmas Gift (₱55k − ₱6k)", "value": "₱49,000"},
+          {"label": "Mandatory Contrib. (4k + 3k + 2.4k)", "value": "₱9,400"},
+          {"label": "Total", "value": "₱98,400"}
+        ]
+      }
+    },
+    {
+      "id": "comp08-q06",
+      "topic": "Compensation Income – Comprehensive Taxable Benefits (RR 29-2025)",
+      "q": "To improve employee morale, employer C gave employee D the following fringe benefits:\n- Monetized unused vacation leave of 15 days: 24,000\n- Monetized unused sick leave of 10 days: 15,000\n- Rice Subsidy: 24,000\n- Uniform and clothing allowance: 15,000\n- Achievement award for length of service (tangible personal property): 25,000\n- Gifts given during Christmas: 20,000\n- Medical Benefits: 15,000\n- Laundry allowance: 13,000\n- 13th year pay: 30,000\n- Mid year bonus: 30,000\n- Productivity bonus: 25,000\nHow much are his taxable benefits?",
+      "choices": {
+        "A": "60,000",
+        "B": "64,400",
+        "C": "61,400",
+        "D": "65,200"
+      },
+      "answer": "A",
+      "solution": {
+        "rationale": [
+          "Total non-salary benefits given = ₱24k + ₱15k + ₱24k + ₱15k + ₱25k + ₱20k + ₱15k + ₱13k + ₱30k + ₱30k + ₱25k = **₱236,000**.",
+          "Subtract exempt de minimis from Q7 (**₱86,000**) = ₱150,000 covered by the ₱90,000 cap (Sec. 32(B)(7)(e)). Less ₱90,000 cap = **₱60,000** taxable benefits.",
+          "RR 29-2025 audit note: if the ₱25,000 productivity bonus qualified under a formal written CBA/productivity incentive scheme, an additional ₱12,000 would be exempt de minimis (raising Q7 to ₱98,000 and lowering taxable benefits to ₱48,000). Original key A (₱60,000) is retained."
+        ],
+        "layman": "Total perks (₱236k) minus de minimis shield (₱86k) minus bonus shield (₱90k) = ₱60k taxable.",
+        "steps": [
+          "Sum all benefits: ₱236,000.",
+          "Subtract exempt de minimis (Q7): (₱86,000) → ₱150,000.",
+          "Subtract ₱90,000 statutory cap: (₱90,000) → ₱60,000 taxable."
+        ],
+        "traps": [
+          "Counting monetized sick leave (₱15,000) as de minimis for a private employee—it goes into the ₱90,000 pool instead."
+        ],
+        "tips": [
+          "Three-step master flow: `Total Benefits − De Minimis (Q7) − ₱90,000 Cap = Taxable`."
+        ],
+        "why": {
+          "B": "Reflects outdated pre-RR 29-2025 de minimis limits.",
+          "C": "Does not match ₱236,000 − ₱86,000 − ₱90,000.",
+          "D": "Reflects outdated de minimis ceilings."
+        },
+        "statement": {},
+        "calc": [
+          {"label": "Total Benefits Given", "value": "₱236,000"},
+          {"label": "Less: Exempt De Minimis (Q7)", "value": "(₱86,000)"},
+          {"label": "Pool Subject to ₱90k Cap", "value": "₱150,000"},
+          {"label": "Less: Statutory Cap", "value": "(₱90,000)"},
+          {"label": "Taxable Benefits", "value": "₱60,000"}
+        ]
+      }
+    },
+    {
+      "id": "comp08-q07",
+      "topic": "Compensation Income – De Minimis Total (RR 29-2025)",
+      "q": "To improve employee morale, employer C gave employee D the following fringe benefits:\n- Monetized unused vacation leave of 15 days: 24,000\n- Monetized unused sick leave of 10 days: 15,000\n- Rice Subsidy: 24,000\n- Uniform and clothing allowance: 15,000\n- Achievement award for length of service (tangible personal property): 25,000\n- Gifts given during Christmas: 20,000\n- Medical Benefits: 15,000\n- Laundry allowance: 13,000\n- 13th year pay: 30,000\n- Mid year bonus: 30,000\n- Productivity bonus: 25,000\nHow much are the de minimis benefits?",
+      "choices": {
+        "A": "80,800",
+        "B": "86,000",
+        "C": "81,600",
+        "D": "95,600"
+      },
+      "answer": "B",
+      "solution": {
+        "rationale": [
+          "Applying **RR No. 29-2025** ceilings (effective Jan 6, 2026): Monetized VL = `12/15 × ₱24,000 = ₱19,200`; Rice Subsidy = `₱24,000` (≤ ₱30,000/yr); Uniform = `₱8,000`; Achievement Award = `₱12,000`; Christmas Gifts = `₱6,000`; Medical Assistance = `₱12,000`; Laundry = `₱4,800` (₱400 × 12).",
+          "Total exempt de minimis = ₱19,200 + ₱24,000 + ₱8,000 + ₱12,000 + ₱6,000 + ₱12,000 + ₱4,800 = **₱86,000**."
+        ],
+        "layman": "Compare every de minimis item with its RR 29-2025 ceiling and take the *lower* of actual received or ceiling.",
+        "steps": [
+          "VL (12 days): ₱19,200.",
+          "Rice (≤ ₱30k): ₱24,000.",
+          "Uniform: ₱8,000; Award: ₱12,000; Gifts: ₱6,000; Medical: ₱12,000; Laundry: ₱4,800.",
+          "Sum = ₱86,000."
+        ],
+        "traps": [
+          "Including monetized sick leave (not de minimis for private employees) or using the old 10-day VL limit (₱16,000)."
+        ],
+        "tips": [
+          "Daily rate here: `₱24,000 / 15 days = ₱1,600/day × 12 exempt days = ₱19,200`."
+        ],
+        "why": {
+          "A": "Uses outdated pre-RR 29-2025 ceilings.",
+          "C": "Does not match the RR 29-2025 sum of ₱86,000.",
+          "D": "Overstates exempt de minimis benefits (e.g., includes SL)."
+        },
+        "statement": {},
+        "calc": [
+          {"label": "Monetized VL (12/15 × ₱24k)", "value": "₱19,200"},
+          {"label": "Rice Subsidy", "value": "₱24,000"},
+          {"label": "Uniform + Award + Gifts", "value": "₱26,000"},
+          {"label": "Medical + Laundry", "value": "₱16,800"},
+          {"label": "Total De Minimis", "value": "₱86,000"}
+        ]
+      }
+    },
+    {
+      "id": "comp08-q08",
+      "topic": "Compensation Income – Regular Compensation",
+      "q": "Mr. Robert, an officer of TBT International corporation earned the following items:\n- Annual compensation: 900,000\n- 13th month and other benefits: 100,000\n- Director's fees: 50,000\n- Holiday pay and night shift differential: 30,000\n- Emoluments and honoraria: 20,000\n- Stock Options: 50,000\n- Cost of living allowances: 40,000\n- RATA: 20,000\n- Tips from his clients (under the table): 800,000\n- Damages paid by the employer due to an unfair labor suit: 1,000,000\n- Commissions: 50,000\nHow much is his regular compensation?",
+      "choices": {
+        "A": "900,000",
+        "B": "960,000",
+        "C": "1,060,000",
+        "D": "1,140,000"
+      },
+      "answer": "B",
+      "solution": {
+        "rationale": [
+          "**Regular compensation** includes basic salary plus fixed recurring allowances paid on a regular payroll basis: Basic Salary (₱900,000) + COLA (₱40,000) + Fixed Private RATA (₱20,000) = **₱960,000**.",
+          "Variable items (director's fees, holiday/NSD, honoraria, stock options, commissions) are **supplemental compensation**."
+        ],
+        "layman": "Regular compensation = your predictable monthly paycheck + fixed monthly allowances (COLA and private RATA).",
+        "steps": [
+          "Basic salary: ₱900,000.",
+          "Add fixed COLA: +₱40,000.",
+          "Add fixed private RATA: +₱20,000.",
+          "Total regular compensation = ₱960,000."
+        ],
+        "traps": [
+          "Confusing fixed *private* RATA (taxable regular compensation) with GAA-authorized *government* RATA (exempt)."
+        ],
+        "tips": [
+          "Regular = Fixed/recurring payroll. Supplemental = Variable/event-based pay."
+        ],
+        "why": {
+          "A": "Omits fixed COLA (₱40k) and fixed RATA (₱20k).",
+          "C": "Mistakenly includes supplemental items or the ₱100k 13th-month pool.",
+          "D": "Overstates regular compensation by including supplemental items."
+        },
+        "statement": {},
+        "calc": [
+          {"label": "Annual Basic Salary", "value": "₱900,000"},
+          {"label": "COLA", "value": "₱40,000"},
+          {"label": "Fixed RATA (Private)", "value": "₱20,000"},
+          {"label": "Regular Compensation", "value": "₱960,000"}
+        ]
+      }
+    },
+    {
+      "id": "comp08-q09",
+      "topic": "Compensation Income – Supplemental Compensation",
+      "q": "Mr. Robert, an officer of TBT International corporation earned the following items:\n- Annual compensation: 900,000\n- 13th month and other benefits: 100,000\n- Director's fees: 50,000\n- Holiday pay and night shift differential: 30,000\n- Emoluments and honoraria: 20,000\n- Stock Options: 50,000\n- Cost of living allowances: 40,000\n- RATA: 20,000\n- Tips from his clients (under the table): 800,000\n- Damages paid by the employer due to an unfair labor suit: 1,000,000\n- Commissions: 50,000\nHow much is his supplemental compensation?",
+      "choices": {
+        "A": "200,000",
+        "B": "300,000",
+        "C": "1,100,000",
+        "D": "2,160,000"
+      },
+      "answer": "A",
+      "solution": {
+        "rationale": [
+          "**Supplemental compensation** covers variable payments made in addition to regular salary: Director's fees (₱50,000) + Holiday pay/NSD (₱30,000) + Emoluments/honoraria (₱20,000) + Stock options (₱50,000, regular compensation per RR 13-2022 & CMEPA RA 12214) + Commissions (₱50,000) = **₱200,000**."
+        ],
+        "layman": "Everything variable the employer adds on top of fixed salary and allowances goes into the supplemental bucket.",
+        "steps": [
+          "Sum variable employer-paid items: ₱50k + ₱30k + ₱20k + ₱50k + ₱50k = ₱200,000."
+        ],
+        "traps": [
+          "Including tips paid *directly by clients* (₱800k) or exempt labor-suit damages (₱1M)."
+        ],
+        "tips": [
+          "Tips paid directly by clients are taxable income, NOT employer-paid supplemental compensation."
+        ],
+        "why": {
+          "B": "Mistakenly adds the ₱100,000 13th-month pay/other benefits.",
+          "C": "Mistakenly includes client tips (₱800k) and 13th month.",
+          "D": "Includes exempt damages and regular compensation."
+        },
+        "statement": {},
+        "calc": [
+          {"label": "Director's Fees + Commissions", "value": "₱100,000"},
+          {"label": "Holiday/NSD + Honoraria + Stock Options", "value": "₱100,000"},
+          {"label": "Supplemental Compensation", "value": "₱200,000"}
+        ]
+      }
+    },
+    {
+      "id": "comp08-q10",
+      "topic": "Compensation Income – Total Taxable Income",
+      "q": "Mr. Robert, an officer of TBT International corporation earned the following items:\n- Annual compensation: 900,000\n- 13th month and other benefits: 100,000\n- Director's fees: 50,000\n- Holiday pay and night shift differential: 30,000\n- Emoluments and honoraria: 20,000\n- Stock Options: 50,000\n- Cost of living allowances: 40,000\n- RATA: 20,000\n- Tips from his clients (under the table): 800,000\n- Damages paid by the employer due to an unfair labor suit: 1,000,000\n- Commissions: 50,000\nHow much is his taxable income?",
+      "choices": {
+        "A": "3,060,000",
+        "B": "2,970,000",
+        "C": "2,170,000",
+        "D": "1,970,000"
+      },
+      "answer": "D",
+      "solution": {
+        "rationale": [
+          "Total taxable income = Regular compensation (₱960,000) + Supplemental compensation (₱200,000) + Client tips (₱800,000) + Taxable excess 13th-month & other benefits (₱100,000 − ₱90,000 = ₱10,000) = **₱1,970,000**.",
+          "The ₱1,000,000 damages from the unfair labor suit are exempt under NIRC Sec. 32(B)(4)/(6)(b)."
+        ],
+        "layman": "Even 'under the table' tips are legally taxable! Add regular + supplemental + tips + ₱10k bonus excess, and leave the exempt ₱1M labor damages out.",
+        "steps": [
+          "Regular: ₱960,000.",
+          "Supplemental: ₱200,000.",
+          "Tips: ₱800,000.",
+          "Excess 13th month: ₱10,000.",
+          "Total = ₱1,970,000."
+        ],
+        "traps": [
+          "Adding the exempt ₱1,000,000 damages (₱2,970,000, Choice B)."
+        ],
+        "tips": [
+          "Cross-check: `₱960k + ₱200k + ₱800k + ₱10k = ₱1,970,000`."
+        ],
+        "why": {
+          "A": "Includes both the exempt ₱1M damages and the exempt ₱90k cap.",
+          "B": "Includes the exempt ₱1,000,000 labor damages.",
+          "C": "Does not match the itemized sum."
+        },
+        "statement": {},
+        "calc": [
+          {"label": "Regular + Supplemental", "value": "₱1,160,000"},
+          {"label": "Client Tips", "value": "₱800,000"},
+          {"label": "Excess 13th Month (₱100k − ₱90k)", "value": "₱10,000"},
+          {"label": "Total Taxable Income", "value": "₱1,970,000"}
+        ]
+      }
+    },
+    {
+      "id": "comp08-q11",
+      "topic": "Compensation Income – De Minimis Exception (Private SL)",
+      "q": "The following shall be considered as de minimis benefits not subject to income tax as well as withholding tax on compensation income of both managerial and rank and file employees, except:",
+      "choices": {
+        "A": "Monetized unused vacation and sick leave credits of private employees not exceeding 12 days during the year",
+        "B": "Monetized value of vacation and leave credits paid to government officials and employees",
+        "C": "Medical cash allowance to dependents of employees, not exceeding 2,000 per employee per semester or 333.33 per month",
+        "D": "Rice subsidy of P2,500 or 1 sack of 50kg rice per month amounting to not more than P2,500"
+      },
+      "answer": "A",
+      "solution": {
+        "rationale": [
+          "Under **RR No. 29-2025** (effective January 6, 2026), only monetized unused **VACATION** leave credits of private employees (up to 12 days/year) qualify as de minimis. Monetized unused **sick leave** credits of private employees are NOT de minimis."
+        ],
+        "layman": "Private sector: **VL only** (12 days max). Government sector: **both VL & SL** with no limit.",
+        "steps": [
+          "Spot 'and sick leave' in Choice A for *private* employees → Exception (A)."
+        ],
+        "traps": [
+          "Missing the two words 'and sick' tucked into an otherwise accurate RR 29-2025 statement."
+        ],
+        "tips": [
+          "Check B, C, and D—all three match RR 29-2025 verbatim in substance."
+        ],
+        "why": {
+          "B": "Correctly exempts monetized VL and SL for government officials/employees with no day cap.",
+          "C": "Matches RR 29-2025 medical cash allowance ceiling (₱2,000/semester or ₱333.33/month).",
+          "D": "Matches RR 29-2025 rice subsidy ceiling (₱2,500/month or one 50kg sack)."
+        },
+        "statement": {},
+        "calc": []
+      }
+    },
+    {
+      "id": "comp08-q12",
+      "topic": "Compensation Income – RR 29-2025 Ceiling Matrix",
+      "q": "Which of the following is the correct limit on the following de minimis benefits (Medical cash allowance to dependents | Rice subsidy | Laundry allowance | Productivity incentive bonus | Christmas bonus | Monetized unused sick leave of government employees)?",
+      "choices": {
+        "A": "300/mo | 1 sack 50kg/mo | 3,600/yr | 6,000 | 10,000 | 0",
+        "B": "1,500/sem | 1.5 sack 50kg/mo | 4,000/yr | 10,000 | 10,000 | 10",
+        "C": "2,000/sem | 2,500/mo | 400/mo | 12,000 | P6,000 | No limit",
+        "D": "2,000/sem | 2,000/mo | 300/mo | 6,000 | 10,000 | No limit"
+      },
+      "answer": "C",
+      "solution": {
+        "rationale": [
+          "Column **C** matches every updated ceiling under **RR No. 29-2025** (effective January 6, 2026): Medical cash allowance to dependents = **₱2,000/semester** (₱333/mo); Rice subsidy = **₱2,500/month**; Laundry = **₱400/month** (₱4,800/yr); CBA/Productivity incentive = **₱12,000/year**; Christmas/anniversary gifts = **₱6,000/year**; Government monetized unused SL = **No limit**."
+        ],
+        "layman": "Column C is your complete RR 29-2025 cheat sheet for 2026–2027 CPALE!",
+        "steps": [
+          "Verify every row of Column C against RR 29-2025 → All 6 match."
+        ],
+        "traps": [
+          "Column D mixes the new ₱2,000 medical limit with the old ₱2,000 rice and ₱300 laundry limits."
+        ],
+        "tips": [
+          "Notice the uniform 20% inflation boost in RR 29-2025: ₱10k→₱12k, ₱5k→₱6k, 10 days→12 days."
+        ],
+        "why": {
+          "A": "Contains outdated/incorrect caps across multiple rows.",
+          "B": "Uses pre-2026 caps (₱1,500 medical, ₱10,000 PIB) and limits govt SL to 10 days.",
+          "D": "Uses outdated ₱2,000 rice, ₱300 laundry, and incorrect PIB/gift amounts."
+        },
+        "statement": {},
+        "calc": []
+      }
+    },
+    {
+      "id": "comp08-q13",
+      "topic": "Compensation Income – MWE Customer Tips",
+      "q": "In 2025, P, a minimum wage earner received from her employer a total amount of P210,000 inclusive of the 13th month pay of P15,000. She also received overtime pay of P48,000 and night shift differential of P22,000. She also received tips from customers amounting to P25,000, thus the total income received amounted to P305,000. The taxable income is:",
+      "choices": {
+        "A": "0",
+        "B": "25,000",
+        "C": "280,000",
+        "D": "305,000"
+      },
+      "answer": "B",
+      "solution": {
+        "rationale": [
+          "Basic pay + 13th month (₱210,000), OT (₱48,000), and NSD (₱22,000) total ₱280,000 and are ALL exempt under the MWE statutory bundle.",
+          "Only the **₱25,000 customer tips** fall outside the MWE bundle and constitute taxable income."
+        ],
+        "layman": "Total ₱305k minus the ₱280k MWE shield = ₱25k customer tips taxable.",
+        "steps": [
+          "Exempt MWE bundle: ₱210k + ₱48k + ₱22k = ₱280,000.",
+          "Taxable tips: ₱25,000."
+        ],
+        "traps": [
+          "Thinking customer tips are exempt because P is an MWE."
+        ],
+        "tips": [
+          "Actual income tax *due* on ₱25,000 is ₱0 under the ₱250,000 zero bracket."
+        ],
+        "why": {
+          "A": "Ignores the ₱25,000 taxable customer tips.",
+          "C": "Reports the *exempt* total instead of the *taxable* amount.",
+          "D": "Ignores the MWE exemption entirely."
+        },
+        "statement": {},
+        "calc": [
+          {"label": "Total Income", "value": "₱305,000"},
+          {"label": "Less: Exempt MWE Bundle", "value": "(₱280,000)"},
+          {"label": "Taxable Income", "value": "₱25,000"}
+        ]
+      }
+    },
+    {
+      "id": "comp08-q14",
+      "topic": "Compensation Income – Taxable Compensation (Non-MWE)",
+      "q": "T received the following compensation for the year 2025:\n- Basic Salary, per month: 50,000\n- Overtime pay for September: 10,000\n- 13th month pay: 50,000\n- Other benefits: 10,000\n- Withholding tax (January to November): 73,334.25\nThe taxable compensation income of T is:",
+      "choices": {
+        "A": "0",
+        "B": "600,000",
+        "C": "580,000",
+        "D": "610,000"
+      },
+      "answer": "D",
+      "solution": {
+        "rationale": [
+          "Gross compensation = (₱50,000 × 12 = ₱600,000) + OT (₱10,000) + 13th month & other benefits (₱60,000) = ₱670,000.",
+          "Because the ₱60,000 total bonuses fall completely inside the ₱90,000 cap, deduct ₱60,000 → **₱610,000** taxable compensation income. (OT is taxable because T is NOT an MWE.)"
+        ],
+        "layman": "12 months of salary (₱600k) + September OT (₱10k) = ₱610k taxable; the ₱60k bonuses fit cleanly under the ₱90k cap.",
+        "steps": [
+          "Basic salary: ₱50,000 × 12 = ₱600,000.",
+          "Add September OT (non-MWE): +₱10,000.",
+          "Exclude ₱60,000 bonuses (≤ ₱90k cap) → ₱610,000."
+        ],
+        "traps": [
+          "Excluding the ₱10,000 OT pay as if T were an MWE (₱600,000, Choice B)."
+        ],
+        "tips": [
+          "Remember: OT/Holiday/NSD/Hazard are exempt **only for MWEs**."
+        ],
+        "why": {
+          "A": "T earns well above minimum wage.",
+          "B": "Omits the taxable ₱10,000 overtime pay.",
+          "C": "Subtracts arbitrary amounts from basic salary."
+        },
+        "statement": {},
+        "calc": [
+          {"label": "Basic Salary (₱50k × 12)", "value": "₱600,000"},
+          {"label": "Overtime Pay", "value": "₱10,000"},
+          {"label": "13th Month + Other Benefits (Exempt)", "value": "₱0 taxable"},
+          {"label": "Taxable Compensation Income", "value": "₱610,000"}
+        ]
+      }
+    },
+    {
+      "id": "comp08-q15",
+      "topic": "Compensation Income – Year-End Tax Due / Refund",
+      "q": "Using the data for T in Q14 (taxable compensation ₱610,000; withholding tax Jan–Nov ₱73,334.25), the tax still due (refund) is:",
+      "choices": {
+        "A": "1,165.75",
+        "B": "6,165.75",
+        "C": "9,165.75",
+        "D": "(P8,834.25)"
+      },
+      "answer": "D",
+      "solution": {
+        "rationale": [
+          "Under the TRAIN Law **2023–onward** graduated tax schedule, for taxable income over ₱400,000 up to ₱800,000: tax = **₱22,500 + 20% of excess over ₱400,000**.",
+          "Annual tax due = ₱22,500 + 20% × (₱610,000 − ₱400,000) = ₱22,500 + ₱42,000 = **₱64,500**. Less Jan–Nov withheld (₱73,334.25) = **(₱8,834.25) refund**."
+        ],
+        "layman": "T already had ₱73,334.25 withheld—which is ₱8,834.25 more than the ₱64,500 annual tax bill, so T gets a refund!",
+        "steps": [
+          "Tax on first ₱400,000 (2023+ table): ₱22,500.",
+          "Tax on excess (₱210,000 × 20%): ₱42,000.",
+          "Total annual tax due: ₱64,500.",
+          "Less withheld (₱73,334.25) = (₱8,834.25) refund."
+        ],
+        "traps": [
+          "Using the old 2018–2022 bracket (₱30,000 + 25% of excess = ₱82,500) gives the wrong distractor **₱9,165.75** (C)!"
+        ],
+        "tips": [
+          "2023+ TRAIN bracket jump: ₱250k–₱400k (15%), ₱400k–₱800k (**₱22.5k + 20%**), ₱800k–₱2M (**₱102.5k + 25%**)."
+        ],
+        "why": {
+          "A": "Uses an incorrect tax bracket calculation.",
+          "B": "Uses an incorrect tax bracket calculation.",
+          "C": "Uses the outdated 2018–2022 TRAIN bracket (₱30,000 + 25% = ₱82,500 − ₱73,334.25)."
+        },
+        "statement": {},
+        "calc": [
+          {"label": "Tax on First ₱400,000", "value": "₱22,500.00"},
+          {"label": "20% of Excess (₱210,000)", "value": "₱42,000.00"},
+          {"label": "Annual Income Tax Due", "value": "₱64,500.00"},
+          {"label": "Less: Tax Withheld (Jan–Nov)", "value": "(₱73,334.25)"},
+          {"label": "Tax Refund", "value": "(₱8,834.25)"}
+        ]
+      }
+    },
+    {
+      "id": "comp08-q16",
+      "topic": "Compensation Income – Reconstructing Gross from Net Salary",
+      "q": "A, a working student earned and incurred the following:\n- Salaries, net of deductions below: 172,000\n- SSS premium contributions: 3,600\n- PhilHealth premium contributions: 2,400\n- Pag-IBIG premium contribution: 3,000\n- Health and Hospitalization premium contributions: 2,000\n- Union Dues: 3,000\n- Creditable withholding taxes: 6,000\n- SSS Loan: 15,000\n- Productivity bonus: 15,000\n- Achievement award - Cash: 15,000\n- 13th month pay: 30,000\n- Christmas bonus: 20,000\n- Expenses incurred: Tuition fee 40,000; Medical expenses of grandmother 20,000\nHe has a taxable compensation income of:",
+      "choices": {
+        "A": "245,000",
+        "B": "P195,000",
+        "C": "210,000",
+        "D": "155,000"
+      },
+      "answer": "B",
+      "solution": {
+        "rationale": [
+          "Starting from net take-home salary (₱172,000), add back ONLY the **non-excludible** payroll deductions: SSS Loan repayment (₱15,000) + voluntary Health & Hospitalization premium (₱2,000) + Creditable Withholding Tax (₱6,000) = **₱195,000**. (Note: Do NOT add back mandatory SSS/PhilHealth/Pag-IBIG/union dues because they are already excluded from taxable compensation.)",
+          "Audit note: The original published explanation table had a conflicting typo listing CWT as ₱2,000 and stating CWT is never added back—in reality, when working *up* from net take-home pay, CWT **must** be added back (₱172k + ₱15k + ₱2k + ₱6k = ₱195,000). Under RR 29-2025, the cash achievement award is exempt de minimis up to ₱12,000 (₱3k excess), so all bonuses (₱30k + ₱20k + ₱15k + ₱3k = ₱68k) remain below the ₱90k cap."
+        ],
+        "layman": "To rebuild taxable salary from your take-home pay, put back every personal deduction the boss took out (taxes withheld, loan payments, voluntary insurance), while leaving mandatory SSS/PhilHealth/Pag-IBIG/union dues out.",
+        "steps": [
+          "Net salary: ₱172,000.",
+          "Add back non-excludible deductions: +₱15,000 (SSS loan) + ₱2,000 (health insurance) + ₱6,000 (CWT) = ₱195,000.",
+          "Check other benefits pool (₱68k ≤ ₱90k cap) → ₱0 added.",
+          "Ignore personal tuition and grandmother's medical expenses."
+        ],
+        "traps": [
+          "Thinking personal tuition or grandmother's medical bills are deductible against compensation income."
+        ],
+        "tips": [
+          "Formula: `Taxable Compensation = Net Pay + CWT + Loan Repayments + Voluntary Insurance`."
+        ],
+        "why": {
+          "A": "Wrongly adds back exempt items or miscomputes bonus cap.",
+          "C": "Includes mandatory contributions already excluded.",
+          "D": "Subtracts personal expenses (not deductible)."
+        },
+        "statement": {},
+        "calc": [
+          {"label": "Net Take-Home Salary", "value": "₱172,000"},
+          {"label": "Add: SSS Loan Repayment", "value": "₱15,000"},
+          {"label": "Add: Voluntary Health Insurance", "value": "₱2,000"},
+          {"label": "Add: Creditable Withholding Tax", "value": "₱6,000"},
+          {"label": "Taxable Compensation Income", "value": "₱195,000"}
+        ]
+      }
+    },
+    {
+      "id": "comp08-q17",
+      "topic": "Compensation Income – Taxable vs. Exempt Items",
+      "q": "Which of the following are taxable compensation income?",
+      "choices": {
+        "A": "SSS premium contribution",
+        "B": "Union dues",
+        "C": "Health and hospitalization premium",
+        "D": "Daily meal allowance for graveyard shift equivalent to 20% basic minimum wage on a per region basis"
+      },
+      "answer": "C",
+      "solution": {
+        "rationale": [
+          "Employer-paid health and hospitalization premiums (not falling under the de minimis list) are taxable compensation for rank-and-file employees (or subject to FBT for managerial employees).",
+          "Mandatory SSS contributions and union dues are excluded under NIRC Sec. 32(B)(7)(f), and daily meal allowance for overtime/night shift up to **30%** of basic minimum wage (raised from 25% under **RR No. 29-2025**) is exempt de minimis."
+        ],
+        "layman": "SSS and union dues are exempt; night-shift meal allowance up to 30% of minimum wage is exempt; health/hospitalization premiums are not on the de minimis list.",
+        "steps": [
+          "Eliminate A (mandatory SSS), B (union dues), and D (20% ≤ 30% RR 29-2025 meal limit).",
+          "Select C."
+        ],
+        "traps": [
+          "Note that the old 25% meal cap rose to **30%** under RR 29-2025—20% passes under both!"
+        ],
+        "tips": [
+          "Voluntary health insurance paid personally is also no longer deductible under TRAIN Law."
+        ],
+        "why": {
+          "A": "Mandatory SSS contributions are excluded from gross income.",
+          "B": "Union dues are excluded from gross income.",
+          "D": "Exempt de minimis (20% is within the 30% RR 29-2025 ceiling)."
+        },
+        "statement": {},
+        "calc": []
+      }
+    },
+    {
+      "id": "comp08-q18",
+      "topic": "Compensation Income – Retirement Pay & 2025 De Minimis",
+      "q": "After working for 11 years and due to old age (60 yrs old), Rufino retired from his employment on December 31, 2025 as a rank and file employee of DDS corporation. As a consequence of his retirement, he received the following from his employer:\n- Salary for 2024 (sic: current year): 600,000\n- Christmas gift: 30,000\n- Anniversary bonus: 5,000\n- Loyalty award, tangible personal property: 20,000\n- Retirement Pay: 900,000\n- 13th–15th month pay: 150,000\nHow much is the amount subject to income tax on Rufino?",
+      "choices": {
+        "A": "640,000",
+        "B": "P700,000",
+        "C": "1,600,000",
+        "D": "805,000"
+      },
+      "answer": "B",
+      "solution": {
+        "rationale": [
+          "Because Rufino retired on **December 31, 2025** (age 60, 11 years of service ≥ 10 years required under RA 7641/NIRC Sec. 32(B)(6)(a)), his **₱900,000 retirement pay is 100% exempt**.",
+          "Using the **2025** de minimis limits (RR 11-2018 / RR 4-2025): Gifts (₱30k + ₱5k anniversary = ₱35k) → ₱5,000 exempt, **₱30,000** excess; Loyalty award (₱20k) → ₱10,000 exempt, **₱10,000** excess. Bonus pool = ₱30k + ₱10k + ₱150k (13th–15th) = ₱190,000 − ₱90,000 cap = **₱100,000 taxable**. Add salary ₱600,000 = **₱700,000** total taxable.",
+          "2026–2027 RR 29-2025 note: If Rufino had retired on or after January 6, 2026, higher ceilings (Gifts ₱6,000; Award ₱12,000) would lower taxable income by ₱3,000 to ₱697,000."
+        ],
+        "layman": "Retirement pay is exempt (age 60 + 11 years). Salary (₱600k) plus the ₱100k spillover past the ₱90k bonus cap = ₱700k taxable.",
+        "steps": [
+          "Exclude ₱900,000 qualifying retirement pay.",
+          "2025 excess de minimis: ₱30,000 (gifts) + ₱10,000 (loyalty) = ₱40,000.",
+          "Pool with 13th–15th (₱150k): ₱190,000 − ₱90,000 cap = ₱100,000 taxable.",
+          "Add salary ₱600,000 → ₱700,000."
+        ],
+        "traps": [
+          "Giving a separate ₱5,000 de minimis cap to both Christmas gift and anniversary bonus—they share ONE combined cap."
+        ],
+        "tips": [
+          "Check the **tax year**! 2025 = old caps (₱5k gift, ₱10k award); 2026+ = RR 29-2025 caps (₱6k gift, ₱12k award)."
+        ],
+        "why": {
+          "A": "Understates taxable bonuses by ₱60,000.",
+          "C": "Wrongly taxes the ₱900,000 exempt retirement pay.",
+          "D": "Does not subtract the ₱90,000 cap properly."
+        },
+        "statement": {},
+        "calc": [
+          {"label": "Salary", "value": "₱600,000"},
+          {"label": "Bonus Pool (2025 caps: 30k+10k+150k)", "value": "₱190,000"},
+          {"label": "Less: ₱90k Cap", "value": "(₱90,000)"},
+          {"label": "Total Taxable Income", "value": "₱700,000"}
+        ]
+      }
+    },
+    {
+      "id": "comp08-q19",
+      "topic": "Compensation Income – Substituted Filing Criteria",
+      "q": "Which of the following is not a criteria for the substituted filing system?",
+      "choices": {
+        "A": "Employee only earn purely compensation income, despite being a director of the employer",
+        "B": "The employer files BIR Form 1604CF and employee received the BIR form 2316 from the employer",
+        "C": "Employee receives income from a single employer during the taxable year",
+        "D": "The amount of tax due is less than the amount of tax withheld by the employer"
+      },
+      "answer": "D",
+      "solution": {
+        "rationale": [
+          "Substituted filing under RR No. 11-2018 strictly requires that **tax due EQUALS tax withheld** (zero payable, zero refund).",
+          "If tax due is *less* than tax withheld, the employee has an overpayment/refund situation and does not meet the exact-equality requirement."
+        ],
+        "layman": "Substituted filing only works when the employer's withholding hits the exact bullseye—not under, not over.",
+        "steps": [
+          "Check substituted filing rule: Tax Due = Tax Withheld.",
+          "Select D ('less than')."
+        ],
+        "traps": [
+          "Thinking Choice A fails because of 'director'—an *employee-director*'s fees are still compensation income."
+        ],
+        "tips": [
+          "Remember: **1604-C** (updated form name post-TRAIN replacing 1604-CF) + **2316** + **1 employer** + **Pure compensation** + **Tax Due = Withheld**."
+        ],
+        "why": {
+          "A": "Valid condition because director's fees of an employee are compensation income.",
+          "B": "Valid filing/issuance requirement (note: Form 1604-C replaced 1604-CF post-TRAIN).",
+          "C": "Single employer during the taxable year is a mandatory requirement."
+        },
+        "statement": {},
+        "calc": []
+      }
+    },
+    {
+      "id": "comp08-q20",
+      "topic": "Compensation Income – Excluded Portion (2025 Caps vs. RR 29-2025)",
+      "q": "Morty had the following data from his private employment in 2025:\n- Basic Salary, gross of any deductions: 960,000\n- Taxes withheld: 40,000\n- Pag-IBIG fund contributions: 2,000\n- Union dues: 5,000\n- PhilHealth contributions: 3,600\n- SSS premiums: 2,400\n- Voluntary SSS premiums: 5,000\n- 13th month pay: 20,000\n- Medical cash allowance to dependents: 3,600\n- Monetized sick leave credits: 5,000\n- Daily meal allowance for night shift (Basic min. wage ₱300, 250 days): 100/day (₱25,000/yr)\nThe portion of compensation excluded from the taxable compensation income is:",
+      "choices": {
+        "A": "P66,600",
+        "B": "61,600",
+        "C": "54,750",
+        "D": "111,600"
+      },
+      "answer": "A",
+      "solution": {
+        "rationale": [
+          "Mandatory contributions: Pag-IBIG (₱2,000) + Union dues (₱5,000) + PhilHealth (₱3,600) + Mandatory SSS (₱2,400) = **₱13,000** (exclude voluntary SSS ₱5,000).",
+          "Using **2025** de minimis limits: Medical cash allowance (`₱1,500 × 2 = ₱3,000`, ₱600 excess) + Night-shift meal (`25% × ₱300 × 250 = ₱18,750`, ₱6,250 excess) = **₱21,750** de minimis. Remaining items (₱20k 13th mo. + ₱5k SL + ₱600 + ₱6,250 = **₱31,850**) fit completely inside the ₱90,000 cap. Total excluded = ₱13,000 + ₱21,750 + ₱31,850 = **₱66,600**.",
+          "2026–2027 RR 29-2025 note: Higher ceilings (Medical ₱4,000; Meal 30% = ₱22,500) shift amounts between buckets, but because the ₱90,000 cap isn't exceeded, the **grand total excluded remains ₱66,600**!"
+        ],
+        "layman": "Everything except voluntary SSS (₱5k) and basic salary gets sheltered—whether in 2025 or 2026, the total excluded stays ₱66,600!",
+        "steps": [
+          "Mandatory contributions: ₱2k + ₱5k + ₱3.6k + ₱2.4k = ₱13,000.",
+          "De minimis (2025): ₱3,000 + ₱18,750 = ₱21,750.",
+          "13th month & excess pool (≤ ₱90k cap): ₱31,850.",
+          "Total excluded = ₱66,600."
+        ],
+        "traps": [
+          "Including voluntary SSS premiums (₱5,000) in mandatory exclusions."
+        ],
+        "tips": [
+          "Shortcut: When total bonuses + excess de minimis stay ≤ ₱90k, `Total Excluded = Mandatory Contributions + All Non-Salary Benefits` = `₱13,000 + ₱53,600 = ₱66,600`!"
+        ],
+        "why": {
+          "B": "Omits union dues (₱5,000) from exclusions.",
+          "C": "Fails to include the full exempt other-benefits pool.",
+          "D": "Wrongly adds taxes withheld (₱40k) or voluntary SSS."
+        },
+        "statement": {},
+        "calc": [
+          {"label": "Mandatory Contrib. + Union Dues", "value": "₱13,000"},
+          {"label": "De Minimis (2025 caps)", "value": "₱21,750"},
+          {"label": "13th Month + Excess (≤ ₱90k cap)", "value": "₱31,850"},
+          {"label": "Total Excluded", "value": "₱66,600"}
+        ]
+      }
+    }
+  ]
+}

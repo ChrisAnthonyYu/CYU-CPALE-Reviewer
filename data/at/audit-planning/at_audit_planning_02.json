@@ -1,0 +1,354 @@
+{
+  "title": "AT AUDIT PLANNING 02 – Strategy, Documentation & Risk Assessment",
+  "source": "REO CPA Review",
+  "questions": [
+    {
+      "id": "auditplan02-q01",
+      "topic": "Audit Planning",
+      "q": "Which of the following matters should be considered by the auditor in developing the overall audit strategy?",
+      "choices": {
+        "A": "Important characteristics of the entity, its business, its financial performance and its reporting requirements including changes since the date of the prior audit",
+        "B": "Conditions requiring special attention, such as the existence of the related parties",
+        "C": "The setting of materiality level for audit purposes",
+        "D": "All of the above"
+      },
+      "answer": "D",
+      "solution": {
+        "rationale": [
+          "Under PSA 300.8 (Planning an Audit of Financial Statements), in establishing the overall audit strategy, the auditor shall: (a) identify the characteristics of the engagement that define its scope (financial reporting framework, industry-specific requirements, locations of components), (b) ascertain the reporting objectives to plan timing and communications, (c) consider significant factors directing the engagement team's efforts (including materiality levels, higher-risk areas, related parties, internal control plans, and recent developments), (d) consider results of preliminary engagement activities and relevant knowledge from other engagements, and (e) ascertain the nature, timing, and extent of resources necessary to perform the engagement.",
+          "As of January 2027, PSA 300 remains active alongside PSA 240 (Revised) and PSA 570 (Revised 2024), approved via BOA Resolution No. 03, Series of 2026 (effective for audits of financial statements for periods beginning on or after April 1, 2026), which reinforce risk-focused planning for fraud and going concern."
+        ],
+        "layman": "Before building the detailed checklist, the overall audit strategy zooms out to cover the big picture: what the company does, what tricky areas like related parties need extra eyes, and how big a mistake matters (materiality).",
+        "steps": [
+          "Check A: Engagement and entity characteristics define the audit scope (PSA 300.8(a)).",
+          "Check B: Conditions requiring special attention such as related parties direct the team's efforts (PSA 300.8(c)).",
+          "Check C: Setting materiality levels is a core consideration in directing the engagement team (PSA 300.8(c)).",
+          "Select All of the above (D)."
+        ],
+        "traps": [
+          "Thinking materiality is only determined during fieldwork rather than when establishing the overall audit strategy."
+        ],
+        "tips": [
+          "Remember PSA 300.8's five pillars: Scope, Reporting Objectives/Timing, Direction/Significant Factors, Preliminary Activities, and Resources."
+        ],
+        "why": {
+          "A": "Incorrect because entity characteristics and reporting changes are only one of the required considerations under PSA 300.8.",
+          "B": "Incorrect because special-attention conditions like related parties are also only part of the required considerations.",
+          "C": "Incorrect because setting materiality is required, but A and B must also be considered."
+        }
+      }
+    },
+    {
+      "id": "auditplan02-q02",
+      "topic": "Audit Planning",
+      "q": "The auditor should document the overall audit strategy and the audit plan, including significant changes made during the audit engagement. Which of the following statements on documentation is incorrect?",
+      "choices": {
+        "A": "Documentation of the overall audit strategy may be made in the form of a memorandum that contains key decisions regarding the overall scope, timing and conduct of the audit",
+        "B": "The auditor may use standard audit programs or audit completion checklists, but such programs and checklists need to be tailored to the particular client",
+        "C": "The auditor's documentation of any significant changes to the originally planned overall audit strategy and to the detailed audit plan need not include the reasons for the significant changes",
+        "D": "The form and extent of documentation depend on such matters as the size and complexity of the entity, materiality, the extent of other documentation, and the circumstances of the specific engagement"
+      },
+      "answer": "C",
+      "solution": {
+        "rationale": [
+          "Under PSA 300.12, the auditor shall include in the audit documentation: (a) the overall audit strategy, (b) the audit plan, and (c) any significant changes made during the audit engagement to the overall audit strategy or the audit plan, **and the reasons for such changes**.",
+          "Choice C directly contradicts PSA 300.12(c) by claiming the reasons for significant changes need not be documented."
+        ],
+        "layman": "If you change your game plan mid-audit, you can't just swap the page—you have to write down *why* you changed it so reviewers understand your judgment.",
+        "steps": [
+          "Recall PSA 300.12 documentation requirements: Strategy, Plan, and Significant Changes + Reasons.",
+          "Identify C as the false statement because it omits documenting the reasons for changes."
+        ],
+        "traps": [
+          "Skimming past the negative phrase 'need not include'."
+        ],
+        "tips": [
+          "Under PSA 300.A19, documentation of the overall audit strategy is a record of key decisions, often in memo form; standard checklists/programs must always be tailored."
+        ],
+        "why": {
+          "A": "Incorrect because PSA 300.A19 specifically permits a planning memorandum summarizing key decisions on scope, timing, and conduct.",
+          "B": "Incorrect because standard audit programs/checklists may be used if tailored to the specific entity's circumstances (PSA 300.A20).",
+          "D": "Incorrect because documentation form and extent vary with entity size, complexity, materiality, other documentation, and engagement circumstances."
+        }
+      }
+    },
+    {
+      "id": "auditplan02-q03",
+      "topic": "Audit Planning",
+      "q": "Which of the following is/are correct?\n\nStatement 1: The auditor shall perform risk assessment procedures to provide a basis for the identification and assessment of risk of material misstatement at financial statement and assertion levels.\nStatement 2: Risk assessment procedures by themselves provide sufficient appropriate audit evidence on which to base the opinion.",
+      "choices": {
+        "A": "Only statement 1 is correct",
+        "B": "Only statement 2 is correct",
+        "C": "Both statements are correct",
+        "D": "Both statements are incorrect"
+      },
+      "answer": "A",
+      "solution": {
+        "rationale": [
+          "Statement 1 is correct: Under PSA 315 (Revised 2019), the auditor performs risk assessment procedures to provide a basis for identifying and assessing the risks of material misstatement (whether due to fraud or error) at the financial statement and assertion levels.",
+          "Statement 2 is incorrect: Risk assessment procedures **by themselves do not** provide sufficient appropriate audit evidence on which to base the audit opinion. The auditor must design and perform *further audit procedures* (tests of controls and/or substantive procedures) under PSA 330."
+        ],
+        "layman": "Risk assessment tells you *where* to look for problems—it doesn't actually prove the numbers are right. You still need further testing before signing the audit opinion.",
+        "steps": [
+          "Evaluate Statement 1: Matches PSA 315 (Revised 2019) purpose of risk assessment procedures → True.",
+          "Evaluate Statement 2: Risk assessment alone is never enough for an opinion → False.",
+          "Select Only statement 1 is correct (A)."
+        ],
+        "traps": [
+          "Forgetting that risk assessment procedures (RAPs) are different from further audit procedures (FAPs)."
+        ],
+        "tips": [
+          "Memorize: RAPs = identify & assess risk (PSA 315); FAPs = respond to assessed risk (PSA 330)."
+        ],
+        "why": {
+          "B": "Incorrect because Statement 1 is true and Statement 2 is false.",
+          "C": "Incorrect because Statement 2 is false; RAPs alone never supply sufficient appropriate evidence for an opinion.",
+          "D": "Incorrect because Statement 1 is true."
+        },
+        "statement": {
+          "S1": "True — Risk assessment procedures provide the basis for identifying and assessing RMM at both FS and assertion levels.",
+          "S2": "False — Risk assessment procedures by themselves do not provide sufficient appropriate audit evidence to base the audit opinion."
+        }
+      }
+    },
+    {
+      "id": "auditplan02-q04",
+      "topic": "Audit Planning",
+      "q": "In planning the audit engagement, the auditor should consider each of the following except:",
+      "choices": {
+        "A": "Matters relating to the entity's business and the industry in which it operates",
+        "B": "The entity's accounting policies and procedures",
+        "C": "Anticipated levels of control risk and materiality",
+        "D": "The kind of opinion that will likely be given"
+      },
+      "answer": "D",
+      "solution": {
+        "rationale": [
+          "During planning, the auditor considers the entity's business and industry, accounting policies and procedures, and preliminary/anticipated judgments on materiality and control risk to assess risks of material misstatement and design the audit.",
+          "The kind of opinion to be expressed is the **conclusion/result** of the audit work performed and evidence evaluated—it cannot be pre-determined or considered as an input in the planning phase."
+        ],
+        "layman": "You don't decide the verdict before the trial starts. The audit opinion comes *after* gathering and evaluating evidence, not during planning.",
+        "steps": [
+          "Confirm A, B, and C are valid planning considerations under PSA 300, PSA 315, and PSA 320.",
+          "Exclude D because the audit opinion is formed at the reporting/completion phase."
+        ],
+        "traps": [
+          "Confusing 'client's reason for the audit' (planning) with 'likely audit opinion' (completion/reporting)."
+        ],
+        "tips": [
+          "Any answer choice that jumps ahead to issuing the opinion before gathering evidence is wrong for planning."
+        ],
+        "why": {
+          "A": "Incorrect because understanding the entity's business and industry is required under PSA 315 (Revised 2019).",
+          "B": "Incorrect because understanding accounting policies and procedures is required to evaluate financial reporting risks.",
+          "C": "Incorrect because preliminary materiality and expected control risk drive the audit strategy and planned procedures."
+        }
+      }
+    },
+    {
+      "id": "auditplan02-q05",
+      "topic": "Audit Planning",
+      "q": "With respect to the auditor's planning of a year-end examination, which of the following statements is always true?",
+      "choices": {
+        "A": "An engagement should not be accepted after the fiscal year-end",
+        "B": "An inventory count must be observed at the balance sheet date",
+        "C": "The client's audit committee should not be told of the specific audit procedures that will be performed",
+        "D": "It is an acceptable practice to carry out substantial parts of the examination at interim dates"
+      },
+      "answer": "D",
+      "solution": {
+        "rationale": [
+          "Under PSA 330 and audit planning standards, it is acceptable practice to perform substantial parts of the audit (such as interim risk assessment, tests of controls, and certain substantive procedures) at **interim dates**, provided the auditor properly covers the remaining period to year-end.",
+          "Note on terminology: modern PFRS uses 'end of the reporting period' or 'reporting date' in place of 'balance sheet date'."
+        ],
+        "layman": "Auditors don't have to cram the whole audit into January. Doing a chunk of testing during the year (interim) is completely normal and good planning.",
+        "steps": [
+          "Eliminate A: Engagements can be accepted after year-end if audit preconditions exist (even if alternative procedures are needed for inventory).",
+          "Eliminate B: Inventory counts can be observed at a date other than the reporting date (with roll-forward/roll-back procedures under PSA 501).",
+          "Eliminate C: Certain procedures requiring client coordination (like physical counts) are discussed in advance with management/TCWG.",
+          "Select D."
+        ],
+        "traps": [
+          "Assuming 'balance sheet date' makes B strictly mandatory—PSA 501 allows counts at other dates when roll-forward procedures cover intervening transactions."
+        ],
+        "tips": [
+          "PSA 330 allows interim testing, but remember: for the remaining period, the auditor must perform further audit procedures (or tests of controls) to cover the roll-forward gap."
+        ],
+        "why": {
+          "A": "Incorrect because an audit engagement may be accepted before, at, or even after year-end if preconditions are met.",
+          "B": "Incorrect because physical inventory counts may be observed on a date other than the reporting date with appropriate roll-forward or roll-back procedures (PSA 501).",
+          "C": "Incorrect because some planned procedures—especially those involving client coordination—are communicated in advance to those charged with governance/management."
+        }
+      }
+    },
+    {
+      "id": "auditplan02-q06",
+      "topic": "Audit Planning",
+      "q": "The primary objective of procedures performed to obtain an understanding of the entity and its environment is to provide an auditor with:",
+      "choices": {
+        "A": "Audit evidence to use in assessing inherent risk",
+        "B": "A basis for issuing an opinion on the financial statements",
+        "C": "Knowledge necessary for risk assessment and audit planning",
+        "D": "An evaluation of the consistency of application of management's policies"
+      },
+      "answer": "C",
+      "solution": {
+        "rationale": [
+          "Under PSA 315 (Revised 2019), *Identifying and Assessing the Risks of Material Misstatement*, the primary objective of obtaining an understanding of the entity and its environment (including the applicable financial reporting framework and system of internal control) is to provide the auditor with **knowledge necessary for risk assessment and audit planning**."
+        ],
+        "layman": "Learning how the client works isn't just to check one box—it's to give you the big-picture knowledge you need to spot risks and plan the right audit.",
+        "steps": [
+          "Identify the broad, complete objective under PSA 315 (Revised 2019): knowledge for both risk assessment and audit planning (C)."
+        ],
+        "traps": [
+          "Picking A, which is too narrow because understanding the entity supports more than just inherent risk assessment."
+        ],
+        "tips": [
+          "PSA 315 (Revised 2019) pairs understanding the entity directly with identifying/assessing RMM and planning further audit procedures."
+        ],
+        "why": {
+          "A": "Incorrect because it narrows the objective solely to inherent risk rather than overall risk assessment and planning.",
+          "B": "Incorrect because risk assessment procedures alone cannot serve as the basis for issuing an audit opinion.",
+          "D": "Incorrect because evaluating consistency of management's policies is too narrow and does not capture the overall purpose of PSA 315."
+        }
+      }
+    },
+    {
+      "id": "auditplan02-q07",
+      "topic": "Audit Planning",
+      "q": "Which of the following procedures is not performed as a part of planning an audit engagement?",
+      "choices": {
+        "A": "Reviewing working papers of the prior year",
+        "B": "Performing analytical procedures",
+        "C": "Designing an audit program",
+        "D": "Test of controls"
+      },
+      "answer": "D",
+      "solution": {
+        "rationale": [
+          "During planning, the auditor reviews prior-year working papers, performs preliminary analytical procedures (required as a risk assessment procedure under PSA 315), and designs the detailed audit plan (historically called the audit program).",
+          "**Tests of controls** are classified as *further audit procedures* under PSA 330, performed *after* risk assessment procedures to test the operating effectiveness of controls—not during planning."
+        ],
+        "layman": "Checking prior files, running trend checks, and writing your plan are planning steps. Actually testing whether internal controls work is fieldwork (further audit procedures).",
+        "steps": [
+          "Classify A, B, and C as planning/risk assessment activities.",
+          "Classify D (Test of controls) as a further audit procedure under PSA 330."
+        ],
+        "traps": [
+          "Confusing *understanding/evaluating the design and implementation* of controls (planning/PSA 315) with *testing the operating effectiveness* of controls (further audit procedures/PSA 330)."
+        ],
+        "tips": [
+          "Classic CPALE distinction: D&I (Design & Implementation) = Risk Assessment; TOE (Test of Operating Effectiveness / Test of Controls) = Further Audit Procedures."
+        ],
+        "why": {
+          "A": "Incorrect because reviewing prior-year working papers is a standard planning step for continuing engagements.",
+          "B": "Incorrect because analytical procedures are required as risk assessment procedures during planning (PSA 315).",
+          "C": "Incorrect because designing the audit program/plan is a core output of the planning phase (PSA 300)."
+        }
+      }
+    },
+    {
+      "id": "auditplan02-q08",
+      "topic": "Audit Planning",
+      "q": "Which of the following procedures is not normally performed as part of obtaining an understanding of the client's environment?",
+      "choices": {
+        "A": "Reading trade publications to gain a better understanding of the client's industry",
+        "B": "Studying the internal controls over cash receipts and disbursements",
+        "C": "Confirming customer accounts receivable for existence and valuation",
+        "D": "Touring the client's facilities"
+      },
+      "answer": "C",
+      "solution": {
+        "rationale": [
+          "Reading trade publications, understanding internal controls over cash cycles, and touring the client's facilities are all legitimate ways to understand the entity and its environment during risk assessment under PSA 315 (Revised 2019).",
+          "Confirming customer accounts receivable is a **substantive test of details** (external confirmation under PSA 505) performed during fieldwork—not part of obtaining an understanding of the client's environment."
+        ],
+        "layman": "Walking the plant, reading industry news, and learning how cash is handled help you understand the business. Mailing confirmation letters to customers is substantive testing of a balance.",
+        "steps": [
+          "Separate understanding/risk-assessment procedures (A, B, D) from substantive tests of details (C).",
+          "Select C."
+        ],
+        "traps": [
+          "Note: 'Valuation' in AR is more directly tested via allowance/aging analysis, though confirmations primarily address existence and rights—either way, AR confirmation is a substantive procedure, not risk assessment."
+        ],
+        "tips": [
+          "Spot fieldwork distractors: external confirmations, vouching invoices, observing inventory counts, and recalculating depreciation."
+        ],
+        "why": {
+          "A": "Incorrect because reading industry/trade publications helps understand external and industry factors (PSA 315).",
+          "B": "Incorrect because obtaining an understanding of internal controls over key cycles is required under PSA 315.",
+          "D": "Incorrect because touring client facilities (observation) is a classic risk assessment procedure to understand operations."
+        }
+      }
+    },
+    {
+      "id": "auditplan02-q09",
+      "topic": "Audit Planning",
+      "q": "Which of the following procedures would an auditor least likely perform in planning a financial statement audit?",
+      "choices": {
+        "A": "Coordinating the assistance of entity personnel in data preparation",
+        "B": "Discussing matters that may affect the audit with firm personnel responsible for non-audit services to the entity",
+        "C": "Selecting a sample of vendor's invoices for comparison to receiving reports",
+        "D": "Reading the current year's interim financial statements"
+      },
+      "answer": "C",
+      "solution": {
+        "rationale": [
+          "Coordinating client assistance (PBC lists), consulting firm personnel who provide non-audit services to the client, and reading current-year interim financial statements are all normal planning activities under PSA 300 and PSA 315.",
+          "Selecting a sample of vendor invoices to compare against receiving reports is a **test of controls or substantive test of details** performed during fieldwork, not during planning."
+        ],
+        "layman": "Pulling a sample of invoices to match against receiving reports is hands-on audit testing—not planning work.",
+        "steps": [
+          "Identify A, B, and D as planning/coordination/risk-assessment procedures.",
+          "Select C as a further audit procedure (fieldwork)."
+        ],
+        "traps": [
+          "Thinking talking to non-audit firm staff violates independence—consulting them internally for audit risk insights is permitted and useful during planning."
+        ],
+        "tips": [
+          "Whenever a choice says 'selecting a sample of [documents] to compare/trace/vouch', it's fieldwork (further audit procedure)."
+        ],
+        "why": {
+          "A": "Incorrect because coordinating client assistance (e.g., schedules and data) is a routine planning activity.",
+          "B": "Incorrect because consulting firm personnel performing non-audit services helps identify relevant risks and transactions during planning.",
+          "D": "Incorrect because reading interim financial statements helps understand current-year developments and perform planning analytical procedures."
+        }
+      }
+    },
+    {
+      "id": "auditplan02-q10",
+      "topic": "Audit Planning",
+      "q": "To obtain an understanding of a continuing client's business, an auditor most likely would:",
+      "choices": {
+        "A": "Perform test of details of transactions and balances",
+        "B": "Reevaluate the client's internal control environment",
+        "C": "Review prior year working papers and the permanent file for the client",
+        "D": "Read current issues of specialized industry journals"
+      },
+      "answer": "C",
+      "solution": {
+        "rationale": [
+          "For a **continuing client**, the most direct and efficient way to obtain and update an understanding of the business during planning is to **review prior-year working papers and the permanent file**, which contain cumulative knowledge of the entity's structure, accounting policies, contracts, and recurring audit issues.",
+          "Specialized industry journals may also be helpful for broader industry context, but reviewing the client's own prior-year working papers and permanent file is the most likely first step for a continuing engagement."
+        ],
+        "layman": "If you audited this client last year, the fastest way to get up to speed is to open last year's working papers and the permanent file.",
+        "steps": [
+          "Notice the keyword: 'continuing client'.",
+          "Eliminate A (substantive testing) and B (control testing/reevaluation).",
+          "Compare C (client-specific prior files) vs. D (general industry journals) → C is most likely."
+        ],
+        "traps": [
+          "Ignoring the word 'continuing' and picking general industry research instead of prior-year working papers."
+        ],
+        "tips": [
+          "Permanent file = long-term reference items (articles of incorporation, bylaws, major contracts, org chart, accounting manuals)."
+        ],
+        "why": {
+          "A": "Incorrect because tests of details are substantive procedures performed after planning and risk assessment.",
+          "B": "Incorrect because reevaluating the operating effectiveness of controls relates to tests of controls/further audit procedures rather than the initial fastest planning review for a continuing client.",
+          "D": "Incorrect because while reading industry journals can provide useful external context, reviewing prior-year working papers and the permanent file is more direct for a continuing client."
+        }
+      }
+    }
+  ]
+}

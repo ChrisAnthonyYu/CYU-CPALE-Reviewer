@@ -1,0 +1,356 @@
+{
+  "title": "AT AUDIT PLANNING 01 – PSA 300 Foundations",
+  "source": "REO CPA Review",
+  "questions": [
+    {
+      "id": "auditplan01-q01",
+      "topic": "Audit Planning",
+      "q": "It involves establishing the overall audit strategy for the engagement and developing an audit plan in order to reduce audit risk to an acceptably low level.",
+      "choices": {
+        "A": "Reporting",
+        "B": "Planning",
+        "C": "Field work",
+        "D": "Organizing"
+      },
+      "answer": "B",
+      "solution": {
+        "rationale": [
+          "Under PSA 300 (Planning an Audit of Financial Statements), planning involves establishing the overall audit strategy for the engagement and developing an audit plan to reduce audit risk to an acceptably low level."
+        ],
+        "layman": "Planning is drawing the map before you start driving—setting the big-picture strategy and the step-by-step audit plan.",
+        "steps": [
+          "Match the definition ('overall audit strategy + audit plan') to the audit phase.",
+          "Under PSA 300, this is the Planning phase (B)."
+        ],
+        "traps": [
+          "Confusing planning (designing the audit) with field work (executing the procedures)."
+        ],
+        "tips": [
+          "Planning is NOT a discrete phase—it is a continual and iterative process that often begins shortly after the previous audit and continues until completion of the current audit."
+        ],
+        "why": {
+          "A": "Incorrect because reporting involves forming an opinion and issuing the auditor's report after gathering evidence.",
+          "C": "Incorrect because field work involves executing the planned audit procedures to gather evidence.",
+          "D": "Incorrect because 'organizing' is a general management term, not a defined PSA audit stage."
+        }
+      }
+    },
+    {
+      "id": "auditplan01-q02",
+      "topic": "Audit Planning",
+      "q": "The extent of planning will vary according to any of the following, except:",
+      "choices": {
+        "A": "Size of the audit client",
+        "B": "Auditor's experience with the entity and knowledge of the business",
+        "C": "The nature and complexity of the audit engagement",
+        "D": "The assessed level of control risk"
+      },
+      "answer": "D",
+      "solution": {
+        "rationale": [
+          "Under PSA 300.A1, the nature and extent of planning activities vary according to: (1) the size and complexity of the entity, (2) the key engagement team members' previous experience with the entity, (3) changes in circumstances that occur during the audit engagement, and (4) the timing of the appointment of the independent auditor.",
+          "The assessed level of control risk affects the nature, timing, and extent of *further audit procedures* (detection risk), not the core PSA 300.A1 list of planning-extent drivers."
+        ],
+        "layman": "How big your planning binder is depends on the client's size, complexity, and your team's past experience—not your control risk score.",
+        "steps": [
+          "Compare each choice against the PSA 300.A1 factors.",
+          "The assessed level of control risk (D) is excluded."
+        ],
+        "traps": [
+          "Assuming control risk drives everything in the audit including initial planning extent."
+        ],
+        "tips": [
+          "Remember PSA 300.A1: Size/complexity, Experience, Changes in circumstances."
+        ],
+        "why": {
+          "A": "Incorrect because the size of the entity is explicitly listed in PSA 300.A1.",
+          "B": "Incorrect because key team members' previous experience with the entity is explicitly listed in PSA 300.A1.",
+          "C": "Incorrect because the complexity of the entity/engagement is explicitly listed in PSA 300.A1."
+        }
+      }
+    },
+    {
+      "id": "auditplan01-q03",
+      "topic": "Audit Planning",
+      "q": "The independent auditor's plan for an audit in accordance with generally accepted auditing standards is influenced by the possibility of material errors. The auditor will therefore conduct the examination with an attitude of:",
+      "choices": {
+        "A": "Professional skepticism",
+        "B": "Subjective mistrust",
+        "C": "Objective indifference",
+        "D": "Professional responsiveness"
+      },
+      "answer": "A",
+      "solution": {
+        "rationale": [
+          "Under PSA 200.15, the auditor shall plan and perform an audit with *professional skepticism*, recognizing that circumstances may exist that cause the financial statements to be materially misstated.",
+          "Professional skepticism is an attitude that includes a questioning mind, being alert to conditions indicating possible misstatement due to error or fraud, and a critical assessment of audit evidence."
+        ],
+        "layman": "Don't blindly trust management, and don't automatically assume they're crooks—just keep a sharp, questioning mind and verify the evidence.",
+        "steps": [
+          "Identify the required PSA 200 mindset for recognizing possible material misstatement: professional skepticism (A)."
+        ],
+        "traps": [
+          "Choosing 'subjective mistrust', which overstates skepticism into hostility or assuming management is dishonest."
+        ],
+        "tips": [
+          "PSA 200 rule: Neither assume management is dishonest nor assume unquestioned honesty."
+        ],
+        "why": {
+          "B": "Incorrect because subjective mistrust implies assuming dishonesty without objective evaluation of evidence.",
+          "C": "Incorrect because objective indifference implies apathy rather than active critical inquiry.",
+          "D": "Incorrect because 'professional responsiveness' is not a defined PSA attitude."
+        }
+      }
+    },
+    {
+      "id": "auditplan01-q04",
+      "topic": "Audit Planning",
+      "q": "Which of the following statements best describes an audit plan?",
+      "choices": {
+        "A": "A detailed plan of analytical procedures and all substantive tests to be performed in the course of the audit",
+        "B": "A generic document that auditing firms have developed to lead the process of the audit through a systematic and logical process",
+        "C": "A document that provides an overview of the company and a general plan for the audit work to be accomplished, timing of the work, and other matters of concern to the audit",
+        "D": "A budget of the time that should be necessary to complete each phase of the audit procedure"
+      },
+      "answer": "C",
+      "solution": {
+        "rationale": [
+          "An audit plan sets out an overview of the entity, the planned audit work to be accomplished, the timing of the work, and other significant matters relevant to the audit, tailored specifically to the client.",
+          "A time budget and a detailed list of analytical/substantive procedures are components of the planning documentation, not the complete description of the audit plan itself."
+        ],
+        "layman": "Think of the audit plan as a custom game plan for *that specific client*—what the company does, what work needs doing, when it happens, and key watch-outs.",
+        "steps": [
+          "Eliminate B (must be tailored to the client, never generic).",
+          "Eliminate A and D (too narrow—each is only a component).",
+          "Select C as the best complete description."
+        ],
+        "traps": [
+          "Confusing a boilerplate firm checklist (B) with a client-specific audit plan."
+        ],
+        "tips": [
+          "In current PSA 300 terminology, the *overall audit strategy* sets scope, timing, and direction, while the *audit plan* is more detailed and documents the nature, timing, and extent of audit procedures."
+        ],
+        "why": {
+          "A": "Incorrect because it describes only one component (substantive and analytical procedures) rather than the overall plan.",
+          "B": "Incorrect because an audit plan must be tailored to the specific client, not left as a generic document.",
+          "D": "Incorrect because a time budget is merely a scheduling/resource tool within the planning phase."
+        }
+      }
+    },
+    {
+      "id": "auditplan01-q05",
+      "topic": "Audit Planning",
+      "q": "Which of the following is NOT one of the main reasons why the auditor should properly plan engagements?",
+      "choices": {
+        "A": "To enable proper on-the-job training of employees",
+        "B": "To enable the auditor to obtain sufficient appropriate evidence",
+        "C": "To avoid misunderstandings with the client",
+        "D": "To help keep audit costs reasonable"
+      },
+      "answer": "A",
+      "solution": {
+        "rationale": [
+          "Under standard auditing principles and PSA 300, the three main reasons for properly planning an audit are: (1) to enable the auditor to obtain sufficient appropriate evidence for the circumstances, (2) to help keep audit costs reasonable, and (3) to avoid misunderstandings with the client.",
+          "While on-the-job training of staff may be an incidental benefit of working on an audit, it is NOT a primary reason for planning."
+        ],
+        "layman": "We plan an audit to get good evidence, stay on budget, and keep everyone on the same page—not to turn the client's audit into a staff training camp.",
+        "steps": [
+          "Recall the 3 main reasons for planning: Evidence, Cost, Avoid misunderstandings.",
+          "Select the odd one out: on-the-job training of employees (A)."
+        ],
+        "traps": [
+          "Choosing A as a reason because junior staff *do* learn on the job during audits."
+        ],
+        "tips": [
+          "Classic trio to memorize: Sufficient Appropriate Evidence, Reasonable Costs, Avoid Misunderstandings."
+        ],
+        "why": {
+          "B": "Incorrect because obtaining sufficient appropriate evidence is a primary purpose of audit planning.",
+          "C": "Incorrect because avoiding misunderstandings with the client is a primary purpose of audit planning.",
+          "D": "Incorrect because helping keep audit costs reasonable is a primary purpose of audit planning."
+        }
+      }
+    },
+    {
+      "id": "auditplan01-q06",
+      "topic": "Audit Planning",
+      "q": "Avoiding misunderstandings with the client is important for:\nI. Good client relations\nII. Facilitating high-quality work at least possible cost",
+      "choices": {
+        "A": "I only",
+        "B": "II only",
+        "C": "Both I and II",
+        "D": "Neither I nor II"
+      },
+      "answer": "C",
+      "solution": {
+        "rationale": [
+          "Under PSA 300 and PSA 210, establishing a clear understanding of the engagement terms and avoiding misunderstandings fosters good client relations (I) and helps facilitate high-quality work efficiently at reasonable cost by preventing rework and delays (II)."
+        ],
+        "layman": "When the auditor and client clearly agree on who does what and when, everybody gets along better *and* the audit finishes cleanly without wasted time or money.",
+        "steps": [
+          "Evaluate I: Clear expectations support good client relations → True.",
+          "Evaluate II: Clear expectations reduce rework and cost while supporting quality → True.",
+          "Select Both I and II (C)."
+        ],
+        "traps": [
+          "Overthinking whether 'least possible cost' conflicts with audit quality."
+        ],
+        "tips": [
+          "Clear engagement letters prevent scope creep, missed deadlines, and fee disputes."
+        ],
+        "why": {
+          "A": "Incorrect because it omits the efficiency and quality benefit in II.",
+          "B": "Incorrect because it omits the client-relationship benefit in I.",
+          "D": "Incorrect because both statements are valid benefits of avoiding misunderstandings."
+        }
+      }
+    },
+    {
+      "id": "auditplan01-q07",
+      "topic": "Audit Planning",
+      "q": "Initial audit planning involves four matters. Which of the following is NOT one of these?",
+      "choices": {
+        "A": "Develop an overall audit strategy",
+        "B": "Request that bank balances be confirmed",
+        "C": "Schedule engagement staff and audit specialists",
+        "D": "Identify the client's reason for the audit"
+      },
+      "answer": "B",
+      "solution": {
+        "rationale": [
+          "The four initial audit planning activities performed early in the engagement are: (1) decide whether to accept a new client or continue serving an existing one, (2) identify why the client wants an audit, (3) obtain an understanding with the client about the terms of the engagement, and (4) develop an overall audit strategy, including engagement staffing and any required specialists.",
+          "Requesting bank confirmations is a *substantive audit procedure* performed during testing of cash, not during initial planning."
+        ],
+        "layman": "Sending confirmation letters to banks is actual detective work during the audit—not something you do at the initial planning meeting.",
+        "steps": [
+          "Distinguish planning activities (A, C, D) from substantive testing procedures (B).",
+          "Select B."
+        ],
+        "traps": [
+          "Confusing early planning with interim/year-end fieldwork."
+        ],
+        "tips": [
+          "Watch out for concrete evidence-gathering steps (bank confirmations, inventory observation, vouching)—those are fieldwork/substantive tests."
+        ],
+        "why": {
+          "A": "Incorrect because developing an overall audit strategy is part of initial audit planning.",
+          "C": "Incorrect because scheduling staff and specialists is part of developing the overall audit strategy.",
+          "D": "Incorrect because identifying why the client wants an audit affects acceptable audit risk and engagement acceptance."
+        }
+      }
+    },
+    {
+      "id": "auditplan01-q08",
+      "topic": "Audit Planning",
+      "q": "Which of the following statements is/are correct?\n\nStatement 1: The overall audit plan and the audit program should not be revised during the course of the audit.\nStatement 2: The auditor should develop and document an audit program setting out the nature, timing, and extent of planned audit procedures required to implement the overall audit plan.",
+      "choices": {
+        "A": "Only statement 1 is correct",
+        "B": "Only statement 2 is correct",
+        "C": "Both statements are correct",
+        "D": "Both statements are incorrect"
+      },
+      "answer": "B",
+      "solution": {
+        "rationale": [
+          "Statement 1 is incorrect: Under PSA 300.10, the auditor shall update and change the overall audit strategy and the audit plan as necessary during the course of the audit (e.g., due to unexpected events, changes in conditions, or evidence obtained).",
+          "Statement 2 is correct: The auditor develops and documents the detailed audit plan (historically called the audit program) setting out the nature, timing, and extent of planned audit procedures."
+        ],
+        "layman": "An audit plan isn't carved in stone—if you uncover surprises, you update it. And yes, you always write down your detailed game plan (what, when, and how much to test).",
+        "steps": [
+          "Evaluate Statement 1: Planning must be updated as needed → False.",
+          "Evaluate Statement 2: Auditor documents nature, timing, and extent of procedures → True.",
+          "Select Only statement 2 is correct (B)."
+        ],
+        "traps": [
+          "Thinking revising the plan mid-audit violates independence or quality control."
+        ],
+        "tips": [
+          "In current PSA 300 terminology: 'overall audit plan' = overall audit strategy; 'audit program' = audit plan."
+        ],
+        "why": {
+          "A": "Incorrect because Statement 1 is false and Statement 2 is true.",
+          "C": "Incorrect because Statement 1 is false; PSA 300.10 explicitly requires updating the strategy and plan as necessary.",
+          "D": "Incorrect because Statement 2 is true."
+        },
+        "statement": {
+          "S1": "False — The overall audit strategy and audit plan must be updated as necessary during the audit (PSA 300.10).",
+          "S2": "True — The auditor documents the nature, timing, and extent of planned audit procedures."
+        }
+      }
+    },
+    {
+      "id": "auditplan01-q09",
+      "topic": "Audit Planning",
+      "q": "Which of the following matters would an auditor least likely consider when setting the direction of the audit?",
+      "choices": {
+        "A": "The selection of the engagement team and the assignment of audit work to the team members",
+        "B": "The engagement budget which includes consideration of the appropriate amount of time to allot for areas where there may be higher risks of material misstatement",
+        "C": "The availability of client personnel and data",
+        "D": "The manner in which the auditor emphasizes to engagement team members the need to maintain a questioning mind and to exercise professional skepticism in the gathering and evaluation of audit evidence"
+      },
+      "answer": "C",
+      "solution": {
+        "rationale": [
+          "Under PSA 300 Appendix, setting the *direction* of the audit includes establishing the engagement team, budgeting time for higher-risk areas, and emphasizing professional skepticism.",
+          "The availability of client personnel and data is primarily a matter of *scheduling/timing* (and initial auditability assessment prior to acceptance under PSA 210), rather than setting the audit's direction."
+        ],
+        "layman": "Direction is about who's on your team, where the biggest risks are, and keeping everyone skeptical. Checking when the client's staff and files are free is a scheduling/timing issue.",
+        "steps": [
+          "Compare each option to PSA 300's overall audit strategy categories: Scope, Timing, Direction.",
+          "A, B, and D relate to directing the engagement team and allocating resources to risk areas.",
+          "C relates to auditability and timing → least likely for setting direction (C)."
+        ],
+        "traps": [
+          "Confusing the three strategy pillars: Scope, Timing, and Direction."
+        ],
+        "tips": [
+          "In PSA 300, 'direction' focuses on directing the engagement team's efforts—materiality, high-risk areas, skepticism, and staffing."
+        ],
+        "why": {
+          "A": "Incorrect because team selection and work assignment directly guide the direction of the engagement team.",
+          "B": "Incorrect because budgeting hours to higher-risk areas is a key part of directing audit effort.",
+          "D": "Incorrect because emphasizing professional skepticism is explicitly cited under PSA 300 for directing the engagement team."
+        }
+      }
+    },
+    {
+      "id": "auditplan01-q10",
+      "topic": "Audit Planning",
+      "q": "Which of the following statements is/are correct?\n\nStatement 1: Obtaining knowledge of the entity's business is an important part of planning the audit work.\nStatement 2: The auditor's knowledge of the entity's business assists in the identification of events, transactions, and practices which may have a material effect on the financial statements.",
+      "choices": {
+        "A": "Only statement 1 is correct",
+        "B": "Only statement 2 is correct",
+        "C": "Both statements are correct",
+        "D": "Both statements are incorrect"
+      },
+      "answer": "C",
+      "solution": {
+        "rationale": [
+          "Under PSA 315 (Revised 2019), obtaining an understanding of the entity and its environment (knowledge of the business) is essential to planning the audit and performing risk assessment procedures.",
+          "That knowledge helps the auditor identify events, transactions, and practices that may have a material effect on the financial statements."
+        ],
+        "layman": "You can't spot weird numbers in a company's books if you don't know how the business actually makes money.",
+        "steps": [
+          "Evaluate Statement 1: Understanding the entity is fundamental to planning → True.",
+          "Evaluate Statement 2: It helps identify material events, transactions, and practices → True.",
+          "Select Both statements are correct (C)."
+        ],
+        "traps": [
+          "None—both statements directly reflect PSA 315 (Revised 2019)."
+        ],
+        "tips": [
+          "Note: PSA 315 (Revised 2019) is effective for audits of financial statements for periods beginning on or after December 15, 2021."
+        ],
+        "why": {
+          "A": "Incorrect because Statement 2 is also true.",
+          "B": "Incorrect because Statement 1 is also true.",
+          "D": "Incorrect because both statements are true."
+        },
+        "statement": {
+          "S1": "True — Understanding the entity and its business is a core part of audit planning.",
+          "S2": "True — That knowledge helps identify events, transactions, and practices with potential material FS effects."
+        }
+      }
+    }
+  ]
+}

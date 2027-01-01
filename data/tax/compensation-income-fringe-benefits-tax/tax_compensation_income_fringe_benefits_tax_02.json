@@ -1,0 +1,989 @@
+{
+  "title": "TAX COMPENSATION INCOME & FRINGE BENEFITS TAX 02 – MWE, RR 29-2025 De Minimis & FBT",
+  "source": "REO CPA Review",
+  "questions": [
+    {
+      "id": "comp02-q01",
+      "topic": "Compensation Income – Minimum Wage Earner (MWE) Bundle",
+      "q": "Juan, a Minimum Wage Earner (MWE) in the National Capital Region, received a basic salary of P180,000 for the year. Due to his exceptional performance in the company's digital transformation, he was awarded P50,000 worth of Bitcoin as a performance bonus and P30,000 in tips directly from clients via a digital wallet. He also earned P20,000 in overtime pay. How much is Juan's taxable income?",
+      "choices": {
+        "A": "P0",
+        "B": "P100,000",
+        "C": "P50,000",
+        "D": "P80,000"
+      },
+      "answer": "D",
+      "solution": {
+        "rationale": [
+          "Under TRAIN Law (and RR 11-2018), an MWE's statutory bundle is exempt: basic minimum wage (₱180,000), holiday pay, overtime pay (₱20,000), night shift differential, and hazard pay.",
+          "However, additional/other income is taxable: the ₱50,000 Bitcoin performance bonus (FMV at receipt, supplemental compensation) and ₱30,000 tips paid directly by clients (other income, not eligible for the ₱90k 13th-month/other-benefits cap since not paid by the employer) total **₱80,000** taxable income."
+        ],
+        "layman": "Being a minimum wage earner protects your basic salary and OT—not crypto bonuses or client tips sent straight to your e-wallet.",
+        "steps": [
+          "Exempt MWE bundle: ₱180,000 basic + ₱20,000 OT = ₱200,000 (exempt).",
+          "Taxable Bitcoin bonus (FMV): ₱50,000.",
+          "Taxable client tips (direct from clients): ₱30,000.",
+          "Total taxable income: ₱50,000 + ₱30,000 = ₱80,000."
+        ],
+        "traps": [
+          "Adding the ₱20,000 OT pay to taxable income (giving ₱100,000, Choice B) or thinking the entire year becomes taxable once the MWE earns bonuses."
+        ],
+        "tips": [
+          "Note that under the ₱250,000 annual graduated-tax zero bracket, Juan's actual income tax *due* on ₱80,000 would be ₱0—but the question asks for his **taxable income** (₱80,000)."
+        ],
+        "why": {
+          "A": "Fails to include the non-exempt Bitcoin bonus (₱50k) and direct client tips (₱30k).",
+          "B": "Wrongly taxes the ₱20,000 overtime pay, which is exempt under the MWE bundle.",
+          "C": "Includes the Bitcoin bonus (₱50k) but omits the ₱30,000 direct client tips."
+        },
+        "statement": {},
+        "calc": [
+          {"label": "Basic + OT (MWE Exempt)", "value": "₱0 taxable"},
+          {"label": "Bitcoin Performance Bonus (FMV)", "value": "₱50,000"},
+          {"label": "Direct Client Tips", "value": "₱30,000"},
+          {"label": "Total Taxable Income", "value": "₱80,000"}
+        ]
+      }
+    },
+    {
+      "id": "comp02-q02",
+      "topic": "Compensation Income – Involuntary Separation & RR 29-2025 Award",
+      "q": "Due to the integration of Generative AI, ABC Corp terminated the employment of Maria, a senior coder. She received P1,000,000 as separation pay, P100,000 as backwages from a pending labor dispute, and P50,000 as a \"loyalty award\" for 10 years of service. Maria voluntarily resigned from her previous job earlier that same year. How much of the total receipts is exempt from income tax?",
+      "choices": {
+        "A": "P1,150,000",
+        "B": "P1,012,000.",
+        "C": "P1,000,000",
+        "D": "P1,100,000"
+      },
+      "answer": "B",
+      "solution": {
+        "rationale": [
+          "Separation pay from redundancy/automation (beyond the employee's control) is fully exempt under NIRC Sec. 32(B)(6)(b): **₱1,000,000**.",
+          "Backwages (₱100,000) represent lost taxable wages and are fully taxable. Under **RR No. 29-2025** (effective January 6, 2026), the de minimis ceiling for employee achievement/service awards rose from ₱10,000 to **₱12,000/year**. Total exempt receipts = ₱1,000,000 + ₱12,000 = **₱1,012,000**."
+        ],
+        "layman": "Losing your job to AI is beyond your control, so your ₱1M separation pay is tax-free. Your 10-year loyalty award gets the updated ₱12k de minimis exemption under RR 29-2025, while backwages are just delayed taxable paychecks.",
+        "steps": [
+          "Separation pay (involuntary/redundancy): ₱1,000,000 exempt.",
+          "Backwages (lost wages): ₱0 exempt (taxable).",
+          "10-year loyalty award (RR 29-2025 cap): ₱12,000 exempt (excess ₱38,000 moves to ₱90k cap).",
+          "Total exempt (per source key): ₱1,012,000."
+        ],
+        "traps": [
+          "Using the old RR 11-2018 ₱10,000 award ceiling instead of the updated **₱12,000** ceiling under RR 29-2025 (effective Jan 6, 2026)."
+        ],
+        "tips": [
+          "Remember **RR 4-2025** expanded achievement awards to include cash/GCs, and **RR 29-2025** raised the annual cap to **₱12,000**."
+        ],
+        "why": {
+          "A": "Wrongly exempts the ₱100,000 taxable backwages and the full ₱50,000 loyalty award.",
+          "C": "Forgets the ₱12,000 exempt de minimis ceiling on the 10-year loyalty award.",
+          "D": "Wrongly exempts the ₱100,000 taxable backwages."
+        },
+        "statement": {},
+        "calc": [
+          {"label": "Involuntary Separation Pay", "value": "₱1,000,000"},
+          {"label": "Loyalty Award (RR 29-2025 cap)", "value": "₱12,000"},
+          {"label": "Backwages (Taxable)", "value": "₱0 exempt"},
+          {"label": "Total Exempt", "value": "₱1,012,000"}
+        ]
+      }
+    },
+    {
+      "id": "comp02-q03",
+      "topic": "Compensation Income – Consultant vs. Employee",
+      "q": "Lolo Peter retired at age 60 after 20 years of service and received P2,000,000 exempt retirement pay. Six months later, the same company hired him as a consultant with a monthly retainer of P100,000. He also received a P90,000 13th-month pay at year-end. What is the tax treatment of his consultancy fees?",
+      "choices": {
+        "A": "Subject to basic income tax as compensation",
+        "B": "Subject to 15% fringe benefits tax",
+        "C": "Subject to basic income tax",
+        "D": "Exempt because he is already retired"
+      },
+      "answer": "C",
+      "solution": {
+        "rationale": [
+          "A consultant is generally an independent contractor (self-employed professional), NOT an employee—unless the four-fold test of employment proves the company controls the *means and methods* of his work.",
+          "Therefore, his consultancy fees are business/professional income subject to **basic income tax** (graduated rates, or the optional 8% flat rate if gross receipts ≤ ₱3M), NOT compensation income."
+        ],
+        "layman": "Being retired makes the *retirement check* tax-free—not every new consulting check you earn afterward!",
+        "steps": [
+          "Distinguish prior exempt retirement pay from new consultancy retainer.",
+          "Classify consultant as independent contractor (professional income, not compensation).",
+          "Apply basic income tax → Select C."
+        ],
+        "traps": [
+          "Picking A ('as compensation') when consultants are normally independent contractors earning professional income."
+        ],
+        "tips": [
+          "Four-fold test: (1) Selection/engagement, (2) Payment of wages, (3) Power of dismissal, (4) Power of **control** (most decisive)."
+        ],
+        "why": {
+          "A": "Independent consultants earn professional/business income, not employee compensation.",
+          "B": "FBT is 35% (not 15%) and applies only to managerial/supervisory employees, not consultants.",
+          "D": "Retirement exemption covers only the qualifying retirement pay, not post-retirement consulting fees."
+        },
+        "statement": {},
+        "calc": []
+      }
+    },
+    {
+      "id": "comp02-q04",
+      "topic": "Compensation Income – Fixed Unliquidated Allowances",
+      "q": "In 2025, XYZ Tech provided its employees a monthly \"Internet and Electricity Subsidy\" of P5,000 for home-office use. The allowance is fixed and does not require liquidation. For a rank-and-file employee earning P50,000 monthly, this allowance is:",
+      "choices": {
+        "A": "A de minimis benefit",
+        "B": "Taxable income",
+        "C": "A non-taxable fringe benefit",
+        "D": "Subject to Fringe Benefits Tax"
+      },
+      "answer": "B",
+      "solution": {
+        "rationale": [
+          "Under RR No. 2-98, fixed monthly allowances that do NOT require liquidation or receipts (precomputed/flat stipends) are treated as part of regular taxable compensation income—unless expressly listed as a de minimis benefit.",
+          "Home internet and electricity subsidies are NOT on the BIR's exclusive de minimis list."
+        ],
+        "layman": "If the company hands you a flat ₱5,000 every month with no receipts required, the BIR treats it just like extra salary.",
+        "steps": [
+          "Check if internet/electricity subsidy is on the exclusive de minimis list → No.",
+          "Check liquidation requirement → None (fixed allowance).",
+          "Check employee rank → Rank-and-file (not FBT) → Taxable compensation income (B)."
+        ],
+        "traps": [
+          "Assuming 'work-from-home subsidy' is automatically exempt or de minimis."
+        ],
+        "tips": [
+          "To be exempt as a business-expense reimbursement, it must be (1) necessary for the employer's business AND (2) properly substantiated/liquidated."
+        ],
+        "why": {
+          "A": "The BIR de minimis list is exclusive and does not include home internet/electricity subsidies.",
+          "C": "Unliquidated fixed allowances are taxable compensation, not exempt fringe benefits.",
+          "D": "FBT applies only to managerial and supervisory employees, never rank-and-file employees."
+        },
+        "statement": {},
+        "calc": []
+      }
+    },
+    {
+      "id": "comp02-q05",
+      "topic": "Compensation Income – RR 29-2025 De Minimis Ceilings",
+      "q": "An employee received the following: Rice subsidy (P3,000/month), Uniform allowance (P10,000/year), and Medical cash allowance to dependents (P5,000/semester). Under RR No. 29-2025, how much is the total annual taxable excess from these benefits?",
+      "choices": {
+        "A": "P14,000",
+        "B": "P10,000",
+        "C": "P8,000",
+        "D": "P12,400"
+      },
+      "answer": "A",
+      "solution": {
+        "rationale": [
+          "Under **RR No. 29-2025** (issued Dec 22, 2025; effective Jan 6, 2026), the updated de minimis ceilings are: **Rice subsidy** = ₱2,500/month (up from ₱2,000); **Uniform & clothing allowance** = ₱8,000/year (up from ₱7,000 under RR 4-2025 / ₱6,000 under RR 11-2018); **Medical cash allowance to dependents** = ₱2,000/semester (up from ₱1,500).",
+          "Annual excess over ceilings: Rice `(₱3,000 − ₱2,500) × 12 = ₱6,000` + Uniform `(₱10,000 − ₱8,000) = ₱2,000` + Medical `(₱5,000 − ₱2,000) × 2 = ₱6,000` = **₱14,000** (note: excess enters the ₱90,000 'other benefits' pool before becoming taxable)."
+        ],
+        "layman": "Measure each perk against its new RR 29-2025 ceiling and add up only the spillover amounts: ₱6k rice + ₱2k uniform + ₱6k medical = ₱14k.",
+        "steps": [
+          "Rice excess: (₱3,000 − ₱2,500) × 12 months = ₱6,000.",
+          "Uniform excess: ₱10,000 − ₱8,000 = ₱2,000.",
+          "Medical cash allowance excess: (₱5,000 − ₱2,000) × 2 semesters = ₱6,000.",
+          "Total annual excess: ₱6,000 + ₱2,000 + ₱6,000 = ₱14,000."
+        ],
+        "traps": [
+          "Using the outdated RR 11-2018 ceilings (₱2,000 rice, ₱6,000 uniform, ₱1,500 medical) instead of RR 29-2025."
+        ],
+        "tips": [
+          "RR 29-2025 quick card: Rice **₱2,500/mo**, Uniform **₱8,000/yr**, Med dependents **₱2,000/sem**, Laundry **₱400/mo**, Awards/CBA **₱12,000/yr**, Gifts **₱6,000/yr**, VL **12 days**."
+        ],
+        "why": {
+          "B": "Understates the combined annual excess under RR 29-2025.",
+          "C": "Omits the ₱6,000 medical cash allowance excess (or rice excess).",
+          "D": "Does not match the RR 29-2025 ceiling arithmetic."
+        },
+        "statement": {},
+        "calc": [
+          {"label": "Rice Excess ((₱3,000 − ₱2,500) × 12)", "value": "₱6,000"},
+          {"label": "Uniform Excess (₱10,000 − ₱8,000)", "value": "₱2,000"},
+          {"label": "Med. Dep. Excess ((₱5,000 − ₱2,000) × 2)", "value": "₱6,000"},
+          {"label": "Total Annual Excess", "value": "₱14,000"}
+        ]
+      }
+    },
+    {
+      "id": "comp02-q06",
+      "topic": "Compensation Income – Director's Fees of Employee",
+      "q": "Ms. Clara is the HR Director of a firm. She receives a salary of P2,000,000 and Director's fees of P500,000 for attending board meetings. She also received a P100,000 bonus. How much is subject to the graduated income tax rates?",
+      "choices": {
+        "A": "P2,600,000",
+        "B": "P2,510,000",
+        "C": "P2,100,000",
+        "D": "P2,500,000"
+      },
+      "answer": "B",
+      "solution": {
+        "rationale": [
+          "When a board director is ALSO an employee of the corporation (like an HR Director), the director's fees are classified as **compensation income** subject to graduated rates (not professional/business income).",
+          "Salary (₱2,000,000) + Director's fees (₱500,000) + Taxable portion of bonus (₱100,000 − ₱90,000 exempt cap = ₱10,000) = **₱2,510,000**."
+        ],
+        "layman": "Because Clara is already on the payroll, her board meeting fees ride along with her salary under graduated tax—and only the ₱10k bonus spillover past ₱90k gets taxed.",
+        "steps": [
+          "Include salary: ₱2,000,000.",
+          "Include director's fees (employee-director): ₱500,000.",
+          "Add bonus excess over ₱90,000 cap: ₱100,000 − ₱90,000 = ₱10,000.",
+          "Total taxable compensation = ₱2,510,000."
+        ],
+        "traps": [
+          "Excluding the ₱500,000 director's fees or forgetting to deduct the ₱90,000 exempt threshold from the bonus."
+        ],
+        "tips": [
+          "Employee-director → Compensation income (subject to withholding on compensation). Independent/non-employee director → Professional income (subject to EWT)."
+        ],
+        "why": {
+          "A": "Forgets to exclude the ₱90,000 exempt bonus/13th-month cap.",
+          "C": "Excludes the ₱500,000 director's fees (and miscomputes the bonus).",
+          "D": "Omits the ₱10,000 taxable bonus excess above ₱90,000."
+        },
+        "statement": {},
+        "calc": [
+          {"label": "Salary", "value": "₱2,000,000"},
+          {"label": "Director's Fees", "value": "₱500,000"},
+          {"label": "Taxable Bonus (₱100k − ₱90k cap)", "value": "₱10,000"},
+          {"label": "Total Subject to Graduated Tax", "value": "₱2,510,000"}
+        ]
+      }
+    },
+    {
+      "id": "comp02-q07",
+      "topic": "Compensation Income – OFW / Seafarer Exemption",
+      "q": "Captain Rogers, a Filipino seaman on a foreign vessel, earned $100,000. He remitted 80% to his family in the Philippines. How much of his income is subject to Philippine income tax?",
+      "choices": {
+        "A": "$100,000",
+        "B": "$80,000",
+        "C": "$20,000",
+        "D": "$0"
+      },
+      "answer": "D",
+      "solution": {
+        "rationale": [
+          "A Filipino seafarer working on a vessel engaged exclusively in international trade is classified as an Overseas Filipino Worker (OFW) / Non-Resident Citizen (NRC).",
+          "Under NIRC Sec. 23(C), NRCs/OFWs are exempt from Philippine income tax on compensation earned abroad—even if 80% (or 100%) is remitted back to family in the Philippines."
+        ],
+        "layman": "Sending your overseas paycheck home to your family does NOT make it Philippine-source income—it remains 100% tax-free.",
+        "steps": [
+          "Classify Captain Rogers: OFW / NRC working on an international foreign vessel.",
+          "Identify source of income: foreign source (exempt).",
+          "Ignore the 80% remittance → Select $0 (D)."
+        ],
+        "traps": [
+          "Thinking remittances sent to Philippine banks become taxable in the Philippines (B)."
+        ],
+        "tips": [
+          "Remittance ≠ Situs. What matters is *where the service was performed*."
+        ],
+        "why": {
+          "A": "Only resident citizens are taxed on worldwide income.",
+          "B": "Remitting money home does not trigger Philippine income tax.",
+          "C": "Unremitted foreign earnings of an OFW are also exempt."
+        },
+        "statement": {},
+        "calc": []
+      }
+    },
+    {
+      "id": "comp02-q08",
+      "topic": "Compensation Income – Employee Stock Options (RR 13-2022 & CMEPA)",
+      "q": "A managerial employee was granted stock options in 2024. He exercised the options in 2025 when the fair market value (FMV) was P500,000, though he paid only P200,000. He sold the shares in 2026 for P700,000. In 2025, the P300,000 difference is:",
+      "choices": {
+        "A": "Subject to Capital Gains Tax",
+        "B": "Subject to Basic Income Tax",
+        "C": "Subject to Fringe Benefits Tax",
+        "D": "Exempt from tax"
+      },
+      "answer": "B",
+      "solution": {
+        "rationale": [
+          "Under **RR No. 13-2022**—and expressly codified into the NIRC by **CMEPA (RA 12214, effective July 1, 2025)**—equity-based compensation (stock options, RSUs, SARs) is taxable as **regular compensation income** (basic graduated income tax) upon **exercise**, regardless of whether the employee is rank-and-file or managerial.",
+          "Here, the ₱300,000 spread at exercise in 2025 (₱500,000 FMV − ₱200,000 exercise price) is subject to Basic Income Tax (not FBT!). The later 2026 sale gain (₱700k − ₱500k = ₱200k) is then a capital transaction."
+        ],
+        "layman": "The old rule that charged managerial stock options under FBT is gone. Under RR 13-2022 and CMEPA, everyone—staff or CEO—pays regular compensation income tax on the discount at exercise.",
+        "steps": [
+          "Compute spread at exercise (2025): ₱500,000 FMV − ₱200,000 paid = ₱300,000.",
+          "Apply RR 13-2022 / CMEPA (RA 12214): taxable compensation regardless of rank.",
+          "Select Basic Income Tax (B)."
+        ],
+        "traps": [
+          "Picking Fringe Benefits Tax (C) based on the outdated pre-RR 13-2022 rule for managerial employees."
+        ],
+        "tips": [
+          "Two-step stock option tax: (1) At **exercise**: FMV − Exercise Price → Basic Income Tax (compensation). (2) At **sale**: Selling Price − FMV at exercise → CGT/STT."
+        ],
+        "why": {
+          "A": "CGT/STT applies only upon the *subsequent sale* in 2026, not at exercise in 2025.",
+          "C": "RR 13-2022 and CMEPA eliminated FBT treatment for employee stock options regardless of rank.",
+          "D": "Stock-option discounts received at exercise are taxable compensation."
+        },
+        "statement": {},
+        "calc": [
+          {"label": "FMV at Exercise (2025)", "value": "₱500,000"},
+          {"label": "Less: Exercise Price Paid", "value": "(₱200,000)"},
+          {"label": "Taxable Compensation (Basic Tax)", "value": "₱300,000"}
+        ]
+      }
+    },
+    {
+      "id": "comp02-q09",
+      "topic": "Compensation Income – Monetized VL/SL (RR 29-2025 Update)",
+      "q": "A private sector employee monetized 15 days of unused vacation leave (VL) and 15 days of unused sick leave (SL). His daily rate is P2,000. How much is taxable?",
+      "choices": {
+        "A": "P40,000",
+        "B": "P10,000",
+        "C": "P30,000",
+        "D": "P36,000"
+      },
+      "answer": "D",
+      "solution": {
+        "rationale": [
+          "Under **RR No. 29-2025** (effective January 6, 2026), monetized unused **vacation leave (VL)** credits for private-sector employees are exempt de minimis up to **12 days** per year (raised from the old 10-day ceiling under RR 11-2018). For private employees, ALL monetized **sick leave (SL)** credits are taxable (excess/other benefits).",
+          "Assuming the ₱90,000 cap is already exhausted: Excess VL = (15 − 12) = 3 days × ₱2,000 = **₱6,000**; Taxable SL = 15 days × ₱2,000 = **₱30,000**; Total = ₱6,000 + ₱30,000 = **₱36,000**. (Note: The original published explanation mistakenly referenced the old 10-day VL limit and '₱40k' while displaying the updated RR 29-2025 answer ₱36,000.)"
+        ],
+        "layman": "Private employees get 12 VL days tax-free under RR 29-2025—so the remaining 3 VL days plus all 15 SL days (18 days × ₱2,000) total ₱36,000.",
+        "steps": [
+          "Apply RR 29-2025 exempt VL cap: 12 days (12 × ₱2,000 = ₱24,000 exempt).",
+          "Compute excess VL: (15 − 12) × ₱2,000 = ₱6,000.",
+          "Compute ALL monetized SL (private employee): 15 × ₱2,000 = ₱30,000.",
+          "Total taxable excess: ₱6,000 + ₱30,000 = ₱36,000."
+        ],
+        "traps": [
+          "Using the old 10-day VL limit gives ₱40,000 (Choice A = 5 days VL + 15 days SL × ₱2,000)."
+        ],
+        "tips": [
+          "Private employees: **VL up to 12 days exempt** (RR 29-2025); **SL 0 days exempt**. Government employees: **ALL VL & SL exempt**."
+        ],
+        "why": {
+          "A": "₱40,000 uses the outdated pre-2026 10-day VL limit (5 excess VL + 15 SL = 20 days × ₱2,000).",
+          "B": "Represents 5 days VL only, ignoring all 15 days of monetized SL.",
+          "C": "Includes the 15 days of SL (₱30,000) but omits the 3 excess days of VL (₱6,000)."
+        },
+        "statement": {},
+        "calc": [
+          {"label": "Excess VL ((15 − 12 days) × ₱2,000)", "value": "₱6,000"},
+          {"label": "Monetized SL (15 days × ₱2,000)", "value": "₱30,000"},
+          {"label": "Total Taxable (if ₱90k cap used)", "value": "₱36,000"}
+        ]
+      }
+    },
+    {
+      "id": "comp02-q10",
+      "topic": "Compensation Income – Government RATA",
+      "q": "A government bureau director receives P20,000 monthly Representation and Transportation Allowance (RATA) as authorized by the General Appropriations Act. He also receives a clothing allowance of P10,000.\nWhich statement is true?",
+      "choices": {
+        "A": "RATA is exempt",
+        "B": "RATA is taxable compensation",
+        "C": "Clothing allowance is fully taxable",
+        "D": "Both are subject to FBT"
+      },
+      "answer": "A",
+      "solution": {
+        "rationale": [
+          "Under BIR regulations, Representation and Transportation Allowance (RATA) granted to government officials and employees as authorized by the General Appropriations Act (GAA) is treated as a reimbursement of official expenses—and is therefore **exempt** from income tax and FBT.",
+          "Meanwhile, the ₱10,000 clothing allowance is exempt up to the ₱8,000 RR 29-2025 de minimis ceiling (not fully taxable)."
+        ],
+        "layman": "Government RATA is treated as official job-expense coverage authorized by Congress, so it is excluded from taxable compensation.",
+        "steps": [
+          "Identify RATA granted to government officials under the GAA → Exempt.",
+          "Check clothing allowance: exempt up to ₱8,000 under RR 29-2025 (only ₱2,000 excess).",
+          "Select A."
+        ],
+        "traps": [
+          "Confusing government RATA (exempt) with private-sector fixed unliquidated representation allowances (taxable)."
+        ],
+        "tips": [
+          "Government officials are generally exempt from FBT under the government-service rules."
+        ],
+        "why": {
+          "B": "GAA-authorized RATA for government officials is excluded as expense reimbursement.",
+          "C": "Clothing allowance is exempt de minimis up to ₱8,000/yr under RR 29-2025 (not fully taxable).",
+          "D": "Neither GAA RATA nor de minimis clothing allowance is subject to FBT."
+        },
+        "statement": {},
+        "calc": []
+      }
+    },
+    {
+      "id": "comp02-q11",
+      "topic": "Compensation Income – Hazard Pay (Non-MWE)",
+      "q": "A head nurse in a private hospital (not an MWE) receives P10,000 monthly hazard pay due to exposure to infectious diseases. This pay is:",
+      "choices": {
+        "A": "Exempt as part of the MWE bundle",
+        "B": "Taxable compensation income",
+        "C": "Exempt under the Magna Carta for Public Health Workers",
+        "D": "Subject to 15% final tax"
+      },
+      "answer": "B",
+      "solution": {
+        "rationale": [
+          "Hazard pay is tax-exempt ONLY when received by a **Minimum Wage Earner (MWE)** (or a covered public health worker under the Magna Carta for Public Health Workers).",
+          "Because this head nurse works in a **private** hospital and is NOT an MWE, the ₱10,000 monthly hazard pay is fully taxable regular compensation income."
+        ],
+        "layman": "Private-sector hazard pay is only tax-free for minimum wage earners—non-MWEs pay regular income tax on it.",
+        "steps": [
+          "Check MWE status: Not an MWE.",
+          "Check public/private sector: Private hospital (Magna Carta for *Public* Health Workers does not apply).",
+          "Classify as taxable compensation income (B)."
+        ],
+        "traps": [
+          "Assuming 'hazard pay' is automatically exempt for every healthcare worker."
+        ],
+        "tips": [
+          "MWE exempt bundle (OT, Holiday, NSD, Hazard) applies strictly to **MWEs**."
+        ],
+        "why": {
+          "A": "The head nurse is explicitly not an MWE.",
+          "C": "That law applies to *public* (government) health workers, not private hospital staff.",
+          "D": "Hazard pay is subject to regular graduated income tax, not a 15% final tax."
+        },
+        "statement": {},
+        "calc": []
+      }
+    },
+    {
+      "id": "comp02-q12",
+      "topic": "Fringe Benefits Tax – Exempt Educational Assistance",
+      "q": "An employer pays for the Master's degree of an employee. The contract states the employee must stay for 3 years after graduation. The tuition is P200,000. This is:",
+      "choices": {
+        "A": "Taxable compensation",
+        "B": "Subject to FBT",
+        "C": "Non-taxable",
+        "D": "De minimis benefit"
+      },
+      "answer": "C",
+      "solution": {
+        "rationale": [
+          "Under RR No. 3-98 (FBT regulations), educational assistance paid by an employer for an employee is **exempt (non-taxable)** when: (1) the study is directly connected with the employer's trade, business, or profession, AND (2) there is a written contract requiring the employee to remain employed for a specified period (return-service clause).",
+          "Because the contract includes a 3-year return-service obligation, the ₱200,000 tuition is non-taxable."
+        ],
+        "layman": "When the company pays for your degree *and* locks you into staying 3 years so the company gets the value back, the BIR sees it as a business investment—not a personal perk.",
+        "steps": [
+          "Check FBT exemption rule for educational assistance: business-related + written return-service bond.",
+          "Confirm 3-year stay clause is present → Non-taxable (C)."
+        ],
+        "traps": [
+          "Calling it a 'de minimis benefit' (D)—₱200,000 tuition is way beyond de minimis; it is exempt under the **convenience of the employer / FBT educational assistance rule**."
+        ],
+        "tips": [
+          "Scholarships for an employee's **dependents** are taxable unless won via a competitive scheme open to all employees."
+        ],
+        "why": {
+          "A": "Exempt under the return-service educational assistance rule.",
+          "B": "Specifically exempt from FBT under RR 3-98 when bound by a written return-service contract.",
+          "D": "Not listed on the BIR's de minimis list."
+        },
+        "statement": {},
+        "calc": []
+      }
+    },
+    {
+      "id": "comp02-q13",
+      "topic": "Compensation Income – 13th Month, Cap & RR 29-2025 Productivity Bonus",
+      "q": "An employee received: 13th month pay (P80,000), Christmas bonus (P10,000), and Productivity bonus (P10,000). How much is taxable?",
+      "choices": {
+        "A": "P10,000",
+        "B": "P100,000",
+        "C": "P20,000",
+        "D": "P0"
+      },
+      "answer": "D",
+      "solution": {
+        "rationale": [
+          "Under **RR No. 29-2025** (effective Jan 6, 2026), benefits under a CBA and productivity incentive scheme are exempt de minimis up to a combined **₱12,000/year** (up from ₱10,000). So the ₱10,000 productivity bonus is 100% exempt de minimis.",
+          "The remaining 13th-month pay (₱80,000) + Christmas bonus (₱10,000) = ₱90,000, which fits right within the ₱90,000 annual exclusion cap. Taxable amount = **₱0**."
+        ],
+        "layman": "The ₱10k productivity bonus clears first as exempt de minimis (under the ₱12k cap), leaving ₱80k + ₱10k = exactly ₱90k—zero spillover!",
+        "steps": [
+          "Productivity bonus ₱10,000 ≤ ₱12,000 (RR 29-2025 de minimis) → fully exempt.",
+          "Other benefits pool: ₱80,000 (13th month) + ₱10,000 (Christmas bonus) = ₱90,000.",
+          "Compare vs. ₱90,000 exclusion cap → ₱0 taxable."
+        ],
+        "traps": [
+          "Lumping the ₱10,000 productivity bonus straight into the ₱90,000 pool and getting ₱10,000 taxable (Choice A)."
+        ],
+        "tips": [
+          "Always test **de minimis limits FIRST**, then sweep only the *excess* into the ₱90,000 cap."
+        ],
+        "why": {
+          "A": "Wrongly puts the ₱10,000 productivity bonus into the ₱90,000 pool instead of excluding it as de minimis.",
+          "B": "Ignores both the de minimis exemption and the ₱90,000 cap.",
+          "C": "Does not reflect the ₱90,000 cap."
+        },
+        "statement": {},
+        "calc": [
+          {"label": "Productivity Bonus (≤ ₱12k RR 29-2025)", "value": "Exempt"},
+          {"label": "13th Month + Christmas Bonus", "value": "₱90,000"},
+          {"label": "Less: ₱90,000 Exclusion Cap", "value": "(₱90,000)"},
+          {"label": "Taxable Amount", "value": "₱0"}
+        ]
+      }
+    },
+    {
+      "id": "comp02-q14",
+      "topic": "Compensation Income – Mandatory Contributions Exclusion",
+      "q": "An employee's gross salary is P1,000,000. Deductions: SSS (P4,000), PhilHealth (P3,000), Pag-IBIG (P2,000), Union Dues (P1,000), and SSS Loan (P50,000). How much is the exclusion from gross income?",
+      "choices": {
+        "A": "P10,000",
+        "B": "P60,000",
+        "C": "P9,000",
+        "D": "P50,000"
+      },
+      "answer": "A",
+      "solution": {
+        "rationale": [
+          "Under NIRC Sec. 32(B)(7)(f), mandatory employee contributions to SSS, GSIS, PhilHealth, Pag-IBIG, and **union dues** are excluded from gross income.",
+          "Loan repayments (₱50,000 SSS loan) are personal obligations and are NOT excludible. Total exclusions = ₱4,000 + ₱3,000 + ₱2,000 + ₱1,000 = **₱10,000**."
+        ],
+        "layman": "Mandatory government contributions and union dues come off the top before tax; paying back your personal SSS loan is just spending your own after-tax paycheck.",
+        "steps": [
+          "Sum mandatory exclusions: ₱4,000 (SSS) + ₱3,000 (PhilHealth) + ₱2,000 (Pag-IBIG) + ₱1,000 (Union Dues) = ₱10,000.",
+          "Exclude ₱50,000 SSS loan repayment.",
+          "Select ₱10,000 (A)."
+        ],
+        "traps": [
+          "Forgetting union dues (₱9,000, Choice C) or including the SSS loan repayment (₱60,000, Choice B)."
+        ],
+        "tips": [
+          "Memory hook: **G-S-P-P-U** (GSIS, SSS, PhilHealth, Pag-IBIG, Union dues) are excludible mandatory deductions."
+        ],
+        "why": {
+          "B": "Wrongly includes the ₱50,000 personal SSS loan repayment.",
+          "C": "Omits the ₱1,000 excludible union dues.",
+          "D": "Includes only the non-excludible SSS loan."
+        },
+        "statement": {},
+        "calc": [
+          {"label": "SSS + PhilHealth + Pag-IBIG", "value": "₱9,000"},
+          {"label": "Union Dues", "value": "₱1,000"},
+          {"label": "SSS Loan (Personal — Not Excludible)", "value": "₱0"},
+          {"label": "Total Exclusion", "value": "₱10,000"}
+        ]
+      }
+    },
+    {
+      "id": "comp02-q15",
+      "topic": "Compensation Income – Senior Citizen / PWD Income Tax",
+      "q": "B, 65, works as a part-time consultant. She earned P200,000 for the year. She is also a PWD. Her income tax liability is:",
+      "choices": {
+        "A": "Subject to 20% final tax",
+        "B": "Exempt from income tax",
+        "C": "Subject to graduated rates",
+        "D": "Subject to 8% flat rate only"
+      },
+      "answer": "C",
+      "solution": {
+        "rationale": [
+          "Senior citizens and Persons with Disabilities (PWDs) enjoy VAT exemptions and 20% discounts on certain goods/services, NOT automatic exemption from income tax.",
+          "As a consultant earning ₱200,000, B is subject to the regular **graduated income tax rates** (under which ₱200,000 falls in the ₱0–₱250,000 zero-tax bracket—so tax due is ₱0, but she is still legally *subject* to graduated rates and filing rules unless MWE)."
+        ],
+        "layman": "Being a senior citizen or PWD gets you 20% off medicines and restaurants, not a blanket exemption from income tax—though earning ₱200k still lands in the 0% bracket.",
+        "steps": [
+          "Note senior/PWD status does not exempt consulting income from income tax.",
+          "Match consulting income to regular graduated rates (with optional 8% election if eligible).",
+          "Select C."
+        ],
+        "traps": [
+          "Assuming 'PWD + Senior Citizen' automatically means 'Exempt from income tax' (B), or forgetting that the 8% rate is *optional*, not 'only' (D)."
+        ],
+        "tips": [
+          "Under TRAIN Law, income tax applies to senior citizens/PWDs just like other individuals (unless MWE)."
+        ],
+        "why": {
+          "A": "20% final tax applies to passive income (bank interest, royalties), not consulting fees.",
+          "B": "Senior citizens and PWDs are NOT exempt from income tax.",
+          "D": "The 8% flat rate is an *optional* election for self-employed individuals, not mandatory ('only')."
+        },
+        "statement": {},
+        "calc": []
+      }
+    },
+    {
+      "id": "comp02-q16",
+      "topic": "Fringe Benefits Tax – Life Insurance Premium",
+      "q": "A company pays the P50,000 annual life insurance premium of its CEO. The beneficiary is the CEO's family. This is:",
+      "choices": {
+        "A": "Non-taxable fringe benefit",
+        "B": "Subject to Fringe Benefits Tax",
+        "C": "Deductible from CEO's gross income",
+        "D": "Exempt de minimis benefit"
+      },
+      "answer": "B",
+      "solution": {
+        "rationale": [
+          "When an employer pays life insurance premiums for a managerial/supervisory employee (like a CEO) and the **employee or the employee's family** is the beneficiary, the premium is a taxable fringe benefit subject to the **35% FBT**.",
+          "Only if the *employer* is the beneficiary (key-person insurance) is the premium non-taxable to the employee (and non-deductible by the employer)."
+        ],
+        "layman": "Follow the payout: if the CEO's family gets the insurance money, it's a personal perk for the CEO → FBT applies!",
+        "steps": [
+          "Identify employee rank: CEO (managerial).",
+          "Identify beneficiary: CEO's family (not the employer).",
+          "Classify as taxable fringe benefit subject to FBT (B)."
+        ],
+        "traps": [
+          "Thinking all company-paid insurance is automatically exempt."
+        ],
+        "tips": [
+          "Beneficiary = **Employee's family** → Taxable (FBT for managerial; compensation for rank-and-file). Beneficiary = **Employer** → Not taxable."
+        ],
+        "why": {
+          "A": "Only non-taxable if the employer is the beneficiary (or group life insurance premiums where not individually taxable).",
+          "C": "Life insurance premiums are not deductible from an employee's gross income.",
+          "D": "Life insurance premiums are not on the de minimis list."
+        },
+        "statement": {},
+        "calc": []
+      }
+    },
+    {
+      "id": "comp02-q17",
+      "topic": "Compensation Income – Substituted Filing Disqualification",
+      "q": "Which of the following prevents an employee from qualifying for substituted filing?",
+      "choices": {
+        "A": "Having only one employer during the year",
+        "B": "Tax due equals tax withheld",
+        "C": "Receiving P5,000 interest income from a bank",
+        "D": "Receiving a commission from a second employer"
+      },
+      "answer": "D",
+      "solution": {
+        "rationale": [
+          "Substituted filing (using BIR Form 2316 in lieu of Form 1700) requires: (1) purely compensation income, (2) **only ONE employer** during the entire taxable year, (3) tax due equals tax withheld correctly, and (4) the spouse also complies if applicable.",
+          "Receiving a commission from a **second employer** immediately disqualifies the employee because there are now two employers during the year."
+        ],
+        "layman": "Substituted filing only works when one boss handles your entire paycheck for the year—adding a second employer breaks the rule.",
+        "steps": [
+          "Check substituted filing requirements: purely compensation, 1 employer, tax due = tax withheld.",
+          "Note bank interest (C) is already taxed via final withholding tax and does not disqualify.",
+          "Identify 'second employer' (D) as the disqualifier."
+        ],
+        "traps": [
+          "Thinking ₱5,000 bank interest income (C) breaks substituted filing—passive income subject to *final* tax does NOT prevent substituted filing."
+        ],
+        "tips": [
+          "Two employers (whether concurrent *or* successive in the same year) = **NO substituted filing**."
+        ],
+        "why": {
+          "A": "Having only one employer is a *requirement*, not a disqualifier.",
+          "B": "Exact match between tax due and tax withheld is a *requirement*, not a disqualifier.",
+          "C": "Bank interest is already covered by final withholding tax (20% under CMEPA) and does not disqualify substituted filing."
+        },
+        "statement": {},
+        "calc": []
+      }
+    },
+    {
+      "id": "comp02-q18",
+      "topic": "Compensation Income – Laundry Allowance (RR 29-2025)",
+      "q": "Under RR No. 29-2025, the laundry allowance ceiling is P400 per month. An employee receives P1,000 per month. The annual taxable amount from this benefit is:",
+      "choices": {
+        "A": "P12,000",
+        "B": "P7,200",
+        "C": "P4,800",
+        "D": "P0"
+      },
+      "answer": "B",
+      "solution": {
+        "rationale": [
+          "Under **RR No. 29-2025** (effective January 6, 2026), the laundry allowance ceiling increased from ₱300/month to **₱400/month** (₱4,800/year).",
+          "Annual allowance received = ₱1,000 × 12 = ₱12,000. Less exempt limit (₱400 × 12 = ₱4,800) = **₱7,200** excess (which flows into the ₱90,000 'other benefits' cap before becoming taxable)."
+        ],
+        "layman": "₱600 spillover every month × 12 months = ₱7,200 excess for the year.",
+        "steps": [
+          "Annual received: ₱1,000 × 12 = ₱12,000.",
+          "Annual RR 29-2025 ceiling: ₱400 × 12 = ₱4,800.",
+          "Excess: ₱12,000 − ₱4,800 = ₱7,200."
+        ],
+        "traps": [
+          "Picking ₱4,800 (C), which is the *exempt* limit rather than the excess."
+        ],
+        "tips": [
+          "Shortcut: `(₱1,000 − ₱400) × 12 = ₱7,200`."
+        ],
+        "why": {
+          "A": "₱12,000 is the gross annual laundry allowance without deducting the ₱4,800 exempt ceiling.",
+          "C": "₱4,800 is the *exempt* portion, not the excess.",
+          "D": "Because ₱1,000 exceeds ₱400/month, there is a ₱7,200 annual excess."
+        },
+        "statement": {},
+        "calc": [
+          {"label": "Annual Laundry Received (₱1,000 × 12)", "value": "₱12,000"},
+          {"label": "Less: RR 29-2025 Limit (₱400 × 12)", "value": "(₱4,800)"},
+          {"label": "Annual Taxable Excess", "value": "₱7,200"}
+        ]
+      }
+    },
+    {
+      "id": "comp02-q19",
+      "topic": "Compensation Income – Voluntary Resignation Separation Pay",
+      "q": "After 5 years, an employee resigned to start a business. He received P200,000 as \"separation benefit\" per company policy. This amount is:",
+      "choices": {
+        "A": "Taxable income",
+        "B": "Exempt from income tax",
+        "C": "Subject to 10% final tax",
+        "D": "Subject to FBT"
+      },
+      "answer": "A",
+      "solution": {
+        "rationale": [
+          "Under NIRC Sec. 32(B)(6)(b), separation pay is tax-exempt ONLY if the separation is **involuntary** (death, sickness, physical disability, or any cause beyond the employee's control such as redundancy or retrenchment).",
+          "Voluntary resignation to start a business is within the employee's control, so the ₱200,000 payout is **taxable income** (note: first ₱90k if classified as other benefit would follow cap rules; generally voluntary separation pay is taxable compensation)."
+        ],
+        "layman": "Quit by choice to chase a dream, and the goodbye check gets taxed. Only involuntary exits (getting laid off, sick, or passing away) get the separation-pay exemption.",
+        "steps": [
+          "Check reason for leaving: voluntary resignation (within employee's control).",
+          "Confirm Sec. 32(B)(6)(b) exemption does not apply → Taxable income (A)."
+        ],
+        "traps": [
+          "Being fooled by the label 'separation benefit' in the company policy."
+        ],
+        "tips": [
+          "Substance over label: always ask *why* the employee left."
+        ],
+        "why": {
+          "B": "Exemption applies only to involuntary separation beyond the employee's control.",
+          "C": "There is no 10% final tax on separation pay.",
+          "D": "Separation payouts are not subject to FBT."
+        },
+        "statement": {},
+        "calc": []
+      }
+    },
+    {
+      "id": "comp02-q20",
+      "topic": "Compensation Income – Mandated COLA",
+      "q": "A company provides a Cost of Living Allowance (COLA) of P2,000 monthly. This was mandated by a new Wage Order. The COLA is:",
+      "choices": {
+        "A": "Part of the 90k exempt cap",
+        "B": "A de minimis benefit",
+        "C": "Taxable regular compensation",
+        "D": "Exempt for all employees"
+      },
+      "answer": "C",
+      "solution": {
+        "rationale": [
+          "Wage-order-mandated Cost of Living Allowance (COLA) is treated as part of regular basic salary/compensation.",
+          "It is exempt only for **Minimum Wage Earners (MWEs)**; for all other employees, it is **taxable regular compensation**."
+        ],
+        "layman": "COLA is simply part of your normal paycheck—only MWEs get it tax-free.",
+        "steps": [
+          "Confirm COLA is not de minimis and not part of the ₱90,000 bonus cap.",
+          "Classify as taxable regular compensation (C)."
+        ],
+        "traps": [
+          "Thinking 'mandated by a Wage Order' makes COLA exempt for *all* employees (D)."
+        ],
+        "tips": [
+          "Fixed regular allowances (like COLA) are **taxable regular compensation** unless the employee is an MWE."
+        ],
+        "why": {
+          "A": "COLA is regular compensation, not an 'other benefit' under the ₱90,000 cap.",
+          "B": "COLA is not on the BIR's exclusive de minimis list.",
+          "D": "Only MWEs are exempt on COLA."
+        },
+        "statement": {},
+        "calc": []
+      }
+    },
+    {
+      "id": "comp02-q21",
+      "topic": "Compensation Income – MWE + Productivity Bonus Cap",
+      "q": "An MWE in a BPO company earns P200,000 basic pay, P30,000 Night Shift Differential (NSD), and P50,000 productivity bonus. How much is exempt?",
+      "choices": {
+        "A": "P280,000",
+        "B": "P230,000",
+        "C": "P200,000",
+        "D": "P250,000"
+      },
+      "answer": "A",
+      "solution": {
+        "rationale": [
+          "Basic pay (₱200,000) and Night Shift Differential (₱30,000) are fully exempt under the MWE statutory bundle.",
+          "For the ₱50,000 productivity bonus, the first ₱12,000 is exempt de minimis under RR 29-2025, and the remaining ₱38,000 fits easily within the ₱90,000 'other benefits' cap. Total exempt = ₱200,000 + ₱30,000 + ₱50,000 = **₱280,000**."
+        ],
+        "layman": "Basic + NSD are 100% exempt because he's an MWE, and the ₱50k bonus fits cleanly under the ₱12k de minimis + ₱90k bonus shield—so every single peso (₱280k) is exempt!",
+        "steps": [
+          "Exempt MWE bundle: ₱200,000 + ₱30,000 = ₱230,000.",
+          "Productivity bonus (₱50,000): ₱12,000 de minimis (RR 29-2025) + ₱38,000 inside ₱90,000 cap → fully exempt.",
+          "Total exempt: ₱280,000."
+        ],
+        "traps": [
+          "Forgetting the ₱90,000 exemption cap applies to bonuses even for MWEs (giving ₱230,000, Choice B)."
+        ],
+        "tips": [
+          "Total exempt can easily exceed ₱250,000 when combining MWE bundle + de minimis + ₱90,000 cap."
+        ],
+        "why": {
+          "B": "Forgets that the ₱50,000 productivity bonus is fully sheltered by de minimis + the ₱90,000 cap.",
+          "C": "Omits both the exempt NSD (₱30k) and the exempt productivity bonus (₱50k).",
+          "D": "Confuses the ₱250,000 zero-tax bracket threshold with the actual exempt total."
+        },
+        "statement": {},
+        "calc": [
+          {"label": "Basic Pay (MWE Exempt)", "value": "₱200,000"},
+          {"label": "Night Shift Diff. (MWE Exempt)", "value": "₱30,000"},
+          {"label": "Productivity Bonus (De Minimis + ₱90k Cap)", "value": "₱50,000"},
+          {"label": "Total Exempt", "value": "₱280,000"}
+        ]
+      }
+    },
+    {
+      "id": "comp02-q22",
+      "topic": "Fringe Benefits Tax – Leased Residential Condo",
+      "q": "A managerial employee is provided a condominium unit near the office for his use. The annual rental is P600,000. The quarterly Fringe Benefit Tax is:",
+      "choices": {
+        "A": "P52,500",
+        "B": "P40,385",
+        "C": "P80,769",
+        "D": "P105,000"
+      },
+      "answer": "B",
+      "solution": {
+        "rationale": [
+          "For leased residential housing provided to a managerial employee, the **monetary value** equals **50%** of the lease rental paid.",
+          "Quarterly rental = ₱600,000 / 4 = ₱150,000. Monetary Value = 50% × ₱150,000 = ₱75,000. Grossed-Up Monetary Value (GUMV) = ₱75,000 / 0.65 = ₱115,384.62. Quarterly FBT (35%) = ₱115,384.62 × 35% = **₱40,385**."
+        ],
+        "layman": "Half of the quarterly rent (₱75k) counts as the perk; gross it up by dividing by 65%, then take 35% to get the quarterly FBT the employer pays.",
+        "steps": [
+          "Quarterly rent: ₱600,000 / 4 = ₱150,000.",
+          "Monetary Value (50%): ₱150,000 × 50% = ₱75,000.",
+          "Grossed-Up MV: ₱75,000 / 0.65 = ₱115,384.62.",
+          "Quarterly FBT (35%): ₱115,384.62 × 35% = ₱40,385."
+        ],
+        "traps": [
+          "Forgetting the 50% housing rule (giving ₱80,769, Choice C) or failing to gross up by 0.65 (giving ₱52,500 = 35% × ₱150k)."
+        ],
+        "tips": [
+          "FBT shortcut for regular citizens/residents: `FBT = Monetary Value × (35 / 65)`."
+        ],
+        "why": {
+          "A": "₱52,500 applies 35% directly to ₱150,000 without the 50% rule or gross-up.",
+          "C": "₱80,769 forgets the 50% valuation factor for leased residential housing.",
+          "D": "Does not match the quarterly FBT formula."
+        },
+        "statement": {},
+        "calc": [
+          {"label": "Quarterly Rent (₱600k / 4)", "value": "₱150,000"},
+          {"label": "Monetary Value (50%)", "value": "₱75,000"},
+          {"label": "Grossed-Up MV (₱75k / 0.65)", "value": "₱115,384.62"},
+          {"label": "Quarterly FBT (35%)", "value": "₱40,385"}
+        ]
+      }
+    },
+    {
+      "id": "comp02-q23",
+      "topic": "Compensation Income – Excess De Minimis Flow (RR 29-2025)",
+      "q": "A company celebrated its 50th anniversary and gave all employees a P10,000 cash gift. The de minimis limit for anniversary gifts is P6,000. The P4,000 excess is:",
+      "choices": {
+        "A": "Subject to FBT",
+        "B": "Taxable compensation",
+        "C": "Part of the P90,000 cap",
+        "D": "Exempt from tax"
+      },
+      "answer": "C",
+      "solution": {
+        "rationale": [
+          "Under **RR No. 29-2025** (effective Jan 6, 2026), gifts during Christmas and major anniversary celebrations are exempt de minimis up to **₱6,000/year** (up from ₱5,000).",
+          "Only the excess (**₱4,000**) flows into the **'other benefits' pool subject to the ₱90,000 annual cap** (alongside 13th-month pay and bonuses). It only becomes taxable if total 'other benefits' exceed ₱90,000."
+        ],
+        "layman": "Think of the de minimis limit as bucket #1 and the ₱90,000 cap as bucket #2: any spillover from bucket #1 drops straight into bucket #2 before the BIR touches it.",
+        "steps": [
+          "Apply RR 29-2025 gift limit: ₱6,000 exempt de minimis.",
+          "Compute spillover: ₱10,000 − ₱6,000 = ₱4,000.",
+          "Route spillover to the ₱90,000 'other benefits' cap (C)."
+        ],
+        "traps": [
+          "Jumping directly to 'Taxable compensation' (B) without checking the ₱90,000 cap first."
+        ],
+        "tips": [
+          "Spillover flow: **De Minimis Limit → ₱90,000 Cap → Taxable** (compensation for rank-and-file; check whether general benefit for managerial)."
+        ],
+        "why": {
+          "A": "De minimis excess given to all employees flows to the ₱90,000 cap, not straight to FBT.",
+          "B": "It is taxable *only if* the ₱90,000 cap is already exhausted.",
+          "D": "Not unconditionally exempt—it counts toward the ₱90,000 ceiling."
+        },
+        "statement": {},
+        "calc": [
+          {"label": "Cash Anniversary Gift", "value": "₱10,000"},
+          {"label": "Less: RR 29-2025 Gift Limit", "value": "(₱6,000)"},
+          {"label": "Excess → ₱90,000 Cap Pool", "value": "₱4,000"}
+        ]
+      }
+    },
+    {
+      "id": "comp02-q24",
+      "topic": "Compensation Income – Labor Dispute Backwages & Moral Damages",
+      "q": "A court ordered an employer to pay a terminated employee P500,000 in backwages and P100,000 in moral damages. Which is true?",
+      "choices": {
+        "A": "Both are taxable",
+        "B": "Both are exempt",
+        "C": "Backwages are exempt; damages are taxable",
+        "D": "Backwages are taxable; damages are exempt"
+      },
+      "answer": "D",
+      "solution": {
+        "rationale": [
+          "Court-awarded **backwages** replace lost salary/wages that the employee would have earned—so they are **taxable** compensation income.",
+          "**Moral damages** compensate for emotional suffering, mental anguish, and personal injury rather than lost income—so they are **exempt** from income tax."
+        ],
+        "layman": "Backwages replace a paycheck (taxable). Moral damages heal hurt feelings and trauma (tax-free).",
+        "steps": [
+          "Classify backwages (₱500,000): substitute for lost wages → Taxable.",
+          "Classify moral damages (₱100,000): compensatory for personal injury → Exempt.",
+          "Select D."
+        ],
+        "traps": [
+          "Thinking all court-ordered labor awards are tax-exempt."
+        ],
+        "tips": [
+          "Ask: 'Does this award replace lost *income*?' Yes = Taxable. No (personal injury/moral) = Exempt."
+        ],
+        "why": {
+          "A": "Moral damages compensating personal suffering are exempt.",
+          "B": "Backwages replace taxable wages and remain taxable.",
+          "C": "Reverses the tax treatment of both items."
+        },
+        "statement": {},
+        "calc": []
+      }
+    },
+    {
+      "id": "comp02-q25",
+      "topic": "Compensation Income – Professional Athlete Under Contract",
+      "q": "A PBA player receives a monthly salary of P500,000 and a winning bonus of P100,000 per game. His income is:",
+      "choices": {
+        "A": "Business income",
+        "B": "Exempt income",
+        "C": "Passive income",
+        "D": "Compensation income"
+      },
+      "answer": "D",
+      "solution": {
+        "rationale": [
+          "A professional basketball player (like a PBA player) signed under an employment contract with a team is subject to the team's control (practice schedules, game tactics, rules) and receives salaries and bonuses.",
+          "Accordingly, both the monthly salary and winning bonuses are **compensation income** subject to graduated income tax rates (subject to the ₱90k bonus cap where applicable)."
+        ],
+        "layman": "Unlike a solo golfer or boxer who acts like a business owner, a PBA player is on a team's payroll—salary plus game bonuses equal compensation income.",
+        "steps": [
+          "Identify employer-employee relationship (team controls player under contract).",
+          "Classify monthly salary + winning bonuses as compensation income (D)."
+        ],
+        "traps": [
+          "Confusing team-contract athletes (compensation) with independent prize fighters or solo freelancers (business/professional income)."
+        ],
+        "tips": [
+          "Remember the four-fold test: team practices, coaching instructions, and league contracts prove employer control."
+        ],
+        "why": {
+          "A": "Team athletes under employment contracts are employees, not self-employed businesses.",
+          "B": "Regular athletic salaries and winning bonuses are fully taxable.",
+          "C": "Passive income covers interest, dividends, royalties, and prizes not earned under employment."
+        },
+        "statement": {},
+        "calc": []
+      }
+    }
+  ]
+}

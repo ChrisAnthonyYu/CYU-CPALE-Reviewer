@@ -1,11 +1,11 @@
 {
-  "title": "AFAR BusComb 03 – Business Combinations (Exercise #4)",
+  "title": "AFAR BUSINESS COMBINATION 03 – Exercise 4",
   "source": "REO CPA Review",
   "questions": [
     {
-      "id": "buscomb03-ex4-q01",
-      "topic": "Total assets & liabilities after merger",
-      "q": "On September 18, 20x1, Pusit Co. acquired all of Squid Inc.'s net assets. Squid had ₱2,121,000 identifiable assets and ₱530,000 liabilities (book values equal fair values). As consideration, Pusit issued common stock with a market value of ₱1,715,000 and paid cash amounting to ₱375,000. Contingent consideration that was probable and reasonably estimated on the acquisition date amounted to ₱148,000 (recognized as a liability). The merger also incurred unpaid acquisition-related expenses amounting to ₱28,000. Assuming Pusit had ₱4,890,000 total assets and ₱2,731,000 total liabilities before the merger, what are (1) the total assets in the books of the acquirer after the merger, and (2) the total net increase in liabilities in the books of the acquirer?",
+      "id": "buscomb03-q01",
+      "topic": "Business Combination",
+      "q": "On September 18, 20x1, Pusit Co. acquired all of Squid Inc.'s ₱2,150,000 identifiable assets and ₱530,000 liabilities. Book values of Squid's assets and liabilities equal their fair values except for the overvalued furniture and fixtures.\n\n- As consideration, Pusit issued its own shares of stock with a market value of ₱1,715,000 and cash amounting to ₱375,000.\n- Contingent consideration that was probable and reasonably estimated on the date of acquisition amounted to ₱148,000.\n- The merger resulted in ₱647,000 goodwill.\n- Assuming Pusit Co. had ₱4,890,000 total assets and ₱2,731,000 total liabilities prior to the combination and no additional cash payments were made, expenses incurred for related costs amounted to ₱28,000.\n\n(1) After the merger, how much is the combined total assets in the books of the acquirer?\n(2) After the merger, how much is the increase in liabilities in the books of the acquirer?",
       "choices": {
         "A": "₱7,283,000; ₱706,000",
         "B": "₱7,128,000; ₱678,000",
@@ -15,97 +15,50 @@
       "answer": "A",
       "solution": {
         "rationale": [
-          "Consideration transferred includes cash paid (₱375,000), fair value of shares issued (₱1,715,000), and the acquisition-date fair value of the contingent consideration liability (₱148,000), totaling ₱2,238,000.",
-          "Comparing total consideration of ₱2,238,000 to Squid's net identifiable assets of ₱1,591,000 (₱2,121,000 − ₱530,000) yields goodwill of ₱647,000."
+          "Under PFRS 3, goodwill equals total consideration transferred minus the fair value of the acquiree's net identifiable assets (FVINA).",
+          "Because goodwill is given (₱647,000) and furniture and fixtures are overvalued by an unstated amount, work backward from total consideration transferred to determine the exact fair value of Squid's identifiable assets (₱2,121,000, implying a ₱29,000 overvaluation of furniture and fixtures).",
+          "Acquisition-related costs incurred (₱28,000) are expensed immediately under PFRS 3.53; because they are unpaid, they increase liabilities without reducing cash."
         ],
-        "layman": "Total assets start with Pusit's ₱4.89M, add Squid's ₱2.121M assets and ₱647k goodwill, and subtract the ₱375k cash paid out = ₱7,283,000. Liabilities go up by Squid's ₱530k debt + ₱148k contingent liability + ₱28k unpaid deal expenses = ₱706,000.",
+        "layman": "When you buy a whole company, you add its fairly valued assets and the goodwill you paid for onto your own balance sheet, and subtract only the cash you actually handed over. Any liabilities you take on, plus promised future payments and unpaid deal fees, all add to your total liabilities.",
         "steps": [
-          "Total consideration transferred = ₱375,000 + ₱1,715,000 + ₱148,000 = ₱2,238,000",
-          "Less: FVINA (₱2,121,000 − ₱530,000) = ₱1,591,000",
-          "Goodwill = ₱2,238,000 − ₱1,591,000 = ₱647,000",
-          "Total assets after merger = ₱4,890,000 + ₱2,121,000 + ₱647,000 − ₱375,000 = ₱7,283,000",
-          "Net increase in liabilities = ₱530,000 + ₱148,000 + ₱28,000 = ₱706,000"
+          "Compute Total Consideration Transferred: Cash (₱375,000) + Shares issued at FV (₱1,715,000) + Contingent consideration liability (₱148,000) = ₱2,238,000.",
+          "Work backward to FVINA: Consideration (₱2,238,000) − Goodwill (₱647,000) = ₱1,591,000.",
+          "Work backward to FV of Squid's identifiable assets: FVINA (₱1,591,000) + Liabilities assumed (₱530,000) = ₱2,121,000 (implying furniture & fixtures were overvalued by ₱29,000).",
+          "Compute combined total assets: Pusit's assets (₱4,890,000) + Squid's assets at FV (₱2,121,000) + Goodwill (₱647,000) − Cash paid (₱375,000) = ₱7,283,000.",
+          "Compute increase in liabilities: Squid's liabilities assumed (₱530,000) + Contingent consideration liability (₱148,000) + Unpaid acquisition-related expenses (₱28,000) = ₱706,000."
         ],
         "traps": [
-          "Forgetting to include the ₱28,000 unpaid acquisition-related expenses in the net increase in liabilities.",
-          "Forgetting to deduct the ₱375,000 cash consideration paid from total assets."
+          "Adding Squid's book value of assets (₱2,150,000) instead of working backward to the fair value (₱2,121,000).",
+          "Forgetting to include unpaid acquisition-related expenses (₱28,000) in the increase in liabilities.",
+          "Confusing total combined liabilities (₱2,731,000 + ₱706,000 = ₱3,437,000) with the *increase* in liabilities (₱706,000)."
         ],
         "tips": [
-          "Unpaid expenses increase liabilities (accrued expenses) and reduce retained earnings without reducing cash."
+          "Whenever a problem says an asset's fair value differs from book value without stating the exact fair value, check if goodwill is given so you can work backward.",
+          "Unpaid acquisition-related costs increase liabilities (Cr. Accrued Expenses) and reduce retained earnings via expense (Dr. Acquisition Expense), leaving total assets unchanged."
         ],
         "why": {
-          "B": "Omitted the ₱28,000 unpaid expenses and misstated total assets.",
-          "C": "Reported total liabilities after merger (₱2,731,000 + ₱706,000 = ₱3,437,000) instead of net increase in liabilities, and forgot to deduct cash consideration.",
-          "D": "Omitted the ₱28,000 unpaid expenses and misstated assets."
-        },
-        "statement": {
-          "title": "Post-Merger Assets & Liability Increase",
-          "rows": [
-            {
-              "kind": "line",
-              "label": "Pusit's assets",
-              "amt": "₱4,890,000",
-              "how": ""
-            },
-            {
-              "kind": "line",
-              "label": "Add: Squid's identifiable assets",
-              "amt": "₱2,121,000",
-              "how": ""
-            },
-            {
-              "kind": "line",
-              "label": "Add: Goodwill",
-              "amt": "₱647,000",
-              "how": ""
-            },
-            {
-              "kind": "line",
-              "label": "Less: Cash consideration",
-              "amt": "(₱375,000)",
-              "how": ""
-            },
-            {
-              "kind": "total",
-              "label": "Total assets after merger",
-              "amt": "₱7,283,000",
-              "how": ""
-            },
-            {
-              "kind": "line",
-              "label": "Squid's liabilities assumed",
-              "amt": "₱530,000",
-              "how": ""
-            },
-            {
-              "kind": "line",
-              "label": "Contingent consideration liability",
-              "amt": "₱148,000",
-              "how": ""
-            },
-            {
-              "kind": "line",
-              "label": "Unpaid acquisition expenses",
-              "amt": "₱28,000",
-              "how": ""
-            },
-            {
-              "kind": "total",
-              "label": "Total net increase in liabilities",
-              "amt": "₱706,000",
-              "how": ""
-            }
-          ]
+          "B": "Incorrect. Uses ₱678,000 for the liability increase (omitting the ₱28,000 unpaid acquisition-related costs) and understates combined total assets.",
+          "C": "Incorrect. Reports total combined liabilities (₱3,437,000) rather than the increase in liabilities (₱706,000), and misstates combined total assets by omitting the cash outflow.",
+          "D": "Incorrect. Deducts the ₱28,000 acquisition cost from assets as if paid in cash and omits it from the increase in liabilities."
         },
         "calc": [
-          "Assets: `4890000 + 2121000 + 647000 - 375000 =` gives 7,283,000. Liabilities increase: `530000 + 148000 + 28000 =` gives 706,000."
+          {"label": "Cash consideration", "value": "₱375,000"},
+          {"label": "Shares issued (market value)", "value": "₱1,715,000"},
+          {"label": "Contingent consideration – liability", "value": "₱148,000"},
+          {"label": "Total consideration transferred", "value": "₱2,238,000"},
+          {"label": "Less: Goodwill", "value": "(₱647,000)"},
+          {"label": "FV of net identifiable assets (FVINA)", "value": "₱1,591,000"},
+          {"label": "Add: Liabilities assumed", "value": "₱530,000"},
+          {"label": "FV of Squid's identifiable assets", "value": "₱2,121,000"},
+          {"label": "Combined total assets (4,890k + 2,121k + 647k − 375k)", "value": "₱7,283,000"},
+          {"label": "Total increase in liabilities (530k + 148k + 28k)", "value": "₱706,000"}
         ]
       }
     },
     {
-      "id": "buscomb03-ex4-q02",
-      "topic": "Total expenses in business combination",
-      "q": "Peanut Co. merged into Squash Corp. on July 1, 20x1. Squash issued 68,000 ordinary shares (₱9 par, ₱12 market price) for Peanut Co.'s net assets of ₱696,450. Out-of-pocket costs: Legal fees for contract of combination ₱35,600; Audit fee for SEC registration ₱90,000; Printing costs of stock certificates ₱14,500; Broker's fee ₱23,600; Accountant's fee for acquisition ₱80,000; Other direct cost of acquisition ₱75,000; General allocated expenses ₱43,000; Listing fees for issuing new shares ₱36,000. At acquisition date, Squash agreed to pay additional cash consideration of ₱455,000 if net income hits ₱950,000 (acquisition-date FV of contingent consideration was ₱195,000). Actual net income reached ₱1,250,000. What amount of expenses is recognized in the statement of comprehensive income for the period ended December 31, 20x1?",
+      "id": "buscomb03-q02",
+      "topic": "Business Combination",
+      "q": "Peanut Co. merged into Squash Corp. on July 1, 20x1. In exchange for the net assets at fair market value of Peanut Co. amounting to ₱696,450, Squash issued 68,000 Ordinary shares at ₱9 par value with a market price of ₱12 per share.\n\nOut-of-pocket costs of the combination were as follows:\n- Legal fees for the contract of business combination: ₱35,600\n- Audit fee for SEC registration of stock issue: ₱90,000\n- Printing costs of stock certificates: ₱14,500\n- Broker's fee: ₱23,600\n- Accountant's fee for pre-acquisition audit: ₱80,000\n- Other direct cost of acquisition: ₱75,000\n- General and allocated expenses: ₱43,000\n- Listing fees in issuing new shares: ₱36,000\n\nPeanut will pay an additional cash consideration of ₱455,000 in the event that Squash's net income will be equal to or greater than ₱950,000 for the period ended December 31, 20x1. At acquisition date, there is a high probability of reaching the target net income and the fair value of the additional consideration was determined to be ₱195,000.\n\nActual net income for the period ended December 31, 20x1 amounted to ₱1,250,000. The additional cash consideration was paid.\n\nWhat is the amount of expense to be recognized in the statement of comprehensive income for the year ended December 31, 20x1?",
       "choices": {
         "A": "₱257,200",
         "B": "₱517,200",
@@ -115,40 +68,49 @@
       "answer": "D",
       "solution": {
         "rationale": [
-          "Under PFRS 3, all acquisition-related costs (legal, broker's, accountant's, other direct costs, general allocated expenses) are expensed as incurred. Listing fees for issuing new shares (₱36,000) are also expensed immediately.",
-          "Stock issuance costs—audit fee for SEC registration (₱90,000) and printing costs of stock certificates (₱14,500)—are deducted from share premium, not expensed. The remeasurement of contingent consideration liability from ₱195,000 to ₱455,000 (₱260,000 increase) is expensed in profit or loss."
+          "Under PFRS 3.53, acquisition-related costs (legal, broker, pre-acquisition audit, other direct, and general/allocated costs) are recognized as expenses when incurred.",
+          "Under PAS 32.35 and 32.37, costs directly attributable to issuing equity instruments—such as SEC registration fees (₱90,000) and printing of stock certificates (₱14,500)—are deducted from equity (share premium), not expensed.",
+          "Stock exchange listing fees (₱36,000) are not directly attributable transaction costs of issuing the equity instruments; they are recognized immediately as an expense in profit or loss.",
+          "Under PFRS 3.58, a contingent consideration classified as a liability is remeasured at fair value each reporting date with changes recognized in profit or loss: paying ₱455,000 to settle a ₱195,000 liability produces a ₱260,000 loss."
         ],
-        "layman": "Expense every deal cost + listing fee (₱36k) + the ₱260k jump in the earn-out liability. Leave out SEC registration (₱90k) and printing certificates (₱14.5k), which reduce share premium.",
+        "layman": "Deal-making fees, overhead, and stock exchange listing fees all hit profit or loss right away. Only the direct costs of creating and registering the shares (SEC registration and certificate printing) reduce equity instead. Plus, since the profit target was beaten, settling the promised ₱455,000 bonus payment against the ₱195,000 recorded liability adds a ₱260,000 loss.",
         "steps": [
-          "Legal fees: ₱35,600",
-          "Broker's fee: +₱23,600",
-          "Accountant's fee: +₱80,000",
-          "Other direct costs: +₱75,000",
-          "General allocated expenses: +₱43,000",
-          "Listing fees for issuing new shares: +₱36,000",
-          "Contingent consideration remeasurement (₱455,000 − ₱195,000): +₱260,000",
-          "Total expenses = ₱553,200"
+          "Sum expensed acquisition-related costs: Legal fees (₱35,600) + Broker's fee (₱23,600) + Pre-acquisition audit fee (₱80,000) + Other direct cost (₱75,000) + General and allocated expenses (₱43,000) = ₱257,200.",
+          "Add stock exchange listing fees (₱36,000) per PAS 32: ₱257,200 + ₱36,000 = ₱293,200.",
+          "Compute loss on settlement of contingent consideration liability: Cash paid (₱455,000) − Acquisition-date fair value (₱195,000) = ₱260,000.",
+          "Exclude direct equity issue costs: SEC registration audit fee (₱90,000) and printing costs of stock certificates (₱14,500) reduce share premium.",
+          "Total expense in profit or loss: ₱293,200 + ₱260,000 = ₱553,200."
         ],
         "traps": [
-          "Treating the ₱36,000 listing fee as a stock issuance cost instead of an immediate expense."
+          "Forgetting to include stock exchange listing fees (₱36,000) in profit or loss.",
+          "Treating SEC registration fees (₱90,000) and stock certificate printing costs (₱14,500) as expenses instead of deductions from share premium.",
+          "Omitting the ₱260,000 remeasurement loss on the contingent consideration liability."
         ],
         "tips": [
-          "Listing fees = Expense. SEC registration & certificate printing = Share Premium."
+          "Note on PAS 32: listing fees are expensed even when new shares *are* issued, because obtaining a stock exchange listing is distinct from the issuance of equity instruments.",
+          "Actual net income (₱1,250,000) exceeded the ₱950,000 threshold, triggering full payment of the ₱455,000 cash contingency."
         ],
         "why": {
-          "A": "Omitted both listing fees (₱36,000) and contingent consideration remeasurement (₱260,000).",
-          "B": "Omitted the ₱36,000 listing fees.",
-          "C": "Arithmetic distractor."
+          "A": "Incorrect. Only sums the general acquisition-related expenses (₱257,200), omitting listing fees (₱36,000) and the contingent consideration loss (₱260,000).",
+          "B": "Incorrect. Omits the ₱36,000 stock exchange listing fees (₱553,200 − ₱36,000 = ₱517,200).",
+          "C": "Incorrect. Includes equity issue costs incorrectly or omits the ₱260,000 contingent consideration remeasurement loss."
         },
         "calc": [
-          "`35600 + 23600 + 80000 + 75000 + 43000 + 36000 + (455000 - 195000) =` gives 553,200."
+          {"label": "Legal fees for business combination", "value": "₱35,600"},
+          {"label": "Broker's fee", "value": "₱23,600"},
+          {"label": "Accountant's fee for pre-acquisition audit", "value": "₱80,000"},
+          {"label": "Other direct cost of acquisition", "value": "₱75,000"},
+          {"label": "General and allocated expenses", "value": "₱43,000"},
+          {"label": "Listing fees in issuing new shares", "value": "₱36,000"},
+          {"label": "Loss on contingent consideration (₱455,000 − ₱195,000)", "value": "₱260,000"},
+          {"label": "Total expense recognized in SCI", "value": "₱553,200"}
         ]
       }
     },
     {
-      "id": "buscomb03-ex4-q03",
-      "topic": "Goodwill with PV of deferred payment & cost to sell",
-      "q": "On January 1, 20x1, Sugpo Corp. had Current Assets of ₱500,000, a factory plant at ₱3,000,000 (fair value less cost to sell: ₱3,000,000 − ₱50,000 cost to sell), and Liabilities of ₱800,000. Pato Inc. purchased the net assets of Sugpo Corp. for ₱4,000,000: one-half (₱2,000,000) paid on January 1, 20x1 and the balance (₱2,000,000) due on December 31, 20x5. Prevailing market rate on January 1, 20x1 is 12% (PV factor of 1 for 5 periods at 12% = 0.56742). Pato also paid ₱60,000 in acquisition-related costs. Compute the amount of goodwill or gain on business combination.",
+      "id": "buscomb03-q03",
+      "topic": "Business Combination",
+      "q": "On January 1, 20x1, Sugpo Corp. has assets and liabilities with the following fair values:\n- Current Assets: ₱500,000\n- Non-current Assets: ₱3,000,000\n- Liabilities: ₱800,000\n\nOn January 1, 20x1, Pato Inc. purchased the net assets of Sugpo Corp. for ₱4,000,000. It was agreed that one-half of the consideration shall be paid on January 1, 20x1 and the balance on December 31, 20x5. The prevailing market rate as of January 1, 20x1 is 12%.\n\nAdditional information: Part of the non-current assets is a factory plant which Pato intends to sell. All of the held-for-sale criteria under PFRS 5 are met for this factory plant. On acquisition date, it has a fair value of ₱800,000 and a carrying amount of ₱600,000 in the books of Sugpo Corp. The cost to sell is ₱50,000.\n\nAfter the business combination, Sugpo Corp. is dissolved and its activities shall be continued by Pato. Pato agrees to provide a patented technology for use in the activities of Sugpo. The patented technology has a carrying value of ₱250,000 and a fair value of ₱400,000.\n\nIn addition, Pato paid acquisition-related costs such as legal fees and general and allocated expenses of ₱60,000.\n\nCompute the total amount of goodwill or gain on business combination.",
       "choices": {
         "A": "₱284,840",
         "B": "₱484,840",
@@ -158,37 +120,48 @@
       "answer": "B",
       "solution": {
         "rationale": [
-          "Deferred cash consideration is measured at its acquisition-date present value (₱2,000,000 × 0.56742 = ₱1,134,840). Total consideration transferred is ₱2,000,000 + ₱1,134,840 = ₱3,134,840.",
-          "Adjusted identifiable net assets (FVINA) equal ₱3,500,000 − ₱50,000 (cost to sell) − ₱800,000 (liabilities) = ₱2,650,000. Goodwill is ₱3,134,840 − ₱2,650,000 = ₱484,840."
+          "Deferred cash consideration payable after 5 years (January 1, 20x1 to December 31, 20x5) is measured at present value using the 12% market rate: ₱2,000,000 × 0.56742 = ₱1,134,840.",
+          "Under PFRS 3.31, an identifiable non-current asset classified as held for sale under PFRS 5 is measured at fair value less costs to sell (₱800,000 − ₱50,000 = ₱750,000), reducing total identifiable assets by ₱50,000.",
+          "The patented technology is already owned by Pato and remains within the combined entity, so it is excluded from consideration transferred and remains at carrying value (₱250,000) with no gain or loss.",
+          "Acquisition-related costs of ₱60,000 are expensed immediately under PFRS 3.53 and excluded from goodwill."
         ],
-        "layman": "Discount the ₱2M future payment back to today (₱1,134,840) and add the ₱2M cash paid today. Compare that ₱3,134,840 to net assets of ₱2,650,000 to get ₱484,840 goodwill.",
+        "layman": "Discount the delayed ₱2 million payment back 5 years at 12%. For the factory Pato plans to sell right away, subtract the ₱50,000 selling cost from its value. Ignore Pato's own patent (it never changed hands) and expense the ₱60,000 deal fees separately.",
         "steps": [
-          "Cash payment on Jan 1, 20x1: ₱2,000,000",
-          "PV of future payment (₱2,000,000 × 0.56742): +₱1,134,840",
-          "Total consideration transferred: ₱3,134,840",
-          "FVINA = ₱3,500,000 − ₱50,000 − ₱800,000 = ₱2,650,000",
-          "Goodwill = ₱3,134,840 − ₱2,650,000 = ₱484,840"
+          "Compute present value of consideration: Immediate cash (₱2,000,000) + Deferred cash PV (₱2,000,000 × 0.56742 = ₱1,134,840) = ₱3,134,840.",
+          "Compute adjusted fair value of identifiable assets: Current (₱500,000) + Non-current (₱3,000,000) − Cost to sell held-for-sale plant (₱50,000) = ₱3,450,000.",
+          "Subtract liabilities assumed (₱800,000) to get FVINA = ₱2,650,000.",
+          "Compute Goodwill: Consideration (₱3,134,840) − FVINA (₱2,650,000) = ₱484,840."
         ],
         "traps": [
-          "Adding the ₱60,000 acquisition-related costs to goodwill."
+          "Adding the ₱400,000 fair value or ₱150,000 revaluation difference of Pato's own patented technology.",
+          "Using the face value (₱2,000,000) of the deferred payment instead of its present value.",
+          "Forgetting to deduct the ₱50,000 cost to sell for the held-for-sale factory plant (PFRS 3.31 exception)."
         ],
         "tips": [
-          "Deferred payments are always discounted to present value on the acquisition date."
+          "Notice the time span from Jan 1, 20x1 to Dec 31, 20x5 is 5 full years, so use PV of 1 for n = 5 at 12% (0.567427; rounded in the problem to 0.56742).",
+          "Assets held for sale are one of the specific exceptions to the fair value measurement principle in PFRS 3."
         ],
         "why": {
-          "A": "Subtracted ₱200,000 error in FVINA or consideration.",
-          "C": "Added ₱200,000 error.",
-          "D": "Added ₱400,000 error."
+          "A": "Incorrect. Deducts ₱200,000 (such as the factory plant carrying-to-FV difference) from goodwill.",
+          "C": "Incorrect. Adds ₱200,000 to goodwill by omitting the held-for-sale adjustment or miscounting assets.",
+          "D": "Incorrect. Includes Pato's own patented technology at fair value (₱400,000) in consideration transferred."
         },
         "calc": [
-          "`2000000 + 2000000 * 0.56742 - (3500000 - 50000 - 800000) =` gives 484,840."
+          {"label": "Cash paid Jan 1, 20x1", "value": "₱2,000,000"},
+          {"label": "PV of deferred cash (₱2,000,000 × 0.56742)", "value": "₱1,134,840"},
+          {"label": "Total consideration transferred", "value": "₱3,134,840"},
+          {"label": "Total FV of identifiable assets (₱500k + ₱3,000k)", "value": "₱3,500,000"},
+          {"label": "Less: Cost to sell held-for-sale plant", "value": "(₱50,000)"},
+          {"label": "Less: Liabilities assumed", "value": "(₱800,000)"},
+          {"label": "FVINA", "value": "₱2,650,000"},
+          {"label": "Goodwill", "value": "₱484,840"}
         ]
       }
     },
     {
-      "id": "buscomb03-ex4-q04",
-      "topic": "Goodwill with restructuring provision",
-      "q": "On January 2, 20x1, Peacock Corp. acquired all the net assets of Squirrell Corp. for ₱6,000,000 cash. Squirrell's book values: Cash ₱150,000; Accounts Receivable ₱1,600,000; Inventories ₱600,000 (FV ₱660,000); Property, Plant and Equipment ₱2,600,000 (FV ₱3,400,000); Accounts Payable ₱1,400,000. Peacock Corp. has estimated a restructuring provision of ₱500,000 representing costs of exiting Squirrell's activity and terminating its employees. Compute the goodwill or gain from acquisition.",
+      "id": "buscomb03-q04",
+      "topic": "Business Combination",
+      "q": "On January 2, 20x1, Peacock Corp. acquired all the net assets of Squirrell Corp. Peacock Corp. paid ₱6,000,000 for the net assets of Squirrell. On this date, the following balances were reported:\n- Cash: ₱150,000\n- Accounts Receivable: ₱1,600,000\n- Inventories: ₱600,000\n- Property, Plant and Equipment: ₱2,600,000\n- Accounts Payable: ₱1,400,000\n\nOn the date of acquisition, it was determined that the fair values of inventories and property, plant and equipment were ₱660,000 and ₱3,400,000, respectively.\n\nPeacock Corp. has estimated a restructuring provision of ₱500,000 representing costs of exiting the activity of Squirrell and costs of terminating the employees of Squirrell.\n\nCompute the goodwill or gain from acquisition.",
       "choices": {
         "A": "₱2,450,000",
         "B": "₱2,090,000",
@@ -198,37 +171,47 @@
       "answer": "C",
       "solution": {
         "rationale": [
-          "A restructuring provision for exiting activities or terminating employees is NOT recognized as a liability at the acquisition date unless a detailed formal plan was adopted and publicly announced on or before the acquisition date (creating a present obligation).",
-          "Therefore, the ₱500,000 estimated restructuring provision is excluded from FVINA."
+          "Under PFRS 3, identifiable assets and liabilities acquired are measured at acquisition-date fair value.",
+          "The ₱500,000 restructuring provision estimated by Peacock Corp. is NOT a present obligation of Squirrell Corp. at acquisition date (PFRS 3.11), so it is excluded from liabilities assumed and recognized post-combination in profit or loss when incurred.",
+          "Since consideration transferred (₱6,000,000) exceeds the fair value of net identifiable assets (₱4,410,000), the ₱1,590,000 difference is Goodwill (not a bargain purchase gain)."
         ],
-        "layman": "You can't throw in a ₱500k 'future firing costs' reserve unless it was already an official obligation on Day 1. Just take cash paid (₱6M) minus fair-value net assets (₱4.41M) = ₱1,590,000 goodwill.",
+        "layman": "Compare the ₱6 million price tag to the fair value of what you actually got (₱4.41 million). Because you paid *more* than the net assets are worth, the extra ₱1.59 million is goodwill. Ignore the ₱500,000 restructuring plan—that's your future cost after taking over, not a debt Squirrell already owed.",
         "steps": [
-          "Total assets at FV = ₱150,000 + ₱1,600,000 + ₱660,000 + ₱3,400,000 = ₱5,810,000",
-          "Less: Liabilities (Accounts Payable): −₱1,400,000",
-          "FVINA = ₱4,410,000",
-          "Consideration transferred: ₱6,000,000",
-          "Goodwill = ₱6,000,000 − ₱4,410,000 = ₱1,590,000"
+          "Sum fair value of identifiable assets: Cash (₱150,000) + AR (₱1,600,000) + Inventories at FV (₱660,000) + PPE at FV (₱3,400,000) = ₱5,810,000.",
+          "Subtract liabilities assumed: Accounts Payable (₱1,400,000). Exclude the ₱500,000 restructuring provision.",
+          "FVINA = ₱5,810,000 − ₱1,400,000 = ₱4,410,000.",
+          "Compute Goodwill: Consideration transferred (₱6,000,000) − FVINA (₱4,410,000) = ₱1,590,000 goodwill."
         ],
         "traps": [
-          "Deducting the ₱500,000 restructuring provision from FVINA (which gives ₱2,090,000)."
+          "Labeling the ₱1,590,000 excess as a 'gain from acquisition' when consideration transferred exceeds FVINA—it is Goodwill.",
+          "Including Peacock's planned restructuring provision (₱500,000) as a liability assumed at acquisition date.",
+          "Using book values instead of fair values for inventories (₱600,000 vs ₱660,000) and PPE (₱2,600,000 vs ₱3,400,000)."
         ],
         "tips": [
-          "Future restructuring plans by the acquirer are post-combination expenses, not assumed liabilities."
+          "Quick check: Price Paid > FVINA = Goodwill. Price Paid < FVINA = Gain on Bargain Purchase."
         ],
         "why": {
-          "A": "Used book values and included the restructuring provision.",
-          "B": "Wrongly deducted the ₱500,000 restructuring provision from FVINA.",
-          "D": "Included restructuring provision and used book values incorrectly."
+          "A": "Incorrect. Uses book values of inventories and PPE (FVINA = ₱3,550,000 → ₱6,000,000 − ₱3,550,000 = ₱2,450,000).",
+          "B": "Incorrect. Erroneously deducts the ₱500,000 restructuring provision from FVINA (₱6,000,000 − ₱3,910,000 = ₱2,090,000).",
+          "D": "Incorrect. Both uses book values and erroneously deducts the ₱500,000 restructuring provision."
         },
         "calc": [
-          "`6000000 - (150000 + 1600000 + 660000 + 3400000 - 1400000) =` gives 1,590,000."
+          {"label": "Cash", "value": "₱150,000"},
+          {"label": "Accounts Receivable", "value": "₱1,600,000"},
+          {"label": "Inventories (FV)", "value": "₱660,000"},
+          {"label": "PPE (FV)", "value": "₱3,400,000"},
+          {"label": "Total FV of identifiable assets", "value": "₱5,810,000"},
+          {"label": "Less: Accounts Payable", "value": "(₱1,400,000)"},
+          {"label": "FVINA", "value": "₱4,410,000"},
+          {"label": "Consideration transferred – Cash", "value": "₱6,000,000"},
+          {"label": "Goodwill", "value": "₱1,590,000"}
         ]
       }
     },
     {
-      "id": "buscomb03-ex4-q05",
-      "topic": "Step acquisition (remeasurement gain)",
-      "q": "On January 2, 20x2, Parent acquired a 60% interest in Subsidiary Co. for ₱4 million. Parent already held a 10% interest of Subsidiary Co. which had been acquired for ₱600,000 on April 1, 20x1 and has a fair value of ₱750,000 at January 2, 20x2. The fair value of the non-controlling interest at January 2, 20x2 was ₱2,350,000 and the fair value of net identifiable assets of Subsidiary Co. was ₱6.5 million. How much is the gain on revaluation of the previously acquired interest?",
+      "id": "buscomb03-q05",
+      "topic": "Business Combination",
+      "q": "On January 2, 20x2, Parent acquired a 60% interest in Subsidiary Co. for ₱4 million. Parent already held a 10% interest of Subsidiary Co. which had been acquired for ₱600,000 on April 1, 20x1 and has a fair value of ₱750,000 at January 2, 20x2. The fair value of the non-controlling interest at January 2, 20x2 was ₱2,350,000 and the fair value of net identifiable assets of Subsidiary Co. was ₱6.5 million.\n\nHow much is the gain on revaluation of the previously acquired interest?",
       "choices": {
         "A": "₱150,000",
         "B": "₱1,750,000",
@@ -238,34 +221,37 @@
       "answer": "A",
       "solution": {
         "rationale": [
-          "In a business combination achieved in stages (step acquisition), the acquirer remeasures its previously held equity interest (10%) to its acquisition-date fair value and recognizes any resulting gain or loss in profit or loss."
+          "Under PFRS 3.42, in a business combination achieved in stages (step acquisition), the acquirer remeasures its previously held equity interest in the acquiree at its acquisition-date fair value and recognizes any resulting gain or loss in profit or loss (or OCI if previously designated at FVOCI)."
         ],
-        "layman": "Your old 10% stake cost ₱600k and is now worth ₱750k—that's a ₱150,000 gain on revaluation.",
+        "layman": "Think of it as selling your old 10% stake and buying it right back on the day you take control. It cost you ₱600,000 and is now worth ₱750,000, so you recognize a ₱150,000 gain.",
         "steps": [
-          "Acquisition-date fair value of previously held 10% interest: ₱750,000",
-          "Less: Carrying amount (cost) of previously held 10% interest: −₱600,000",
-          "Gain on revaluation = ₱150,000"
+          "Identify acquisition-date fair value of the previously held 10% interest: ₱750,000.",
+          "Identify carrying amount of the previously held 10% interest: ₱600,000.",
+          "Compute remeasurement gain: ₱750,000 − ₱600,000 = ₱150,000."
         ],
         "traps": [
-          "Confusing the remeasurement gain (₱150,000) with goodwill (₱600,000)."
+          "Confusing the remeasurement gain (₱150,000) with the goodwill on the acquisition (₱600,000).",
+          "Using the fair value of NCI or the new 60% price to compute the gain on the old 10% stake."
         ],
         "tips": [
-          "Remeasurement gain/loss = FV of old interest − Carrying amount of old interest."
+          "In a step acquisition, always separate the two computations: (1) remeasurement gain/loss on the previously held interest, and (2) goodwill/bargain purchase gain."
         ],
         "why": {
-          "B": "Arithmetic distractor.",
-          "C": "Arithmetic distractor.",
-          "D": "That is the goodwill amount (and the original cost), not the revaluation gain."
+          "B": "Incorrect. Computes ₱2,350,000 (NCI) minus ₱600,000 (old stake cost), which mixes unrelated components.",
+          "C": "Incorrect. Does not reflect the change in fair value of the previously held 10% interest.",
+          "D": "Incorrect. ₱600,000 is the goodwill on acquisition (and also the cost of the 10% stake), not the remeasurement gain."
         },
         "calc": [
-          "`750000 - 600000 =` gives 150,000."
+          {"label": "Fair value of previously held 10% interest (Jan 2, 20x2)", "value": "₱750,000"},
+          {"label": "Less: Carrying amount of previously held 10% interest", "value": "(₱600,000)"},
+          {"label": "Gain on revaluation of previously acquired interest", "value": "₱150,000"}
         ]
       }
     },
     {
-      "id": "buscomb03-ex4-q06",
-      "topic": "Step acquisition (goodwill)",
-      "q": "Using the same Parent and Subsidiary Co. data (60% acquired for ₱4,000,000; old 10% interest FV ₱750,000; NCI FV ₱2,350,000; FVINA ₱6,500,000), how much is the goodwill or gain on acquisition on January 2, 20x2?",
+      "id": "buscomb03-q06",
+      "topic": "Business Combination",
+      "q": "On January 2, 20x2, Parent acquired a 60% interest in Subsidiary Co. for ₱4 million. Parent already held a 10% interest of Subsidiary Co. which had been acquired for ₱600,000 on April 1, 20x1 and has a fair value of ₱750,000 at January 2, 20x2. The fair value of the non-controlling interest at January 2, 20x2 was ₱2,350,000 and the fair value of net identifiable assets of Subsidiary Co. was ₱6.5 million.\n\nHow much is the goodwill or gain on acquisition on January 2, 20x2?",
       "choices": {
         "A": "₱600,000 goodwill",
         "B": "₱516,667 goodwill",
@@ -275,37 +261,43 @@
       "answer": "A",
       "solution": {
         "rationale": [
-          "Under PFRS 3, goodwill in a staged acquisition equals new consideration transferred plus acquisition-date fair value of previously held equity plus NCI, minus the fair value of identifiable net assets acquired."
+          "Under PFRS 3.32, goodwill in a step acquisition equals: (Consideration transferred + NCI + Acquisition-date FV of previously held equity interest) − Fair value of net identifiable assets.",
+          "The separate ₱150,000 remeasurement gain on the previously held 10% interest is NOT deducted again from goodwill."
         ],
-        "layman": "Add all three pieces together: ₱4M new + ₱750k old (at fair value) + ₱2.35M minority = ₱7.1M. Subtract ₱6.5M net assets = ₱600,000 goodwill.",
+        "layman": "Add up the value of the whole company on takeover day: the new 60% you bought (₱4M), the old 10% at today's value (₱750k), and the remaining 30% held by others (₱2.35M). Compare that ₱7.1M total against ₱6.5M of net assets—the ₱600k excess is goodwill.",
         "steps": [
-          "New consideration transferred (60%): ₱4,000,000",
-          "Previously held equity interest at FV (10%): +₱750,000",
-          "Fair value of NCI (30%): +₱2,350,000",
-          "Total measured interests (100%): ₱7,100,000",
-          "Less: FVINA: −₱6,500,000",
-          "Goodwill = ₱600,000"
+          "New consideration transferred (60%): ₱4,000,000.",
+          "Add acquisition-date FV of previously held interest (10%): ₱750,000.",
+          "Add fair value of non-controlling interest (30%): ₱2,350,000.",
+          "Total measured interests = ₱7,100,000.",
+          "Subtract FVINA (₱6,500,000) → Goodwill = ₱600,000."
         ],
         "traps": [
-          "Deducting the ₱150,000 remeasurement gain again from goodwill (which gives ₱450,000)."
+          "Using the historical cost (₱600,000) of the 10% stake instead of its acquisition-date fair value (₱750,000), which gives ₱450,000.",
+          "Forgetting to include the NCI or the previously held interest in the goodwill formula."
         ],
         "tips": [
-          "The remeasurement gain goes to P&L; it is never subtracted from goodwill."
+          "In a step acquisition, the goodwill formula always uses the acquisition-date *fair value* of the previously held stake."
         ],
         "why": {
-          "B": "Implied value error.",
-          "C": "Wrongly subtracted the ₱150,000 remeasurement gain from ₱600,000 (or used cost ₱600k instead of FV ₱750k).",
-          "D": "Arithmetic distractor."
+          "B": "Incorrect. Miscomputes the acquisition-date total interests using an implied/proportional valuation instead of the given fair values.",
+          "C": "Incorrect. Uses the historical cost (₱600,000) of the 10% interest instead of its acquisition-date fair value (₱750,000): ₱4M + ₱600k + ₱2.35M − ₱6.5M = ₱450,000.",
+          "D": "Incorrect. Omits NCI and treats the resulting difference incorrectly as a gain."
         },
         "calc": [
-          "`4000000 + 750000 + 2350000 - 6500000 =` gives 600,000."
+          {"label": "Consideration transferred (60%)", "value": "₱4,000,000"},
+          {"label": "FV of previously held interest (10%)", "value": "₱750,000"},
+          {"label": "FV of non-controlling interest (30%)", "value": "₱2,350,000"},
+          {"label": "Total measured interests", "value": "₱7,100,000"},
+          {"label": "Less: FV of net identifiable assets", "value": "(₱6,500,000)"},
+          {"label": "Goodwill", "value": "₱600,000"}
         ]
       }
     },
     {
-      "id": "buscomb03-ex4-q07",
-      "topic": "Scope & measurement period",
-      "q": "Which of the following statements is correct?\nStatement 1: Under PFRS 3, joint venture is an example of business combination.\nStatement 2: The measurement period is the period prior to the acquisition date when the fair value of the net assets of the acquiree entity is determined.",
+      "id": "buscomb03-q07",
+      "topic": "Business Combination",
+      "q": "Which of the following statements is correct?\n\nStatement 1: Under PFRS 3, a joint venture is an example of a business combination.\nStatement 2: The measurement period is the period prior to the acquisition date when the fair value of the net assets of the acquiree entity is determined.",
       "choices": {
         "A": "Statement 1 is correct",
         "B": "Statement 2 is correct",
@@ -315,32 +307,36 @@
       "answer": "D",
       "solution": {
         "rationale": [
-          "Statement 1 is false because formation of a joint arrangement/joint venture is scoped out of PFRS 3 (joint control is not unilateral control).",
-          "Statement 2 is false because the measurement period occurs AFTER the acquisition date (up to 12 months) to finalize provisional amounts."
+          "Statement 1 is false: Under PFRS 3.2(a), the accounting for the formation of a joint arrangement in the financial statements of the joint arrangement itself is explicitly outside PFRS 3's scope. A joint venture involves joint control, not unilateral control.",
+          "Statement 2 is false: Under PFRS 3.45, the measurement period is the period *after* the acquisition date (not to exceed one year) during which the acquirer may adjust provisional amounts recognized for a business combination."
         ],
-        "layman": "Joint ventures are NOT under PFRS 3, and the measurement period is the 1 year AFTER purchase, not before.",
+        "layman": "A joint venture is shared control, not one company buying another. And the 1-year measurement period happens *after* the purchase date, giving the buyer time to finalize values.",
         "steps": [
-          "Statement 1: False — joint arrangements are outside PFRS 3.",
-          "Statement 2: False — measurement period follows the acquisition date.",
-          "Conclusion: Neither statement is correct."
+          "Evaluate Statement 1: Formation of a joint venture is excluded from PFRS 3 → False.",
+          "Evaluate Statement 2: Measurement period follows the acquisition date (max 12 months), not prior to it → False.",
+          "Conclude: Neither statement is correct (D)."
         ],
         "traps": [
-          "Misreading \"prior to\" vs \"after\" in Statement 2."
+          "Confusing the due diligence period before acquisition with the PFRS 3 measurement period after acquisition."
         ],
         "tips": [
-          "Measurement period = up to 12 months AFTER acquisition date."
+          "Memorize the three PFRS 3 scope exclusions: (1) formation of a joint arrangement, (2) asset acquisition that is not a business, and (3) combinations of entities under common control."
         ],
         "why": {
-          "A": "Statement 1 is false.",
-          "B": "Statement 2 is false.",
-          "C": "Both statements are false."
+          "A": "Incorrect because Statement 1 is false; joint arrangements involve joint control and are scoped out of PFRS 3.",
+          "B": "Incorrect because Statement 2 is false; the measurement period occurs *after* the acquisition date.",
+          "C": "Incorrect because both statements are false."
+        },
+        "statement": {
+          "S1": "False — Formation of a joint arrangement is outside the scope of PFRS 3.",
+          "S2": "False — The measurement period follows the acquisition date (up to 1 year)."
         }
       }
     },
     {
-      "id": "buscomb03-ex4-q08",
-      "topic": "Acquisition method & separate FS",
-      "q": "Which of the following statements is correct?\nStatement 1: An entity shall account for each business combination by applying equity method.\nStatement 2: An entity shall account its investment in subsidiary using only cost method.",
+      "id": "buscomb03-q08",
+      "topic": "Business Combination",
+      "q": "Which of the following statements is correct?\n\nStatement 1: An entity shall account for each business combination by applying the equity method.\nStatement 2: An entity shall account for its investment in a subsidiary using only the cost method.",
       "choices": {
         "A": "Statement 1 is correct",
         "B": "Statement 2 is correct",
@@ -350,32 +346,36 @@
       "answer": "D",
       "solution": {
         "rationale": [
-          "Statement 1 is false because under Full PFRS, business combinations must be accounted for using the acquisition method (not the equity method).",
-          "Statement 2 is false because in separate financial statements (PAS 27), an entity may account for its investment in a subsidiary at cost, at fair value (PFRS 9), or using the equity method."
+          "Statement 1 is false: Under PFRS 3.4, an entity shall account for each business combination by applying the *acquisition method*, not the equity method.",
+          "Statement 2 is false: Under PAS 27.10, in its separate financial statements, a parent may account for its investment in a subsidiary using (1) cost, (2) fair value in accordance with PFRS 9, or (3) the equity method as described in PAS 28."
         ],
-        "layman": "Business combinations use the acquisition method. In separate books, a parent has three choices (cost, fair value, or equity)—not just cost.",
+        "layman": "Business combinations always use the acquisition method. And on a parent's own separate books, it can choose cost, fair value, or the equity method for a subsidiary—not only cost.",
         "steps": [
-          "Statement 1: False — must use the acquisition method.",
-          "Statement 2: False — separate FS allows cost, fair value, or equity method.",
-          "Conclusion: Neither statement is correct."
+          "Evaluate Statement 1: Full PFRS requires the acquisition method → False.",
+          "Evaluate Statement 2: PAS 27 allows three options (cost, PFRS 9, or equity method) → False.",
+          "Conclude: Neither statement is correct (D)."
         ],
         "traps": [
-          "Absolute words like \"only cost method\" are usually false."
+          "Overlooking the 2014 amendment to PAS 27 that added the equity method option for separate financial statements."
         ],
         "tips": [
-          "PAS 27 separate FS options for subsidiaries: Cost, PFRS 9 (FV), or Equity method."
+          "PAS 27 separate FS options: Cost, PFRS 9 (FVPL/FVOCI), or Equity Method."
         ],
         "why": {
-          "A": "Statement 1 is false.",
-          "B": "Statement 2 is false.",
-          "C": "Both statements are false."
+          "A": "Incorrect because business combinations use the acquisition method under PFRS 3, not the equity method.",
+          "B": "Incorrect because PAS 27 permits cost, fair value (PFRS 9), or the equity method in separate financial statements.",
+          "C": "Incorrect because both statements are false."
+        },
+        "statement": {
+          "S1": "False — PFRS 3 mandates the acquisition method.",
+          "S2": "False — PAS 27 permits cost, PFRS 9 fair value, or equity method."
         }
       }
     },
     {
-      "id": "buscomb03-ex4-q09",
-      "topic": "Asset acquisition",
-      "q": "If an entity acquired an asset which is not considered as a business, the entity shall account the transaction as?",
+      "id": "buscomb03-q09",
+      "topic": "Business Combination",
+      "q": "If an entity acquires an asset (or a group of assets) which is not considered a business, the entity shall account for the transaction as?",
       "choices": {
         "A": "An adjusting event",
         "B": "A business combination",
@@ -385,31 +385,33 @@
       "answer": "C",
       "solution": {
         "rationale": [
-          "When the acquired set of assets and activities does not meet the definition of a business, the transaction is outside PFRS 3 and is accounted for as an asset acquisition (no goodwill or bargain purchase gain)."
+          "Under PFRS 3.2(b), acquiring an asset or a group of assets that does not constitute a business is not a business combination; it is accounted for as an asset acquisition.",
+          "In an asset acquisition, the cost of the group is allocated to individual identifiable assets and liabilities based on relative fair values, and no goodwill or deferred tax arises."
         ],
-        "layman": "If it's not a business, it's just buying assets—an asset acquisition.",
+        "layman": "If you buy a pile of assets without an operating business behind it, you just record buying assets—no goodwill.",
         "steps": [
-          "Not a business → outside PFRS 3 → account as an asset acquisition."
+          "Check PFRS 3 scope: does the acquired set constitute a business?",
+          "No → account for it as an asset acquisition (C)."
         ],
         "traps": [
-          "None—straightforward definition question."
+          "Assuming every bulk purchase of assets triggers PFRS 3 goodwill accounting."
         ],
         "tips": [
-          "No business = asset acquisition (allocate cost by relative fair value)."
+          "Key difference between asset acquisition and business combination: in an asset acquisition, transaction costs are capitalized and no goodwill is recognized."
         ],
         "why": {
-          "A": "Reporting-date event concept (PAS 10).",
-          "B": "Requires a business.",
-          "D": "Represents minority equity interest."
+          "A": "Incorrect because an adjusting event is a subsequent-event concept under PAS 10.",
+          "B": "Incorrect because a business combination requires the acquired set to meet the definition of a business.",
+          "D": "Incorrect because a non-controlling interest is an equity component in a subsidiary, not a transaction type."
         }
       }
     },
     {
-      "id": "buscomb03-ex4-q10",
-      "topic": "Post-acquisition contingent consideration",
-      "q": "A Co. has a contingent consideration to acquire B Co. business. The contingent consideration amount will be determined by an event that will occur after the acquisition date. How will this contingent consideration be accounted by A Co.?",
+      "id": "buscomb03-q10",
+      "topic": "Business Combination",
+      "q": "A Co. has a contingent consideration to acquire B Co.'s business. The contingent consideration amount will be determined by an event that will occur after the acquisition date. How will this contingent consideration change be accounted for by A Co.?",
       "choices": {
-        "A": "As an adjustment to acquisition costs consideration",
+        "A": "As an adjustment to acquisition cost consideration",
         "B": "As an adjustment to goodwill from business combination",
         "C": "As a profit or loss on the income statement",
         "D": "As an adjustment to retained earnings account"
@@ -417,30 +419,32 @@
       "answer": "C",
       "solution": {
         "rationale": [
-          "Changes in the fair value of contingent consideration liability resulting from events occurring after the acquisition date (post-acquisition events) are recognized in profit or loss."
+          "Under PFRS 3.58, changes in the fair value of contingent consideration resulting from events after the acquisition date (such as meeting an earnings target) are NOT measurement-period adjustments and do not adjust goodwill.",
+          "If the contingent consideration is classified as a financial asset or liability (the standard exam assumption when unspecified), subsequent changes in fair value are recognized in profit or loss."
         ],
-        "layman": "Anything triggered by events after Day 1 goes to Profit or Loss—never back to Goodwill.",
+        "layman": "Once the deal closes, if the buyer owes more or less because of how the business actually performs afterward, that's a post-deal win or loss—it goes straight to the income statement, not back to goodwill.",
         "steps": [
-          "Determine timing: event occurs after acquisition date.",
-          "Rule: post-acquisition event → recognized in profit or loss."
+          "Classify the cause of the change: an event occurring after the acquisition date (not new info about facts existing at acquisition date).",
+          "Exclude goodwill adjustment under PFRS 3.58.",
+          "Recognize the remeasurement change in profit or loss (C)."
         ],
         "traps": [
-          "Adjusting goodwill for post-acquisition performance."
+          "Adjusting goodwill for post-acquisition performance changes."
         ],
         "tips": [
-          "After acquisition date = P&L."
+          "Note the distinction: equity-classified contingent consideration is NOT remeasured at all (settlement is accounted for within equity); liability/asset-classified contingent consideration is remeasured through profit or loss."
         ],
         "why": {
-          "A": "Does not adjust acquisition-date consideration.",
-          "B": "Only acquisition-date measurement-period adjustments hit goodwill.",
-          "D": "Not charged directly to retained earnings."
+          "A": "Incorrect because post-acquisition events do not adjust acquisition-date consideration transferred.",
+          "B": "Incorrect because only measurement-period adjustments reflecting facts existing at acquisition date adjust goodwill.",
+          "D": "Incorrect because post-acquisition remeasurements flow through profit or loss, not directly to retained earnings."
         }
       }
     },
     {
-      "id": "buscomb03-ex4-q11",
-      "topic": "Cost of issuing debt",
-      "q": "Which of the following acquisition-related costs is not considered as expense as incurred?",
+      "id": "buscomb03-q11",
+      "topic": "Business Combination",
+      "q": "Which of the following acquisition-related costs is NOT recognized as an expense as incurred?",
       "choices": {
         "A": "Finder's fee",
         "B": "Cost of issuing debt",
@@ -450,63 +454,65 @@
       "answer": "B",
       "solution": {
         "rationale": [
-          "Under PFRS 3, acquisition-related costs (finder's, valuation, accounting fees) are expensed as incurred, except for costs to issue debt or equity securities, which follow PFRS 9 and PAS 32. Cost of issuing debt is deducted from the initial carrying amount of the debt liability."
+          "Under PFRS 3.53, acquisition-related costs (finder's fees, advisory, legal, accounting, valuation, and other professional or consulting fees) are expensed as incurred.",
+          "The exception applies to costs to issue debt or equity securities, which are recognized in accordance with PAS 32 and PFRS 9. Debt issue costs are deducted from the initial carrying amount of the financial liability (similar to bond issue costs)."
         ],
-        "layman": "Professional deal fees are expensed right away. Bond/debt issue costs lower the recorded debt liability instead.",
+        "layman": "Most deal fees are expensed right away. But the cost of issuing debt reduces the carrying amount of the debt and is amortized over its life using the effective interest method.",
         "steps": [
-          "Finder's fee, valuation fees, accounting fees → expensed as incurred.",
-          "Cost of issuing debt → deducted from initial carrying amount of the liability."
+          "Identify which item is governed by PFRS 9 / PAS 32 rather than PFRS 3.53 expense treatment.",
+          "Cost of issuing debt (B) is deducted from the initial carrying amount of the debt."
         ],
         "traps": [
-          "Forgetting the debt/equity issuance cost exception under PFRS 3."
+          "Lumping debt/equity issuance costs together with general deal-closing fees."
         ],
         "tips": [
-          "Debt issue cost = reduces liability (PFRS 9). Equity issue cost = reduces share premium (PAS 32)."
+          "PFRS 3.53 rule: Direct acquisition costs → Expense. Debt issue costs → Deduct from debt liability. Equity issue costs → Deduct from share premium."
         ],
         "why": {
-          "A": "Expensed as incurred.",
-          "C": "Expensed as incurred.",
-          "D": "Expensed as incurred."
+          "A": "Incorrect because finder's fees are expensed as incurred under PFRS 3.53.",
+          "C": "Incorrect because valuation fees are expensed as incurred under PFRS 3.53.",
+          "D": "Incorrect because accounting fees are expensed as incurred under PFRS 3.53."
         }
       }
     },
     {
-      "id": "buscomb03-ex4-q12",
-      "topic": "Merger vs. consolidation",
-      "q": "A merger is different from consolidation because?",
+      "id": "buscomb03-q12",
+      "topic": "Business Combination",
+      "q": "A merger is different from a consolidation because:",
       "choices": {
         "A": "A consolidation is created when two entities are combined, but a merger is created when more than two entities are combined",
         "B": "A consolidation dissolves one of the combining entities, but a merger dissolves all of the combining entities",
-        "C": "A merger dissolves one of the combining entities, but consolidation dissolves all of the combining entities",
-        "D": "A merger is formed when two entities are combined, but consolidation is created when more than two entities are combined"
+        "C": "A merger dissolves one of the combining entities, but a consolidation dissolves all of the combining entities",
+        "D": "A merger is formed when two entities are combined, but a consolidation is created when more than two entities are combined"
       },
       "answer": "C",
       "solution": {
         "rationale": [
-          "In a statutory merger (A + B = A), one existing corporation survives and absorbs the other (dissolving the absorbed entity). In a statutory consolidation (A + B = C), all combining corporations dissolve and a brand-new corporation is formed."
+          "In a statutory merger (A + B = A), one existing corporation survives and absorbs the other(s), which are dissolved.",
+          "In a statutory consolidation (A + B = C), all existing combining corporations are dissolved and a brand-new corporation is formed."
         ],
-        "layman": "Merger: A + B = A (one survives). Consolidation: A + B = C (both dissolve into a new company).",
+        "layman": "Merger: A + B = A (one survives). Consolidation: A + B = C (both dissolve and a new company is born).",
         "steps": [
-          "Merger: A + B → A (one dissolved, one survives).",
-          "Consolidation: A + B → C (both/all dissolved, new entity formed)."
+          "Recall the legal distinction under the Revised Corporation Code of the Philippines.",
+          "Merger retains one surviving entity; consolidation dissolves all combining entities to form a new one → C."
         ],
         "traps": [
-          "Reversing merger and consolidation."
+          "Reversing the definitions of merger and consolidation (Choice B)."
         ],
         "tips": [
-          "Merger = M (one survivor). Consolidation = C (brand-new Company C)."
+          "Formula shortcut: Merger → A + B = A; Consolidation → A + B = C."
         ],
         "why": {
-          "A": "Number of entities is not the distinction.",
-          "B": "Reverses which entities dissolve.",
-          "D": "Number of entities is not the distinction."
+          "A": "Incorrect because the number of combining entities does not distinguish a merger from a consolidation.",
+          "B": "Incorrect because this reverses which entities survive and dissolve.",
+          "D": "Incorrect because both mergers and consolidations can involve two or more corporations."
         }
       }
     },
     {
-      "id": "buscomb03-ex4-q13",
-      "topic": "Bargain purchase accounting",
-      "q": "The excess of fair value of net identifiable assets over the acquisition costs should be?",
+      "id": "buscomb03-q13",
+      "topic": "Business Combination",
+      "q": "The excess of fair value of net identifiable assets over the acquisition costs (bargain purchase) should be:",
       "choices": {
         "A": "Amortized over the life of the assets",
         "B": "Reassessed as to the accuracy of its measurement and then recognized in retained earnings",
@@ -516,87 +522,92 @@
       "answer": "D",
       "solution": {
         "rationale": [
-          "When FVINA exceeds consideration transferred, PFRS 3 requires the acquirer to reassess the identification and measurement of all assets, liabilities, NCI, and consideration first. Any remaining excess is a gain on bargain purchase recognized immediately in profit or loss."
+          "Under PFRS 3.34 and 3.36, before recognizing a gain on a bargain purchase, the acquirer must reassess whether it has correctly identified all assets acquired and liabilities assumed and review the procedures used to measure them.",
+          "If an excess remains after reassessment, the acquirer recognizes the resulting gain immediately in profit or loss on the acquisition date."
         ],
-        "layman": "Double-check your math first. If it's still a bargain, book the gain straight to Profit or Loss immediately.",
+        "layman": "If you seem to have bought a company for less than it's worth, double-check all your numbers first. If the discount is real, record the gain right away on your income statement.",
         "steps": [
-          "Step 1: Reassess accuracy of measurements.",
-          "Step 2: Recognize remaining excess immediately in profit or loss."
+          "Recognize the scenario as a bargain purchase (FVINA > Consideration + NCI + Previously Held Interest).",
+          "Apply PFRS 3.36: reassess identification and measurement first.",
+          "Record any remaining excess immediately in profit or loss (D)."
         ],
         "traps": [
-          "Skipping the reassessment step or putting the gain directly in retained earnings."
+          "Amortizing negative goodwill or parking it in retained earnings / OCI."
         ],
         "tips": [
-          "Bargain purchase rule: Reassess first → then P&L."
+          "Remember: 'Reassess first, then gain in P&L immediately.'"
         ],
         "why": {
-          "A": "Never amortized.",
-          "B": "Not recognized directly in retained earnings.",
-          "C": "Goodwill is the opposite excess (Cost > FVINA)."
+          "A": "Incorrect because a bargain purchase gain is not amortized.",
+          "B": "Incorrect because it is recognized in profit or loss, not directly in retained earnings.",
+          "C": "Incorrect because goodwill arises when consideration exceeds FVINA, not the reverse."
         }
       }
     },
     {
-      "id": "buscomb03-ex4-q14",
-      "topic": "Obtaining control",
-      "q": "An acquirer has control over the acquiree entity in all of the following, except?",
+      "id": "buscomb03-q14",
+      "topic": "Business Combination",
+      "q": "An acquirer has control over the acquiree entity in all of the following, except:",
       "choices": {
         "A": "By issuing equity securities",
         "B": "By contract alone, even without consideration",
         "C": "By acquiring interest in a joint venture",
-        "D": "By transferring cash, cash equivalents and other assets"
+        "D": "By transferring cash, cash equivalents, and other assets"
       },
       "answer": "C",
       "solution": {
         "rationale": [
-          "An interest in a joint venture gives joint control (shared unanimously among venturers), NOT unilateral control as required for a subsidiary under PFRS 3 and PFRS 10."
+          "Under PFRS 11, an interest in a joint venture confers *joint control* (unanimous consent of the parties sharing control), not unilateral control.",
+          "Under PFRS 3.B5 and PFRS 10, control can be obtained by transferring cash/assets, issuing equity securities, or by contract alone even without transferring consideration."
         ],
-        "layman": "Joint venture = shared control. Business combination = one boss in charge.",
+        "layman": "A joint venture means sharing the steering wheel—nobody has solo control.",
         "steps": [
-          "Identify which option does not give unilateral control: joint venture (gives joint control)."
+          "Check each option against PFRS 3 / PFRS 10 means of obtaining control.",
+          "Interest in a joint venture gives joint control, not control → C."
         ],
         "traps": [
-          "Thinking control always requires cash payment (Option B — control by contract alone IS possible)."
+          "Thinking control always requires cash payment (it can happen by contract alone)."
         ],
         "tips": [
-          "Control = unilateral power. Joint venture = joint control."
+          "Associate = Significant influence (PAS 28). Joint Venture = Joint control (PFRS 11). Subsidiary = Control (PFRS 10)."
         ],
         "why": {
-          "A": "Issuing equity can be consideration to gain control.",
-          "B": "Contract alone can establish control under PFRS 3.",
-          "D": "Transferring cash or other assets can obtain control."
+          "A": "Incorrect because issuing equity securities is a valid consideration for obtaining control.",
+          "B": "Incorrect because PFRS 3.43 explicitly recognizes business combinations achieved by contract alone.",
+          "D": "Incorrect because transferring cash or other assets is a standard way to acquire control."
         }
       }
     },
     {
-      "id": "buscomb03-ex4-q15",
-      "topic": "Step acquisition terminology",
-      "q": "When an acquirer holds 40% equity interest in acquiree and subsequently purchases another 20% equity interest in order to gain control, this transaction is called?",
+      "id": "buscomb03-q15",
+      "topic": "Business Combination",
+      "q": "When an acquirer holds a 40% equity interest in an acquiree and subsequently purchases another 20% equity interest in order to gain control, this transaction is called:",
       "choices": {
         "A": "Pooling of interest",
-        "B": "Business combination by instalment",
+        "B": "Business combination by installment",
         "C": "Business combination achieved in stages",
         "D": "Restructuring business combination"
       },
       "answer": "C",
       "solution": {
         "rationale": [
-          "Under PFRS 3, obtaining control by purchasing additional equity interests when the acquirer already held a non-controlling stake (40% + 20% = 60%) is termed a business combination achieved in stages (or step acquisition)."
+          "Under PFRS 3.41–42, when an acquirer obtains control of an acquiree in which it held an equity interest immediately before the acquisition date, the transaction is called a *business combination achieved in stages* (also known as a step acquisition)."
         ],
-        "layman": "Buying control piece by piece (40% first, then 20% later) is a business combination achieved in stages.",
+        "layman": "Buying 40% first and another 20% later to cross 50% and take control is literally taking control in steps—a business combination achieved in stages.",
         "steps": [
-          "40% existing interest + 20% new interest = 60% control → business combination achieved in stages."
+          "Observe ownership before (40%—significant influence) and after (60%—control).",
+          "Classify under PFRS 3.41–42 as a business combination achieved in stages (C)."
         ],
         "traps": [
-          "Confusing with \"by instalment\" (deferred payment schedule)."
+          "Confusing step acquisitions (multiple purchases of equity stakes) with installment payment plans."
         ],
         "tips": [
-          "Staged ownership = Business combination achieved in stages (step acquisition)."
+          "Trigger for PFRS 3 step acquisition accounting: crossing the threshold into *control*."
         ],
         "why": {
-          "A": "Applies to common control combinations.",
-          "B": "Refers to payment terms, not staged ownership.",
-          "D": "Not the PFRS 3 term for this sequence."
+          "A": "Incorrect because the pooling of interests method is no longer permitted under PFRS 3.",
+          "B": "Incorrect because installment refers to deferred payment terms, not sequential ownership purchases.",
+          "D": "Incorrect because restructuring is not the PFRS 3 term for obtaining control in stages."
         }
       }
     }

@@ -1,10 +1,10 @@
 {
-  "title": "AT – Code of Ethics 02",
-  "source": "Code of Ethics for Professional Accountants in the Philippines",
+  "title": "AT CODE OF ETHICS 02 – Conceptual Framework & PAIB (Part 2)",
+  "source": "REO CPA Review",
   "questions": [
     {
-      "id": "at-coe02-q01",
-      "topic": "Professional behavior & marketing",
+      "id": "coe02-q01",
+      "topic": "Professional Behavior & Marketing",
       "q": "A CPA establishes a new accounting firm and launches an advertising campaign on social media. In the advertisement, the CPA claims that the firm is the only accounting firm in the country capable of providing reliable audit services. The CPA also describes competing firms as incompetent and unreliable without presenting any supporting evidence. Which fundamental principle is most directly violated?",
       "choices": {
         "A": "Integrity, because the CPA must be straightforward and honest in all professional and business relationships.",
@@ -15,31 +15,30 @@
       "answer": "C",
       "solution": {
         "rationale": [
-          "The fundamental principle of professional behavior requires professional accountants to avoid conduct that might discredit the profession and to be honest and truthful in marketing and promotional activities.",
-          "In particular, CPAs must not make exaggerated claims regarding services offered or qualifications, nor make disparaging references or unsubstantiated comparisons to the work of others."
+          "The principle of **Professional Behavior** (Section 115) requires CPAs to avoid conduct that discredits the profession and specifically prohibits (1) exaggerated claims about services/qualifications and (2) disparaging references or unsubstantiated comparisons to the work of others."
         ],
-        "layman": "Bragging that you're the only good firm and trashing competitors without proof violates **professional behavior**.",
+        "layman": "Bragging that you're 'the only good CPA in the country' and trashing competitors on social media makes the *whole profession* look bad — textbook Professional Behavior violation.",
         "steps": [
-          "Identify the conduct: social media advertisement with exaggerated claims and unsubstantiated attacks on competitors.",
-          "Match directly to the marketing rules under Professional Behavior."
+          "Spot the two classic marketing bans: exaggerated claims + disparaging competitors.",
+          "Map directly to Professional Behavior."
         ],
         "traps": [
-          "Picking Integrity (A) because the claims are dishonest — marketing rules specifically sit under Professional Behavior."
+          "While lying touches Integrity generally, the Code explicitly places advertising/marketing bans under **Professional Behavior**."
         ],
         "tips": [
-          "Exaggerated claims + disparaging references = Professional Behavior."
+          "Marketing rule: Honest, truthful, no exaggerated claims, no trash-talking competitors."
         ],
         "why": {
-          "A": "While honesty relates to integrity, marketing/promotional restrictions are specifically governed by professional behavior.",
-          "B": "Objectivity addresses bias/conflicts of interest affecting professional or business judgments.",
-          "D": "The issue is improper advertising, not technical audit competence."
+          "A": "While honesty relates broadly to Integrity, exaggerated/disparaging advertising is governed directly by Professional Behavior.",
+          "B": "Objectivity governs bias in professional/business judgments, not promotional attacks on competitors.",
+          "D": "There is no indication the CPA lacks technical competence — the issue is improper advertising conduct."
         }
       }
     },
     {
-      "id": "at-coe02-q02",
-      "topic": "Conceptual framework – identification stage",
-      "q": "An accounting firm is considering accepting an engagement to provide consulting services to a client. The proposed engagement would involve evaluating a business process that was previously designed and implemented by the firm's own consulting team. The firm believes that its previous work was appropriate and that the consulting engagement would be profitable. Before accepting the engagement, the firm considers the possible impact of its previous involvement on the objectivity of the professionals who will perform the new engagement. Which step of the conceptual framework is the firm primarily performing?",
+      "id": "coe02-q02",
+      "topic": "Conceptual Framework",
+      "q": "An accounting firm is considering accepting an engagement to provide consulting services to a client. The proposed engagement would involve evaluating a business process that was previously designed and implemented by the firm's own consulting team. The firm believes that its previous work was appropriate and that the consulting engagement would be profitable.\nBefore accepting the engagement, the firm considers the possible impact of its previous involvement on the objectivity of the professionals who will perform the new engagement. Which step of the conceptual framework is the firm primarily performing?",
       "choices": {
         "A": "Addressing threats by implementing safeguards.",
         "B": "Evaluating threats to determine whether they are at an acceptable level.",
@@ -49,30 +48,30 @@
       "answer": "C",
       "solution": {
         "rationale": [
-          "The conceptual framework has three steps: (1) Identify threats, (2) Evaluate threats, and (3) Address threats.",
-          "Here, the firm is considering whether its previous involvement creates a potential threat to objectivity (a self-review threat). It has not yet judged the significance of the threat or chosen safeguards, so it is in the identification stage."
+          "The conceptual framework has 3 steps: (1) Identify threats, (2) Evaluate threats, (3) Address threats.",
+          "Here the firm is spotting whether prior involvement creates a threat to objectivity — it has not yet assessed significance or chosen safeguards, so it is at Step 1 (Identify)."
         ],
-        "layman": "They're just spotting the potential problem (checking their own prior work)—they haven't scored how bad it is or fixed it yet. That's Step 1: **Identifying threats**.",
+        "layman": "Asking 'Hey, could this past work be a conflict?' is simply *spotting the red flag* (Identify) before measuring or fixing it.",
         "steps": [
-          "Read what the firm is actually doing: considering the possible impact of prior involvement.",
-          "Match to Step 1 of the conceptual framework: Identifying threats."
+          "Read what action the firm has actually completed: recognizing a possible impact on objectivity.",
+          "Map to Step 1: Identify threats."
         ],
         "traps": [
-          "Jumping ahead to Evaluating (B) or Addressing (A)."
+          "Don't jump ahead to Evaluate (B) or Address (A) when no significance judgment or safeguard has been selected."
         ],
         "tips": [
-          "Spot potential threat = Identify. Judge acceptable level = Evaluate. Apply safeguards/decline = Address."
+          "I → E → A: Spot it (Identify) → Weigh it (Evaluate) → Fix it (Address)."
         ],
         "why": {
-          "A": "No safeguards have been selected or implemented yet.",
+          "A": "No safeguards have been selected or applied yet.",
           "B": "The firm has not yet assessed whether the threat is at an acceptable level.",
-          "D": "The third-party test is used during evaluation, not initial identification."
+          "D": "The third-party test is used to conclude on acceptable level/overall compliance, not before identifying the threat."
         }
       }
     },
     {
-      "id": "at-coe02-q03",
-      "topic": "Conceptual framework – addressing threats",
+      "id": "coe02-q03",
+      "topic": "Addressing Threats",
       "q": "A CPA is assigned to prepare financial information for a company. During the engagement, the CPA discovers that a close family member has a significant financial interest in the company. The CPA determines that the resulting threat to objectivity is not at an acceptable level. Which of the following represents an appropriate approach to addressing the threat under the conceptual framework?",
       "choices": {
         "A": "Continue performing the engagement because the CPA has already identified and evaluated the threat.",
@@ -83,29 +82,28 @@
       "answer": "C",
       "solution": {
         "rationale": [
-          "When threats are not at an acceptable level, the conceptual framework requires the accountant to address them by: (1) eliminating the circumstances creating the threat, (2) applying safeguards to reduce the threat to an acceptable level, or (3) declining or ending the specific professional activity."
+          "Under Section 120, when a threat is NOT at an acceptable level, the CPA must address it by: (1) eliminating the circumstances creating it, (2) applying available/effective safeguards to reduce it to an acceptable level, OR (3) declining/ending the specific professional activity."
         ],
-        "layman": "You can't just note a serious threat and ignore it. You have to remove it, put real safeguards in place, or walk away from the job.",
+        "layman": "Once you know the threat is too big, you have 3 valid moves: remove the cause, add real guardrails, or walk away." ,
         "steps": [
-          "Threat is NOT at an acceptable level.",
-          "Apply the three permitted responses: Eliminate, Apply safeguards, or Decline/end."
+          "Match to the exact 3 prescribed responses in Section 120.10."
         ],
         "traps": [
-          "Thinking documentation (B) or management sign-off (D) alone resolves a threat."
+          "Written management approval (D) or merely documenting the threat (B) NEVER automatically makes an unacceptable threat acceptable."
         ],
         "tips": [
-          "Three ways to address a threat: Eliminate, Safeguard, or Decline/End."
+          "3 ways to address: Eliminate, Safeguard, or Decline/End."
         ],
         "why": {
-          "A": "Identifying and evaluating alone does not address an unacceptable threat.",
-          "B": "Documentation without action does not reduce the threat.",
-          "D": "Management approval does not automatically serve as an effective safeguard."
+          "A": "Identifying and evaluating alone does not fix an unacceptable threat.",
+          "B": "Documentation is required but does not eliminate or reduce the threat.",
+          "D": "Management sign-off does not automatically constitute an effective safeguard."
         }
       }
     },
     {
-      "id": "at-coe02-q04",
-      "topic": "Having an inquiring mind",
+      "id": "coe02-q04",
+      "topic": "Having an Inquiring Mind",
       "q": "A CPA is evaluating a potential conflict of interest involving a major supplier of the company. Management provides a written representation stating that none of the company's directors has a financial interest in the supplier. However, the CPA discovers that one director previously served as a significant shareholder of the supplier, although management claims that the director disposed of the shares several years ago. What should the CPA do in applying the conceptual framework?",
       "choices": {
         "A": "Accept management's representation because it is an official statement made by the company's authorized management.",
@@ -116,29 +114,28 @@
       "answer": "B",
       "solution": {
         "rationale": [
-          "The Code requires professional accountants to have an inquiring mind when applying the conceptual framework. This includes considering the source, relevance, and sufficiency of information, remaining alert to missing information, investigating inconsistencies, and assessing potential bias or self-interest."
+          "Applying the conceptual framework requires **having an inquiring mind**: considering source, relevance, and sufficiency of information, staying alert to missing facts, and investigating inconsistencies between known facts and representations."
         ],
-        "layman": "Don't blindly trust management's letter, and don't jump to conclusions either—dig into the inconsistency and check the facts.",
+        "layman": "Don't blindly trust management's letter, and don't instantly yell 'guilty!' either — stay curious and verify the missing details!",
         "steps": [
-          "Recognize the inconsistency between management's claim and prior ownership.",
-          "Apply the inquiring mind requirement: investigate and evaluate relevance and sufficiency of information."
+          "Identify the balanced response: neither blind acceptance (A/D) nor premature conclusion (C)."
         ],
         "traps": [
-          "Accepting management's representation at face value (A) or assuming guilt immediately (C)."
+          "All CPAs (not just external auditors) must apply an *inquiring mind* under the Code."
         ],
         "tips": [
-          "Inquiring mind = stay alert, investigate inconsistencies, evaluate evidence."
+          "Inquiring mind = look deeper when facts don't fully line up."
         ],
         "why": {
-          "A": "Blind acceptance violates the requirement to maintain an inquiring mind.",
-          "C": "Premature conclusion without sufficient evidence.",
-          "D": "Improperly ignores a potential threat without investigating."
+          "A": "Blindly accepting management's representation ignores the red flag and violates an inquiring mind.",
+          "C": "Past ownership doesn't automatically prove a *current* conflict without verifying current facts.",
+          "D": "Dismissing the inconsistency ignores potentially relevant missing information."
         }
       }
     },
     {
-      "id": "at-coe02-q05",
-      "topic": "Conflict between local law and the Code",
+      "id": "coe02-q05",
+      "topic": "Law vs. Code Conflict",
       "q": "A CPA practices in a jurisdiction where a specific law prohibits accountants from disclosing certain confidential information to external parties without prior authorization. However, a provision of the IESBA Code appears to require the CPA to disclose the same information in the circumstances encountered. Which of the following statements best describes the CPA's obligation?",
       "choices": {
         "A": "The CPA must automatically disclose the information because the responsibility to act in the public interest overrides all legal restrictions.",
@@ -149,29 +146,28 @@
       "answer": "C",
       "solution": {
         "rationale": [
-          "When laws or regulations preclude a professional accountant from complying with certain parts of the Code, those laws and regulations prevail. However, the accountant remains obligated to comply with all other parts of the Code."
+          "When laws or regulations preclude a CPA from complying with certain parts of the Code, those laws and regulations **prevail** — and the CPA must still comply with **all other provisions** of the Code not precluded by law."
         ],
-        "layman": "Local law beats the Code where they clash—but you still have to follow the rest of the Code.",
+        "layman": "Obey the law on the exact point where they clash, and keep following every other rule in the Code." ,
         "steps": [
-          "Identify conflict between local law and Code.",
-          "Apply rule: follow the law, plus all other unaffected provisions of the Code."
+          "Apply supremacy of law on the conflicting provision while retaining compliance with the rest of the Code."
         ],
         "traps": [
-          "Thinking the IESBA Code or public interest overrides local statutes."
+          "An international code never overrides sovereign local law."
         ],
         "tips": [
-          "Law prevails where conflicting; rest of the Code still applies."
+          "Local law wins the conflict; rest of Code still applies."
         ],
         "why": {
-          "A": "Public interest does not authorize breaking local laws.",
-          "B": "Local legislation prevails over the Code where they conflict.",
-          "D": "Accountant cannot abandon both frameworks."
+          "A": "Public interest does not authorize violating explicit statutory prohibitions.",
+          "B": "Local legislation prevails over conflicting IESBA Code provisions.",
+          "D": "A conflict on one provision does not exempt the CPA from obeying the law or the rest of the Code."
         }
       }
     },
     {
-      "id": "at-coe02-q06",
-      "topic": "Self-interest threat",
+      "id": "coe02-q06",
+      "topic": "Self-Interest Threat",
       "q": "An audit partner is assigned to the audit of a publicly listed company. The partner's annual compensation is substantially dependent on the accounting firm's ability to retain the company as an audit client. During the audit, the partner discovers a material accounting misstatement that could result in a modified audit opinion. However, the partner is reluctant to require an adjustment because doing so might jeopardize the firm's relationship with the client and the partner's compensation. Which type of threat is most directly illustrated?",
       "choices": {
         "A": "Self-interest threat",
@@ -182,29 +178,28 @@
       "answer": "A",
       "solution": {
         "rationale": [
-          "A self-interest threat occurs when a financial or other interest inappropriately influences a professional accountant's judgment or behavior. Here, the partner's personal compensation tied to retaining the client creates a direct financial incentive to compromise judgment."
+          "A **self-interest threat** occurs when a financial or other interest (here, the partner's compensation tied directly to retaining the client) will inappropriately influence judgment or behavior."
         ],
-        "layman": "If your paycheck depends on keeping the client happy, that's a classic **self-interest threat**.",
+        "layman": "When speaking up might shrink your own paycheck, that's a classic **self-interest threat**.",
         "steps": [
-          "Identify driver: partner's compensation depends on retaining the client.",
-          "Match to Self-interest threat."
+          "Link 'compensation dependent on retaining client' directly to self-interest."
         ],
         "traps": [
-          "None—clear financial incentive."
+          "No one threatened or bullied the partner here — the hesitation comes from the partner's own wallet."
         ],
         "tips": [
-          "Pay/compensation/fees at risk = Self-interest threat."
+          "Compensation / fees / stock = Self-interest."
         ],
         "why": {
-          "B": "No promotion of client's position to third parties.",
-          "C": "Driven by compensation, not personal sympathy/long relationship.",
-          "D": "No external threat or coercion described."
+          "B": "The partner is not promoting the client's position/securities to third parties.",
+          "C": "The hesitation stems from compensation dependency rather than long friendship/sympathy.",
+          "D": "No external intimidation or coercion is described."
         }
       }
     },
     {
-      "id": "at-coe02-q07",
-      "topic": "Advocacy threat",
+      "id": "coe02-q07",
+      "topic": "Advocacy Threat",
       "q": "An accounting firm is engaged to audit a company that is planning to issue additional shares to the public. Before the public offering, the company requests the audit firm to actively promote the proposed share offering to potential investors and convince them that the company's financial position and prospects are attractive. Which type of threat is most directly created?",
       "choices": {
         "A": "Self-interest threat",
@@ -215,29 +210,29 @@
       "answer": "C",
       "solution": {
         "rationale": [
-          "An advocacy threat arises when a professional accountant promotes a client's or employing organization's position to the point that objectivity is compromised. Actively promoting a client's share offering directly creates an advocacy threat."
+          "An **advocacy threat** arises when a CPA promotes a client's position or securities (here, pitching the client's share offering to investors) to the point that objectivity is compromised."
         ],
-        "layman": "Pitching a client's stock to investors makes you a salesman instead of an independent auditor = **advocacy threat**.",
+        "layman": "An auditor is supposed to be a neutral referee, not a stock-market cheerleader selling the client's shares!",
         "steps": [
-          "Identify action: actively promoting the client's share offering.",
-          "Match to Advocacy threat."
+          "Trigger phrase: 'actively promote the proposed share offering'.",
+          "Match directly to Advocacy threat."
         ],
         "traps": [
-          "None—classic example of advocacy."
+          "Remember: promoting a client's shares is the textbook definition of advocacy."
         ],
         "tips": [
-          "Promoting client shares/positions = Advocacy threat."
+          "Promoting / pitching / defending in court = Advocacy."
         ],
         "why": {
-          "A": "No financial interest or fee dependence is highlighted.",
-          "B": "No re-evaluation of the firm's own prior work is described.",
-          "D": "No close or longstanding personal relationship is described."
+          "A": "The threat arises from taking the client's side/promoting shares, not merely personal financial gain.",
+          "B": "The firm is not re-evaluating its own past work here.",
+          "D": "No family or long-term personal bond is described."
         }
       }
     },
     {
-      "id": "at-coe02-q08",
-      "topic": "Intimidation threat",
+      "id": "coe02-q08",
+      "topic": "Intimidation Threat",
       "q": "A CPA working as an internal auditor discovers that the purchasing manager has approved several transactions involving suppliers owned by the manager's relatives. When the CPA raises the issue with the purchasing manager, the latter threatens to recommend the CPA's dismissal unless the matter is removed from the internal audit report. Which type of threat is most directly illustrated?",
       "choices": {
         "A": "Self-interest threat",
@@ -248,30 +243,30 @@
       "answer": "D",
       "solution": {
         "rationale": [
-          "An intimidation threat occurs when a professional accountant is deterred from acting objectively because of actual or perceived pressures, including threats of dismissal or attempts to exercise undue influence."
+          "An **intimidation threat** occurs when actual or perceived pressures — here, the manager's threat to recommend dismissal — attempt to deter the CPA from acting objectively."
         ],
-        "layman": "Threatening to get you fired unless you bury a finding = **intimidation threat**.",
+        "layman": "'Delete that finding or I'll get you fired!' — textbook intimidation threat.",
         "steps": [
-          "Identify conduct: threat to recommend dismissal unless finding is removed.",
+          "Trigger phrase: 'threatens to recommend the CPA's dismissal'.",
           "Match to Intimidation threat."
         ],
         "traps": [
-          "Confusing job loss with self-interest — an explicit threat to coerce the CPA is intimidation."
+          "Even though losing a job involves money, explicit threats/coercion to suppress findings are classified as **intimidation**."
         ],
         "tips": [
-          "Threats/coercion/dismissal pressure = Intimidation threat."
+          "Threats of dismissal/litigation/fee cuts = Intimidation."
         ],
         "why": {
-          "A": "The driver is coercion/pressure from another person, not a financial interest held by the CPA.",
-          "B": "CPA is not promoting the manager's position.",
-          "C": "No sympathetic relationship with the manager exists."
+          "A": "Self-interest involves personal incentives; an explicit threat of dismissal is intimidation.",
+          "B": "The CPA is not promoting the manager's position.",
+          "C": "The issue is hostile pressure, not excessive sympathy."
         }
       }
     },
     {
-      "id": "at-coe02-q09",
-      "topic": "Self-review threat",
-      "q": "An accounting firm provides assistance to a client in preparing its application for a government grant. The firm subsequently accepts an engagement to audit the client's financial statements, which include amounts recognized from the same government grant application. During the audit, the firm is required to evaluate the appropriateness of the grant-related accounting treatment that its personnel previously helped develop. Which type of threat is most directly illustrated?",
+      "id": "coe02-q09",
+      "topic": "Self-Review Threat",
+      "q": "An accounting firm provides assistance to a client in preparing its application for a government grant. The firm subsequently accepts an engagement to audit the client's financial statements, which include amounts recognized from the same government grant. During the audit, the firm is required to evaluate the appropriateness of the grant-related accounting treatment that its personnel previously helped develop. Which type of threat is most directly illustrated?",
       "choices": {
         "A": "Self-review threat, because the firm must evaluate accounting judgments and work previously performed by its own personnel.",
         "B": "Advocacy threat, because the firm previously assisted the client in obtaining government funding.",
@@ -281,29 +276,29 @@
       "answer": "A",
       "solution": {
         "rationale": [
-          "During the current audit, the firm must evaluate accounting judgments and grant-related work previously performed by its own personnel. This creates a self-review threat because the firm may be reluctant to challenge or find errors in its own prior work."
+          "Focusing on what the firm must do in the *current* audit engagement — evaluating grant accounting judgments developed by its **own personnel** — directly creates a **self-review threat**."
         ],
-        "layman": "Auditing accounting work your own firm helped set up = **self-review threat**.",
+        "layman": "Even if helping apply for the grant smelled a bit like advocacy earlier, the real problem *today* is grading your own firm's accounting homework (self-review)!",
         "steps": [
-          "Focus on what the firm is asked to do in the current audit: evaluate work its own personnel helped develop.",
-          "Match to Self-review threat."
+          "Focus on the current audit task: reviewing own firm's previous accounting judgments.",
+          "Pick Self-review threat."
         ],
         "traps": [
-          "Picking Advocacy (B) based on the earlier grant application — the prompt specifically focuses on evaluating their own accounting treatment during the audit."
+          "Read the last sentence before the question — it always pinpoints which threat the examiner is testing!"
         ],
         "tips": [
-          "Focus on the current engagement task: reviewing your own past work = Self-review."
+          "Auditing own firm's prior work = Self-review."
         ],
         "why": {
-          "B": "Could have existed during the grant application itself, but the current audit issue is reviewing their own work.",
-          "C": "No longstanding personal relationship is described.",
-          "D": "No coercive pressure is described."
+          "B": "Preparing the application may have created a past advocacy concern, but evaluating the firm's own accounting work during the audit is a self-review threat.",
+          "C": "No long-term relationship or close personal tie is described.",
+          "D": "Potential grant withdrawal is a client business consequence, not undue pressure on the auditor."
         }
       }
     },
     {
-      "id": "at-coe02-q10",
-      "topic": "Advocacy threat (internal dispute)",
+      "id": "coe02-q10",
+      "topic": "Advocacy Threat — PAIB",
       "q": "A CPA employed by a corporation is asked by the company's president to represent the corporation in a dispute with a major supplier. The CPA is instructed to aggressively defend the corporation's position and persuade the supplier to accept the corporation's interpretation of the contract. The CPA will not receive any additional compensation for undertaking this responsibility. Which type of threat is most directly created?",
       "choices": {
         "A": "Self-interest threat",
@@ -314,29 +309,29 @@
       "answer": "C",
       "solution": {
         "rationale": [
-          "An advocacy threat arises when a professional accountant promotes the position of an employing organization or client to the point that objectivity is compromised. Lack of extra pay does not eliminate the threat because it stems from the role itself."
+          "Being instructed to aggressively defend and persuade another party to accept the employer's contract position creates an **advocacy threat** — even without additional compensation, because the threat arises from the nature of the role."
         ],
-        "layman": "Being told to aggressively argue your company's side in a dispute = **advocacy threat**, even if there's no bonus for it.",
+        "layman": "Putting on a lawyer's hat to aggressively argue your boss's side can make it hard to stay objective — whether they pay you extra or not!",
         "steps": [
-          "Identify role: aggressively defending the employer's contract interpretation.",
-          "Match to Advocacy threat."
+          "Trigger: 'aggressively defend... and persuade'.",
+          "Note 'no additional compensation' rules out bonus-driven self-interest."
         ],
         "traps": [
-          "Thinking no extra compensation means no threat."
+          "Zero extra pay does NOT erase an advocacy threat."
         ],
         "tips": [
-          "Advocacy arises from the role of defending/promoting, with or without extra pay."
+          "Aggressively defending employer's/client's dispute = Advocacy."
         ],
         "why": {
-          "A": "Prompt explicitly notes no additional compensation.",
-          "B": "No review of prior work is involved.",
-          "D": "No close personal relationship with the supplier is described."
+          "A": "No extra compensation or direct financial bonus is offered.",
+          "B": "The CPA is not re-evaluating previously prepared work.",
+          "D": "The scenario is about arguing a dispute position, not close personal ties."
         }
       }
     },
     {
-      "id": "at-coe02-q11",
-      "topic": "Definition of PAIB",
+      "id": "coe02-q11",
+      "topic": "PAIB Definition",
       "q": "Which of the following best describes a Professional Accountant in Business (PAIB)?",
       "choices": {
         "A": "A professional accountant employed or engaged in an executive or non-executive capacity in areas such as commerce, industry, service, the public sector, education, or the not-for-profit sector.",
@@ -347,28 +342,28 @@
       "answer": "A",
       "solution": {
         "rationale": [
-          "Under the Code, a PAIB is a professional accountant working in an executive or non-executive capacity across commerce, industry, service, public sector, education, not-for-profit, or regulatory/professional bodies."
+          "Per the IESBA/Philippine Code Glossary, a PAIB is a professional accountant working in an executive or non-executive capacity in commerce, industry, service, the public sector, education, the not-for-profit sector, or regulatory/professional bodies."
         ],
-        "layman": "PAIB covers basically every CPA working *inside* an organization—not just corporate accountants, and not just managers.",
+        "layman": "PAIB is the big umbrella for basically every CPA working *outside* external client services — companies, government, schools, NGOs, and even regulators." ,
         "steps": [
-          "Match the Code's broad definition of PAIB to Option A."
+          "Eliminate overly narrow choices (B, C) and the PAPP definition (D)."
         ],
         "traps": [
-          "Restricting PAIB to only financial reporting (B) or only management (C)."
+          "A CPA professor or government employee IS a PAIB!"
         ],
         "tips": [
-          "PAIB = broad scope (commerce, industry, gov't, academe, NPO)."
+          "PAIB = Commerce, Industry, Service, Public Sector, Education, NPO, Regulators."
         ],
         "why": {
-          "B": "Too narrow—PAIBs perform a wide variety of roles beyond financial reporting.",
-          "C": "Too narrow—includes non-executive and non-management roles too.",
-          "D": "Describes a Professional Accountant in Public Practice (PAPP)."
+          "B": "Too narrow — PAIBs perform broader roles beyond just accounting/reporting.",
+          "C": "Too narrow — PAIBs may work in non-executive or non-management capacities.",
+          "D": "Describes a Professional Accountant in Public Practice (PAPP), not a PAIB."
         }
       }
     },
     {
-      "id": "at-coe02-q12",
-      "topic": "Roles of a CPA in business",
+      "id": "coe02-q12",
+      "topic": "PAIB Capacity",
       "q": "A CPA in business may be:\nI. A salaried employee\nII. A partner, director (whether executive or non-executive) or an owner-manager\nIII. A volunteer or another working for one or more employing organizations",
       "choices": {
         "A": "I or II",
@@ -379,28 +374,28 @@
       "answer": "D",
       "solution": {
         "rationale": [
-          "Under the Code, a professional accountant in business may be a salaried employee, a partner, a director (executive or non-executive), an owner-manager, a volunteer, or another individual working for one or more employing organizations."
+          "Under Part 2 (Section 200) of the Code, a PAIB can be a salaried employee, a partner/director/owner-manager, or even a volunteer working for one or more employing organizations. The legal form of the relationship has no bearing on ethical responsibilities."
         ],
-        "layman": "Employee, boss, director, or even volunteer—they all count as a CPA in business under the Code.",
+        "layman": "Whether you get a paycheck, own the company, or volunteer for free at a charity — if you're a CPA doing professional work there, Part 2 applies!" ,
         "steps": [
-          "Verify all three categories (I, II, III) are included in the Code's definition."
+          "Verify I (salaried employee), II (partner/director/owner-manager), III (volunteer) → all included."
         ],
         "traps": [
-          "Assuming volunteers (III) are excluded because they are unpaid."
+          "Don't assume volunteers are exempt from the Code of Ethics!"
         ],
         "tips": [
-          "PAIB includes paid and unpaid (volunteer) roles."
+          "Form of relationship (paid vs. volunteer) does NOT change ethical duties."
         ],
         "why": {
-          "A": "Excludes volunteers.",
-          "B": "Excludes salaried employees.",
-          "C": "Excludes partners, directors, and owner-managers."
+          "A": "Omits volunteers (III), who are explicitly covered by Part 2.",
+          "B": "Omits salaried employees (I).",
+          "C": "Omits partners/directors/owner-managers (II)."
         }
       }
     },
     {
-      "id": "at-coe02-q13",
-      "topic": "Indirect financial interest",
+      "id": "coe02-q13",
+      "topic": "Financial Interests — Definition",
       "q": "Which term refers to a financial interest owned directly or controlled beneficially through an intermediary, such as a collective investment vehicle, estate, trust, or other intermediary?",
       "choices": {
         "A": "Material financial interest",
@@ -411,28 +406,32 @@
       "answer": "C",
       "solution": {
         "rationale": [
-          "In the source question, an indirect financial interest is identified as the financial interest beneficially owned through an intermediary (note: conceptually under the IESBA Code, if the investor has *control* over the intermediary's investment decisions it becomes direct; otherwise it is indirect)."
+          "SOURCE DISCREPANCY NOTE (Kept original answer key 'C' per QA policy): Under the literal wording of this stem ('owned directly or controlled beneficially through an intermediary...'), the correct IESBA Code Glossary definition is actually **B — Direct financial interest**!",
+          "Exact IESBA/Philippine Code Glossary definitions: (1) **Direct financial interest** = owned directly by and under the control of an individual/entity, OR beneficially owned through an intermediary over which the individual/entity **has control** (or ability to influence investment decisions). (2) **Indirect financial interest** = beneficially owned through a collective investment vehicle, estate, trust, or other intermediary over which the individual/entity **has NO control** (or ability to influence investment decisions).",
+          "The original source key marked **C (Indirect financial interest)**, indicating the question author likely intended to omit 'owned directly or controlled' and ask about an interest beneficially owned through an intermediary without control."
         ],
-        "layman": "Owned through a middleman (like a trust, estate, or fund) points to **indirect financial interest** in this item's wording.",
+        "layman": "Think of the steering wheel: if YOU control the investments (even inside a trust), it's **Direct**. If someone ELSE drives (no control over the fund), it's **Indirect**.",
         "steps": [
-          "Match \"beneficially through an intermediary, such as a collective investment vehicle, estate, trust\" to the keyed answer: Indirect financial interest."
+          "Read the exact wording: 'owned directly or controlled beneficially'.",
+          "Compare against the IESBA Code Glossary: direct/controlled = Direct financial interest (B); no control via intermediary = Indirect financial interest (C).",
+          "Note the source-stem wording error while retaining original answer key C for reference."
         ],
         "traps": [
-          "Strict IESBA reading notes that *controlled* intermediary holdings are direct, while uncontrolled ones are indirect."
+          "High-risk board exam wording trap! Always verify whether the stem says 'has control' (Direct) vs. 'has NO control' (Indirect)."
         ],
         "tips": [
-          "Look closely at whether the exam question is testing the intermediary wording (indirect) or control over decisions (direct)."
+          "Control = Direct (B). No control = Indirect (C)."
         ],
         "why": {
-          "A": "Refers to significance/size, not ownership structure.",
-          "B": "Usually distinguished by direct ownership or control over investment decisions.",
-          "D": "Not the standard term for intermediary holdings."
+          "A": "Materiality describes significance of an interest, not ownership structure.",
+          "B": "Under the exact IESBA Code definition, an interest owned directly or controlled through an intermediary IS a **Direct financial interest** — note this source wording discrepancy!",
+          "D": "'Contingent financial interest' is not the defined Code term for intermediary ownership."
         }
       }
     },
     {
-      "id": "at-coe02-q14",
-      "topic": "Inducements",
+      "id": "coe02-q14",
+      "topic": "Inducements (Section 250)",
       "q": "A professional accountant is offered an employment opportunity by a supplier while participating in the evaluation and selection of that supplier. Which ethical concept is most directly relevant to this situation?",
       "choices": {
         "A": "Inducements",
@@ -443,28 +442,29 @@
       "answer": "A",
       "solution": {
         "rationale": [
-          "Under Section 250 (Inducements, Including Gifts and Hospitality) of Part 2 of the Code, employment or other commercial opportunities can constitute inducements."
+          "Under **Section 250 (Inducements, Including Gifts and Hospitality)**, an inducement is not just cash or gifts — **employment or other commercial opportunities** offered during supplier selection are explicitly classified as inducements."
         ],
-        "layman": "A supplier dangling a job offer while you're picking a supplier is an **inducement**.",
+        "layman": "A supplier hinting 'pick us and we've got a cushy job waiting for you' is a classic inducement — just as dangerous as an envelope of cash!",
         "steps": [
-          "Recognize employment opportunity from a supplier during bidding = inducement under Section 250."
+          "Identify the offered benefit: job opportunity from a bidding supplier.",
+          "Match to Section 250 Inducements."
         ],
         "traps": [
-          "Thinking inducements only mean cash or physical gifts."
+          "Inducements are broader than physical gifts or cash bribes."
         ],
         "tips": [
-          "Inducements include jobs, hospitality, gifts, donations, and favors."
+          "Examples of inducements: gifts, hospitality, entertainment, political/charitable donations, appeals to friendship, **employment opportunities**, preferential treatment."
         ],
         "why": {
-          "B": "Unrelated to technical skill or diligence.",
-          "C": "Not about preparing financial statements.",
-          "D": "No law or regulation violation is described."
+          "B": "No lack of technical skill or diligence is described.",
+          "C": "This involves supplier selection influence, not earnings-target pressure.",
+          "D": "No violation of law or regulation (NOCLAR) has been established yet."
         }
       }
     },
     {
-      "id": "at-coe02-q15",
-      "topic": "Threat assessment",
+      "id": "coe02-q15",
+      "topic": "Conceptual Framework — Evaluation",
       "q": "Which term describes the process of evaluating the significance of an identified threat to compliance with the fundamental principles, considering whether the threat is at an acceptable level?",
       "choices": {
         "A": "Threat identification",
@@ -475,29 +475,33 @@
       "answer": "B",
       "solution": {
         "rationale": [
-          "Threat assessment (evaluation) involves evaluating the significance of an identified threat and determining whether it is at an acceptable level."
+          "Threat assessment (evaluation) involves determining whether an identified threat is at an acceptable level using professional judgment and the reasonable and informed third-party test."
         ],
-        "layman": "Deciding how serious a threat is = **threat assessment**.",
+        "layman": "Once you spot the smoke (identification), you check how big the fire is (assessment/evaluation)." ,
         "steps": [
-          "Match \"evaluating the significance... considering whether the threat is at an acceptable level\" → Threat assessment."
+          "Match 'evaluating the significance... whether at an acceptable level' to Threat assessment."
         ],
         "traps": [
-          "Confusing identification (spotting) with assessment (evaluating significance)."
+          "Distinguish Step 1 (Identify) from Step 2 (Evaluate/Assess) and Step 3 (Eliminate/Safeguard)."
         ],
         "tips": [
-          "Evaluate significance = Threat assessment."
+          "Evaluate = check if at an acceptable level."
         ],
         "why": {
-          "A": "Merely spots the existence of a threat.",
-          "C": "A way to address an unacceptable threat.",
-          "D": "A way to reduce an unacceptable threat to an acceptable level."
+          "A": "Threat identification is merely spotting that a threat exists.",
+          "C": "Threat elimination is part of Step 3 (addressing threats).",
+          "D": "Safeguard implementation is also part of Step 3 (addressing threats)."
         }
       }
     },
     {
-      "id": "at-coe02-q16",
-      "topic": "PAIB relationship & legitimate aims",
+      "id": "coe02-q16",
+      "topic": "PAIB Responsibilities",
       "q": "Which of the following statements is/are true?\nStatement 1: The legal form of the relationship with the employing organization, if any, has no bearing on the ethical responsibilities incumbent on the professional accountant in business.\nStatement 2: A professional accountant in business has a responsibility to further all the business aims of their employing organization.",
+      "statement": {
+        "S1": "The legal form of the relationship with the employing organization, if any, has no bearing on the ethical responsibilities incumbent on the professional accountant in business.",
+        "S2": "A professional accountant in business has a responsibility to further all the business aims of their employing organization."
+      },
       "choices": {
         "A": "Only statement 1 is correct",
         "B": "Only statement 2 is correct",
@@ -507,30 +511,30 @@
       "answer": "A",
       "solution": {
         "rationale": [
-          "Statement 1 is true: Whether salaried, contractual, or volunteer, the CPA's ethical responsibilities remain the same.",
-          "Statement 2 is false: A PAIB is responsible for furthering the **legitimate** aims and objectives of the employing organization—not all business aims (e.g., illegal or unethical ones)."
+          "Statement 1 is true: whether paid employee, contractor, owner-manager, or volunteer, ethical duties under Part 2 remain identical.",
+          "Statement 2 is false: a PAIB supports the **legitimate aims** of the employing organization — NOT *all* aims (especially illegal or unethical ones)."
         ],
-        "layman": "Contract type doesn't change your ethics. And you only support your employer's **legitimate** goals, not shady ones.",
+        "layman": "You're loyal to your employer's *legitimate* goals, never to shady schemes." ,
         "steps": [
-          "Statement 1: True.",
-          "Statement 2: False (missing the word \"legitimate\")."
+          "Check S1 → True.",
+          "Check S2 → 'all' business aims is too broad (must be *legitimate* aims) → False."
         ],
         "traps": [
-          "Missing the distinction between \"all business aims\" and \"legitimate aims\"."
+          "Single-word swap trap: **legitimate** aims vs. **all** aims."
         ],
         "tips": [
-          "PAIB furthers *legitimate* aims only."
+          "PAIB duty = further the *legitimate* aims of the organization."
         ],
         "why": {
-          "B": "Statement 2 is false.",
-          "C": "Statement 2 is false.",
-          "D": "Statement 1 is true."
+          "B": "Statement 2 is false and Statement 1 is true.",
+          "C": "Statement 2 misses the critical qualifier 'legitimate'.",
+          "D": "Statement 1 is true under Section 200."
         }
       }
     },
     {
-      "id": "at-coe02-q17",
-      "topic": "Part 2 sections & fundamental principles",
+      "id": "coe02-q17",
+      "topic": "Part 2 Sections",
       "q": "The following items are discussed in Part 2 of the Code of Ethics. Which of these items is closely associated with professional competence and due care?",
       "choices": {
         "A": "Conflicts of interest",
@@ -541,28 +545,28 @@
       "answer": "C",
       "solution": {
         "rationale": [
-          "\"Acting with sufficient expertise\" (Section 230) is closely associated with professional competence and due care. By contrast, conflicts of interest relate to objectivity/confidentiality, preparation and presentation of information relates to integrity, and inducements relate to objectivity."
+          "Section 230 (**Acting with Sufficient Expertise**) is directly linked to **Professional Competence and Due Care**."
         ],
-        "layman": "Sufficient expertise = competence and due care.",
+        "layman": "Having the right skills for the job = competence and due care." ,
         "steps": [
-          "Map each Part 2 section: A = Objectivity/Confidentiality; B = Integrity; C = Competence & Due Care; D = Objectivity."
+          "Map Part 2 sections: Sec. 210 Conflicts → Objectivity/Confidentiality; Sec. 220 Info prep → Integrity/Objectivity; Sec. 230 Expertise → Competence & Due Care; Sec. 250 Inducements → Objectivity/Integrity."
         ],
         "traps": [
-          "Mixing up Integrity vs. Competence & Due Care."
+          "Memorize the Part 2 section-to-principle mapping!"
         ],
         "tips": [
-          "Section 230 (Sufficient Expertise) ↔ Professional Competence & Due Care."
+          "230 = Expertise = Competence & Due Care."
         ],
         "why": {
-          "A": "Closely associated with objectivity and confidentiality.",
-          "B": "Closely associated with integrity.",
-          "D": "Closely associated with objectivity."
+          "A": "Conflicts of interest (Sec. 210) primarily threaten Objectivity and Confidentiality.",
+          "B": "Preparation/presentation of information (Sec. 220) is closely tied to Integrity and Objectivity.",
+          "D": "Inducements (Sec. 250) primarily threaten Objectivity and Integrity."
         }
       }
     },
     {
-      "id": "at-coe02-q18",
-      "topic": "Preparation & presentation of information",
+      "id": "coe02-q18",
+      "topic": "Preparation & Presentation of Information (Sec. 220)",
       "q": "When preparing or presenting information, a professional accountant shall observe the following responsibilities (select the incorrect one):",
       "choices": {
         "A": "Prepare or present the information in accordance with a relevant reporting framework (e.g., PFRSs), where applicable.",
@@ -573,29 +577,33 @@
       "answer": "D",
       "solution": {
         "rationale": [
-          "The Code requires a professional accountant **not** to omit anything with the intention of rendering the information misleading or of influencing contractual or regulatory outcomes inappropriately."
+          "Under Section 220, a PAIB must **NOT** omit anything with the intention of rendering information misleading or inappropriately influencing contractual or regulatory outcomes."
         ],
-        "layman": "Option D literally leaves out the word \"not\"—of course you can't omit info to mislead people.",
+        "layman": "Choice D dropped the word **NOT** — literally instructing you to cheat!" ,
         "steps": [
-          "Spot the missing negation in Option D (\"Omit\" instead of \"Not omit\")."
+          "Spot the missing 'Not' in Choice D."
         ],
         "traps": [
-          "Reading too fast and mentally inserting \"not\"."
+          "Always verify negations carefully when reading long choices."
         ],
         "tips": [
-          "Never omit facts to mislead or manipulate outcomes."
+          "Sec. 220 rule: follow PFRS, never mislead, represent accurately & completely, do NOT omit to mislead."
         ],
         "why": {
-          "A": "Correct responsibility under Section 220.",
-          "B": "Correct responsibility under Section 220.",
-          "C": "Correct responsibility under Section 220."
+          "A": "Required responsibility under Section 220.",
+          "B": "Required responsibility under Section 220.",
+          "C": "Required responsibility under Section 220."
         }
       }
     },
     {
-      "id": "at-coe02-q19",
-      "topic": "Inducements definition & examples",
+      "id": "coe02-q19",
+      "topic": "Inducements (Section 250)",
       "q": "Which of the following statements is/are incorrect?\nI. An inducement is considered as improperly influencing an individual's behavior if it causes the individual to act in an unethical manner.\nII. An inducement can take many different forms like gifts, hospitality, entertainment, political or charitable donations, appeals to friendship and loyalty, employment or other commercial opportunities and preferential treatment, rights or privileges.",
+      "statement": {
+        "S1": "An inducement is considered as improperly influencing an individual's behavior if it causes the individual to act in an unethical manner.",
+        "S2": "An inducement can take many different forms like gifts, hospitality, entertainment, political or charitable donations, appeals to friendship and loyalty, employment or other commercial opportunities and preferential treatment, rights or privileges."
+      },
       "choices": {
         "A": "I only",
         "B": "II only",
@@ -605,63 +613,69 @@
       "answer": "D",
       "solution": {
         "rationale": [
-          "Both statements I and II are correct under Section 250 of the Code, so neither statement is incorrect."
+          "Both statements accurately reflect Section 250 (Inducements, Including Gifts and Hospitality). Since the question asks which statement(s) is/are **incorrect**, the answer is **Neither I nor II**.",
+          "Formatting note: added missing Roman numeral 'I.' before the first statement."
         ],
-        "layman": "Both statements are true, so the answer to \"which is incorrect?\" is **neither**.",
+        "layman": "Both rules are true — so when the question asks 'which is wrong?', the answer is 'neither!'" ,
         "steps": [
-          "Statement I: True.",
-          "Statement II: True.",
-          "Question asks for *incorrect* → Neither I nor II."
+          "Verify Statement I → True (improper influence causes unethical behavior).",
+          "Verify Statement II → True (full list of inducement forms from Section 250).",
+          "Question asks for *incorrect* → Neither I nor II (D)."
         ],
         "traps": [
-          "Forgetting the question asks which statement is **incorrect**."
+          "Double-negative trap: True + True, asking 'incorrect?' → D (Neither I nor II)."
         ],
         "tips": [
-          "Circle \"incorrect\" on Roman numeral questions."
+          "Always circle 'correct' vs. 'incorrect' in the question stem!"
         ],
         "why": {
-          "A": "Statement I is correct.",
-          "B": "Statement II is correct.",
-          "C": "Both statements are correct."
+          "A": "Statement I is correct under Section 250.",
+          "B": "Statement II is correct under Section 250.",
+          "C": "Both statements are correct, not incorrect."
         }
       }
     },
     {
-      "id": "at-coe02-q20",
-      "topic": "Part 2 threats – pressure",
+      "id": "coe02-q20",
+      "topic": "Part 2 Threats",
       "q": "The following are categories of circumstances discussed in Part 2 of the Code of Ethics. Which of the following will least likely create a self-interest threat?",
       "choices": {
         "A": "Acting with sufficient expertise",
         "B": "Inducements, Including Gifts and Hospitality",
         "C": "Responding to Non-compliance with Laws and Regulations (NOCLAR)",
-        "D": "Pressure to Breach the Fundamental Principles"
+        "D": "Pressure to Breach the Fundamental principles"
       },
       "answer": "D",
       "solution": {
         "rationale": [
-          "Part 2 specifically notes that pressure exerted on, or by, a professional accountant might create an **intimidation** (or other) threat to compliance with the fundamental principles, rather than primarily a self-interest threat."
+          "Section 270 (**Pressure to Breach the Fundamental Principles**) explicitly notes that pressure exerted on or by a CPA most commonly creates an **intimidation threat** (or other threat), making self-interest least likely compared to the other Part 2 sections."
         ],
-        "layman": "Pressure from someone else points straight to **intimidation**, not self-interest.",
+        "layman": "Someone leaning on you to break the rules is **intimidation** first and foremost." ,
         "steps": [
-          "Recall Part 2 wording for Pressure to Breach the Fundamental Principles → primarily creates intimidation threat."
+          "Check Section 270 wording: pressure creates intimidation threat.",
+          "Pick D as least likely self-interest."
         ],
         "traps": [
-          "Confusing NOCLAR or inducements with pressure."
+          "Note that in reality Section 230 (Acting with sufficient expertise) mainly creates self-interest if a CPA takes a job they can't do for pay/promotion — the REO key follows Section 270's explicit intimidation emphasis."
         ],
         "tips": [
-          "Pressure to breach = Intimidation threat."
+          "Sec. 270 = Pressure = Intimidation threat."
         ],
         "why": {
-          "A": "Can create a self-interest threat (e.g., accepting work beyond expertise for pay/promotion).",
-          "B": "Can create self-interest, familiarity, or intimidation threats.",
-          "C": "Can create self-interest or intimidation threats."
+          "A": "Self-interest can arise if a CPA accepts duties beyond expertise to keep pay or advance.",
+          "B": "Inducements (gifts/hospitality) classically create self-interest threats.",
+          "C": "NOCLAR can create self-interest (fear of losing job/retaliation) as well as intimidation threats."
         }
       }
     },
     {
-      "id": "at-coe02-q21",
-      "topic": "PAIB work environment & resignation",
+      "id": "coe02-q21",
+      "topic": "Work Environment & Resignation",
       "q": "Which of the following statements is/are correct?\nStatement 1: PAIB's evaluation of the level of threat is greatly influenced by the work environment within the employing organization and its operating environment.\nStatement 2: In extreme situations, if the circumstances that created the threats cannot be eliminated and safeguards are not available or capable of being applied to reduce the threat to an acceptable level, it might be appropriate for a PA to resign from the employing organization.",
+      "statement": {
+        "S1": "PAIB's evaluation of the level of threat is greatly influenced by the work environment within the employing organization and its operating environment.",
+        "S2": "In extreme situations, if the circumstances that created the threats cannot be eliminated and safeguards are not available or capable of being applied to reduce the threat to an acceptable level, it might be appropriate for a PA to resign from the employing organization."
+      },
       "choices": {
         "A": "I only",
         "B": "II only",
@@ -671,29 +685,29 @@
       "answer": "C",
       "solution": {
         "rationale": [
-          "Both statements are true under Part 2 of the Code: workplace culture/operating environment shapes threat evaluation, and resignation may be necessary as a last resort when severe threats cannot be eliminated or safeguarded."
+          "Both statements accurately reflect Section 200 of the Code of Ethics: workplace culture/leadership heavily impacts threat evaluation, and **resignation** is the ultimate last resort when an unacceptable threat cannot be eliminated or safeguarded."
         ],
-        "layman": "Company culture affects how big a threat is, and if things get impossible to fix, resigning is the last-resort move.",
+        "layman": "A toxic workplace makes ethical problems way worse — and if nothing can fix it, walking away (resigning) is the right call." ,
         "steps": [
-          "Statement 1: True.",
-          "Statement 2: True."
+          "Verify S1 → True (tone at the top & environment matter).",
+          "Verify S2 → True (resignation as last resort)."
         ],
         "traps": [
-          "Thinking resignation is never an option under the Code."
+          "Resignation is an *extreme/last resort* — never the very first step before trying escalation or safeguards."
         ],
         "tips": [
-          "Resignation = extreme/last-resort response when no safeguards work."
+          "Escalation ladder: Talk to superior → higher management/audit committee → legal/professional advice → resign."
         ],
         "why": {
-          "A": "Statement 2 is also true.",
-          "B": "Statement 1 is also true.",
+          "A": "Statement 2 is also true under Part 2.",
+          "B": "Statement 1 is also true under Part 2.",
           "D": "Both statements are true."
         }
       }
     },
     {
-      "id": "at-coe02-q22",
-      "topic": "Conflicts of interest (Section 210)",
+      "id": "coe02-q22",
+      "topic": "Conflicts of Interest (Sec. 210)",
       "q": "RIAN, a professional accountant serving as the financial controller of ABC Corporation, is requested by the company's president to approve a transaction involving a supplier owned by RIAN's brother. The supplier's quotation is significantly higher than those of other qualified suppliers. RIAN is also expected to participate in the evaluation and approval of the transaction. Which of the following is the most appropriate action for RIAN?",
       "choices": {
         "A": "Abstain from voting only if the supplier is subsequently determined to have committed fraud.",
@@ -704,29 +718,29 @@
       "answer": "D",
       "solution": {
         "rationale": [
-          "Under Section 210 (Conflicts of Interest), RIAN's family relationship with the supplier creates a conflict of interest threatening objectivity. She must identify, evaluate, disclose the conflict to relevant parties, and apply safeguards to eliminate or reduce the threat to an acceptable level."
+          "Under **Section 210 (Conflicts of Interest)**, a CPA must identify and evaluate conflicts, **disclose** the nature of the conflict (family relationship with the supplier) to relevant parties, and apply safeguards (such as recusing from evaluation/approval)."
         ],
-        "layman": "When your brother owns the supplier, you disclose the relationship right away and step back / address the conflict.",
+        "layman": "If your brother owns a bidding company, tell everyone immediately and step out of the room while they decide!" ,
         "steps": [
-          "Identify conflict of interest (brother's overpriced supplier).",
-          "Apply Section 210: disclose the relationship and address the threat."
+          "Identify conflict of interest: brother's overpriced bid vs. ABC Corp.'s interest.",
+          "Apply Sec. 210: disclose + address/recuse."
         ],
         "traps": [
-          "Relying on the president's final sign-off (C) or minimum technical specs (B)."
+          "Passing the final signature to the president (C) does NOT fix your participation in evaluating your brother's bid."
         ],
         "tips": [
-          "Conflict of interest = Disclose + apply safeguards."
+          "Conflicts of interest rule: Disclose + Safeguard (recuse)."
         ],
         "why": {
-          "A": "Action cannot wait until fraud is discovered.",
-          "B": "Meeting technical requirements does not remove the conflict.",
-          "C": "President's approval does not automatically eliminate the threat to objectivity."
+          "A": "Disclosure and recusal are required immediately, not only after fraud occurs.",
+          "B": "Meeting minimum specs doesn't erase the conflict or the overpriced quotation.",
+          "C": "Final approval by a superior does not eliminate the conflict of interest threat."
         }
       }
     },
     {
-      "id": "at-coe02-q23",
-      "topic": "Acting with sufficient expertise (Section 230)",
+      "id": "coe02-q23",
+      "topic": "Acting with Sufficient Expertise (Sec. 230)",
       "q": "Peter, a newly appointed accounting manager, is assigned to oversee the implementation of a complex financial instrument accounting system. However, he has limited knowledge and experience in accounting for financial instruments. His superior insists that he personally complete the assignment within a short period without additional assistance. Which of the following is the most appropriate action?",
       "choices": {
         "A": "Accept the assignment because professional accountants are expected to acquire expertise through actual work experience.",
@@ -737,29 +751,30 @@
       "answer": "B",
       "solution": {
         "rationale": [
-          "Under Section 230 (Acting with Sufficient Expertise), a CPA should only undertake significant activities for which they have, or can obtain, sufficient training or experience. Peter should obtain appropriate assistance, training, or supervision—and decline only if the threat cannot be addressed."
+          "Under **Section 230 (Acting with Sufficient Expertise)**, a PAIB must not mislead an employer about their expertise and must obtain appropriate assistance, training, or supervision to perform competently — or decline if the threat cannot be addressed.",
+          "Note on **IESBA Technology-Related Revisions** (adopted in 2025–2026 Handbooks): relying *exclusively* on automated software outputs without understanding their limitations (C) creates **automation bias** and violates competence and due care."
         ],
-        "layman": "You don't have to immediately quit or refuse—get training, help, or supervision so you can do it competently.",
+        "layman": "Never fake it till you make it on complex financial instruments — and never blindly trust software without understanding how it works!" ,
         "steps": [
-          "Recognize lack of expertise on a complex assignment.",
-          "Apply Section 230: seek appropriate assistance, training, or supervision."
+          "Evaluate each choice against Section 230 competence & due care.",
+          "Select obtaining assistance, training, or supervision."
         ],
         "traps": [
-          "Blindly relying on software (C) or passing it off secretly (D)."
+          "Lack of expertise does NOT automatically force resignation — you first seek training, assistance, or supervision."
         ],
         "tips": [
-          "Lack of expertise ≠ auto-decline; get training/assistance first."
+          "Watch out for 'rely exclusively on automated software' — classic modern automation-bias trap!"
         ],
         "why": {
-          "A": "Violates competence and due care if done without proper support.",
-          "C": "Blind reliance on automation does not replace professional competence.",
-          "D": "Fails to communicate limitations transparently."
+          "A": "Learning on the job without adequate competence or supervision puts the employer at risk and violates Sec. 230.",
+          "C": "Relying blindly on automated software violates due care and reflects automation bias.",
+          "D": "Secretly dumping the job on a subordinate without informing the superior is misleading and unethical."
         }
       }
     },
     {
-      "id": "at-coe02-q24",
-      "topic": "Evaluating inducements (Section 250)",
+      "id": "coe02-q24",
+      "topic": "Inducements — Evaluation (Sec. 250)",
       "q": "Robert, a purchasing manager and professional accountant in business, is offered an expensive vacation package by a prospective supplier while his company is evaluating competing suppliers. The supplier explains that the vacation is merely a gesture of appreciation and is not intended to influence Robert's decision. Which of the following is the most appropriate response?",
       "choices": {
         "A": "Accept the vacation provided that the transaction is subsequently approved by the procurement committee.",
@@ -770,29 +785,29 @@
       "answer": "D",
       "solution": {
         "rationale": [
-          "Under Section 250 (Inducements, Including Gifts and Hospitality), an accountant must not accept an inducement if a reasonable and informed third party would likely conclude it is made with the intent to improperly influence behavior. The giver's verbal disclaimer does not automatically make an expensive vacation acceptable."
+          "Under **Section 250**, a CPA evaluates the **nature, value, and intent** of any inducement using the reasonable and informed third-party test — regardless of what the giver *claims* their intention is — and declines it if threats cannot be reduced to an acceptable level."
         ],
-        "layman": "An expensive vacation during supplier bidding is a huge red flag—even if they pinky-swear it's \"just a thank you.\" Evaluate it and decline if the threat can't be addressed.",
+        "layman": "A supplier saying 'this free trip to Boracay is just a friendly thank-you!' doesn't magically make it okay during a bidding war!" ,
         "steps": [
-          "Evaluate nature, value, and intent using the reasonable third-party perspective.",
-          "Decline the inducement if the threat cannot be addressed."
+          "Reject excuses ('not intended to influence', 'give to everyone', 'committee approves later').",
+          "Apply the Section 250 conceptual framework evaluation."
         ],
         "traps": [
-          "Believing the supplier's disclaimer (B) or committee approval (A/C) makes it okay."
+          "Offering a bribe to the *whole* committee (C) makes the ethical problem worse, not better!"
         ],
         "tips": [
-          "Giver's disclaimer ≠ automatic ethical clearance."
+          "Test by reasonable and informed third party — not the giver's words."
         ],
         "why": {
-          "A": "Subsequent approval does not make an improper inducement acceptable.",
-          "B": "Verbal disclaimers do not satisfy the third-party test.",
-          "C": "Offering it to everyone only spreads the conflict."
+          "A": "Subsequent committee approval doesn't make accepting an improper inducement acceptable.",
+          "B": "The giver's verbal disclaimer does not determine whether a third party sees improper intent.",
+          "C": "Spreading an improper benefit to the whole committee compromises everyone's objectivity."
         }
       }
     },
     {
-      "id": "at-coe02-q25",
-      "topic": "Pressure to breach fundamental principles (Section 270)",
+      "id": "coe02-q25",
+      "topic": "Pressure to Breach (Sec. 270)",
       "q": "Daniel, a professional accountant in business, is instructed by his superior to prepare a financial report within an unrealistic deadline. His superior also directs him to omit certain necessary audit adjustments because there is insufficient time to review them. Daniel believes that complying with these instructions could result in materially misleading financial information. Which of the following is the most appropriate course of action?",
       "choices": {
         "A": "Comply with the instructions because meeting management deadlines is part of his professional responsibility.",
@@ -803,23 +818,24 @@
       "answer": "B",
       "solution": {
         "rationale": [
-          "Under Section 270 (Pressure to Breach the Fundamental Principles), the accountant should first discuss concerns with the person exerting the pressure and seek to resolve the matter while upholding the fundamental principles. Escalation, consultation, or declining/resigning follow only if the pressure cannot be resolved."
+          "Under **Section 270 (Pressure to Breach the Fundamental Principles)**, the CPA must first discuss concerns with the person exerting the pressure and seek to resolve it while remaining compliant. If unresolved, escalate internally, consult legal/professional bodies, and resign only as a last resort."
         ],
-        "layman": "Don't cave in, and don't rage-quit immediately either—talk to your boss first to try to resolve it ethically.",
+        "layman": "Don't cave in and cook the report, and don't rage-quit on Day 1 — speak up calmly first, escalate if needed, and only walk out if nothing changes!" ,
         "steps": [
-          "Step 1: Discuss concerns with the superior exerting the pressure.",
-          "Step 2: Escalate, consult, or decline only if unresolved."
+          "Eliminate compliance with improper order (A, C).",
+          "Eliminate premature resignation without trying resolution channels (D).",
+          "Select constructive first step (B)."
         ],
         "traps": [
-          "Resigning immediately (D) without first attempting to resolve the issue through appropriate channels."
+          "Resigning *immediately* skips required internal resolution/escalation steps."
         ],
         "tips": [
-          "Section 270: Discuss first → Escalate if unresolved → Decline/resign as last resort."
+          "Sec. 270 sequence: Discuss → Escalate → Consult → Decline/Resign (last resort)."
         ],
         "why": {
-          "A": "Pressure from a superior does not excuse violating the Code.",
-          "C": "Knowingly preparing materially misleading financial information is prohibited.",
-          "D": "Resignation is a last resort, not the immediate first step."
+          "A": "Tight deadlines never justify issuing materially misleading financial reports.",
+          "C": "Issuing a misleading report first and telling the auditor later still breaches Integrity.",
+          "D": "Immediate resignation skips appropriate internal discussion and escalation channels."
         }
       }
     }

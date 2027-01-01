@@ -1,11 +1,11 @@
 {
-  "title": "AT – Fundamentals of Assurance Services 01",
-  "source": "Philippine Framework for Assurance Engagements (PFAE)",
+  "title": "AT FUNDAMENTALS OF ASSURANCE SERVICES 01 – Framework & Elements",
+  "source": "REO CPA Review",
   "questions": [
     {
-      "id": "at-fas01-q01",
-      "topic": "Definition of an assurance engagement",
-      "q": "Which term identifies an engagement in which a practitioner aims to obtain sufficient appropriate evidence to express a conclusion designed to enhance the degree of confidence of intended users other than the responsible party about the outcome of evaluating or measuring subject matter against criteria?",
+      "id": "assurance01-q01",
+      "topic": "Definition of Assurance Engagement",
+      "q": "Which term describes an engagement where a practitioner gathers sufficient appropriate evidence to express a conclusion aimed at boosting the confidence of intended users (other than the responsible party) about evaluating or measuring subject matter against criteria?",
       "choices": {
         "A": "Consulting engagement",
         "B": "Compilation engagement",
@@ -15,29 +15,32 @@
       "answer": "D",
       "solution": {
         "rationale": [
-          "An assurance engagement is specifically defined as an engagement in which a practitioner aims to obtain sufficient appropriate evidence to express a conclusion designed to enhance the degree of confidence of intended users (other than the responsible party) about the outcome of evaluating or measuring subject matter against suitable criteria."
+          "Under the Philippine Framework for Assurance Engagements (PFAE), an assurance engagement exists when a practitioner obtains sufficient appropriate evidence and issues a conclusion designed to enhance intended users' confidence about a subject matter measured or evaluated against suitable criteria.",
+          "Consulting, compilation, and agreed-upon procedures are non-assurance engagements because they do not express an assurance conclusion."
         ],
-        "layman": "Checking something against a benchmark and giving a conclusion so users trust it = **assurance engagement**.",
+        "layman": "If a CPA gathers evidence and puts their reputation behind a written conclusion so outsiders trust the information more, that's an assurance engagement.",
         "steps": [
-          "Match the exact PFAE definition to Assurance engagement (D)."
+          "Spot the key phrase: 'sufficient appropriate evidence to express a conclusion to enhance confidence.'",
+          "Distinguish from non-assurance services (no conclusion expressed).",
+          "Select D (Assurance engagement)."
         ],
         "traps": [
-          "Confusing non-assurance services (compilation, AUP, consulting) with assurance engagements."
+          "Confusing agreed-upon procedures (factual findings only) or compilations with assurance."
         ],
         "tips": [
-          "Enhances user confidence + expresses a conclusion = Assurance engagement."
+          "Evidence + Conclusion + Confidence = Assurance engagement."
         ],
         "why": {
-          "A": "Non-assurance engagement providing advice/recommendations.",
-          "B": "Non-assurance engagement assembling financial information without expressing assurance.",
-          "C": "Non-assurance engagement reporting only factual findings."
+          "A": "Consulting provides advice to management, not an assurance conclusion for external confidence.",
+          "B": "Compilations assemble financial information without verifying it or expressing a conclusion.",
+          "C": "Agreed-upon procedures report factual findings only, leaving users to draw their own conclusions."
         }
       }
     },
     {
-      "id": "at-fas01-q02",
-      "topic": "Philippine Framework for Assurance Engagements (PFAE)",
-      "q": "This document defines the elements and objectives of an assurance engagement, but does not, by itself, establish standards or provide procedural requirements for the performance of assurance engagements.",
+      "id": "assurance01-q02",
+      "topic": "Philippine Framework for Assurance Engagements",
+      "q": "Which document defines the elements and objectives of an assurance engagement, without setting standards or detailed procedural requirements itself?",
       "choices": {
         "A": "Philippine Standards on Related Services (PSRS)",
         "B": "Philippine Standards on Review Engagements (PSRE)",
@@ -47,94 +50,102 @@
       "answer": "D",
       "solution": {
         "rationale": [
-          "The PFAE defines the elements and objectives of an assurance engagement and provides the conceptual frame of reference. It does not, by itself, establish standards or procedural requirements—those are contained in PSA, PSRE, PSAE, and PSRS."
+          "The PFAE acts as the conceptual umbrella describing the core elements, objectives, and types of assurance engagements, while actual performance standards sit in PSAs, PSREs, PSAEs, and the new PSSA 5000.",
+          "As of January 2027, the framework operates alongside PSAE 3000 (Revised) (adopted via BOA Resolution No. 84, s. 2024) and PSSA 5000 (Sustainability Assurance, adopted via BOA Resolution No. 44, s. 2025, effective for periods beginning on or after December 15, 2026)."
         ],
-        "layman": "The Framework gives you the big-picture rules and concepts; the individual standards (PSA, PSRE, PSAE, PSRS) tell you the actual step-by-step procedures.",
+        "layman": "Think of PFAE as the constitution explaining big-picture concepts, while PSAs/PSREs/PSAEs/PSSA are the rulebooks telling practitioners exactly how to run each engagement.",
         "steps": [
-          "Distinguish the conceptual framework (PFAE) from engagement performance standards (PSA/PSRE/PSAE/PSRS)."
+          "Identify what defines elements/objectives without prescribing procedures.",
+          "Separate the conceptual framework from engagement-level standards.",
+          "Choose D (PFAE)."
         ],
         "traps": [
-          "Picking PSAE (C) when the prompt says it does *not* establish procedural requirements."
+          "Assuming PSAE or PSRE is the overarching framework."
         ],
         "tips": [
-          "PFAE = defines elements & objectives; NO procedural standards by itself."
+          "Framework = concepts & elements; Standards (PSA/PSRE/PSAE/PSRS/PSSA) = rules & procedures."
         ],
         "why": {
-          "A": "Establishes standards for related services (non-assurance).",
-          "B": "Establishes standards for review engagements.",
-          "C": "Establishes standards for other assurance engagements."
+          "A": "PSRS govern non-assurance related services such as compilations and agreed-upon procedures.",
+          "B": "PSRE contain procedures and standards for review engagements.",
+          "C": "PSAE set standards for assurance engagements other than audits or reviews of historical financial statements."
         }
       }
     },
     {
-      "id": "at-fas01-q03",
-      "topic": "Primary purpose of an assurance engagement",
+      "id": "assurance01-q03",
+      "topic": "Purpose of Assurance Engagement",
       "q": "What is the primary purpose of an assurance engagement?",
       "choices": {
-        "A": "To express a conclusion designed to enhance the confidence of intended users (other than the responsible party) about the evaluation or measurement of subject matter against criteria",
-        "B": "To guarantee that an organization will never experience fraud or error",
-        "C": "To prepare financial statements on behalf of management",
-        "D": "To make management decisions for the company"
+        "A": "To express a conclusion enhancing intended users' confidence (other than the responsible party) about evaluating subject matter against criteria.",
+        "B": "To guarantee an organization will never face fraud or error.",
+        "C": "To prepare financial statements on behalf of management.",
+        "D": "To make management decisions for the company."
       },
       "answer": "A",
       "solution": {
         "rationale": [
-          "The primary purpose of an assurance engagement is to express a conclusion designed to enhance the degree of confidence of intended users (other than the responsible party) about the outcome of evaluating or measuring a subject matter against criteria."
+          "Assurance engagements exist to increase the credibility of information for intended users by issuing an independent conclusion based on suitable criteria.",
+          "They never promise absolute certainty (zero fraud/error) and never replace management's role."
         ],
-        "layman": "Assurance boosts users' confidence—it does NOT guarantee perfection, prepare FS for management, or run the company.",
+        "layman": "An assurance engagement gives readers a trusted independent check on the numbers or claims—not a 100% guarantee that nothing can ever go wrong.",
         "steps": [
-          "Eliminate impossible/prohibited roles (B: guarantee zero fraud, C: prepare FS, D: make management decisions)."
+          "Match the stem to the core objective under PFAE.",
+          "Rule out absolute guarantees and management tasks.",
+          "Select A."
         ],
         "traps": [
-          "Assuming auditors guarantee zero fraud or error."
+          "Picking 'guarantee'—assurance provides reasonable or limited assurance, never absolute."
         ],
         "tips": [
-          "Assurance = enhance confidence (never a guarantee)."
+          "Reject any choice saying an auditor guarantees zero error or makes management decisions."
         ],
         "why": {
-          "B": "Assurance cannot guarantee zero fraud or error due to inherent limitations.",
-          "C": "Preparing FS is management's responsibility.",
-          "D": "Practitioners must not assume management responsibilities."
+          "B": "Absolute guarantees are impossible due to inherent limitations of assurance engagements.",
+          "C": "Preparing financial statements is management's responsibility (or a non-assurance compilation).",
+          "D": "Practitioners must never assume management decision-making responsibilities."
         }
       }
     },
     {
-      "id": "at-fas01-q04",
-      "topic": "Non-assurance vs. assurance classification",
-      "q": "A company hires a practitioner to compile monthly cash flow projections from data supplied by management and to assemble a schedule of trade receivables without evaluating their accuracy or expressing a conclusion on whether the schedules conform to any reporting standard. Under the definition of an assurance engagement, how should this work be classified?",
+      "id": "assurance01-q04",
+      "topic": "Assurance vs. Non-Assurance",
+      "q": "A company hires a CPA to compile monthly cash flow projections and assemble a receivables schedule from management data without checking accuracy or giving a conclusion on standard compliance. How is this work classified?",
       "choices": {
-        "A": "A limited assurance engagement, because the procedures performed are less extensive than an audit.",
-        "B": "A reasonable assurance engagement, because numerical schedules are compiled from accounting records.",
-        "C": "An assurance engagement, provided the compiled schedule is delivered in writing to the board of directors.",
-        "D": "Not an assurance engagement, because the practitioner is not expressing a conclusion designed to enhance the degree of confidence of intended users other than the responsible party."
+        "A": "Limited assurance, since procedures are less extensive than an audit.",
+        "B": "Reasonable assurance, since schedules come from accounting records.",
+        "C": "An assurance engagement, provided the schedule goes to the board in writing.",
+        "D": "Not an assurance engagement, because no conclusion is expressed to boost intended users' confidence."
       },
       "answer": "D",
       "solution": {
         "rationale": [
-          "Simply compiling data or assembling schedules without evaluating them against suitable criteria or expressing an assurance conclusion does not meet the definition of an assurance engagement."
+          "Simply compiling or formatting management-supplied figures without evaluating them against criteria or issuing a conclusion does not meet the definition of an assurance engagement.",
+          "Delivering a written schedule alone does not turn a compilation into assurance."
         ],
-        "layman": "No conclusion = **not** an assurance engagement.",
+        "layman": "Typing up and organizing someone else's data without fact-checking it or vouching for it is a compilation—not an assurance check.",
         "steps": [
-          "Check for the defining requirement: expressing an assurance conclusion.",
-          "Since none is expressed, classify as Not an assurance engagement (D)."
+          "Check if the CPA expresses a conclusion: NO.",
+          "Check if evidence is gathered to evaluate against criteria: NO.",
+          "Classify as non-assurance (Option D)."
         ],
         "traps": [
-          "Thinking fewer procedures automatically equals limited assurance (A)."
+          "Thinking any written report sent to a board automatically qualifies as assurance."
         ],
         "tips": [
-          "Compilation / assembling data without a conclusion = non-assurance."
+          "No conclusion = no assurance."
         ],
         "why": {
-          "A": "Limited assurance still requires expressing a conclusion (negative form).",
-          "B": "No evaluation against criteria or conclusion is performed.",
-          "C": "Delivering a written report alone does not create an assurance engagement."
+          "A": "Limited assurance still requires procedures and a negative-form conclusion.",
+          "B": "Reasonable assurance requires extensive evidence and a positive conclusion.",
+          "C": "A written deliverable by itself does not create assurance without a conclusion."
         }
       }
     },
     {
-      "id": "at-fas01-q05",
-      "topic": "Meaning of assurance",
-      "q": "The auditor's satisfaction as to the reliability of an assertion being made by one party for use by another is called:",
+      "id": "assurance01-q05",
+      "topic": "Meaning of Assurance",
+      "q": "The auditor's satisfaction as to the reliability of an assertion made by one party for use by another is called:",
       "choices": {
         "A": "Assurance",
         "B": "Reliance factor",
@@ -144,61 +155,65 @@
       "answer": "A",
       "solution": {
         "rationale": [
-          "Assurance refers to the practitioner's satisfaction as to the reliability of an assertion being made by one party (the responsible party) for use by another party (the intended users)."
+          "In auditing terminology, assurance denotes the auditor's degree of satisfaction regarding the reliability of an assertion prepared by one party (management) for reliance by another (intended users)."
         ],
-        "layman": "How confident the auditor is that the assertion is reliable = **assurance**.",
+        "layman": "Assurance is how confident the auditor is that someone's claim is trustworthy before passing that comfort on to readers.",
         "steps": [
-          "Match \"satisfaction as to the reliability of an assertion\" directly to Assurance (A)."
+          "Read the classic definition: 'satisfaction as to the reliability of an assertion.'",
+          "Match directly to Assurance (Option A)."
         ],
         "traps": [
-          "Confusing with statistical terms (precision, reliance factor) or materiality."
+          "Confusing assurance with sampling concepts like precision or reliance factor."
         ],
         "tips": [
-          "Auditor's satisfaction with reliability = Assurance."
+          "Satisfaction + reliability of assertion = Assurance."
         ],
         "why": {
-          "B": "Not the definition of assurance.",
-          "C": "A sampling/estimation term.",
-          "D": "Refers to magnitude of misstatements affecting user decisions."
+          "B": "A statistical sampling multiplier tied to confidence level, not overall satisfaction on an assertion.",
+          "C": "Refers to the range or exactness around a sample estimate.",
+          "D": "Refers to the significance threshold for misstatements affecting user decisions."
         }
       }
     },
     {
-      "id": "at-fas01-q06",
-      "topic": "Acceptance requirements for assurance engagements",
+      "id": "assurance01-q06",
+      "topic": "Acceptance Preconditions",
       "q": "A practitioner should accept an assurance engagement only if:",
       "choices": {
-        "A": "The subject matter is in the form of financial information.",
-        "B": "The criteria to be used are not available to the intended users.",
-        "C": "The practitioner's conclusion is to be contained in a written report.",
+        "A": "The subject matter consists solely of financial information.",
+        "B": "The criteria used are hidden from the intended users.",
+        "C": "The practitioner's conclusion will be issued in a written report.",
         "D": "The subject matter is the responsibility of either the intended users or the practitioner."
       },
       "answer": "C",
       "solution": {
         "rationale": [
-          "One of the five core elements and acceptance prerequisites of an assurance engagement is that the practitioner's conclusion is contained in a **written report**."
+          "One of the five mandatory elements of an assurance engagement is a written assurance report conveying the practitioner's conclusion.",
+          "Subject matter can be non-financial, criteria must be available to intended users, and the responsible party (not the practitioner) owns the subject matter."
         ],
-        "layman": "An assurance engagement requires a **written report**. Subject matter can be non-financial, criteria must be available to users, and the responsible party (not the practitioner) owns the subject matter.",
+        "layman": "An assurance job has to end with a written report—you can't just give a verbal thumbs-up and call it an official assurance engagement.",
         "steps": [
-          "Eliminate false statements: A (can be non-financial), B (criteria must be available), D (responsibility belongs to responsible party, not practitioner)."
+          "Test each option against the 5 elements of an assurance engagement.",
+          "Eliminate A (can be non-financial), B (criteria must be available), D (responsible party owns it).",
+          "Choose C."
         ],
         "traps": [
-          "Thinking assurance only covers financial information."
+          "Assuming assurance only applies to financial statements."
         ],
         "tips": [
-          "Conclusion in a written report = mandatory element."
+          "Memorize the 5 elements: Three parties, Subject matter, Suitable criteria, Evidence, Written report."
         ],
         "why": {
-          "A": "Subject matter can be financial or non-financial.",
-          "B": "Criteria must be available/communicated to intended users.",
-          "D": "Subject matter is the responsibility of the responsible party, not the practitioner."
+          "A": "Subject matter can be financial or non-financial (e.g., controls, sustainability metrics, compliance).",
+          "B": "Suitable criteria must be available to intended users so they can understand the basis of the conclusion.",
+          "D": "The practitioner cannot be responsible for the subject matter they are assuring."
         }
       }
     },
     {
-      "id": "at-fas01-q07",
-      "topic": "Reasonable vs. limited assurance",
-      "q": "An engagement conducted to provide: (a) a high level of assurance that the subject matter conforms in all material respects with identified suitable criteria; or (b) a moderate level of assurance that the subject matter is plausible in the circumstances.",
+      "id": "assurance01-q07",
+      "topic": "Levels of Assurance",
+      "q": "An engagement conducted to provide either (a) a high level of assurance that the subject matter conforms in all material respects with suitable criteria, or (b) a moderate level of assurance that the subject matter is plausible in the circumstances, is called an:",
       "choices": {
         "A": "Audit engagement",
         "B": "Reasonable assurance",
@@ -208,31 +223,31 @@
       "answer": "D",
       "solution": {
         "rationale": [
-          "The statement encompasses both types of assurance engagements by level of assurance: (a) high/reasonable assurance (e.g., audit) and (b) moderate/limited assurance (e.g., review). Together, this describes an **assurance engagement**."
+          "Combining both (a) high/reasonable assurance and (b) moderate/limited assurance describes the broader category of assurance engagements.",
+          "Note on terminology: current PFAE and PSAE 3000 (Revised) refer to these two levels as 'reasonable assurance' (high, not absolute) and 'limited assurance' (moderate/meaningful lower level)."
         ],
-        "layman": "Because the question includes *both* high (audit) and moderate (review) levels, the umbrella term is **assurance engagement**.",
+        "layman": "Audits are the high tier and reviews are the moderate tier—together, both tiers fall under the big umbrella called 'assurance engagements.'",
         "steps": [
-          "Part (a) = reasonable assurance (audit).",
-          "Part (b) = limited assurance (review).",
-          "Combined umbrella term = Assurance engagement (D)."
+          "Recognize (a) describes reasonable assurance and (b) describes limited/review assurance.",
+          "Choose the umbrella term covering both: D (Assurance engagement)."
         ],
         "traps": [
-          "Picking only Audit (A) or only Review (C) when both are described."
+          "Picking only B (Audit/Reasonable) or only C (Review/Limited), ignoring the other half of the definition."
         ],
         "tips": [
-          "Assurance engagement = Reasonable (high) OR Limited (moderate)."
+          "High = Reasonable (positive form); Moderate = Limited (negative form)."
         ],
         "why": {
-          "A": "Covers only (a), not (b).",
-          "B": "Covers only (a), not (b).",
-          "C": "Covers only (b), not (a)."
+          "A": "Covers only reasonable assurance over historical financial statements.",
+          "B": "Covers only part (a), omitting part (b).",
+          "C": "Covers only part (b), omitting part (a)."
         }
       }
     },
     {
-      "id": "at-fas01-q08",
-      "topic": "Non-historical financial information",
-      "q": "What is the type of assurance engagement that has as its subject matter non-historical financial information?",
+      "id": "assurance01-q08",
+      "topic": "Prospective Financial Information",
+      "q": "Which assurance engagement has non-historical financial information as its subject matter?",
       "choices": {
         "A": "Audit of financial statements",
         "B": "Review of financial statements",
@@ -242,29 +257,32 @@
       "answer": "D",
       "solution": {
         "rationale": [
-          "Prospective financial information (PFI)—such as forecasts and projections—relates to future events and is therefore **non-historical** financial information."
+          "Prospective financial information (forecasts and projections) focuses on future periods—making it non-historical financial information (covered under PSAE 3400 in the Philippines).",
+          "Audits and reviews of financial statements deal with historical financial data, while agreed-upon procedures are non-assurance."
         ],
-        "layman": "Prospective = future-looking (non-historical).",
+        "layman": "Historical statements look in the rearview mirror at what already happened; prospective information looks through the windshield at future forecasts.",
         "steps": [
-          "Separate historical FS (A, B) and non-assurance (C) from future-oriented assurance: Prospective financial information (D)."
+          "Match 'non-historical' to future-oriented data.",
+          "Rule out historical audits/reviews (A, B) and non-assurance AUP (C).",
+          "Select D."
         ],
         "traps": [
-          "Forgetting AUP (C) is not an assurance engagement."
+          "Picking agreed-upon procedures just because it sounds different from an audit."
         ],
         "tips": [
-          "Prospective = non-historical financial info."
+          "Historical = past (PSA/PSRE); Prospective = future (PSAE 3400)."
         ],
         "why": {
-          "A": "Covers historical financial statements.",
-          "B": "Covers historical financial statements.",
-          "C": "Non-assurance engagement."
+          "A": "Examines historical financial statements.",
+          "B": "Reviews historical financial statements.",
+          "C": "A non-assurance engagement, not an assurance engagement."
         }
       }
     },
     {
-      "id": "at-fas01-q09",
-      "topic": "Independence requirement across engagements",
-      "q": "Which of the following services, if any, may a practitioner who is not independent provide?",
+      "id": "assurance01-q09",
+      "topic": "Independence Requirement",
+      "q": "Which of the following services may a practitioner who is NOT independent provide?",
       "choices": {
         "A": "Compilations but not reviews",
         "B": "Reviews but not financial statement audits",
@@ -274,63 +292,66 @@
       "answer": "A",
       "solution": {
         "rationale": [
-          "Independence is required for assurance engagements (audits, reviews, and other assurance services). Compilation is a non-assurance engagement and may be performed by a practitioner who is not independent."
+          "Independence is mandatory for all assurance engagements (including audits and reviews).",
+          "Compilations (and agreed-upon procedures) are non-assurance services, so independence is not required—though any lack of independence must be disclosed in a compilation report."
         ],
-        "layman": "Audits and reviews need independence; compilations (non-assurance) do not.",
+        "layman": "You must be neutral to audit or review a client's books, but you don't need to be independent just to organize their data into a compilation.",
         "steps": [
-          "Assurance (audit, review) → independence required.",
-          "Non-assurance (compilation, AUP) → independence NOT required."
+          "Separate assurance (independence required) from non-assurance (independence not required).",
+          "Match A: compilation = OK without independence; review = NOT OK."
         ],
         "traps": [
-          "Thinking reviews don't require independence because they only give limited assurance."
+          "Thinking reviews have lower assurance so they don't require independence."
         ],
         "tips": [
-          "Compilation = non-assurance = no independence required (must disclose lack of independence if applicable)."
+          "Audits & Reviews = MUST be independent; Compilations & AUP = independence NOT required."
         ],
         "why": {
-          "B": "Reviews require independence.",
-          "C": "Reviews require independence.",
-          "D": "Neither AUP nor compilations require independence."
+          "B": "Reviews are assurance engagements and require independence.",
+          "C": "Reverses the actual rule.",
+          "D": "Both AUP and compilations are non-assurance services that do not require independence."
         }
       }
     },
     {
-      "id": "at-fas01-q10",
-      "topic": "Agreed-upon procedures vs. assurance",
-      "q": "A practitioner performs specific verification procedures on a company's accounts receivable aging schedule as specified by a lender, and issues a report listing only the factual findings without expressing any opinion or conclusion. How does this engagement differ from an assurance engagement?",
+      "id": "assurance01-q10",
+      "topic": "Agreed-Upon Procedures",
+      "q": "A CPA performs lender-specified checks on an accounts receivable aging schedule and issues a report listing only factual findings without any opinion or conclusion. How does this differ from an assurance engagement?",
       "choices": {
-        "A": "It is a consulting engagement because the lender specified the procedures.",
-        "B": "It is an assurance engagement because the report is addressed to an external lender.",
-        "C": "It is a limited assurance engagement because the procedures were restricted to a single account.",
-        "D": "It is a non-assurance engagement because the practitioner reports factual findings rather than expressing an assurance conclusion, leaving users to draw their own conclusions."
+        "A": "It is consulting because the lender picked the procedures.",
+        "B": "It is assurance because the report goes to an external lender.",
+        "C": "It is limited assurance because it covers only one account.",
+        "D": "It is non-assurance because it reports factual findings only, leaving users to draw their own conclusions."
       },
       "answer": "D",
       "solution": {
         "rationale": [
-          "In an agreed-upon procedures (AUP) engagement, the practitioner performs procedures agreed upon by the parties and reports only **factual findings**. Because no assurance conclusion is expressed—and users draw their own conclusions—it is a non-assurance engagement."
+          "In an agreed-upon procedures (AUP) engagement (PSRS 4400 Revised), the practitioner executes procedures agreed on by the parties and reports only factual findings.",
+          "Because no assurance conclusion is expressed, users assess the findings themselves—making it a non-assurance engagement."
         ],
-        "layman": "Reporting *only* factual findings and letting the lender draw their own conclusion = **agreed-upon procedures** (non-assurance).",
+        "layman": "An AUP report is like a home inspector handing you a raw checklist ('roof has 3 loose tiles') without giving a pass/fail verdict on whether to buy the house.",
         "steps": [
-          "Identify engagement features: specified procedures + report of factual findings + no conclusion.",
-          "Classify as non-assurance (AUP) — Option D."
+          "Spot 'specified procedures' + 'factual findings only' + 'no conclusion.'",
+          "Identify as AUP (non-assurance).",
+          "Select D."
         ],
         "traps": [
-          "Thinking an external lender as the addressee turns it into assurance (B)."
+          "Thinking an external lender recipient turns AUP into an assurance engagement."
         ],
         "tips": [
-          "AUP = factual findings only, NO assurance conclusion."
+          "Factual findings only = AUP = Non-assurance."
         ],
         "why": {
-          "A": "Describes agreed-upon procedures, not consulting.",
-          "B": "Addressee alone does not make an engagement assurance.",
-          "C": "Restricting scope to one account does not create limited assurance without a conclusion."
+          "A": "Consulting gives advice/recommendations, not agreed-upon factual testing.",
+          "B": "Sending a report externally does not create assurance without a conclusion.",
+          "C": "Scope size (one account vs. full statements) does not define limited assurance."
         }
       }
     },
     {
-      "id": "at-fas01-q11",
-      "topic": "Five core elements of an assurance engagement",
-      "q": "Which of the following is not one of the five core elements of an assurance engagement?",
+      "id": "assurance01-q11",
+      "topic": "Five Core Elements",
+      "q": "Which of the following is NOT one of the five core elements of an assurance engagement?",
       "choices": {
         "A": "Suitable criteria",
         "B": "A three-party relationship",
@@ -340,18 +361,20 @@
       "answer": "D",
       "solution": {
         "rationale": [
-          "The five elements of an assurance engagement are: (1) a three-party relationship, (2) an appropriate subject matter, (3) suitable criteria, (4) sufficient appropriate evidence, and (5) a written assurance report. Guaranteeing zero material misstatement is NOT an element."
+          "The five elements under PFAE are: (1) a three-party relationship, (2) an appropriate subject matter, (3) suitable criteria, (4) sufficient appropriate evidence, and (5) a written assurance report.",
+          "No engagement guarantees zero material misstatement because of inherent limitations like judgment, sampling, and internal-control constraints."
         ],
-        "layman": "Auditors never guarantee zero misstatement—memorize the 5 elements: **3-party, Subject Matter, Criteria, Evidence, Written Report**.",
+        "layman": "Assurance is about gathering solid proof and reporting honestly—not waving a magic wand to guarantee zero mistakes.",
         "steps": [
-          "List the 5 elements.",
-          "Pick \"Guarantee of zero material misstatement\" as the exception."
+          "Check each option against the 5 PFAE elements.",
+          "Eliminate A, B, and C (all valid elements).",
+          "Choose D."
         ],
         "traps": [
-          "None—classic recall question."
+          "None—watch for the classic 'guarantee' red flag."
         ],
         "tips": [
-          "5 elements: Three-party, Subject matter, Criteria, Evidence, Written report."
+          "Mnemonic for 5 elements: T-S-C-E-R (Three-party, Subject matter, Criteria, Evidence, Report)."
         ],
         "why": {
           "A": "Core element #3.",
@@ -361,9 +384,9 @@
       }
     },
     {
-      "id": "at-fas01-q12",
-      "topic": "Definition of practitioner",
-      "q": "According to the IAASB Glossary of terms, this refers to a professional accountant in public practice:",
+      "id": "assurance01-q12",
+      "topic": "Key Roles – Practitioner",
+      "q": "According to the IAASB Glossary of Terms, which term refers to a professional accountant in public practice?",
       "choices": {
         "A": "Auditor",
         "B": "Practitioner",
@@ -373,28 +396,31 @@
       "answer": "B",
       "solution": {
         "rationale": [
-          "In the IAASB Glossary and PFAE, **practitioner** refers broadly to a professional accountant in public practice performing assurance and related services engagements, whereas **auditor** refers specifically to those conducting an audit (or review)."
+          "In the IAASB/AASC glossary, 'practitioner' broadly refers to a professional accountant in public practice performing assurance or related-services engagements.",
+          "'Auditor' is narrower, specifically referring to the person(s) conducting an audit (and sometimes review)."
         ],
-        "layman": "**Practitioner** is the broad term for a CPA in public practice; **auditor** is specific to audits.",
+        "layman": "'Practitioner' is the broad job title for any CPA in public practice; 'auditor' is the specific hat they wear during an audit.",
         "steps": [
-          "Match \"professional accountant in public practice\" to Practitioner (B)."
+          "Match the general glossary term for a CPA in public practice.",
+          "Distinguish 'practitioner' from 'auditor'.",
+          "Select B."
         ],
         "traps": [
-          "Picking Auditor (A) when the broader term is Practitioner."
+          "Using 'auditor' for all assurance and related engagements."
         ],
         "tips": [
-          "Practitioner = broad term for PAPP in assurance/related services."
+          "Audits → Auditor; Broad assurance/related services → Practitioner."
         ],
         "why": {
-          "A": "Specifically refers to persons conducting an audit.",
-          "C": "Not the specific Glossary term used here.",
-          "D": "Too generic."
+          "A": "Specifically used for audit engagements (and certain review contexts).",
+          "C": "Not the specific glossary label used in the three-party assurance relationship.",
+          "D": "Too generic and not a defined engagement role."
         }
       }
     },
     {
-      "id": "at-fas01-q13",
-      "topic": "Determining nature, timing, and extent of procedures",
+      "id": "assurance01-q13",
+      "topic": "Responsibility for Procedures",
       "q": "Who is responsible for determining the nature, timing, and extent of assurance procedures?",
       "choices": {
         "A": "Practitioner",
@@ -405,28 +431,31 @@
       "answer": "A",
       "solution": {
         "rationale": [
-          "In an assurance engagement, the **practitioner** is solely responsible for determining the nature, timing, and extent of procedures necessary to obtain sufficient appropriate evidence and reduce assurance engagement risk to an acceptably low level."
+          "Only the practitioner decides what procedures to run, when to run them, and how extensively—using independent professional judgment to gather sufficient appropriate evidence.",
+          "If the client or users dictate the exact procedures, it becomes an agreed-upon procedures engagement (non-assurance)."
         ],
-        "layman": "The CPA alone decides how, when, and how much to test—if the client or users picked the procedures, that would be AUP, not assurance.",
+        "layman": "A patient doesn't tell the doctor which lab tests to run—the practitioner decides what checks are needed to reach a sound conclusion.",
         "steps": [
-          "Distinguish assurance (practitioner decides procedures) from AUP (parties agree on procedures)."
+          "Ask: who controls evidence-gathering in an assurance engagement?",
+          "Only the independent practitioner.",
+          "Choose A."
         ],
         "traps": [
-          "Picking B, C, or D by mixing up AUP rules with assurance rules."
+          "Thinking the client or intended user co-designs audit/assurance procedures."
         ],
         "tips": [
-          "Assurance procedures = **Practitioner only**."
+          "In assurance, practitioner owns nature, timing, and extent (NTE) of procedures."
         ],
         "why": {
-          "B": "Applies to AUP, not assurance engagements.",
-          "C": "Intended users do not decide assurance procedures.",
-          "D": "Applies to AUP, not assurance engagements."
+          "B": "The responsible party cannot restrict or co-design assurance procedures.",
+          "C": "Intended users do not set NTE in assurance (that's an AUP feature).",
+          "D": "NTE belongs exclusively to the practitioner."
         }
       }
     },
     {
-      "id": "at-fas01-q14",
-      "topic": "Three-party relationship – responsible party",
+      "id": "assurance01-q14",
+      "topic": "Three-Party Relationship",
       "q": "In a three-party relationship, which role belongs to the person or organization responsible for the subject matter?",
       "choices": {
         "A": "Practitioner",
@@ -437,29 +466,30 @@
       "answer": "B",
       "solution": {
         "rationale": [
-          "The **responsible party** is the person(s) or entity responsible for the underlying subject matter (or the subject matter information, or both)."
+          "The responsible party is the individual or entity responsible for the underlying subject matter (and/or subject matter information, such as management preparing financial statements)."
         ],
-        "layman": "The one who owns/prepares the subject matter = **responsible party**.",
+        "layman": "In a movie analogy: management makes the movie (responsible party), the critic reviews it (practitioner), and the audience decides whether to watch (intended users).",
         "steps": [
-          "Match \"responsible for the subject matter\" directly to Responsible party (B)."
+          "Match each party to its role: practitioner = evaluates; intended user = uses report; responsible party = owns subject matter.",
+          "Select B."
         ],
         "traps": [
-          "None—direct definition."
+          "Confusing the responsible party with the engaging party (who hires the CPA)."
         ],
         "tips": [
-          "Three parties: Practitioner, Responsible Party, Intended Users."
+          "Responsible party = owns subject matter; Engaging party = signs the contract."
         ],
         "why": {
-          "A": "Evaluates/measures the subject matter and expresses a conclusion.",
-          "C": "Uses the assurance report.",
-          "D": "Arranges/contracts for the engagement."
+          "A": "Evaluates the subject matter and expresses the conclusion.",
+          "C": "Relies on the assurance report to make decisions.",
+          "D": "Hires and contracts with the practitioner—may or may not be the responsible party."
         }
       }
     },
     {
-      "id": "at-fas01-q15",
-      "topic": "Definition of engaging party",
-      "q": "Who is the \"engaging party\" when a government regulator hires a practitioner to examine a company's compliance?",
+      "id": "assurance01-q15",
+      "topic": "Engaging Party",
+      "q": "Who is the 'engaging party' when a government regulator hires a practitioner to examine a company's compliance?",
       "choices": {
         "A": "The company is always the engaging party.",
         "B": "The party that arranges and contracts for the engagement with the practitioner.",
@@ -469,61 +499,66 @@
       "answer": "B",
       "solution": {
         "rationale": [
-          "The **engaging party** is the person or organization that arranges and contracts with the practitioner to perform the assurance engagement. It may be the responsible party, an intended user, or a third party such as a regulator."
+          "The engaging party is whoever contracts with the practitioner to perform the assurance engagement.",
+          "It can be the responsible party, an intended user, or a third party like a government regulator."
         ],
-        "layman": "Whoever signs the contract and hires the CPA = **engaging party**.",
+        "layman": "Whoever calls the CPA and signs the engagement letter is the engaging party—even if they're hiring you to inspect someone else.",
         "steps": [
-          "Match \"engages/hires the practitioner\" to Option B."
+          "Identify the contract trigger: 'arranges and contracts for the engagement.'",
+          "Select B."
         ],
         "traps": [
-          "Assuming the company being audited (responsible party) is always the engaging party (A)."
+          "Assuming the company being examined is always the one hiring the auditor."
         ],
         "tips": [
-          "Engaging party = party that contracts the practitioner."
+          "Engaging party = who hires the practitioner."
         ],
         "why": {
-          "A": "A regulator or lender can be the engaging party instead of the company.",
-          "C": "Intended users receive the report but may not be the ones hiring the practitioner.",
-          "D": "Describes a quality reviewer, not the engaging party."
+          "A": "Here the regulator hired the CPA, not the company.",
+          "C": "Not all intended users are contracting parties.",
+          "D": "Describes an engagement quality reviewer or peer reviewer."
         }
       }
     },
     {
-      "id": "at-fas01-q16",
-      "topic": "Relationship of engaging party, responsible party & intended users",
-      "q": "In an assurance engagement where a third party engages a practitioner to report on the responsible party's internal controls, which of the following statements best describes the relationship between the engaging party and the responsible party?",
+      "id": "assurance01-q16",
+      "topic": "Relationships Among Parties",
+      "q": "When a third party hires a practitioner to report on the responsible party's internal controls, which statement best describes the relationship between the engaging party and the responsible party?",
       "choices": {
-        "A": "The engaging party and the responsible party must always be the same entity.",
+        "A": "They must always be the same entity.",
         "B": "They may be separate entities, and the responsible party can still be one of the intended users.",
         "C": "If they are separate entities, the responsible party cannot be an intended user.",
-        "D": "The engaging party automatically assumes responsibility for the subject matter."
+        "D": "The engaging party automatically takes responsibility for the subject matter."
       },
       "answer": "B",
       "solution": {
         "rationale": [
-          "The engaging party and responsible party can be separate entities. Even then, the responsible party may still be one of the intended users—provided it is not the **sole** intended user."
+          "An engaging party (e.g., lender, regulator, or major customer) can be distinct from the responsible party.",
+          "Even then, the responsible party may still be one of the intended users—as long as it is not the *only* intended user."
         ],
-        "layman": "They can be different entities, and the responsible party can still read/use the report—just not as the *only* user.",
+        "layman": "A bank can hire a CPA to check a borrower's controls—the borrower can still read and use the report alongside the bank, just not as the sole audience.",
         "steps": [
-          "Verify the PFAE rule: separate entities allowed; responsible party can be *one of* the intended users."
+          "Confirm separate entities are allowed.",
+          "Confirm responsible party can be an intended user alongside others.",
+          "Select B."
         ],
         "traps": [
-          "Thinking the responsible party can never be an intended user (C)."
+          "Thinking the responsible party is barred from receiving or using the report."
         ],
         "tips": [
-          "Responsible party = may be one of the intended users (but not the sole user)."
+          "Responsible party can be AN intended user, never the SOLE intended user."
         ],
         "why": {
-          "A": "They may be separate entities.",
-          "C": "It may still be one of the intended users alongside others.",
-          "D": "Responsibility for the subject matter remains with the responsible party."
+          "A": "Third-party engagements routinely separate engaging and responsible parties.",
+          "C": "The responsible party may still be included among multiple intended users.",
+          "D": "Contracting for the engagement does not transfer responsibility for internal controls."
         }
       }
     },
     {
-      "id": "at-fas01-q17",
-      "topic": "Addressing the assurance report to intended users",
-      "q": "Which of the following is/are true?\nStatement 1: Whenever practical, the assurance report is addressed to all the intended users.\nStatement 2: In certain cases, intended users may be limited to major stakeholders with significant and common interests.",
+      "id": "assurance01-q17",
+      "topic": "Addressing the Report & Intended Users",
+      "q": "Which of the following is/are true?",
       "choices": {
         "A": "Only Statement 1 is correct",
         "B": "Only Statement 2 is correct",
@@ -532,31 +567,37 @@
       },
       "answer": "C",
       "solution": {
+        "statement": {
+          "S1": "Whenever practical, the assurance report is addressed to all intended users.",
+          "S2": "In some cases, intended users may be limited to major stakeholders with significant common interests."
+        },
         "rationale": [
-          "Both statements accurately reflect the PFAE: whenever practical, the report is addressed to all intended users; when it is not practical to identify everyone, intended users may be limited to major stakeholders with significant and common interests."
+          "Statement 1 is true: PFAE guides practitioners to address the report to all intended users whenever practical.",
+          "Statement 2 is true: when a subject matter serves many varied groups, identifying major stakeholders with significant shared interests helps scope the engagement."
         ],
-        "layman": "Address the report to all intended users if you can; otherwise, focus on the major stakeholders with common interests.",
+        "layman": "Address your report to everyone meant to read it when you can; when the crowd is huge, focus on the main stakeholder group sharing the same key interest.",
         "steps": [
-          "Statement 1: True.",
-          "Statement 2: True."
+          "Verify S1: true under PFAE.",
+          "Verify S2: true under PFAE.",
+          "Select C."
         ],
         "traps": [
-          "Second-guessing \"whenever practical\" or \"major stakeholders\"."
+          "Thinking intended users can never be narrowed to major stakeholders."
         ],
         "tips": [
-          "Both statements are textbook PFAE rules."
+          "Both statements reflect standard PFAE guidance on intended users."
         ],
         "why": {
-          "A": "Statement 2 is also true.",
-          "B": "Statement 1 is also true.",
-          "D": "Both statements are true."
+          "A": "S2 is also true.",
+          "B": "S1 is also true.",
+          "D": "Neither statement is false."
         }
       }
     },
     {
-      "id": "at-fas01-q18",
-      "topic": "Forms of subject matter",
-      "q": "Subject matter and subject matter information of an assurance engagement can take all the following forms except:",
+      "id": "assurance01-q18",
+      "topic": "Forms of Subject Matter",
+      "q": "Subject matter and subject matter information in an assurance engagement can take all of the following forms, EXCEPT:",
       "choices": {
         "A": "Litigation planning",
         "B": "Physical characteristics",
@@ -566,29 +607,32 @@
       "answer": "A",
       "solution": {
         "rationale": [
-          "The PFAE recognizes five forms of subject matter: (1) financial performance or conditions, (2) non-financial performance or conditions, (3) physical characteristics, (4) systems and processes, and (5) behavior. Litigation planning is not one of them."
+          "Under PFAE, subject matter can be financial performance/conditions, non-financial performance/conditions, physical characteristics, systems/processes, or behavior (such as compliance).",
+          "Litigation planning is legal/advisory strategy—not an assurance subject matter."
         ],
-        "layman": "Financial, non-financial, physical, systems/processes, and behavior—**litigation planning** doesn't belong.",
+        "layman": "You can give assurance on numbers, efficiency metrics, building specs, internal controls, or rule compliance—not on a lawyer's lawsuit strategy.",
         "steps": [
-          "Eliminate the three valid PFAE forms (B, C, D) to select Litigation planning (A)."
+          "Match B, C, and D to the five PFAE subject-matter categories.",
+          "Flag A (litigation planning) as non-assurance advisory.",
+          "Select A."
         ],
         "traps": [
-          "None—clear list recall."
+          "Forgetting physical characteristics (like facility capacity) are valid subject matters."
         ],
         "tips": [
-          "5 forms: Financial, Non-financial, Physical, Systems/Processes, Behavior."
+          "5 subject matter forms: Financial, Non-financial, Physical, Systems/Processes, Behavior."
         ],
         "why": {
-          "B": "Valid PFAE form (e.g., capacity of a facility).",
-          "C": "Valid PFAE form (e.g., efficiency/effectiveness KPIs).",
-          "D": "Valid PFAE form (e.g., financial statements)."
+          "B": "Valid form (e.g., capacity of a facility vs. specifications).",
+          "C": "Valid form (e.g., KPIs measuring efficiency or effectiveness).",
+          "D": "Valid form (e.g., financial position, performance, and cash flows)."
         }
       }
     },
     {
-      "id": "at-fas01-q19",
-      "topic": "Appropriateness of subject matter",
-      "q": "What must be true for the subject matter of an assurance engagement to be considered appropriate?",
+      "id": "assurance01-q19",
+      "topic": "Appropriate Subject Matter",
+      "q": "What must be true for a subject matter to be considered appropriate for an assurance engagement?",
       "choices": {
         "A": "It must be identifiable and capable of consistent evaluation or measurement against identified criteria.",
         "B": "It must always be historical financial statements.",
@@ -598,61 +642,64 @@
       "answer": "A",
       "solution": {
         "rationale": [
-          "An appropriate subject matter must be (1) identifiable and (2) capable of consistent evaluation or measurement against identified suitable criteria, so that it can be subjected to procedures for gathering sufficient appropriate evidence."
+          "An appropriate subject matter must be clearly identifiable and measurable/evaluable consistently against suitable criteria so the practitioner can gather sufficient appropriate evidence."
         ],
-        "layman": "You have to be able to clearly **identify** it and **measure it consistently** against criteria.",
+        "layman": "If you can't clearly point to what you're checking or measure it against a fair yardstick, you can't give assurance on it.",
         "steps": [
-          "Eliminate false absolutes: B (always historical), C (prepared by practitioner), D (zero uncertainty)."
+          "Apply the PFAE test: identifiable + consistently evaluable/measurable.",
+          "Rule out overly narrow/incorrect claims in B, C, and D.",
+          "Select A."
         ],
         "traps": [
-          "Thinking estimates or non-financial items disqualify subject matter."
+          "Thinking estimates make a subject matter inappropriate."
         ],
         "tips": [
-          "Appropriate subject matter = Identifiable + Consistently measurable."
+          "Appropriate subject matter = Identifiable + Measurable against criteria."
         ],
         "why": {
-          "B": "Can be prospective or non-financial.",
-          "C": "Prepared by the responsible party, not the practitioner.",
-          "D": "Estimation uncertainty is common in assurance engagements."
+          "B": "Non-financial and prospective data can also be appropriate.",
+          "C": "The responsible party—not the practitioner—prepares or owns it.",
+          "D": "Many valid financial items (e.g., allowances, fair values) involve estimation uncertainty."
         }
       }
     },
     {
-      "id": "at-fas01-q20",
-      "topic": "Subject matter vs. criteria",
-      "q": "Which of the following is not true about the subject matter of an assurance engagement?",
+      "id": "assurance01-q20",
+      "topic": "Subject Matter vs. Criteria",
+      "q": "Which of the following is NOT true about the subject matter of an assurance engagement?",
       "choices": {
-        "A": "It is the topic about which the assurance is conducted.",
-        "B": "It could be information such as financial statements, statistical information, and non-financial performance indicators.",
+        "A": "It is the topic on which assurance is conducted.",
+        "B": "It may be financial statements, statistical data, or non-financial KPIs.",
         "C": "It could be International Financial Reporting Standards.",
-        "D": "It could be systems and processes or behavior."
+        "D": "It could be systems, processes, or behavior."
       },
       "answer": "C",
       "solution": {
         "rationale": [
-          "International Financial Reporting Standards (IFRS) are **criteria** (the benchmarks used to evaluate or measure the subject matter), not the subject matter itself."
+          "IFRS (and PFRS) are reporting frameworks used as benchmarks to evaluate financial statements—so they are *criteria*, not *subject matter*."
         ],
-        "layman": "Financial statements = **subject matter** (what you're checking). IFRS = **criteria** (the rulebook you check it against).",
+        "layman": "Financial statements are the student's essay (subject matter); IFRS/PFRS is the grading rubric (criteria).",
         "steps": [
-          "Separate what is being measured (subject matter) from the benchmark (criteria: IFRS)."
+          "Separate 'what is evaluated' (subject matter) from 'the benchmark used' (criteria).",
+          "Identify IFRS as criteria → C."
         ],
         "traps": [
-          "Confusing the benchmark (IFRS) with the subject matter (financial statements)."
+          "Mixing up the financial statements with the standards used to prepare them."
         ],
         "tips": [
-          "IFRS / PFRS = Criteria, NOT subject matter."
+          "FS = Subject matter; PFRS/IFRS = Criteria."
         ],
         "why": {
-          "A": "True description.",
-          "B": "Valid examples of subject matter.",
-          "D": "Valid forms of subject matter under PFAE."
+          "A": "Correct description of subject matter.",
+          "B": "All valid examples of subject matter.",
+          "D": "All valid examples of subject matter."
         }
       }
     },
     {
-      "id": "at-fas01-q21",
-      "topic": "Five characteristics of suitable criteria",
-      "q": "The characteristics for assessing whether criteria are suitable are all of the following except:",
+      "id": "assurance01-q21",
+      "topic": "Characteristics of Suitable Criteria",
+      "q": "All of the following are characteristics for evaluating whether criteria are suitable, EXCEPT:",
       "choices": {
         "A": "Neutrality",
         "B": "Reliability",
@@ -662,31 +709,34 @@
       "answer": "D",
       "solution": {
         "rationale": [
-          "The five characteristics of suitable criteria are: **Relevance, Completeness, Reliability, Neutrality, and Understandability**. International acceptance is not one of them."
+          "Suitable criteria possess five characteristics: Relevance, Completeness, Reliability, Neutrality, and Understandability.",
+          "International acceptance is not required—local laws, regulations, or engagement-specific contracts can still be suitable."
         ],
-        "layman": "Remember the 5 suitability traits (R-C-R-N-U)—\"international acceptance\" is not on the list.",
+        "layman": "A fair yardstick doesn't have to be used worldwide—it just needs to be relevant, complete, consistent, unbiased, and clear.",
         "steps": [
-          "Recall the 5 traits: Relevance, Completeness, Reliability, Neutrality, Understandability."
+          "Check options against R-C-R-N-U.",
+          "Eliminate Neutrality, Reliability, and Understandability.",
+          "Select D (International acceptance)."
         ],
         "traps": [
-          "Thinking criteria must be globally accepted to be suitable."
+          "Assuming only globally issued standards qualify as suitable criteria."
         ],
         "tips": [
-          "Suitable criteria = **R-C-R-N-U** (Relevance, Completeness, Reliability, Neutrality, Understandability)."
+          "Mnemonic: R-C-R-N-U (Relevance, Completeness, Reliability, Neutrality, Understandability)."
         ],
         "why": {
-          "A": "One of the five characteristics.",
-          "B": "One of the five characteristics.",
-          "C": "One of the five characteristics."
+          "A": "One of the five required characteristics (free from bias).",
+          "B": "One of the five required characteristics (consistent measurement).",
+          "C": "One of the five required characteristics (clear and comprehensive)."
         }
       }
     },
     {
-      "id": "at-fas01-q22",
-      "topic": "Neutrality of criteria",
-      "q": "What does the characteristic of \"neutrality\" mean when evaluating criteria?",
+      "id": "assurance01-q22",
+      "topic": "Neutrality of Criteria",
+      "q": "What does 'neutrality' mean when evaluating suitable criteria?",
       "choices": {
-        "A": "The criteria can be understood by laypeople without training.",
+        "A": "Anyone without training can understand the criteria.",
         "B": "The criteria require no management estimates.",
         "C": "The criteria apply only to public companies.",
         "D": "The criteria are free from bias."
@@ -694,93 +744,100 @@
       "answer": "D",
       "solution": {
         "rationale": [
-          "Neutral criteria contribute to conclusions that are **free from bias**—they do not favor a particular outcome or party."
+          "Neutral criteria contribute to unbiased conclusions—they do not slant outcomes toward a particular party or result."
         ],
-        "layman": "Neutral = fair and **free from bias**.",
+        "layman": "Neutral criteria are like an unrigged scale: they weigh the same no matter who steps onto it.",
         "steps": [
-          "Match \"neutrality\" directly to \"free from bias\" (D)."
+          "Link 'neutrality' to absence of bias.",
+          "Select D."
         ],
         "traps": [
-          "Confusing neutrality with understandability (A)."
+          "Confusing neutrality (no bias) with understandability (clear wording)."
         ],
         "tips": [
-          "Neutrality = free from bias."
+          "Neutral = free from bias; Understandable = clear; Reliable = consistent."
         ],
         "why": {
-          "A": "Relates to understandability.",
-          "B": "Criteria can still allow reasonable management estimates.",
-          "C": "Neutrality applies to all engagements, not just public companies."
+          "A": "Describes understandability, not neutrality.",
+          "B": "Neutral standards can still permit objective estimates.",
+          "C": "Applicability to public vs. private firms is unrelated to bias."
         }
       }
     },
     {
-      "id": "at-fas01-q23",
-      "topic": "Established vs. specifically developed criteria",
-      "q": "What distinguishes \"established\" criteria from \"specifically developed\" criteria?",
+      "id": "assurance01-q23",
+      "topic": "Established vs. Specifically Developed Criteria",
+      "q": "What distinguishes 'established' criteria from 'specifically developed' criteria?",
       "choices": {
-        "A": "Established criteria are embodied in laws, regulations, or standards issued by recognized bodies, whereas specifically developed criteria are tailored for a particular engagement.",
-        "B": "Established criteria apply only to limited assurance, while specifically developed criteria apply only to reasonable assurance.",
-        "C": "Established criteria are written by the practitioner, while specifically developed criteria are written by intended users.",
+        "A": "Established criteria sit in laws, regulations, or standards from recognized bodies; specifically developed criteria are tailored for a particular engagement.",
+        "B": "Established criteria apply only to limited assurance; specifically developed criteria apply only to reasonable assurance.",
+        "C": "Established criteria are written by the practitioner; specifically developed criteria are written by intended users.",
         "D": "There is no difference between the two."
       },
       "answer": "A",
       "solution": {
         "rationale": [
-          "**Established criteria** are embodied in laws, regulations, or standards issued by authorized/recognized bodies (e.g., PFRS). **Specifically developed criteria** are designed/tailored for the specific purpose of a particular engagement."
+          "Established criteria come from recognized standard-setters, laws, or regulations (e.g., PFRS, tax laws).",
+          "Specifically developed criteria are custom-designed for the unique circumstances of one engagement (e.g., custom loan-covenant definitions), and must still meet suitability standards."
         ],
-        "layman": "Established = off-the-shelf rules/laws (like PFRS). Specifically developed = custom-made rules for one engagement.",
+        "layman": "Established criteria are off-the-rack rulebooks like PFRS; specifically developed criteria are custom-tailored rules written for a single contract or project.",
         "steps": [
-          "Match established → laws/standards; specifically developed → tailored for a particular engagement."
+          "Match 'established' to recognized bodies/laws.",
+          "Match 'specifically developed' to engagement-tailored benchmarks.",
+          "Choose A."
         ],
         "traps": [
-          "Linking them to assurance levels (B)."
+          "Thinking specifically developed criteria cannot be used in reasonable assurance."
         ],
         "tips": [
-          "Established = recognized standards/laws. Specifically developed = custom/tailored."
+          "Established = recognized body/law; Specifically developed = tailored to the engagement."
         ],
         "why": {
-          "B": "Both can be used in either reasonable or limited assurance engagements.",
-          "C": "Incorrect description of authorship.",
-          "D": "They are distinct categories under PFAE."
+          "B": "Both types can be used in either reasonable or limited assurance.",
+          "C": "Practitioners evaluate suitability; they don't arbitrarily write established standards.",
+          "D": "They differ clearly by source and scope."
         }
       }
     },
     {
-      "id": "at-fas01-q24",
-      "topic": "Failure of reliability in criteria",
-      "q": "Which situation most clearly illustrates a failure of the \"reliability\" characteristic of criteria?",
+      "id": "assurance01-q24",
+      "topic": "Reliability of Criteria",
+      "q": "Which situation most clearly shows a failure of the 'reliability' characteristic of criteria?",
       "choices": {
-        "A": "Criteria omit a known cost factor that significantly alters the reported performance index.",
-        "B": "Criteria are phrased in technical jargon that requires specialized domain knowledge to interpret.",
+        "A": "Criteria leave out a known cost factor that significantly changes the performance index.",
+        "B": "Criteria use technical terms requiring domain expertise to read.",
         "C": "Two competent practitioners applying the same criteria to the same subject matter reach materially inconsistent measurements.",
-        "D": "Criteria are tailored specifically for a single bilateral contract rather than published by a standard-setter."
+        "D": "Criteria are custom-made for a single bilateral contract instead of issued by a standard-setter."
       },
       "answer": "C",
       "solution": {
         "rationale": [
-          "Reliable criteria allow **reasonably consistent evaluation or measurement** when used in similar circumstances by similarly qualified practitioners. Reaching materially inconsistent measurements directly indicates a lack of reliability."
+          "Reliability means different qualified practitioners applying the same criteria in similar situations arrive at reasonably consistent measurements.",
+          "If two competent CPAs get wildly different answers using the same yardstick, the criteria lack reliability."
         ],
-        "layman": "If two qualified CPAs use the same rulebook on the same data and get totally different answers, the rulebook isn't **reliable**.",
+        "layman": "If two carpenters measure the same board with the same ruler and get completely different lengths, the ruler isn't reliable.",
         "steps": [
-          "Map each option: A = Completeness failure; B = Understandability issue; C = Reliability failure; D = Specifically developed criteria."
+          "Link reliability to repeatability / consistency across qualified practitioners.",
+          "Spot C showing inconsistent results.",
+          "Choose C."
         ],
         "traps": [
-          "Confusing Completeness (omitting a factor) with Reliability (inconsistent measurements)."
+          "Confusing completeness (omitting a factor in A) with reliability (inconsistent results in C)."
         ],
         "tips": [
-          "Reliability = consistent results by similarly qualified practitioners."
+          "Omits factor = Completeness; Inconsistent across CPAs = Reliability; Unclear wording = Understandability."
         ],
         "why": {
-          "A": "Illustrates lack of completeness.",
-          "B": "Relates to understandability.",
-          "D": "Simply describes specifically developed criteria, which can still be suitable."
+          "A": "Illustrates a failure of completeness, not reliability.",
+          "B": "Relates to understandability (technical jargon can still be acceptable for knowledgeable users).",
+          "D": "Describes specifically developed criteria, which can still be perfectly reliable."
         }
       }
     },
     {
-      "id": "at-fas01-q25",
-      "topic": "Formal vs. less formal criteria",
-      "q": "Which of the following is an example of a formal criterion(a)?\nI. Philippine Public Sector Accounting Standards\nII. Number of times a committee meets in a year",
+      "id": "assurance01-q25",
+      "topic": "Formal vs. Less Formal Criteria",
+      "q": "Which of the following is an example of formal criterion(a)?",
       "choices": {
         "A": "I only",
         "B": "II only",
@@ -789,24 +846,30 @@
       },
       "answer": "A",
       "solution": {
+        "statement": {
+          "I": "Philippine Public Sector Accounting Standards (PPSAS).",
+          "II": "Number of times a committee meets in a year."
+        },
         "rationale": [
-          "Philippine Public Sector Accounting Standards (I) are **formal** criteria established by recognized bodies. The number of times a committee meets in a year (II) is an example of a **less formal** criterion."
+          "Criteria range from formal (codified reporting frameworks like PFRS or PPSAS) to less formal (internally developed benchmarks or simple metrics like meeting counts).",
+          "Only Item I is a formal criterion; Item II is a less formal criterion."
         ],
-        "layman": "Published accounting standards = formal. Counting how many times a committee meets = less formal.",
+        "layman": "Official accounting standards like PPSAS are formal rulebooks; counting how many times a committee meets is a simple, informal yardstick.",
         "steps": [
-          "I: Formal criterion.",
-          "II: Less formal criterion."
+          "Classify I (PPSAS): formal accounting standard.",
+          "Classify II (committee meeting count): less formal metric.",
+          "Select I only (Option A)."
         ],
         "traps": [
-          "Assuming any measurable number is a \"formal\" criterion."
+          "Assuming a simple measurable metric counts as a 'formal' criterion."
         ],
         "tips": [
-          "Formal = official standards (PFRS/PPSAS). Less formal = internal/operational counts (e.g., meeting frequency)."
+          "Formal = codified frameworks (PFRS, PPSAS); Less formal = internal codes or simple counts."
         ],
         "why": {
-          "B": "II is less formal.",
-          "C": "II is less formal.",
-          "D": "I is formal."
+          "B": "Item II is a less formal criterion, while Item I is formal.",
+          "C": "Item II does not qualify as a formal criterion.",
+          "D": "Item I is clearly a formal criterion."
         }
       }
     }

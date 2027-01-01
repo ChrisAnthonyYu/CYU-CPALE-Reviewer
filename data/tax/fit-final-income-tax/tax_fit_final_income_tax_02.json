@@ -1,0 +1,950 @@
+{
+  "title": "TAX FINAL INCOME TAX 02 – FCDU (CMEPA), Royalties, Dividends, GPP vs. Business Partnership",
+  "source": "REO CPA Review",
+  "questions": [
+    {
+      "id": "fit02-q01",
+      "topic": "Final Income Tax – NRA-ETB Pre-Termination at 4.75 Years",
+      "q": "In late 2026, a high-ranking diplomat (NRA-ETB) returned to Manila to oversee a P200,000,000 infrastructure trust. On January 1, 2022, he had placed P20,000,000 into a 5-year, tax-exempt \"Green Infrastructure\" time deposit at 12% annual interest. Due to a sudden 2026 shift in the West Philippine Sea diplomatic mission, he was recalled to Geneva and forced to pre-terminate the investment on October 1, 2026. The bank had already credited his account for the annual interest in 2023, 2024, and 2025, treating them as exempt.\nWhat is the total Final Withholding Tax (FWT) the bank must retroactively deduct from his final proceeds upon pre-termination in 2026?",
+      "choices": {
+        "A": "P570,000",
+        "B": "P1,350,000",
+        "C": "P870,000",
+        "D": "P228,000"
+      },
+      "answer": "A",
+      "solution": {
+        "rationale": [
+          "Holding period from Jan 1, 2022 to Oct 1, 2026 = **4.75 years** (4 to less than 5 years).",
+          "Total accumulated interest = ₱20,000,000 × 12% × 4.75 = **₱11,400,000**. Under the pre-CMEPA transitory schedule (since placed before July 1, 2025), **5% FWT** applies retroactively: ₱11,400,000 × 5% = **₱570,000**."
+        ],
+        "layman": "₱2.4M/year × 4.75 years = ₱11.4M total interest; 5% retroactive FWT = ₱570,000.",
+        "steps": [
+          "Elapsed period: 4 years + 9 months = 4.75 years.",
+          "Total interest: ₱20M × 12% × 4.75 = ₱11,400,000.",
+          "Apply 5% (4 to <5 yrs): ₱11,400,000 × 5% = ₱570,000."
+        ],
+        "traps": [
+          "Forgetting to include the 9 months of 2026 (0.75 year)."
+        ],
+        "tips": [
+          "Pre-CMEPA LTD exemption and 20–12–5% schedule apply to RC, NRC, RA, and NRA-ETB."
+        ],
+        "why": {
+          "B": "Does not match 5% of ₱11.4M.",
+          "C": "Does not match 5% of ₱11.4M.",
+          "D": "Applies 2% instead of 5%."
+        },
+        "statement": {},
+        "calc": [
+          {"label": "Annual Interest (₱20M × 12%)", "value": "₱2,400,000"},
+          {"label": "Total Interest (× 4.75 yrs)", "value": "₱11,400,000"},
+          {"label": "FWT (5%)", "value": "₱570,000"}
+        ]
+      }
+    },
+    {
+      "id": "fit02-q02",
+      "topic": "Final Income Tax – Tax-Free Prize Gross-Up + NRFC Fee",
+      "q": "A domestic tech conglomerate, celebrating its 2026 IPO on the Philippine Stock Exchange, held a massive \"Global Developer Challenge.\" The grand prize was announced as P8,000,000 \"Tax-Free\" to attract international talent. The winner, a local software engineer, received the check in 2027. Simultaneously, the company paid a P1,000,000 consultancy fee to a Singaporean firm (NRFC) for auditing the competition's smart contracts.\nWhat is the total amount of Final Withholding Taxes the conglomerate must remit to the BIR for both the \"Tax-Free\" prize and the NRFC consultancy fee?",
+      "choices": {
+        "A": "P850,000",
+        "B": "P2,000,000",
+        "C": "P1,850,000",
+        "D": "P2,250,000"
+      },
+      "answer": "D",
+      "solution": {
+        "rationale": [
+          "Prize (₱8,000,000 net of 20% FWT): gross up → `₱8,000,000 / 0.80 = ₱10,000,000`. FWT = `₱10,000,000 × 20% = ₱2,000,000`.",
+          "NRFC consultancy fee (₱1,000,000 gross): `₱1,000,000 × 25% = ₱250,000`. Total FWT = ₱2,000,000 + ₱250,000 = **₱2,250,000**."
+        ],
+        "layman": "Gross up the ₱8M 'tax-free' prize (₱2M tax) + 25% on the ₱1M NRFC fee (₱250k) = ₱2.25M total!",
+        "steps": [
+          "Prize gross-up: ₱8M / 0.80 = ₱10M → 20% FWT = ₱2,000,000.",
+          "NRFC fee FWT: ₱1M × 25% = ₱250,000.",
+          "Total FWT: ₱2,250,000."
+        ],
+        "traps": [
+          "Applying 20% directly to ₱8M (₱1.6M) without grossing up (giving ₱1,850,000, Choice C)."
+        ],
+        "tips": [
+          "Whenever a commercial prize is advertised as 'tax-free,' **gross it up** by dividing by `(1 − tax rate)`."
+        ],
+        "why": {
+          "A": "Severely understates both FWT items.",
+          "B": "Omits the ₱250,000 FWT on the NRFC consultancy fee.",
+          "C": "Fails to gross up the ₱8M prize (₱1.6M + ₱250k)."
+        },
+        "statement": {},
+        "calc": [
+          {"label": "Prize FWT (₱8M ÷ 0.80 × 20%)", "value": "₱2,000,000"},
+          {"label": "NRFC Fee FWT (₱1M × 25%)", "value": "₱250,000"},
+          {"label": "Total FWT", "value": "₱2,250,000"}
+        ]
+      }
+    },
+    {
+      "id": "fit02-q03",
+      "topic": "Final & Creditable Withholding Tax – REIT Dividend + Consulting Fee",
+      "q": "In the 2026–2027 fiscal year, a domestic Real Estate Investment Trust (REIT) distributed dividends following the completion of the National Government Administrative Center. A Filipino resident investor held 1,000,000 shares and was entitled to a P5.00 per share dividend. However, the investor also serves as a consultant for the REIT, earning P1,000,000 in professional fees annually.\nWhat is the total withholding tax to be deducted by the REIT from the investor's combined P6,000,000 gross receipts?",
+      "choices": {
+        "A": "P650,000",
+        "B": "P750,000",
+        "C": "P250,000",
+        "D": "P600,000"
+      },
+      "answer": "D",
+      "solution": {
+        "rationale": [
+          "REIT dividend (1,000,000 × ₱5 = ₱5,000,000) to a resident Filipino individual: **10% FWT** = **₱500,000**.",
+          "Professional/consultant fees (₱1,000,000): **10% CWT** (assuming individual's gross income exceeds ₱3M) = **₱100,000**. Combined withholding tax = ₱500,000 + ₱100,000 = **₱600,000**."
+        ],
+        "layman": "10% final tax on the ₱5M REIT dividends (₱500k) + 10% CWT on the ₱1M consulting fee (₱100k) = ₱600k total.",
+        "steps": [
+          "Dividend FIT: ₱5,000,000 × 10% = ₱500,000.",
+          "Consulting CWT (>₱3M gross): ₱1,000,000 × 10% = ₱100,000.",
+          "Total = ₱600,000."
+        ],
+        "traps": [
+          "Using 15% CWT (individual rate applies *5%* ≤ ₱3M, *10%* > ₱3M; 15% is for *corporations* > ₱720k)."
+        ],
+        "tips": [
+          "Individual professional EWT: **5%** (≤ ₱3M) or **10%** (> ₱3M)."
+        ],
+        "why": {
+          "A": "Uses 15% CWT on the ₱1M consulting fee instead of 10%.",
+          "B": "Overstates the dividend or professional withholding tax rate.",
+          "C": "Omits half the withholding tax."
+        },
+        "statement": {},
+        "calc": [
+          {"label": "REIT Dividend FIT (₱5M × 10%)", "value": "₱500,000"},
+          {"label": "Consulting Fee CWT (₱1M × 10%)", "value": "₱100,000"},
+          {"label": "Total Withholding Tax", "value": "₱600,000"}
+        ]
+      }
+    },
+    {
+      "id": "fit02-q04",
+      "topic": "Final Income Tax – NRA-NETB Gross-Up + Lotto",
+      "q": "An Italian legal scholar (NRA-NETB) arrived in Manila in 2026 to resolve a dispute regarding the Mindanao Railway Project. He was paid a \"Net Take Home\" amount of P1,500,000 for his services. During his stay, he also won P100,000 from a single \"6/58 Ultra Lotto\" ticket. The project proponents had agreed to shoulder all taxes related to his professional fees to ensure his participation.\nHow much total final tax must be remitted to the BIR by the project proponents and the PCSO combined?",
+      "choices": {
+        "A": "P420,000",
+        "B": "P220,000",
+        "C": "P375,000",
+        "D": "P525,000"
+      },
+      "answer": "D",
+      "solution": {
+        "rationale": [
+          "NRA-NETB professional fee (₱1,500,000 net): gross up → `₱1,500,000 / 0.75 = ₱2,000,000`; 25% FWT = **₱500,000**.",
+          "NRA-NETB PCSO lotto winning (₱100,000): subject to flat **25% FWT** = **₱25,000** (not 20%). Total FWT = ₱500,000 + ₱25,000 = **₱525,000**."
+        ],
+        "layman": "Every Philippine-source passive or service income of an NRA-NETB gets hit at 25%—grossed up fee (₱500k) + lotto (₱25k) = ₱525k!",
+        "steps": [
+          "Gross up fee: ₱1.5M / 0.75 = ₱2.0M → 25% FWT = ₱500,000.",
+          "Lotto win: ₱100k × 25% = ₱25,000.",
+          "Total = ₱525,000."
+        ],
+        "traps": [
+          "Forgetting to gross up ₱1.5M (₱375k, Choice C) or applying 20% to the lotto win."
+        ],
+        "tips": [
+          "NRA-NETB flat final tax rate = **25%** across the board (except unlisted domestic shares = 15% CGT and FCDU = exempt)."
+        ],
+        "why": {
+          "A": "Fails to gross up and uses wrong tax rate.",
+          "B": "Severely understates the grossed-up FWT.",
+          "C": "Applies 25% to ₱1.5M without grossing up and omits the lotto tax."
+        },
+        "statement": {},
+        "calc": [
+          {"label": "Prof. Fee FWT (₱1.5M ÷ 0.75 × 25%)", "value": "₱500,000"},
+          {"label": "Lotto FWT (₱100k × 25%)", "value": "₱25,000"},
+          {"label": "Total FWT", "value": "₱525,000"}
+        ]
+      }
+    },
+    {
+      "id": "fit02-q05",
+      "topic": "Withholding Taxes – Corporate Rent, Dividend & LTD Matrix",
+      "q": "A domestic manufacturing corporation, struggling with 2027 supply chain disruptions, decided to pre-terminate its P50,000,000 5-year LTD on July 1, 2026 (exactly 4 years after placement). The deposit earned 10% annual interest. Simultaneously, the corporation paid P2,000,000 in office rentals and P500,000 in dividends to its parent domestic corporation.\nWhich of the following correctly identifies the withholding tax treatment for these three distinct 2026 transactions?",
+      "choices": {
+        "A": "Rental is 5% CWT; Dividend is 10% Final; LTD Interest is 5% Final.",
+        "B": "Rental is 5% CWT; Dividend is Exempt; LTD Interest is 20% Final.",
+        "C": "Rental is 1% CWT; Dividend is 10% Final; LTD Interest is 0% (Exempt).",
+        "D": "Rental is 5% CWT; Dividend is Exempt; LTD Interest is 12% Final."
+      },
+      "answer": "B",
+      "solution": {
+        "rationale": [
+          "Office rental = **5% CWT** (RR 2-98). Intercorporate dividend (Domestic → Domestic parent) = **Exempt (0%)** (NIRC Sec. 27(D)(4)). Corporate LTD interest = **20% Final** (corporations never enjoy the 5-year exemption or 20–12–5% schedule)."
+        ],
+        "layman": "Rent 5% CWT, Domestic-to-Domestic dividend FREE, Corporate bank interest ALWAYS 20%.",
+        "steps": [
+          "Rental: 5% CWT.",
+          "Domestic intercorporate dividend: Exempt.",
+          "Corporate LTD interest: 20% Final → Select B."
+        ],
+        "traps": [
+          "Applying the individual 5% (Choice A) or 12% (Choice D) pre-termination rates to a corporation."
+        ],
+        "tips": [
+          "Always verify the *recipient's* taxpayer class for dividends and interest."
+        ],
+        "why": {
+          "A": "Wrongly taxes domestic intercorporate dividends at 10% and applies 5% LTD rate to a corporation.",
+          "C": "Wrong on all three rates.",
+          "D": "Applies the 12% individual pre-termination rate to a corporation."
+        },
+        "statement": {},
+        "calc": []
+      }
+    },
+    {
+      "id": "fit02-q06",
+      "topic": "Final Income Tax – NRFC Peso Time Deposit",
+      "q": "In late 2026, a Non-Resident Foreign Corporation (NRFC) based in the Cayman Islands placed P500,000,000 into a 90-day Peso time deposit with a Manila-based digital bank to capitalize on the high interest rates driven by the BSP's anti-inflationary measures. On the maturity date in early 2027, the bank credited the account with P12,000,000 in gross interest.\nWhat is the final withholding tax amount that the digital bank must remit to the BIR for this corporate transaction?",
+      "choices": {
+        "A": "P2,400,000",
+        "B": "P1,800,000",
+        "C": "P0",
+        "D": "P3,000,000"
+      },
+      "answer": "D",
+      "solution": {
+        "rationale": [
+          "Under NIRC Sec. 28(B)(1), an **NRFC** earning Philippine-source Peso bank interest is subject to the general **25% FWT** (CREATE Law reduced NRFC FWT from 30% to 25%; unchanged under CMEPA): `₱12,000,000 × 25% = ₱3,000,000`."
+        ],
+        "layman": "NRFC on Peso deposits = flat 25% final tax (only *FCDU* deposits are exempt for NRFCs).",
+        "steps": [
+          "Confirm Peso deposit (not FCDU) + NRFC → 25% FWT.",
+          "Multiply: ₱12,000,000 × 25% = ₱3,000,000."
+        ],
+        "traps": [
+          "Applying the domestic 20% rate (₱2,400,000, Choice A) or exempting it as if it were an FCDU deposit (₱0, Choice C)."
+        ],
+        "tips": [
+          "NRFC bank interest: **Peso = 25%**, **FCDU = Exempt**."
+        ],
+        "why": {
+          "A": "Uses 20% (DC/RFC rate) instead of 25% (NRFC rate).",
+          "B": "Uses 15% instead of 25%.",
+          "C": "Exemption applies to *FCDU* foreign-currency deposits, not Peso deposits."
+        },
+        "statement": {},
+        "calc": [
+          {"label": "Gross Peso Interest", "value": "₱12,000,000"},
+          {"label": "NRFC FWT (25%)", "value": "₱3,000,000"}
+        ]
+      }
+    },
+    {
+      "id": "fit02-q07",
+      "topic": "Final Income Tax – Foreign Bank Interest (Resident Citizen)",
+      "q": "A resident Filipino citizen working as a \"Digital Nomad\" in Estonia maintained a Euro-denominated savings account in a Tallinn-based bank throughout 2026. Upon returning to the Philippines for the 2026 Christmas season, he declared P500,000 (converted) in interest income earned from his Estonian account. He argues that since the Philippines has a 20% final tax on interest, he should only pay that amount.\nWhich of the following describes the correct tax treatment for his foreign interest income?",
+      "choices": {
+        "A": "20% Final Withholding Tax.",
+        "B": "15% Final Withholding Tax.",
+        "C": "Subject to regular graduated income tax.",
+        "D": "Exempt from tax as it was earned abroad."
+      },
+      "answer": "C",
+      "solution": {
+        "rationale": [
+          "Resident citizens are taxable on **worldwide** income, but the **20% final withholding tax** applies only to interest from *Philippine* banks/deposit substitutes (foreign banks cannot act as BIR withholding agents).",
+          "Therefore, foreign-bank interest is reported in regular gross income subject to **graduated income tax rates**."
+        ],
+        "layman": "An Estonian bank doesn't withhold tax for the BIR—so a Filipino resident citizen simply reports that foreign interest under regular graduated income tax.",
+        "steps": [
+          "Confirm taxpayer: Resident Citizen (worldwide income).",
+          "Confirm source: Foreign bank (outside FWT regime).",
+          "Apply regular graduated income tax (C)."
+        ],
+        "traps": [
+          "Applying the domestic 20% FWT (A) or the old 15% FCDU rate (B) to a foreign bank abroad."
+        ],
+        "tips": [
+          "Rule: Foreign-bank interest of RC/DC = **Regular Income Tax** (graduated or 25% CIT)."
+        ],
+        "why": {
+          "A": "20% FWT applies strictly to Philippine-source bank/deposit-substitute interest.",
+          "B": "Old 15% FCDU rate was for *local* Philippine FCDUs (and raised to 20% under CMEPA).",
+          "D": "Resident citizens are taxed worldwide, not just on PH-source income."
+        },
+        "statement": {},
+        "calc": []
+      }
+    },
+    {
+      "id": "fit02-q08",
+      "topic": "Final Income Tax – NRA-NETB Interest & Lecture Fee",
+      "q": "A visiting professor from Vietnam (NRA-NETB) was awarded a research endowment by a Philippine university in 2026. The university placed the P1,000,000 fund in a 60-day Peso time deposit. Upon maturity, the professor earned P25,000 in interest. Simultaneously, he earned a P100,000 professional fee for a guest lecture.\nWhat is the total Final Withholding Tax the university/bank must deduct from his total P125,000 receipts?",
+      "choices": {
+        "A": "P25,000",
+        "B": "P30,000",
+        "C": "P31,250",
+        "D": "P20,000"
+      },
+      "answer": "C",
+      "solution": {
+        "rationale": [
+          "An **NRA-NETB** pays **25% FWT** on ALL Philippine-source gross income (both Peso deposit interest and lecture fees): `(₱25,000 + ₱100,000) × 25% = ₱125,000 × 25% = ₱31,250`."
+        ],
+        "layman": "Everything at 25% for an NRA-NETB: ₱6,250 on interest + ₱25,000 on lecture fee = ₱31,250.",
+        "steps": [
+          "Interest FWT: ₱25,000 × 25% = ₱6,250.",
+          "Lecture fee FWT: ₱100,000 × 25% = ₱25,000.",
+          "Total FWT = ₱31,250."
+        ],
+        "traps": [
+          "Using 20% on the Peso interest (₱5,000 + ₱25,000 = ₱30,000, Choice B)."
+        ],
+        "tips": [
+          "NRA-NETB Peso interest = **25%**, NOT 20%."
+        ],
+        "why": {
+          "A": "Omits the ₱6,250 tax on interest.",
+          "B": "Uses 20% instead of 25% on the Peso interest.",
+          "D": "Uses 16%/20% incorrectly."
+        },
+        "statement": {},
+        "calc": [
+          {"label": "Interest FWT (₱25k × 25%)", "value": "₱6,250"},
+          {"label": "Lecture Fee FWT (₱100k × 25%)", "value": "₱25,000"},
+          {"label": "Total FWT", "value": "₱31,250"}
+        ]
+      }
+    },
+    {
+      "id": "fit02-q09",
+      "topic": "Final Income Tax – Foreign Branch Interest (Domestic Corp)",
+      "q": "A domestic BPO corporation established a treasury hub in 2026 to manage its global liquidity. It earned P2,000,000 interest from its Philippine bank accounts and P1,500,000 interest from its branch accounts in Singapore. The corporation's CFO is preparing the 2026–2027 tax forecast.\nHow should the interest from the Singaporean branch be treated in the corporate income tax return?",
+      "choices": {
+        "A": "Subject to 20% Final Withholding Tax.",
+        "B": "Included in gross income for 25% CIT.",
+        "C": "Subject to 15% Final Withholding Tax.",
+        "D": "Exempt under the cross-border tax treaty."
+      },
+      "answer": "B",
+      "solution": {
+        "rationale": [
+          "Domestic corporations are taxed on **worldwide** income. Interest earned outside the Philippines (Singapore branch) is NOT covered by the domestic 20% FWT—it is included in regular gross income subject to the **25% Corporate Income Tax** (or 20% for MSMEs meeting the CREATE thresholds)."
+        ],
+        "layman": "Same logic as Q7, just corporate: Singapore bank interest goes into the regular 25% CIT return, not 20% FWT.",
+        "steps": [
+          "Domestic corp. = worldwide income.",
+          "Foreign branch interest = outside PH FWT → Regular 25% CIT (B)."
+        ],
+        "traps": [
+          "Assuming all bank interest is flat 20% FWT regardless of country."
+        ],
+        "tips": [
+          "Foreign-source interest of DC/RC = **Regular Income Tax** (with optional foreign tax credit)."
+        ],
+        "why": {
+          "A": "20% FWT applies only to *Philippine* bank accounts.",
+          "C": "15% FWT does not apply to foreign branch accounts.",
+          "D": "Interest earned abroad by a domestic corporation is taxable worldwide."
+        },
+        "statement": {},
+        "calc": []
+      }
+    },
+    {
+      "id": "fit02-q10",
+      "topic": "Final Income Tax – NRA-NETB Commercial Paper Interest",
+      "q": "An individual Japanese investor living in Tokyo (NRA-NETB) purchased short-term commercial papers in 2026 issued by a domestic financial institution. Upon the 2027 maturity, he earned P200,000 in interest.\nWhat is the final tax rate and amount to be withheld from the Japanese investor's interest?",
+      "choices": {
+        "A": "20%; P40,000",
+        "B": "10%; P20,000",
+        "C": "25%; P50,000",
+        "D": "0%; P0"
+      },
+      "answer": "C",
+      "solution": {
+        "rationale": [
+          "Interest earned by an **NRA-NETB** from Philippine-source deposit substitutes/commercial papers is subject to **25% FWT**: `₱200,000 × 25% = ₱50,000`."
+        ],
+        "layman": "Standard 25% NRA-NETB rate applies to ₱200k domestic commercial paper interest = ₱50,000.",
+        "steps": [
+          "Identify NRA-NETB + PH-source interest → 25% FWT.",
+          "Multiply: ₱200,000 × 25% = ₱50,000."
+        ],
+        "traps": [
+          "Picking 20% (A), which is for RC/NRC/RA/NRA-ETB."
+        ],
+        "tips": [
+          "Note: Any applicable Philippines–Japan tax treaty relief requires a separate treaty filing/TTRA."
+        ],
+        "why": {
+          "A": "20% applies to residents and NRA-ETB, not NRA-NETB.",
+          "B": "10% is not the FWT rate on deposit substitutes.",
+          "D": "Not exempt."
+        },
+        "statement": {},
+        "calc": [
+          {"label": "Interest Earned", "value": "₱200,000"},
+          {"label": "NRA-NETB FWT (25%)", "value": "₱50,000"}
+        ]
+      }
+    },
+    {
+      "id": "fit02-q11",
+      "topic": "Final Income Tax – Musical Royalties & Pre-Termination",
+      "q": "A legendary Filipino songwriter (Resident Citizen) received a P5,000,000 royalty check in 2026 from a domestic streaming platform for his catalog of 1990s hits. Simultaneously, he received P500,000 in interest from a 5-year \"Heritage Bond\" he pre-terminated after exactly 3.5 years to fund a new recording studio.\nWhat are the respective final tax rates applicable to his musical royalties and his pre-terminated interest income?",
+      "choices": {
+        "A": "20% and 20%",
+        "B": "10% and 12%",
+        "C": "10% and 5%",
+        "D": "20% and 12%"
+      },
+      "answer": "B",
+      "solution": {
+        "rationale": [
+          "Under NIRC Sec. 24(B)(1) (and retained under CMEPA for passive royalties), royalties on **books, literary works, and musical compositions** enjoy a preferential **10% FWT**.",
+          "Pre-termination of a legacy 5-year bond at **3.5 years** (3 to <4 years) carries **12% FWT**."
+        ],
+        "layman": "Books, literary works, and songs = **10%** (all other passive royalties = 20%); 3.5-year pre-termination = **12%**.",
+        "steps": [
+          "Musical compositions royalty → 10% FWT.",
+          "3.5-year legacy pre-termination → 12% FWT.",
+          "Select B (10% and 12%)."
+        ],
+        "traps": [
+          "Applying 20% to musical royalties (Choice D)."
+        ],
+        "tips": [
+          "Memory hook: **B-L-M = 10%** (Books, Literary works, Musical compositions)."
+        ],
+        "why": {
+          "A": "Musical royalties are 10%, and 3.5 years is 12%.",
+          "C": "5% applies to 4 to <5 years, not 3.5 years.",
+          "D": "20% applies to non-BLM passive royalties (e.g., patents/trademarks/franchises)."
+        },
+        "statement": {},
+        "calc": []
+      }
+    },
+    {
+      "id": "fit02-q12",
+      "topic": "Final Income Tax – Informer's Reward & Raffle",
+      "q": "An employee of a multinational firm provided pivotal information to the BIR regarding a massive 2025 tax evasion scheme. In 2026, the government awarded him an informer's reward of P1,000,000. On the same day, he won a P10,000 \"Early Bird\" raffle prize from his local homeowners' association.\nWhich of the following correctly describes the withholding tax treatment for these two receipts?",
+      "choices": {
+        "A": "The reward is subject to 20%; the raffle is subject to 20%.",
+        "B": "The reward is subject to 10%; the raffle is subject to 20%.",
+        "C": "The reward is subject to 20%; the raffle is subject to 0%.",
+        "D": "The reward is subject to 10%; the raffle is subject to 0%."
+      },
+      "answer": "B",
+      "solution": {
+        "rationale": [
+          "Under NIRC Sec. 282, a **tax informer's reward** (10% of revenues collected or ₱1M, whichever is lower) is subject to a **10% final income tax**.",
+          "A **raffle** is a winning based on chance (not a skill prize), so it has NO ₱10,000 threshold and is subject to **20% FWT**."
+        ],
+        "layman": "Snitch reward = 10% FWT; lucky raffle draw (even exactly ₱10k) = 20% FWT.",
+        "steps": [
+          "Informer's reward → 10% FWT.",
+          "Raffle winning (chance) → 20% FWT.",
+          "Select B."
+        ],
+        "traps": [
+          "Giving the ₱10,000 raffle an exemption (Choice D)."
+        ],
+        "tips": [
+          "Two classic 10% FWT items: **Dividends (individual)**, **BLM Royalties**, and **Tax Informer's Reward**."
+        ],
+        "why": {
+          "A": "Informer's reward is 10%, not 20%.",
+          "C": "Wrong on both items.",
+          "D": "Raffle winnings have no ₱10,000 threshold."
+        },
+        "statement": {},
+        "calc": []
+      }
+    },
+    {
+      "id": "fit02-q13",
+      "topic": "Final Income Tax – GPP Share vs. Money Market Interest",
+      "q": "A senior partner in a General Professional Partnership (GPP) received her P2,000,000 share of the 2026 net income. To diversify her portfolio, she moved her personal savings into a 90-day money market placement, which earned P50,000 in interest by year-end.\nHow should these two types of income be reported or taxed under the current 2026–2027 framework?",
+      "choices": {
+        "A": "The GPP share is regular income; the interest is 20% final tax.",
+        "B": "The GPP share is subject to 10% final tax; the interest is regular income.",
+        "C": "Both are subject to a 20% final withholding tax.",
+        "D": "Both are included in gross income subject to graduated rates."
+      },
+      "answer": "A",
+      "solution": {
+        "rationale": [
+          "A **GPP** is a pass-through entity (exempt from corporate tax), so a partner's distributive share is **regular income** subject to graduated rates (NOT 10% final tax!).",
+          "By contrast, a 90-day domestic **money market placement** interest is subject to the standard **20% FWT**."
+        ],
+        "layman": "GPP income passes straight onto your regular income tax return; local money-market interest pays 20% FWT at the bank.",
+        "steps": [
+          "GPP distributive share → Regular graduated income tax.",
+          "Money market interest → 20% FWT.",
+          "Select A."
+        ],
+        "traps": [
+          "Confusing a **GPP** (pass-through → regular tax) with a **business/general partnership** (taxed like a corp → 10% FWT on distributions)."
+        ],
+        "tips": [
+          "GPP = **Regular tax**. Business Partnership = **10% FWT** (same as corporate dividends)."
+        ],
+        "why": {
+          "B": "Reverses the treatment of both items.",
+          "C": "GPP shares are never subject to 20% FWT.",
+          "D": "Local money market interest is subject to 20% FWT, not graduated rates."
+        },
+        "statement": {},
+        "calc": []
+      }
+    },
+    {
+      "id": "fit02-q14",
+      "topic": "Final Income Tax – Domestic Corp LTD Pre-Termination",
+      "q": "A domestic corporation, participating in the 2026 Luzon Railway Expansion, pre-terminated its P50,000,000 long-term deposit on January 1, 2027, exactly 4.5 years after it was opened in 2022. The bank manager claims the corporation is entitled to a preferential 5% pre-termination rate because it held the fund for more than 4 years.\nWhat is the correct final tax treatment for the corporation's interest income in 2027?",
+      "choices": {
+        "A": "5% Final Tax",
+        "B": "0% (Tax-Exempt)",
+        "C": "12% Final Tax",
+        "D": "20% Final Tax"
+      },
+      "answer": "D",
+      "solution": {
+        "rationale": [
+          "Domestic corporations do NOT qualify for the 5-year LTD exemption or the 20–12–5% graduated pre-termination schedule—their bank deposit interest is always taxed at a flat **20% FWT**."
+        ],
+        "layman": "No matter how long a corporation holds a deposit (4.5 years or 45 years!), it pays flat 20% FWT.",
+        "steps": [
+          "Identify taxpayer: Domestic Corporation → Flat 20% FWT (D)."
+        ],
+        "traps": [
+          "Being misled by the bank manager's claim of 5% (Choice A)."
+        ],
+        "tips": [
+          "Legacy LTD exemption was for **individuals only**."
+        ],
+        "why": {
+          "A": "5% applies only to eligible individuals (4 to <5 yrs).",
+          "B": "Corporations never enjoy the 5-year LTD exemption.",
+          "C": "12% applies only to eligible individuals (3 to <4 yrs)."
+        },
+        "statement": {},
+        "calc": []
+      }
+    },
+    {
+      "id": "fit02-q15",
+      "topic": "Final Income Tax – Literary Prize & Book Royalties",
+      "q": "A Filipino novelist won a P500,000 prize for \"Best Historical Fiction\" in a 2026 competition sponsored by the Department of Education. The award was for her book on the founding of New Clark City. Simultaneously, she received P100,000 in royalties from her publisher for the same book.\nWhat is the final tax impact on her prize and her royalties?",
+      "choices": {
+        "A": "Prize is 20% final tax; Royalties are 10% final tax.",
+        "B": "Prize is 10% final tax; Royalties are 10% final tax.",
+        "C": "Prize is 0% (Exempt); Royalties are 20% final tax.",
+        "D": "Prize is 20% final tax; Royalties are 20% final tax."
+      },
+      "answer": "A",
+      "solution": {
+        "rationale": [
+          "Competition prize (> ₱10,000) entered by the author = **20% FWT** (₱100,000). Book royalties (literary work) = preferential **10% FWT** (₱10,000)."
+        ],
+        "layman": "Entered competition prize > ₱10k = 20%; book royalties (B-L-M rule) = 10%.",
+        "steps": [
+          "Prize > ₱10k → 20% FWT.",
+          "Book royalties → 10% FWT.",
+          "Select A."
+        ],
+        "traps": [
+          "Thinking a DepEd writing contest prize is automatically exempt (C)—exemption under Sec. 32(B)(7)(c) requires selection *without* entering."
+        ],
+        "tips": [
+          "B-L-M royalties = **10% FWT**."
+        ],
+        "why": {
+          "B": "Prizes > ₱10k are 20%, not 10%.",
+          "C": "Reverses exemption and uses wrong royalty rate.",
+          "D": "Book royalties carry 10%, not 20%."
+        },
+        "statement": {},
+        "calc": []
+      }
+    },
+    {
+      "id": "fit02-q16",
+      "topic": "Final Income Tax – NRA-NETB FCDU Interest & Raffle",
+      "q": "A tech consultant based in California (NRA-NETB) opened a US Dollar savings account with the FCDU of a major Manila bank in 2026 to hedge against US inflation. By the end of the 2026–2027 fiscal year, he earned $5,000 in interest. During the same period, he visited Manila and won a P50,000 cash prize in a local tech-innovation raffle.\nWhat is the correct tax treatment for his dollar interest and his raffle prize?",
+      "choices": {
+        "A": "Both are subject to a 20% final withholding tax.",
+        "B": "The interest is 15% final tax; the prize is 20% final tax.",
+        "C": "The interest is exempt; the prize is 25% final tax.",
+        "D": "The interest is exempt; the prize is 20% final tax."
+      },
+      "answer": "C",
+      "solution": {
+        "rationale": [
+          "Interest from **FCDU deposits** earned by **non-residents** (NRC, NRA-ETB, NRA-NETB, NRFC) remains **EXEMPT** from Philippine income tax.",
+          "The ₱50,000 Philippine raffle prize earned by an **NRA-NETB** is subject to **25% FWT**."
+        ],
+        "layman": "Non-resident dollar interest in a local FCDU = FREE. Any other Philippine-source prize for an NRA-NETB = 25%.",
+        "steps": [
+          "FCDU interest (non-resident) → Exempt.",
+          "Raffle prize (NRA-NETB) → 25% FWT.",
+          "Select C."
+        ],
+        "traps": [
+          "Applying 20% to the raffle (Choice D) or 15% to FCDU (Choice B)."
+        ],
+        "tips": [
+          "CMEPA (RA 12214) raised FCDU FWT to 20% for **residents**—non-residents remain **EXEMPT**."
+        ],
+        "why": {
+          "A": "FCDU is exempt for non-residents, and NRA-NETB prize rate is 25%.",
+          "B": "Wrong on both rates.",
+          "D": "20% applies to residents, not NRA-NETB."
+        },
+        "statement": {},
+        "calc": []
+      }
+    },
+    {
+      "id": "fit02-q17",
+      "topic": "Final Income Tax – NRFC FCDU Interest",
+      "q": "In late 2026, a Singapore-based investment bank (NRFC) deposited $10,000,000 into the FCDU of a Philippine universal bank to support a short-term liquidity swap. The Philippine bank credited $200,000 in interest to the Singaporean bank.\nHow much final withholding tax should the Philippine universal bank remit to the BIR for this interest payment?",
+      "choices": {
+        "A": "Exempt",
+        "B": "$30,000",
+        "C": "$50,000",
+        "D": "$40,000"
+      },
+      "answer": "A",
+      "solution": {
+        "rationale": [
+          "Under NIRC Sec. 28(B)(5)(a), interest income derived by an **NRFC** from a depository bank under the Expanded Foreign Currency Deposit System (**FCDU**) is **EXEMPT** from Philippine income tax."
+        ],
+        "layman": "To attract foreign dollars into Philippine banks, NRFC FCDU interest stays 100% tax-free.",
+        "steps": [
+          "Confirm NRFC + FCDU deposit → Exempt (A)."
+        ],
+        "traps": [
+          "Applying 25% ($50,000, Choice C) or CMEPA's 20% resident rate ($40,000, Choice D)."
+        ],
+        "tips": [
+          "FCDU quick matrix: **Residents (RC/RA/DC/RFC) = 20% (CMEPA)**; **Non-residents (NRC/NRA/NRFC) = Exempt**."
+        ],
+        "why": {
+          "B": "Applies old 15% resident FCDU rate.",
+          "C": "Applies 25% Peso NRFC rate.",
+          "D": "Applies 20% CMEPA resident FCDU rate."
+        },
+        "statement": {},
+        "calc": []
+      }
+    },
+    {
+      "id": "fit02-q18",
+      "topic": "Final Income Tax – NRC Peso vs. FCDU Accounts",
+      "q": "A Filipino citizen who has been a permanent resident of Australia for 20 years (Non-Resident Citizen) maintains two accounts in a Manila bank: a Peso savings account and a US Dollar FCDU account. In 2026, he earned P20,000 interest from the Peso account and $1,000 interest from the FCDU account.\nWhat is the final tax liability for the Non-Resident Citizen on these two accounts?",
+      "choices": {
+        "A": "P4,000 tax on Peso; $150 tax on FCDU.",
+        "B": "P4,000 tax on Peso; $200 tax on FCDU.",
+        "C": "P4,000 tax on Peso; $0 tax on FCDU.",
+        "D": "P0 tax on both accounts."
+      },
+      "answer": "C",
+      "solution": {
+        "rationale": [
+          "For a **Non-Resident Citizen (NRC)**: Peso bank deposit interest is taxed at **20% FWT** (`₱20,000 × 20% = ₱4,000`), while **FCDU** dollar deposit interest is **EXEMPT ($0)**."
+        ],
+        "layman": "Peso = 20% (₱4,000); FCDU = FREE ($0) because he is a non-resident!",
+        "steps": [
+          "Peso interest: ₱20,000 × 20% = ₱4,000.",
+          "FCDU interest (NRC): $0 (exempt).",
+          "Select C."
+        ],
+        "traps": [
+          "Charging $150 (pre-CMEPA 15%) or $200 (CMEPA 20% resident rate) on an NRC's FCDU."
+        ],
+        "tips": [
+          "Only **residents** pay FWT on FCDU accounts."
+        ],
+        "why": {
+          "A": "Wrongly taxes NRC FCDU at old 15%.",
+          "B": "Wrongly taxes NRC FCDU at 20%.",
+          "D": "Peso bank interest in PH is taxable even for NRCs."
+        },
+        "statement": {},
+        "calc": []
+      }
+    },
+    {
+      "id": "fit02-q19",
+      "topic": "Final Income Tax – Domestic Corp FCDU (CMEPA RA 12214)",
+      "q": "On August 1, 2025, a domestic corporation, aiming to fund a 2027 expansion in Vietnam, maintained a $1,000,000 deposit in the FCDU of a local bank. In 2026, it earned $60,000 in interest. The CFO argues that since the company is \"domestic,\" it should be exempt like individual non-residents.\nWhat is the applicable final withholding tax for the domestic corporation's FCDU interest?",
+      "choices": {
+        "A": "20%",
+        "B": "15%",
+        "C": "25%",
+        "D": "0%"
+      },
+      "answer": "A",
+      "solution": {
+        "rationale": [
+          "Under **CMEPA (RA 12214, effective July 1, 2025)**, the FWT on foreign-currency/FCDU interest earned by residents—including **domestic corporations**—was harmonized and increased from 15% to **20%**."
+        ],
+        "layman": "CMEPA ended the old 15% FCDU discount for residents on July 1, 2025—domestic corporations now pay the exact same 20% on dollar deposits as on peso deposits.",
+        "steps": [
+          "Confirm placement date (Aug 1, 2025 ≥ July 1, 2025 CMEPA effectivity).",
+          "Apply harmonized **20%** FWT rate (A)."
+        ],
+        "traps": [
+          "Picking 15% (B), the old pre-CMEPA FCDU rate!"
+        ],
+        "tips": [
+          "CMEPA headline rule: **Peso & FCDU = 20% harmonized for residents** (effective July 1, 2025)."
+        ],
+        "why": {
+          "B": "15% was the pre-CMEPA rate before July 1, 2025.",
+          "C": "25% is the regular CIT / NRFC rate, not domestic FCDU FWT.",
+          "D": "Only non-residents are exempt on FCDU interest."
+        },
+        "statement": {},
+        "calc": []
+      }
+    },
+    {
+      "id": "fit02-q20",
+      "topic": "Final Income Tax – NRA-NETB FCDU & Rental Income",
+      "q": "A European diplomat (NRA-NETB) assigned to the 2026 ASEAN Summit in New Clark City deposited his relocation allowance in an FCDU account. He earned $2,000 in interest and also earned P100,000 from renting out his personal condominium in BGC.\nWhat is the tax treatment for the diplomat's two sources of Philippine income?",
+      "choices": {
+        "A": "Both are subject to a 25% final tax.",
+        "B": "Interest is exempt; Rent is 5% creditable tax.",
+        "C": "Interest is exempt; Rent is 25% final tax.",
+        "D": "Interest is 15% final tax; Rent is 25% final tax."
+      },
+      "answer": "C",
+      "solution": {
+        "rationale": [
+          "As a non-resident (**NRA-NETB**), his **FCDU interest** is **Exempt**.",
+          "His BGC condo **rental income** is Philippine-source gross income subject to **25% FWT** (not 5% CWT, which applies to residents/engaged-in-business taxpayers)."
+        ],
+        "layman": "Dollar FCDU = free for non-residents; condo rent in BGC = flat 25% final tax for NRA-NETB.",
+        "steps": [
+          "FCDU interest (non-resident) → Exempt.",
+          "Condo rent (NRA-NETB) → 25% FWT.",
+          "Select C."
+        ],
+        "traps": [
+          "Picking 5% CWT for the condo rent (Choice B)."
+        ],
+        "tips": [
+          "NRA-NETB is taxed on gross PH income at **25% FWT** (never CWT)."
+        ],
+        "why": {
+          "A": "FCDU interest is exempt for non-residents.",
+          "B": "5% CWT does not apply to NRA-NETB.",
+          "D": "FCDU interest is exempt for non-residents."
+        },
+        "statement": {},
+        "calc": []
+      }
+    },
+    {
+      "id": "fit02-q21",
+      "topic": "Final Income Tax – GPP Share vs. Cash Prize",
+      "q": "A partner in a General Professional Partnership (GPP) specializing in urban planning for New Clark City received a P1,000,000 share of the 2026 net income. To reward his performance, the firm also gave him a P50,000 cash prize for \"Architect of the Year,\" which was not part of the partnership's professional fees.\nWhat is the total Final Withholding Tax that the GPP should deduct from these payments?",
+      "choices": {
+        "A": "P10,000",
+        "B": "P110,000",
+        "C": "P100,000",
+        "D": "P0"
+      },
+      "answer": "A",
+      "solution": {
+        "rationale": [
+          "GPP distributive share (₱1,000,000) is **exempt from FWT** (reported in the partner's regular income tax return).",
+          "The ₱50,000 cash prize (> ₱10,000) is subject to **20% FWT**: `₱50,000 × 20% = ₱10,000`."
+        ],
+        "layman": "No FWT on the ₱1M GPP share—only 20% FWT on the ₱50k cash prize = ₱10,000.",
+        "steps": [
+          "GPP share FWT: ₱0.",
+          "Cash prize FWT: ₱50,000 × 20% = ₱10,000.",
+          "Total FWT = ₱10,000."
+        ],
+        "traps": [
+          "Withholding 10% on the ₱1,000,000 GPP share (₱100k, Choice C or B)."
+        ],
+        "tips": [
+          "GPP distributive share is subject to **CWT (10%/15%)**, NOT Final Withholding Tax."
+        ],
+        "why": {
+          "B": "Wrongly applies 10% FWT to the GPP share.",
+          "C": "Wrongly applies 10% FWT to the GPP share and omits the prize FWT.",
+          "D": "Omits the ₱10,000 FWT on the cash prize."
+        },
+        "statement": {},
+        "calc": [
+          {"label": "GPP Share FWT", "value": "₱0"},
+          {"label": "Cash Prize FWT (₱50k × 20%)", "value": "₱10,000"},
+          {"label": "Total FWT", "value": "₱10,000"}
+        ]
+      }
+    },
+    {
+      "id": "fit02-q22",
+      "topic": "Final Income Tax – Business Partnership Distribution",
+      "q": "A group of IT consultants formed a Business Partnership in 2026 to provide cybersecurity to the BPO sector. At the end of the 2026–2027 fiscal year, the partnership distributed P2,000,000 in after-tax profits to its three partners. One partner is a Resident Alien who owns 30% of the partnership.\nHow much final tax should be withheld from the Resident Alien partner's share?",
+      "choices": {
+        "A": "P60,000",
+        "B": "P150,000",
+        "C": "P200,000",
+        "D": "P0"
+      },
+      "answer": "A",
+      "solution": {
+        "rationale": [
+          "A **business (general) partnership** is taxed like a corporation, so profit shares distributed to individual partners (including Resident Aliens) are treated like **dividends** subject to **10% FWT**.",
+          "Partner's share = 30% × ₱2,000,000 = **₱600,000**. FWT = ₱600,000 × 10% = **₱60,000**."
+        ],
+        "layman": "Business partnership = corporate dividend rules: 30% share (₱600k) × 10% FWT = ₱60,000.",
+        "steps": [
+          "Partner's share: 30% × ₱2,000,000 = ₱600,000.",
+          "10% FWT = ₱60,000."
+        ],
+        "traps": [
+          "Confusing a taxable business partnership with a tax-exempt GPP (Choice D)."
+        ],
+        "tips": [
+          "Remember: GPP = pass-through (no 10% FWT); Business Partnership = taxed as corp (10% FWT to individual partners)."
+        ],
+        "why": {
+          "B": "Uses 25% on ₱600k instead of 10%.",
+          "C": "Applies 10% to the *entire* ₱2,000,000 instead of the partner's 30% share.",
+          "D": "Only GPP shares are exempt from FWT."
+        },
+        "statement": {},
+        "calc": [
+          {"label": "Partner's 30% Share", "value": "₱600,000"},
+          {"label": "FWT (10%)", "value": "₱60,000"}
+        ]
+      }
+    },
+    {
+      "id": "fit02-q23",
+      "topic": "Final Income Tax – Mixed Corporate & Individual Dividends",
+      "q": "In 2026, Coco Corporation (a domestic corporation) earned substantial profits and declared a P1,000,000 dividend. 60% of its shares are held by Palm Inc. (another domestic corporation), while the remaining 40% is held by Mr. Neis (a resident alien).\nWhat is the total amount of final withholding tax that Coco Corporation must remit to the BIR for this dividend declaration?",
+      "choices": {
+        "A": "P100,000",
+        "B": "P40,000",
+        "C": "P60,000",
+        "D": "P150,000"
+      },
+      "answer": "B",
+      "solution": {
+        "rationale": [
+          "Palm Inc.'s 60% share (₱600,000) is an **intercorporate dividend** (domestic to domestic) → **Exempt (₱0)**.",
+          "Mr. Neis's 40% share (₱400,000) to a Resident Alien individual → **10% FWT** = **₱40,000**."
+        ],
+        "layman": "Company-to-company domestic dividend = free; company-to-individual = 10% FWT (₱40,000).",
+        "steps": [
+          "Palm Inc. (DC): Exempt (₱0).",
+          "Mr. Neis (RA): ₱400,000 × 10% = ₱40,000.",
+          "Total FWT = ₱40,000."
+        ],
+        "traps": [
+          "Withholding 10% on the entire ₱1,000,000 (₱100,000, Choice A)."
+        ],
+        "tips": [
+          "Always split dividend declarations by shareholder type before applying FWT rates."
+        ],
+        "why": {
+          "A": "Wrongly taxes Palm Inc.'s exempt intercorporate dividend.",
+          "C": "Taxes Palm Inc. instead of Mr. Neis.",
+          "D": "Uses wrong rates/bases."
+        },
+        "statement": {},
+        "calc": [
+          {"label": "Palm Inc. (60%, DC — Exempt)", "value": "₱0"},
+          {"label": "Mr. Neis (40%, RA — 10% × ₱400k)", "value": "₱40,000"},
+          {"label": "Total FWT", "value": "₱40,000"}
+        ]
+      }
+    },
+    {
+      "id": "fit02-q24",
+      "topic": "Final Income Tax – GPP Managing Partner Draws",
+      "q": "A managing partner in a prestigious Law GPP receives a monthly salary of P100,000 as an \"advance\" against his 2027 profit share. At the end of the year, his total distributive share is determined to be P1,500,000 (inclusive of the P1,200,000 salaries already drawn).\nWhat is the bank/firm's obligation regarding final withholding tax on the P1,500,000?",
+      "choices": {
+        "A": "No final withholding tax is due.",
+        "B": "Withhold 10% on the total P1,500,000.",
+        "C": "Withhold 10% on the salary only.",
+        "D": "Withhold 15% expanded tax on the P300,000 excess."
+      },
+      "answer": "A",
+      "solution": {
+        "rationale": [
+          "In a **General Professional Partnership (GPP)**, all profit distributions to partners—whether labeled as monthly 'salaries,' advances, or year-end shares—are **NOT subject to Final Withholding Tax**. They are reported in the partner's regular income tax return."
+        ],
+        "layman": "Calling a GPP partner's draw a 'salary' doesn't change the rule: zero final withholding tax!",
+        "steps": [
+          "Confirm entity is a GPP → Zero FWT due (A)."
+        ],
+        "traps": [
+          "Applying the 10% business-partnership FWT (B/C) or confusing **creditable** EWT (D) with **final** withholding tax."
+        ],
+        "tips": [
+          "Read the exact question: *final* withholding tax = **None (₱0)**."
+        ],
+        "why": {
+          "B": "10% FWT applies to *business partnerships*, not GPPs.",
+          "C": "GPP partner 'salaries' are advances on distributive share, not subject to FWT.",
+          "D": "15% is creditable EWT (on the full distributive share if > ₱720k), not FWT on the ₱300k excess."
+        },
+        "statement": {},
+        "calc": []
+      }
+    },
+    {
+      "id": "fit02-q25",
+      "topic": "Final Income Tax – Dividend + Pre-Terminated LTD (Transitory)",
+      "q": "A resident individual invested in a 2026 tech startup organized as a Domestic Corporation. In 2027, the startup issued a P500,000 dividend to the investor. During the same year, the investor also earned P100,000 in interest from a 6-year long-term deposit which he pre-terminated on its 3rd year.\nWhat is the total Final Withholding Tax the investor must settle for both the dividend and the interest?",
+      "choices": {
+        "A": "P62,000",
+        "B": "P70,000",
+        "C": "P50,000",
+        "D": "P60,000"
+      },
+      "answer": "A",
+      "solution": {
+        "rationale": [
+          "Domestic corporate dividend to resident individual = **10% FWT**: `₱500,000 × 10% = ₱50,000`.",
+          "Pre-terminated 6-year LTD on its **3rd year** in 2027 (meaning opened in **2024**, before CMEPA's July 1, 2025 effectivity) uses the legacy 20–12–5% transitory rule → **12% FWT**: `₱100,000 × 12% = ₱12,000`. Total = **₱62,000**."
+        ],
+        "layman": "10% on the dividend (₱50k) + 12% on the 3-year pre-terminated deposit (₱12k) = ₱62,000 total!",
+        "steps": [
+          "Dividend FWT: ₱500,000 × 10% = ₱50,000.",
+          "3-year legacy LTD FWT: ₱100,000 × 12% = ₱12,000.",
+          "Total FWT = ₱62,000."
+        ],
+        "traps": [
+          "Applying 20% to the legacy LTD interest gives ₱70,000 (Choice B)."
+        ],
+        "tips": [
+          "Since it hit its 3rd year in 2027, placement was 2024 (pre-CMEPA) → transitory **12%** rate applies!"
+        ],
+        "why": {
+          "B": "Applies 20% instead of the transitory 12% rate on the 3-year LTD.",
+          "C": "Omits the ₱12,000 interest FWT.",
+          "D": "Applies 10% instead of 12% on the interest."
+        },
+        "statement": {},
+        "calc": [
+          {"label": "Dividend FWT (₱500k × 10%)", "value": "₱50,000"},
+          {"label": "3-Yr. LTD Interest FWT (₱100k × 12%)", "value": "₱12,000"},
+          {"label": "Total FWT", "value": "₱62,000"}
+        ]
+      }
+    }
+  ]
+}

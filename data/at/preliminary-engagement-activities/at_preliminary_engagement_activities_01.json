@@ -1,0 +1,669 @@
+{
+  "title": "AT PRELIMINARY ENGAGEMENT ACTIVITIES 01 – Acceptance & Engagement Letters",
+  "source": "REO CPA Review",
+  "questions": [
+    {
+      "id": "pre01-q01",
+      "topic": "Client Acceptance Factors",
+      "q": "Which of the following is NOT a consideration when a CPA firm decides whether to accept a new client?",
+      "choices": {
+        "A": "The client's financial ability.",
+        "B": "The client's standing in the business community.",
+        "C": "The client's relations with its prior CPA firm.",
+        "D": "The client's probability of achieving an unqualified opinion."
+      },
+      "answer": "D",
+      "solution": {
+        "rationale": [
+          "Acceptance screening (PSQM 1 / PSA 220 Revised) checks competence, independence, ability to serve/resources, and client integrity (including reputation, prior-auditor ties, and fee-payment ability).",
+          "Whether the client is likely to get a clean (unqualified) opinion is not a criterion for rejecting or accepting."
+        ],
+        "layman": "You screen whether a client is honest and you can do a quality job—not whether they're guaranteed a spotless grade.",
+        "steps": [
+          "Check options against acceptance factors (integrity, competence, independence, ability to pay/serve).",
+          "Flag D (unqualified opinion likelihood) as irrelevant.",
+          "Select D."
+        ],
+        "traps": [
+          "Thinking financial ability (A) shouldn't matter—unpaid fees create self-interest threats under the Code."
+        ],
+        "tips": [
+          "Never accept or reject based on promising/expecting a clean opinion."
+        ],
+        "why": {
+          "A": "Matters because ability to pay helps avoid overdue-fee threats to independence.",
+          "B": "Indicator of client integrity.",
+          "C": "Indicator of client integrity and potential disputes."
+        }
+      }
+    },
+    {
+      "id": "pre01-q02",
+      "topic": "Client Integrity",
+      "q": "Which factor would most likely lead an auditor NOT to accept a new audit engagement?",
+      "choices": {
+        "A": "Inadequate initial understanding of internal control.",
+        "B": "Closeness to fiscal year-end.",
+        "C": "Concluding management probably lacks integrity.",
+        "D": "Inability to perform preliminary analytical procedures beforehand."
+      },
+      "answer": "C",
+      "solution": {
+        "rationale": [
+          "Suspected lack of management integrity is a severe engagement-risk red flag—firms avoid associating with dishonest management to protect audit quality and the profession's reputation."
+        ],
+        "layman": "You can learn a company's controls after starting, but you can't fix dishonest leadership.",
+        "steps": [
+          "Compare operational hurdles (A, B, D) vs. integrity failure (C).",
+          "Select C."
+        ],
+        "traps": [
+          "Picking B (year-end proximity)—that just affects planning/inventory timing, not usually rejection."
+        ],
+        "tips": [
+          "Lack of management integrity = strongest reason to decline."
+        ],
+        "why": {
+          "A": "Gained during planning after acceptance.",
+          "B": "Manageable through timing and adjusted procedures.",
+          "D": "Analytical procedures occur in planning, not as a strict pre-acceptance bar."
+        }
+      }
+    },
+    {
+      "id": "pre01-q03",
+      "topic": "Indicators of Integrity Risk",
+      "q": "Which factor would most likely cause a CPA to decline a new audit engagement?",
+      "choices": {
+        "A": "Lack of familiarity with the internal auditor's CAATs.",
+        "B": "Management's disregard of its duty to maintain an adequate internal control environment.",
+        "C": "Difficulty verifying if related-party deals were arm's-length.",
+        "D": "Management refusing substantive tests before year-end."
+      },
+      "answer": "B",
+      "solution": {
+        "rationale": [
+          "Ignoring responsibility for internal controls signals weak tone at the top and potential lack of management integrity—undermining the premise of an audit under PSA 210."
+        ],
+        "layman": "If the boss shrugs and says 'we don't care about controls,' that's a giant red flag about integrity and auditability.",
+        "steps": [
+          "Spot management's attitude flaw vs. technical/timing hurdles.",
+          "Select B."
+        ],
+        "traps": [
+          "Picking C (related-party arm's-length testing is common, not automatic rejection) or D (timing preference)."
+        ],
+        "tips": [
+          "Disregard for internal control environment = major integrity/acceptance red flag."
+        ],
+        "why": {
+          "A": "Auditor can learn or bring in IT specialists.",
+          "C": "Normal audit challenge handled via disclosure checks.",
+          "D": "Auditor can perform substantive testing at or after year-end."
+        }
+      }
+    },
+    {
+      "id": "pre01-q04",
+      "topic": "Predecessor Auditor Inquiry – Purpose",
+      "q": "Why should a successor auditor inquire of the predecessor auditor before accepting a first-time audit?",
+      "choices": {
+        "A": "To check if the company rotates auditors.",
+        "B": "To help decide whether to accept the engagement.",
+        "C": "To decide whether to rely on the predecessor's work.",
+        "D": "To confirm if control risk is below high."
+      },
+      "answer": "B",
+      "solution": {
+        "rationale": [
+          "Contacting the predecessor (with client permission) gathers insights on integrity, reasons for the auditor change, and disagreements—helping the successor decide whether to accept."
+        ],
+        "layman": "Checking references before taking a new job helps you decide if you actually want to work with that client.",
+        "steps": [
+          "Link pre-acceptance inquiry directly to the acceptance decision.",
+          "Select B."
+        ],
+        "traps": [
+          "Picking C (reviewing working papers for opening balances comes *after* acceptance, not before)."
+        ],
+        "tips": [
+          "Pre-acceptance inquiry = decide WHETHER to accept."
+        ],
+        "why": {
+          "A": "Not the primary purpose of the inquiry.",
+          "C": "Relying on prior workpapers happens *after* acceptance (for opening balances).",
+          "D": "Control risk assessment happens during planning after acceptance."
+        }
+      }
+    },
+    {
+      "id": "pre01-q05",
+      "topic": "Predecessor Inquiry Topics",
+      "q": "Before accepting an audit, a successor auditor should specifically inquire of the predecessor regarding:",
+      "choices": {
+        "A": "Opinion on subsequent events after the prior audit report.",
+        "B": "Understanding of the reasons for the change of auditors.",
+        "C": "Awareness of PFRS consistency across periods.",
+        "D": "Evaluation of all matters of continuing accounting significance."
+      },
+      "answer": "B",
+      "solution": {
+        "rationale": [
+          "Core pre-acceptance topics with the predecessor follow R-I-D: (1) Reasons for change of auditors, (2) Integrity of management, and (3) Disagreements on accounting/auditing matters."
+        ],
+        "layman": "Ask the ex-auditor why they left, whether management plays fair, and if there were any big fights over the books.",
+        "steps": [
+          "Apply mnemonic R-I-D.",
+          "Match B to 'Reasons for change'.",
+          "Select B."
+        ],
+        "traps": [
+          "Mixing pre-acceptance topics (R-I-D) with post-acceptance opening-balance reviews (D)."
+        ],
+        "tips": [
+          "Pre-acceptance = R-I-D (Reasons, Integrity, Disagreements)."
+        ],
+        "why": {
+          "A": "Outside standard pre-acceptance inquiry scope.",
+          "C": "Evaluated after acceptance when reviewing consistency/opening balances.",
+          "D": "Belongs to post-acceptance review of working papers."
+        }
+      }
+    },
+    {
+      "id": "pre01-q06",
+      "topic": "Pre-Acceptance Procedures",
+      "q": "Prior to accepting an engagement, a CPA firm is NOT likely to:",
+      "choices": {
+        "A": "Inquire of the previous auditor.",
+        "B": "Inquire of the prospective client's legal counsel.",
+        "C": "Review the prospective client's financial statements.",
+        "D": "Review the prospective client's personnel practices."
+      },
+      "answer": "D",
+      "solution": {
+        "rationale": [
+          "Screening a prospective client commonly uses inquiries of the predecessor, legal counsel, bankers/third parties, public articles, and reviewing prior financial statements—not auditing HR/personnel practices upfront."
+        ],
+        "layman": "You do background checks and skim past financials before saying yes; you save HR policy deep-dives for fieldwork.",
+        "steps": [
+          "Spot standard acceptance checks (A, B, C).",
+          "Flag D (personnel practices) as fieldwork/internal-control review.",
+          "Select D."
+        ],
+        "traps": [
+          "None—straightforward distinction between screening vs. fieldwork."
+        ],
+        "tips": [
+          "Pre-acceptance checks focus on integrity, risk, and feasibility—not internal HR practices."
+        ],
+        "why": {
+          "A": "Standard required pre-acceptance step (with client consent).",
+          "B": "Common background/integrity check.",
+          "C": "Helps assess engagement risk, complexity, and reporting framework."
+        }
+      }
+    },
+    {
+      "id": "pre01-q07",
+      "topic": "Early Appointment Benefits",
+      "q": "Early appointment of the auditor allows preliminary work, benefiting the client by letting the audit be performed in:",
+      "choices": {
+        "A": "A more efficient manner.",
+        "B": "A more thorough manner.",
+        "C": "Accordance with quality control standards.",
+        "D": "Accordance with generally accepted auditing standards."
+      },
+      "answer": "A",
+      "solution": {
+        "rationale": [
+          "Hiring the auditor early enables advance planning, interim testing, and physical inventory observation—making the audit smoother and more efficient."
+        ],
+        "layman": "Hiring the team early spreads out the workload instead of causing a frantic year-end crunch.",
+        "steps": [
+          "Link early appointment → better planning → higher efficiency.",
+          "Select A."
+        ],
+        "traps": [
+          "Picking D (standards apply even when appointed late)."
+        ],
+        "tips": [
+          "Early appointment = more EFFICIENT audit."
+        ],
+        "why": {
+          "B": "Thoroughness is required regardless of appointment timing.",
+          "C": "Quality management standards (PSQM 1) apply regardless of timing.",
+          "D": "PSAs apply to every audit regardless of timing."
+        }
+      }
+    },
+    {
+      "id": "pre01-q08",
+      "topic": "Client Permission Before Contact",
+      "q": "What is a successor auditor's responsibility regarding communicating with the predecessor auditor for a prospective client?",
+      "choices": {
+        "A": "No responsibility to contact the predecessor.",
+        "B": "Obtain permission from the prospective client to contact the predecessor auditor.",
+        "C": "Contact the predecessor if the client authorizes contact.",
+        "D": "Skip contact if the successor thinks it already knows the relevant facts."
+      },
+      "answer": "B",
+      "solution": {
+        "rationale": [
+          "Because of confidentiality obligations, the successor auditor must proactively ask the prospective client for permission before contacting the predecessor auditor."
+        ],
+        "layman": "Ask the client for a permission slip first before calling their old auditor.",
+        "steps": [
+          "Identify the proactive rule: request client permission first.",
+          "Select B (strongest, most direct statement of responsibility)."
+        ],
+        "traps": [
+          "Distinguishing B (proactively obtain permission) from C (conditional phrasing)."
+        ],
+        "tips": [
+          "Step 1 before calling predecessor = obtain client permission."
+        ],
+        "why": {
+          "A": "Contradicts required pre-acceptance inquiry.",
+          "C": "Less complete than B—the successor must actively *seek* permission, not wait passively.",
+          "D": "Cannot skip the inquiry based on self-assessed awareness."
+        }
+      }
+    },
+    {
+      "id": "pre01-q09",
+      "topic": "Terminated Predecessor Communication",
+      "q": "Before accepting an audit for a client that terminated its previous auditor, the CPA should:",
+      "choices": {
+        "A": "Contact the predecessor secretly without telling the client.",
+        "B": "Accept without contacting the predecessor and verify reasons during fieldwork.",
+        "C": "Avoid contact altogether to preserve confidentiality.",
+        "D": "Tell the client about intending to contact the predecessor and request permission."
+      },
+      "answer": "D",
+      "solution": {
+        "rationale": [
+          "Transparency and confidentiality rules require advising the prospective client and obtaining permission before reaching out to the terminated predecessor."
+        ],
+        "layman": "Never go behind the client's back—tell them you'd like to speak with the prior auditor and ask for permission.",
+        "steps": [
+          "Rule out secret contact (A), skipping contact (B), and refusing contact (C).",
+          "Select D."
+        ],
+        "traps": [
+          "Thinking confidentiality forbids *asking* for permission (it doesn't—it only forbids sharing without permission)."
+        ],
+        "tips": [
+          "Disclose intent + request permission = Option D."
+        ],
+        "why": {
+          "A": "Violates ethical confidentiality/consent rules.",
+          "B": "Skips a vital pre-acceptance integrity screen.",
+          "C": "Overstates confidentiality; client consent resolves the barrier."
+        }
+      }
+    },
+    {
+      "id": "pre01-q10",
+      "topic": "Initiating Communication",
+      "q": "Which statement is NOT correct regarding communication between successor and predecessor auditors?",
+      "choices": {
+        "A": "The burden of initiating communication rests with the predecessor auditor.",
+        "B": "The burden of initiating communication rests with the successor auditor.",
+        "C": "The predecessor must get the former client's permission before sharing info.",
+        "D": "The predecessor may give a limited response."
+      },
+      "answer": "A",
+      "solution": {
+        "rationale": [
+          "The *successor* (incoming) auditor initiates contact because they need the information to decide whether to accept—not the outgoing predecessor."
+        ],
+        "layman": "The new auditor is the one asking for references, so the new auditor makes the phone call.",
+        "steps": [
+          "Spot opposite statements A and B.",
+          "Confirm successor initiates → A is incorrect."
+        ],
+        "traps": [
+          "Missing 'NOT correct' in the stem."
+        ],
+        "tips": [
+          "Incoming (successor) initiates; outgoing (predecessor) responds with client consent."
+        ],
+        "why": {
+          "B": "Correct; successor takes the initiative.",
+          "C": "Correct; confidentiality requires former client consent.",
+          "D": "Correct; e.g., due to legal advice or pending litigation, the predecessor may limit its response."
+        }
+      }
+    },
+    {
+      "id": "pre01-q11",
+      "topic": "Predecessor Inquiry – Disagreements",
+      "q": "Before accepting an audit, a successor auditor should inquire of the predecessor regarding:",
+      "choices": {
+        "A": "Evaluation of matters of continuing accounting significance.",
+        "B": "Disagreements between the predecessor and client over auditing procedures and accounting principles.",
+        "C": "Cooperation received regarding legal counsel inquiries.",
+        "D": "Inherent risk assessments and materiality judgments."
+      },
+      "answer": "B",
+      "solution": {
+        "rationale": [
+          "Disagreements on accounting principles or audit procedures are part of the core R-I-D pre-acceptance inquiry."
+        ],
+        "layman": "Find out if the client fought with their old auditor over how to book transactions or run audit tests.",
+        "steps": [
+          "Apply R-I-D (Reasons, Integrity, Disagreements).",
+          "Select B."
+        ],
+        "traps": [
+          "Picking inherent risk/materiality (determined independently by the successor during planning)."
+        ],
+        "tips": [
+          "R-I-D = Reasons, Integrity, Disagreements."
+        ],
+        "why": {
+          "A": "Part of post-acceptance working paper review, not core pre-acceptance inquiry.",
+          "C": "Too narrow/specific for required pre-acceptance topics.",
+          "D": "Planning judgments made independently by the successor."
+        }
+      }
+    },
+    {
+      "id": "pre01-q12",
+      "topic": "Client Refusal of Predecessor Contact",
+      "q": "If a prospective client refuses to let the predecessor respond (or limits the response), the successor should:",
+      "choices": {
+        "A": "Keep asking the predecessor about management integrity anyway.",
+        "B": "Accept anyway after raising the audit fee.",
+        "C": "Inquire into the reasons and weigh the implications for accepting the engagement.",
+        "D": "Issue a disclaimer of opinion for scope limitation."
+      },
+      "answer": "C",
+      "solution": {
+        "rationale": [
+          "When contact is blocked or limited, the successor asks why. A reasonable justification may allow gathering info elsewhere; no good reason raises a serious integrity red flag against accepting."
+        ],
+        "layman": "If someone won't let you call their last landlord, ask why—and think twice before handing them the keys.",
+        "steps": [
+          "Rule out ignoring consent (A), fee-bumping (B), and issuing an opinion before acceptance (D).",
+          "Select C."
+        ],
+        "traps": [
+          "Picking 'disclaimer of opinion'—no engagement exists yet to disclaim."
+        ],
+        "tips": [
+          "Blocked predecessor contact → ask WHY + evaluate acceptance."
+        ],
+        "why": {
+          "A": "Violates confidentiality without client permission.",
+          "B": "Higher fees never cure integrity risk.",
+          "D": "Audit opinions apply only after accepting and performing an engagement."
+        }
+      }
+    },
+    {
+      "id": "pre01-q13",
+      "topic": "Un-auditable Integrity Risk",
+      "q": "Which concern is so serious an auditor would most likely conclude a financial statement audit cannot be performed?",
+      "choices": {
+        "A": "Controls weren't updated for IT changes.",
+        "B": "Segregation of duties is rarely monitored.",
+        "C": "Management is dominated by a single majority owner.",
+        "D": "Substantial risk of intentional misapplication of accounting principles."
+      },
+      "answer": "D",
+      "solution": {
+        "rationale": [
+          "Intentional misapplication of accounting principles signals fraud/lack of integrity—far more severe than control weaknesses or owner-dominance, which can often be addressed via substantive testing."
+        ],
+        "layman": "Sloppy controls can be tested around; deliberate cheating makes the statements untrustworthy to audit.",
+        "steps": [
+          "Separate fixable control/governance risks (A, B, C) from deliberate integrity risk (D).",
+          "Select D."
+        ],
+        "traps": [
+          "Picking C (owner-managed businesses are routinely audited with expanded substantive procedures)."
+        ],
+        "tips": [
+          "Intentional misapplication / integrity failure = biggest threat to auditability."
+        ],
+        "why": {
+          "A": "Control deficiency handled by adjusting audit strategy/substantive testing.",
+          "B": "Control deficiency addressed via expanded substantive procedures.",
+          "C": "Common in small/private companies; increases risk but doesn't bar auditing."
+        }
+      }
+    },
+    {
+      "id": "pre01-q14",
+      "topic": "Acquiring Industry Knowledge",
+      "q": "Before starting fieldwork on a new audit in an unfamiliar industry, the CPA should:",
+      "choices": {
+        "A": "Lower preliminary materiality to cut audit risk.",
+        "B": "Design special substantive tests to substitute for industry knowledge.",
+        "C": "Hire financial experts familiar with the industry.",
+        "D": "Obtain knowledge of matters related to the nature of the entity's business."
+      },
+      "answer": "D",
+      "solution": {
+        "rationale": [
+          "Before fieldwork, an auditor lacking industry familiarity must gain sufficient understanding of the entity's business and industry (through research, reading, inquiry) to plan effectively and assess risks."
+        ],
+        "layman": "Do your homework and learn how the industry works before diving into the receipts.",
+        "steps": [
+          "Match unfamiliar industry → learn the business (PSA 315 Revised 2019).",
+          "Select D."
+        ],
+        "traps": [
+          "Jumping immediately to hiring outside experts (C) before gaining baseline business knowledge yourself."
+        ],
+        "tips": [
+          "New industry = obtain knowledge of the entity's business first."
+        ],
+        "why": {
+          "A": "Lowering materiality doesn't replace understanding industry risks.",
+          "B": "You can't design good substantive tests without understanding the business first.",
+          "C": "Experts help on complex technical areas, not as a blanket substitute for understanding the business."
+        }
+      }
+    },
+    {
+      "id": "pre01-q15",
+      "topic": "Engagement Letter Purpose",
+      "q": "Which best describes the purpose of an engagement letter?",
+      "choices": {
+        "A": "Relieves the auditor of some duty of due care.",
+        "B": "Clearly defines the nature of the engagement to avoid and resolve misunderstandings on work scope and report type.",
+        "C": "Lists the detailed step-by-step audit procedures.",
+        "D": "Used strictly for independent audits only."
+      },
+      "answer": "B",
+      "solution": {
+        "rationale": [
+          "Under PSA 210, agreeing terms in writing upfront prevents misunderstandings over objectives, scope, responsibilities, reporting framework, and expected report form."
+        ],
+        "layman": "It's the written contract making sure both sides agree on what's included—and what isn't—before work starts.",
+        "steps": [
+          "Match PSA 210's core purpose: avoid misunderstandings.",
+          "Select B."
+        ],
+        "traps": [
+          "Picking C (detailed steps go in the audit program, not the engagement letter)."
+        ],
+        "tips": [
+          "Engagement letter = clear terms, no surprises."
+        ],
+        "why": {
+          "A": "Never excuses the auditor from due care or professional standards.",
+          "C": "Detailed procedures belong in the confidential audit program.",
+          "D": "Engagement letters are also used for reviews, AUP, compilations, and advisory work."
+        }
+      }
+    },
+    {
+      "id": "pre01-q16",
+      "topic": "Engagement Letter Purpose",
+      "q": "The purpose of an engagement letter is to:",
+      "choices": {
+        "A": "Document responsibility to external users.",
+        "B": "Document engagement terms in writing to minimize misunderstandings.",
+        "C": "Notify audit staff for scheduling.",
+        "D": "Have management approve the audit program."
+      },
+      "answer": "B",
+      "solution": {
+        "rationale": [
+          "Recording agreed terms in writing under PSA 210 aligns expectations between auditor and client (management/TCWG) and reduces disputes."
+        ],
+        "layman": "Put the deal in writing so nobody remembers it differently later.",
+        "steps": [
+          "Match PSA 210 objective → B."
+        ],
+        "traps": [
+          "None."
+        ],
+        "tips": [
+          "Engagement letter = written agreement between auditor and client."
+        ],
+        "why": {
+          "A": "The engagement letter is between auditor and client, not external users.",
+          "C": "Internal scheduling uses staffing memos, not client engagement letters.",
+          "D": "Management never approves the auditor's audit program."
+        }
+      }
+    },
+    {
+      "id": "pre01-q17",
+      "topic": "Communicating Inherent Limitations",
+      "q": "One way of informing the client that the auditor is not responsible for discovering all acts of fraud is the:",
+      "choices": {
+        "A": "Engagement letter",
+        "B": "Representation letter",
+        "C": "Responsibility letter",
+        "D": "Client letter"
+      },
+      "answer": "A",
+      "solution": {
+        "rationale": [
+          "Under PSA 210, the engagement letter spells out inherent limitations—noting that even a properly planned audit has an unavoidable risk that some material misstatements or fraud may go undetected.",
+          "As of January 2027, note PSA 240 (Revised) on fraud was adopted in the Philippines via PRBOA Resolution No. 03, s. 2026 (effective for periods beginning on or after December 15, 2026), reinforcing clear communication of fraud responsibilities while preserving that management—not the auditor—owns fraud prevention."
+        ],
+        "layman": "Set expectations upfront in the contract: an audit is a solid check, not a guaranteed fraud detector.",
+        "steps": [
+          "Spot document sent at the start explaining inherent limitations.",
+          "Select A (Engagement letter)."
+        ],
+        "traps": [
+          "Picking Representation letter (written by management to the auditor near the *end* of the audit)."
+        ],
+        "tips": [
+          "Start = Engagement letter (auditor → client); End = Representation letter (client → auditor)."
+        ],
+        "why": {
+          "B": "Written *by management* near completion confirming representations made during the audit.",
+          "C": "Not the standard PSA 210 agreement document.",
+          "D": "Vague, non-standard term."
+        }
+      }
+    },
+    {
+      "id": "pre01-q18",
+      "topic": "Signing Engagement Letter – Public Company",
+      "q": "Who normally signs the engagement letter for an audit of a public company?",
+      "choices": {
+        "A": "Corporate treasurer",
+        "B": "Chief financial officer",
+        "C": "Chairman of the board of directors",
+        "D": "Audit committee"
+      },
+      "answer": "D",
+      "solution": {
+        "rationale": [
+          "For listed/public entities, the independent audit committee (representing those charged with governance) typically oversees external auditor appointment and signs the engagement letter."
+        ],
+        "layman": "In a public company, the audit committee hires and oversees the referee—so they sign the contract.",
+        "steps": [
+          "Distinguish public company (Audit committee) from private company (Management).",
+          "Select D."
+        ],
+        "traps": [
+          "Picking CFO (who is part of management, not the independent oversight committee)."
+        ],
+        "tips": [
+          "Public = Audit Committee; Private = Management."
+        ],
+        "why": {
+          "A": "Finance officer under management, not external-audit oversight.",
+          "B": "Management member, not the independent governance body.",
+          "C": "Ordinarily delegates external-audit oversight to the audit committee."
+        }
+      }
+    },
+    {
+      "id": "pre01-q19",
+      "topic": "Signing Engagement Letter – Private Company",
+      "q": "Who normally signs the engagement letter for an audit of a private company?",
+      "choices": {
+        "A": "Management",
+        "B": "Board of directors representative",
+        "C": "Audit committee representative",
+        "D": "Corporate treasurer"
+      },
+      "answer": "A",
+      "solution": {
+        "rationale": [
+          "In a private company (often without a separate audit committee), management normally agrees to and signs the engagement letter on the entity's behalf."
+        ],
+        "layman": "No separate audit committee? Management signs the engagement letter.",
+        "steps": [
+          "Match private company → Management (Option A)."
+        ],
+        "traps": [
+          "Picking audit committee (typical of public/listed entities)."
+        ],
+        "tips": [
+          "Private = Management; Public = Audit Committee."
+        ],
+        "why": {
+          "B": "Possible in certain governance setups, but management is the standard general answer.",
+          "C": "Assumes a separate audit committee common in public entities.",
+          "D": "Single officer without default authority to bind the whole audit engagement."
+        }
+      }
+    },
+    {
+      "id": "pre01-q20",
+      "topic": "Timing of Engagement Letter",
+      "q": "An engagement letter confirming acceptance of an audit is normally sent to the client:",
+      "choices": {
+        "A": "Before the auditor's report is issued.",
+        "B": "At the end of fieldwork.",
+        "C": "After the audit report is issued.",
+        "D": "Before the commencement of the engagement."
+      },
+      "answer": "D",
+      "solution": {
+        "rationale": [
+          "Under PSA 210, the engagement letter is best sent *before* the engagement starts so terms, scope, and responsibilities are settled from day one."
+        ],
+        "layman": "Sign the contract before you start painting the house—not after you're already holding the brush at the finish line.",
+        "steps": [
+          "Pick the earliest pre-work milestone: before commencement.",
+          "Select D."
+        ],
+        "traps": [
+          "Picking A (technically true in a loose sense, but far too late compared to D)."
+        ],
+        "tips": [
+          "Send engagement letter BEFORE commencement."
+        ],
+        "why": {
+          "A": "Too late; misunderstandings should be prevented before work starts.",
+          "B": "Too late; fieldwork would already be done.",
+          "C": "After the audit is over—completely defeats its purpose."
+        }
+      }
+    }
+  ]
+}

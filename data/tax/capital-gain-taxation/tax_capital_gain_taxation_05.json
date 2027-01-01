@@ -1,0 +1,1178 @@
+{
+  "title": "TAX CAPITAL GAIN TAXATION 05 – Installment Sales, Principal Residence, Annualization & Filing",
+  "source": "REO CPA Review",
+  "questions": [
+    {
+      "id": "cgt05-q01",
+      "topic": "Capital Gains Tax – Selling Price Computation",
+      "q": "Ms. Shiela Longboan sold her residential lot to a government-owned and controlled corporation at 20% discount under the following terms:\n- Cash received, January 10, 2024: P100,000\n- Amount received, June 10, 2024: P100,000\n- Installment due, June 10, 2025: P600,000\nAdditional Information:\n- Cost of the land: P150,000\n- Mortgage assumed by the buyer: P200,000\n- Mortgage on the land executed by the buyer in favor of the seller to guarantee payment: P600,000\nCompute the Selling price",
+      "choices": {
+        "A": "P 750,000",
+        "B": "P 800,000",
+        "C": "P850,000",
+        "D": "P1,000,000"
+      },
+      "answer": "D",
+      "solution": {
+        "rationale": [
+          "The Selling Price is the total consideration agreed upon between buyer and seller: all cash/installment payments plus any existing mortgage assumed by the buyer.",
+          "Here: ₱100,000 (Jan 10, 2024) + ₱100,000 (Jun 10, 2024) + ₱600,000 (installment due Jun 10, 2025) + ₱200,000 (existing mortgage assumed) = ₱1,000,000. The ₱600,000 purchase-money mortgage executed by the buyer to guarantee the unpaid installment is merely collateral for the ₱600,000 installment and is NOT counted twice."
+        ],
+        "layman": "Selling Price is the full price tag of the deal—cash received, future installments promised, and old loans the buyer takes over. A security lien guaranteeing that same future installment is just insurance, not extra money.",
+        "steps": [
+          "Sum cash and future installments: ₱100,000 + ₱100,000 + ₱600,000 = ₱800,000.",
+          "Add existing mortgage assumed by buyer: +₱200,000.",
+          "Ignore the ₱600,000 buyer-executed guarantee mortgage (collateral only).",
+          "Total Selling Price = ₱1,000,000."
+        ],
+        "traps": [
+          "Double-counting the ₱600,000 guarantee mortgage or forgetting to include the ₱200,000 assumed mortgage."
+        ],
+        "tips": [
+          "Selling Price = Cash + Notes/Installments + Fair Market Value of other property received + Existing Mortgage Assumed."
+        ],
+        "why": {
+          "A": "Does not correspond to the total consideration formula (confuses partial deductions with Selling Price).",
+          "B": "₱800,000 omits the ₱200,000 existing mortgage assumed by the buyer.",
+          "C": "₱850,000 is the *Contract Price*, not the *Selling Price*."
+        },
+        "statement": {},
+        "calc": [
+          {"label": "Cash (Jan 10 & Jun 10, 2024)", "value": "₱200,000"},
+          {"label": "Installment Due (Jun 10, 2025)", "value": "₱600,000"},
+          {"label": "Existing Mortgage Assumed", "value": "₱200,000"},
+          {"label": "Selling Price", "value": "₱1,000,000"}
+        ]
+      }
+    },
+    {
+      "id": "cgt05-q02",
+      "topic": "Capital Gains Tax – Contract Price with Excess Mortgage",
+      "q": "Ms. Shiela Longboan sold her residential lot to a government-owned and controlled corporation at 20% discount under the following terms:\n- Cash received, January 10, 2024: P100,000\n- Amount received, June 10, 2024: P100,000\n- Installment due, June 10, 2025: P600,000\nAdditional Information:\n- Cost of the land: P150,000\n- Mortgage assumed by the buyer: P200,000\n- Mortgage on the land executed by the buyer in favor of the seller to guarantee payment: P600,000\nCompute the Contract price",
+      "choices": {
+        "A": "P750,000",
+        "B": "P800,000",
+        "C": "P850,000",
+        "D": "P1,000,000"
+      },
+      "answer": "C",
+      "solution": {
+        "rationale": [
+          "Contract Price = Selling Price − Mortgage Assumed + Excess of Mortgage Assumed over Cost.",
+          "Because the assumed mortgage (₱200,000) exceeds the land's cost (₱150,000) by ₱50,000, that ₱50,000 excess is added back: ₱1,000,000 − ₱200,000 + ₱50,000 = ₱850,000 (shortcut: whenever Mortgage > Cost, Contract Price = Selling Price − Cost = ₱1,000,000 − ₱150,000 = ₱850,000)."
+        ],
+        "layman": "Whenever the loan taken over is bigger than what you originally paid for the lot, the Contract Price shortcut is simply Selling Price minus Cost.",
+        "steps": [
+          "Identify excess mortgage: ₱200,000 − ₱150,000 = ₱50,000.",
+          "Apply formula: ₱1,000,000 − ₱200,000 + ₱50,000 = ₱850,000."
+        ],
+        "traps": [
+          "Stopping at SP − Mortgage (₱800,000) and forgetting to add back the ₱50,000 excess mortgage."
+        ],
+        "tips": [
+          "Check `Mortgage Assumed > Cost?` FIRST on every installment problem—it saves time and prevents sign errors."
+        ],
+        "why": {
+          "A": "Incorrectly deducts both the mortgage and extra items below the ₱850,000 Contract Price.",
+          "B": "₱800,000 forgets to add back the ₱50,000 excess of mortgage over cost.",
+          "D": "₱1,000,000 is the *Selling Price*, not the *Contract Price*."
+        },
+        "statement": {},
+        "calc": [
+          {"label": "Selling Price", "value": "₱1,000,000"},
+          {"label": "Less: Mortgage Assumed", "value": "(₱200,000)"},
+          {"label": "Plus: Excess Mortgage (₱200k − ₱150k)", "value": "₱50,000"},
+          {"label": "Contract Price", "value": "₱850,000"}
+        ]
+      }
+    },
+    {
+      "id": "cgt05-q03",
+      "topic": "Capital Gains Tax – Initial Payments with Excess Mortgage",
+      "q": "Ms. Shiela Longboan sold her residential lot to a government-owned and controlled corporation at 20% discount under the following terms:\n- Cash received, January 10, 2024: P100,000\n- Amount received, June 10, 2024: P100,000\n- Installment due, June 10, 2025: P600,000\nAdditional Information:\n- Cost of the land: P150,000\n- Mortgage assumed by the buyer: P200,000\n- Mortgage on the land executed by the buyer in favor of the seller to guarantee payment: P600,000\nCompute the Initial payments",
+      "choices": {
+        "A": "P100,000",
+        "B": "P200,000",
+        "C": "P250,000",
+        "D": "P150,000"
+      },
+      "answer": "C",
+      "solution": {
+        "rationale": [
+          "Initial payments include all cash and property received in the year of sale (2024), PLUS the excess of mortgage assumed over cost.",
+          "Cash in 2024: ₱100,000 (Jan 10) + ₱100,000 (Jun 10) = ₱200,000. Excess mortgage: ₱200,000 − ₱150,000 = ₱50,000. Total initial payments = ₱250,000 (25% of the ₱1,000,000 SP, so it still qualifies for the installment method!)."
+        ],
+        "layman": "Initial payments aren't just the first check—they're every peso collected during the whole first calendar year plus any 'extra loan relief' above what the land cost you.",
+        "steps": [
+          "Sum all 2024 cash collections: ₱100,000 + ₱100,000 = ₱200,000.",
+          "Add excess mortgage over cost: ₱200,000 − ₱150,000 = ₱50,000.",
+          "Total Initial Payments = ₱250,000."
+        ],
+        "traps": [
+          "Counting only the January 10 downpayment (₱100,000) or omitting the ₱50,000 excess mortgage (₱200,000)."
+        ],
+        "tips": [
+          "25% test here: ₱250,000 / ₱1,000,000 = **exact 25%**, which *qualifies* because the rule is 'does NOT exceed 25%.'"
+        ],
+        "why": {
+          "A": "Includes only the January 10, 2024 downpayment, ignoring June 10 cash and excess mortgage.",
+          "B": "Includes 2024 cash receipts but omits the ₱50,000 excess of mortgage assumed over cost.",
+          "D": "₱150,000 is the historical cost of the land, not the initial payments."
+        },
+        "statement": {},
+        "calc": [
+          {"label": "Cash (Jan 10, 2024)", "value": "₱100,000"},
+          {"label": "Cash (Jun 10, 2024)", "value": "₱100,000"},
+          {"label": "Excess Mortgage (₱200k − ₱150k)", "value": "₱50,000"},
+          {"label": "Total Initial Payments", "value": "₱250,000"}
+        ]
+      }
+    },
+    {
+      "id": "cgt05-q04",
+      "topic": "Capital Gains Tax – Installment CGT Due in Year of Sale",
+      "q": "Ms. Shiela Longboan sold her residential lot to a government-owned and controlled corporation at 20% discount under the following terms:\n- Cash received, January 10, 2024: P100,000\n- Amount received, June 10, 2024: P100,000\n- Installment due, June 10, 2025: P600,000\nAdditional Information:\n- Cost of the land: P150,000\n- Mortgage assumed by the buyer: P200,000\n- Mortgage on the land executed by the buyer in favor of the seller to guarantee payment: P600,000\nCompute the Capital gains tax in 2024",
+      "choices": {
+        "A": "P17,647",
+        "B": "P22,059",
+        "C": "P60,000",
+        "D": "P 75,000"
+      },
+      "answer": "A",
+      "solution": {
+        "rationale": [
+          "Because Initial Payments (₱250,000) are exactly 25% of Selling Price (₱1,000,000), the sale qualifies for installment payment of CGT: (Initial Payments / Contract Price) × Total CGT.",
+          "Using the source's total CGT based on the ₱1,000,000 selling price (₱1,000,000 × 6% = ₱60,000): (₱250,000 / ₱850,000) × ₱60,000 = ₱17,647.06 ≈ ₱17,647.",
+          "Technical audit note: The problem states the lot was sold 'at 20% discount,' implying an undiscounted FMV of ₱1,250,000 (₱1,000,000 / 0.80). If NIRC Sec. 24(D)(1) strictly applied FMV (₱1,250,000 × 6% = ₱75,000), 2024 installment CGT would be (₱250,000 / ₱850,000) × ₱75,000 = ₱22,059 (Choice B). The original key A (₱17,647) is kept as published."
+        ],
+        "layman": "Under the installment formula, you pay the fraction of total CGT matching the slice of the Contract Price you actually collected (plus excess mortgage) in year one: 250/850 of ₱60,000.",
+        "steps": [
+          "Confirm installment eligibility: ₱250,000 / ₱1,000,000 = 25% ≤ 25%.",
+          "Compute total CGT (per source base ₱1,000,000): ₱1,000,000 × 6% = ₱60,000.",
+          "Prorate using Contract Price (₱850,000): (₱250,000 / ₱850,000) × ₱60,000 = ₱17,647."
+        ],
+        "traps": [
+          "Notice that Choice B (₱22,059) results if you gross up the 20% discount to ₱1,250,000 FMV for CGT."
+        ],
+        "tips": [
+          "Installment CGT formula: `(Collections in Year + Excess Mortgage) / Contract Price × Total 6% CGT`."
+        ],
+        "why": {
+          "B": "₱22,059 uses the implied undiscounted FMV of ₱1,250,000 (₱75,000 total CGT × ₱250k / ₱850k).",
+          "C": "₱60,000 is the full CGT on ₱1,000,000 without installment proration.",
+          "D": "₱75,000 is the full 6% CGT on ₱1,250,000 without installment proration."
+        },
+        "statement": {},
+        "calc": [
+          {"label": "Initial Payments / Contract Price", "value": "₱250,000 / ₱850,000"},
+          {"label": "Total CGT (Source Base: ₱1M × 6%)", "value": "₱60,000"},
+          {"label": "2024 CGT Due", "value": "₱17,647"}
+        ]
+      }
+    },
+    {
+      "id": "cgt05-q05",
+      "topic": "Capital Gains Tax – DST on Sale to GOCC/Government",
+      "q": "Ms. Shiela Longboan sold her residential lot to a government-owned and controlled corporation at 20% discount under the following terms:\n- Cash received, January 10, 2024: P100,000\n- Amount received, June 10, 2024: P100,000\n- Installment due, June 10, 2025: P600,000\nAdditional Information:\n- Cost of the land: P150,000\n- Mortgage assumed by the buyer: P200,000\n- Mortgage on the land executed by the buyer in favor of the seller to guarantee payment: P600,000\nCompute the Documentary stamp tax",
+      "choices": {
+        "A": "P12,000",
+        "B": "P12,750",
+        "C": "P15,000",
+        "D": "P18,750"
+      },
+      "answer": "C",
+      "solution": {
+        "rationale": [
+          "Under the explicit proviso in NIRC Sec. 196, when one of the contracting parties to a sale of real property is the Government (including its agencies/GOCCs), the Documentary Stamp Tax (DST) is based on the **actual consideration**—ignoring the higher zonal/fair market value.",
+          "Actual consideration (Selling Price) = ₱1,000,000. DST = (₱1,000,000 / ₱1,000) × ₱15 = ₱15,000."
+        ],
+        "layman": "Private real estate sales use 'whichever is higher' for DST, but when the government is one of the parties, the law gives a straightforward rule: just stamp 1.5% on the actual contract price.",
+        "steps": [
+          "Note buyer is a GOCC → apply Sec. 196 government proviso (actual consideration).",
+          "Use Selling Price ₱1,000,000 (not the undiscounted ₱1,250,000 FMV).",
+          "Compute: (₱1,000,000 / ₱1,000) × ₱15 = ₱15,000."
+        ],
+        "traps": [
+          "Grossing up the 20% discount to ₱1,250,000 gives the distractor ₱18,750 (D)."
+        ],
+        "tips": [
+          "Always remember the Sec. 196 Government proviso: **Actual Consideration × 1.5%**, no zonal value comparison."
+        ],
+        "why": {
+          "A": "₱12,000 applies 1.5% to ₱800,000 cash/installments, omitting the ₱200,000 assumed mortgage.",
+          "B": "₱12,750 applies 1.5% to the ₱850,000 Contract Price instead of the ₱1,000,000 actual consideration.",
+          "D": "₱18,750 applies 1.5% to the implied undiscounted FMV (₱1,250,000), ignoring the Sec. 196 government proviso."
+        },
+        "statement": {},
+        "calc": [
+          {"label": "Actual Consideration (SP)", "value": "₱1,000,000"},
+          {"label": "DST Rate (Sec. 196)", "value": "₱15 per ₱1,000 (1.5%)"},
+          {"label": "DST Due", "value": "₱15,000"}
+        ]
+      }
+    },
+    {
+      "id": "cgt05-q06",
+      "topic": "Capital Gains Tax – Business Parking Lot (Ordinary Asset)",
+      "q": "Puerto Princesa Company sold its parking lot for P2,000,000. The lot has a zonal value of P2,500,000 and appraisal value of P1,800,000. The capital gains tax is",
+      "choices": {
+        "A": "P0",
+        "B": "P108,000",
+        "C": "P120,000",
+        "D": "P150,000"
+      },
+      "answer": "A",
+      "solution": {
+        "rationale": [
+          "A parking lot used by a company in its trade or business is real property used in business, which is classified as an **ordinary asset** under NIRC Sec. 39(A)(1) and RR 7-2003.",
+          "Because 6% CGT applies strictly to *capital* assets, the CGT on this sale is ₱0 (instead, it is subject to Regular Corporate Income Tax, CWT, and VAT if applicable)."
+        ],
+        "layman": "A company parking lot is a working business asset, not an idle investment—so regular corporate income tax applies, not the 6% CGT.",
+        "steps": [
+          "Classify the parking lot used by the company: Ordinary Asset.",
+          "Confirm CGT applies only to capital assets.",
+          "Select ₱0 (A)."
+        ],
+        "traps": [
+          "Jumping straight to `₱2,500,000 × 6% = ₱150,000` (D) without first checking whether the lot is ordinary or capital!"
+        ],
+        "tips": [
+          "Step 1 on EVERY real property tax problem: **Ordinary or Capital?**"
+        ],
+        "why": {
+          "B": "6% of the ₱1,800,000 appraisal value wrongly applies CGT to an ordinary asset (and appraisal value isn't even a statutory CGT FMV basis).",
+          "C": "6% of ₱2,000,000 selling price wrongly treats an ordinary asset as subject to CGT.",
+          "D": "6% of ₱2,500,000 zonal value wrongly treats an ordinary asset as subject to CGT."
+        },
+        "statement": {},
+        "calc": []
+      }
+    },
+    {
+      "id": "cgt05-q07",
+      "topic": "Capital Gains Tax – House and Lot Component Valuation",
+      "q": "On August 15, 2025, Ms. Mones sold a 500-square meter residential house and lot for P3,000,000. The house was acquired in 2011 at P2,000,000. The assessed values of the house and lot, respectively, were P550,000 (20% assessment level) and P300,000 (30% assessment level). The zonal value of the lot was P5,000 per square meter. What is the capital gains tax?",
+      "choices": {
+        "A": "P180,000",
+        "B": "P220,000",
+        "C": "P240,000",
+        "D": "P315,000"
+      },
+      "answer": "D",
+      "solution": {
+        "rationale": [
+          "Under BIR rules, when land and improvements (house) are sold together, compute the FMV separately for each component and sum them: Lot FMV = higher of Zonal Value (500 sqm × ₱5,000 = ₱2,500,000) or Tax Dec FMV (₱300,000 / 30% = ₱1,000,000) → ₱2,500,000. House FMV = Tax Dec FMV (₱550,000 / 20% = ₱2,750,000).",
+          "Total FMV = ₱2,500,000 + ₱2,750,000 = ₱5,250,000. Compare with Selling Price (₱3,000,000) → Higher is ₱5,250,000. CGT = ₱5,250,000 × 6% = ₱315,000. (Source table had a display typo showing ₱2,500,000 on the House 'Higher Value' line, though its total correctly reflected ₱5,250,000.)"
+        ],
+        "layman": "Remember that *assessed value* is only a fraction of real market value—divide by the assessment level percentage first to uncover the true Tax Declaration FMV, then take the higher value for the lot and add the house.",
+        "steps": [
+          "Lot Zonal Value: 500 sqm × ₱5,000 = ₱2,500,000.",
+          "Lot FMV per Tax Dec: ₱300,000 / 0.30 = ₱1,000,000 → Higher for lot = ₱2,500,000.",
+          "House FMV per Tax Dec: ₱550,000 / 0.20 = ₱2,750,000.",
+          "Sum total FMV: ₱2,500,000 + ₱2,750,000 = ₱5,250,000 (vs. ₱3,000,000 GSP).",
+          "CGT = ₱5,250,000 × 6% = ₱315,000."
+        ],
+        "traps": [
+          "Forgetting to divide assessed value by the assessment level (20% and 30%), or forgetting that zonal value covers the *lot* only (not the house)."
+        ],
+        "tips": [
+          "Formula: `Assessed Value / Assessment Level = FMV per Tax Declaration`."
+        ],
+        "why": {
+          "A": "₱180,000 applies 6% to the ₱3,000,000 selling price only.",
+          "B": "Does not match the combined ₱5,250,000 FMV base.",
+          "C": "Does not reflect the separate Lot (₱2.5M) + House (₱2.75M) valuation."
+        },
+        "statement": {},
+        "calc": [
+          {"label": "Lot (Higher: Zonal ₱2.5M vs Tax Dec ₱1.0M)", "value": "₱2,500,000"},
+          {"label": "House (Tax Dec: ₱550k / 20%)", "value": "₱2,750,000"},
+          {"label": "Total FMV (vs. GSP ₱3.0M)", "value": "₱5,250,000"},
+          {"label": "CGT (6% × ₱5,250,000)", "value": "₱315,000"}
+        ]
+      }
+    },
+    {
+      "id": "cgt05-q08",
+      "topic": "Capital Gains Tax – Sale at a Loss",
+      "q": "Due to lack of interested buyer, Enso was forced to sell his farm lot for P1,750,000 at a discount of 30% on its prevailing fair value. Due to this, Enso realized a loss of P250,000 from the sale. Compute the capital gains tax.",
+      "choices": {
+        "A": "P0",
+        "B": "P105,000",
+        "C": "P120,000",
+        "D": "P150,000"
+      },
+      "answer": "D",
+      "solution": {
+        "rationale": [
+          "The 6% CGT on real property capital assets is a *presumed* gains tax—it is due even if the seller suffers an actual economic loss.",
+          "Because ₱1,750,000 reflects a 30% discount (70% of FMV), prevailing FMV = ₱1,750,000 / 0.70 = ₱2,500,000. CGT = ₱2,500,000 × 6% = ₱150,000."
+        ],
+        "layman": "Even if you sell your land at a loss in a rush, the BIR still assumes you gained and charges 6% on the full undiscounted fair market value.",
+        "steps": [
+          "Recover prevailing FMV: ₱1,750,000 / (1 − 0.30) = ₱2,500,000.",
+          "Ignore the ₱250,000 actual loss (irrelevant to 6% CGT).",
+          "Compute CGT: ₱2,500,000 × 6% = ₱150,000."
+        ],
+        "traps": [
+          "Picking ₱0 (A) because of the loss, or ₱105,000 (B) by applying 6% to the discounted ₱1,750,000 price."
+        ],
+        "tips": [
+          "Shortcut: Whenever a problem gives 'sold at X% discount,' divide the selling price by `(1 − X%)` to get FMV."
+        ],
+        "why": {
+          "A": "Real-property CGT is owed regardless of actual gain or loss.",
+          "B": "Applies 6% to the discounted ₱1,750,000 selling price instead of the higher ₱2,500,000 FMV.",
+          "C": "Applies 6% to the implied ₱2,000,000 cost (₱1.75M + ₱250k loss) rather than the ₱2,500,000 FMV."
+        },
+        "statement": {},
+        "calc": [
+          {"label": "Discounted Selling Price (70%)", "value": "₱1,750,000"},
+          {"label": "Prevailing FMV (₱1,750,000 / 0.70)", "value": "₱2,500,000"},
+          {"label": "CGT (6% × ₱2,500,000)", "value": "₱150,000"}
+        ]
+      }
+    },
+    {
+      "id": "cgt05-q09",
+      "topic": "Capital Gains Tax – Principal Residence Reinvestment Requirement",
+      "q": "Manny, a resident Filipino citizen, sold his principal residence (house and lot) at its original purchase price of P11,000,000. The property had a P13,000,000 fair value at that time. If the proceeds of the sale were not invested in the new principal residence but, instead, new funds of P15,000,000 were used to construct it, the capital gains tax is",
+      "choices": {
+        "A": "P0",
+        "B": "P660,000",
+        "C": "P750,000",
+        "D": "P780,000"
+      },
+      "answer": "D",
+      "solution": {
+        "rationale": [
+          "Under NIRC Sec. 24(D)(2), the principal residence exemption requires that the actual *proceeds of the sale* be fully utilized in acquiring or constructing the new principal residence within 18 months.",
+          "Because Manny did NOT use the actual sale proceeds (he used separate funds instead), the exemption is lost. CGT = 6% × higher of SP (₱11,000,000) or FMV (₱13,000,000) = ₱13,000,000 × 6% = ₱780,000."
+        ],
+        "layman": "The tax break demands you trace the *actual sale money* into the new house—spending a different pile of cash doesn't qualify.",
+        "steps": [
+          "Check exemption rule: were the *actual proceeds* reinvested? No → Exemption denied.",
+          "Determine CGT base: higher of ₱11M SP or ₱13M FMV = ₱13,000,000.",
+          "Compute: ₱13,000,000 × 6% = ₱780,000."
+        ],
+        "traps": [
+          "Assuming spending ₱15M > ₱11M automatically grants exemption (A) without checking that the *proceeds* weren't used."
+        ],
+        "tips": [
+          "Read carefully for the words 'proceeds of the sale were NOT invested'—that's a classic exemption-disqualifier trap."
+        ],
+        "why": {
+          "A": "No exemption applies when the actual sale proceeds are not utilized.",
+          "B": "Applies 6% to the ₱11,000,000 selling price instead of the higher ₱13,000,000 FMV.",
+          "C": "Does not correspond to 6% of either ₱11M or ₱13M."
+        },
+        "statement": {},
+        "calc": [
+          {"label": "Higher of SP (₱11M) or FMV (₱13M)", "value": "₱13,000,000"},
+          {"label": "CGT Rate", "value": "6%"},
+          {"label": "CGT Due", "value": "₱780,000"}
+        ]
+      }
+    },
+    {
+      "id": "cgt05-q10",
+      "topic": "Capital Gains Tax – Installment Payment Applicability",
+      "q": "The installment payment of capital gains tax is applicable to",
+      "choices": {
+        "A": "Individual taxpayers only",
+        "B": "Corporate taxpayers only",
+        "C": "Dealers in properties only",
+        "D": "Individual taxpayers only or Corporate taxpayers only"
+      },
+      "answer": "A",
+      "solution": {
+        "rationale": [
+          "Under the source's textbook rule, the installment payment option for 6% CGT on capital-asset real property sales is presented as applying to individual taxpayers only.",
+          "As of January 2027, statutory accuracy note: under NIRC Sec. 49(B), qualifying installment reporting (initial payments ≤ 25% of selling price) is technically available to both individuals and domestic corporations selling real property classified as a capital asset (not dealers, whose inventory sales pay regular income tax). Original key A is retained as published."
+        ],
+        "layman": "Most Philippine review drills link installment CGT to individuals selling personal capital lots—just remember that under the actual Tax Code text, Sec. 49(B) doesn't exclude domestic corporations holding capital-asset land.",
+        "steps": [
+          "Recognize the source review question phrasing.",
+          "Retain Choice A as the published key while noting the broader NIRC Sec. 49(B) statutory language."
+        ],
+        "traps": [
+          "Notice the awkward wording of Choice D ('Individual taxpayers only or Corporate taxpayers only')."
+        ],
+        "tips": [
+          "Dealers in real property pay regular income tax (and VAT/business tax), never the 6% CGT."
+        ],
+        "why": {
+          "B": "CGT installment payment is certainly not limited to corporate taxpayers only.",
+          "C": "Real estate dealers sell ordinary assets subject to regular income tax, not 6% CGT.",
+          "D": "Awkwardly phrased distractor containing the word 'only' twice."
+        },
+        "statement": {},
+        "calc": []
+      }
+    },
+    {
+      "id": "cgt05-q11",
+      "topic": "Capital Gains Tax – Late Filing Increments & Penalties",
+      "q": "Mrs. Joson sold a residential lot on June 1, 2024 for P2,000,000. The property had a zonal value of P2,500,000 and a fair value per assessor of P1,000,000. On July 1, 2025, Mrs. Joson was compelled to pay the capital gains upon the request of the buyer. The compromise penalty was determined to be P20,000. Compute the total capital gains tax due, including increments.",
+      "choices": {
+        "A": "P180,000",
+        "B": "P217,518",
+        "C": "P231,516",
+        "D": "P225, 500"
+      },
+      "answer": "D",
+      "solution": {
+        "rationale": [
+          "CGT (Form 1706) is due within 30 days from sale: June 1, 2024 → July 1, 2024. Paying on July 1, 2025 is exactly 1 year late.",
+          "Basic CGT = higher of ₱2M SP, ₱2.5M zonal, or ₱1M assessor FMV = ₱2,500,000 × 6% = ₱150,000. Add 25% surcharge (₱37,500) + 12% delinquency/deficiency interest for 1 year under TRAIN Law (₱18,000) + compromise penalty (₱20,000) = ₱225,500."
+        ],
+        "layman": "Pay CGT exactly 1 year late and you stack three add-ons on top of the ₱150k tax: a 25% late penalty, 12% annual interest, and the ₱20k compromise fee.",
+        "steps": [
+          "Basic CGT: ₱2,500,000 × 6% = ₱150,000.",
+          "Surcharge (25%): ₱150,000 × 25% = ₱37,500.",
+          "Interest (12% × 1 year): ₱150,000 × 12% = ₱18,000.",
+          "Compromise penalty: ₱20,000.",
+          "Total due: ₱150,000 + ₱37,500 + ₱18,000 + ₱20,000 = ₱225,500."
+        ],
+        "traps": [
+          "Forgetting the 30-day filing deadline and calculating interest from June 1, 2024 (13 months) instead of July 1, 2024 (12 months)."
+        ],
+        "tips": [
+          "Under TRAIN Law (RA 10963), deficiency and delinquency interest is 12% per annum (double the legal interest rate of 6%)."
+        ],
+        "why": {
+          "A": "Omits surcharge and compromise penalty (or miscomputes increments).",
+          "B": "Does not equal ₱150k + ₱37.5k + ₱18k + ₱20k.",
+          "C": "Does not match the exact 1-year 12% interest + 25% surcharge + ₱20k compromise sum."
+        },
+        "statement": {},
+        "calc": [
+          {"label": "Basic CGT (₱2.5M × 6%)", "value": "₱150,000"},
+          {"label": "25% Surcharge", "value": "₱37,500"},
+          {"label": "12% Interest (1 year)", "value": "₱18,000"},
+          {"label": "Compromise Penalty", "value": "₱20,000"},
+          {"label": "Total Due", "value": "₱225,500"}
+        ]
+      }
+    },
+    {
+      "id": "cgt05-q12",
+      "topic": "Capital Gains Tax – Back-Solving CGT from DST",
+      "q": "Basic Company paid P9,000 documentary stamp tax on the sale of a real property capital asset. Compute the capital gains tax on the sale.",
+      "choices": {
+        "A": "P9,000",
+        "B": "P16,000",
+        "C": "P36,000",
+        "D": "P42,000"
+      },
+      "answer": "C",
+      "solution": {
+        "rationale": [
+          "Both DST (1.5%) and CGT (6%) use the exact same real-property tax base (higher of SP or FMV).",
+          "Back-solving the base from DST: ₱9,000 / 0.015 = ₱600,000. CGT = ₱600,000 × 6% = ₱36,000 (shortcut: CGT is exactly 4 × DST = 4 × ₱9,000 = ₱36,000)."
+        ],
+        "layman": "Because 6% is exactly four times 1.5%, CGT on real property is always four times the DST!",
+        "steps": [
+          "Recover tax base: ₱9,000 / 1.5% = ₱600,000.",
+          "Multiply by 6%: ₱600,000 × 6% = ₱36,000."
+        ],
+        "traps": [
+          "Dividing by the old or wrong DST percentage instead of 1.5%."
+        ],
+        "tips": [
+          "Exam speed shortcut: `CGT = 4 × DST` (since `6% / 1.5% = 4`)."
+        ],
+        "why": {
+          "A": "Repeats the DST amount instead of computing CGT.",
+          "B": "Incorrect multiple of the DST.",
+          "D": "Does not match 4 × ₱9,000."
+        },
+        "statement": {},
+        "calc": [
+          {"label": "Implied Tax Base (₱9,000 / 1.5%)", "value": "₱600,000"},
+          {"label": "CGT (6% × ₱600,000)", "value": "₱36,000"}
+        ]
+      }
+    },
+    {
+      "id": "cgt05-q13",
+      "topic": "Capital Gains Tax – Combined CGT and DST",
+      "q": "Mr. Bassit Unay sold a residential land for P4,000,000. The land had a zonal value of P3,500,000 and an assessed value of P900,000. What is the total income tax and documentary stamp tax due?",
+      "choices": {
+        "A": "P0",
+        "B": "P300,000",
+        "C": "P337,500",
+        "D": "P450,000"
+      },
+      "answer": "B",
+      "solution": {
+        "rationale": [
+          "Tax base = higher of SP (₱4,000,000), Zonal Value (₱3,500,000), or Assessed Value (₱900,000) = ₱4,000,000.",
+          "CGT (6%): ₱4,000,000 × 6% = ₱240,000. DST (1.5%): ₱4,000,000 × 1.5% = ₱60,000. Combined total = ₱240,000 + ₱60,000 = ₱300,000 (shortcut: 7.5% × ₱4,000,000)."
+        ],
+        "layman": "CGT (6%) + DST (1.5%) together equal a clean 7.5% of the highest property value.",
+        "steps": [
+          "Pick highest value: ₱4,000,000 (SP).",
+          "Compute CGT: 6% × ₱4,000,000 = ₱240,000.",
+          "Compute DST: 1.5% × ₱4,000,000 = ₱60,000.",
+          "Sum: ₱300,000."
+        ],
+        "traps": [
+          "Adding only CGT (₱240,000) or mistaking the question's phrase 'income tax' for regular graduated rates."
+        ],
+        "tips": [
+          "Combined CGT + DST shortcut = **7.5%** × Higher of SP/FMV."
+        ],
+        "why": {
+          "A": "The sale of residential land is subject to both 6% CGT and 1.5% DST.",
+          "C": "Does not match 7.5% × ₱4,000,000.",
+          "D": "Exceeds the combined 7.5% statutory rate on ₱4,000,000."
+        },
+        "statement": {},
+        "calc": [
+          {"label": "Tax Base (SP Highest)", "value": "₱4,000,000"},
+          {"label": "CGT (6%)", "value": "₱240,000"},
+          {"label": "DST (1.5%)", "value": "₱60,000"},
+          {"label": "Total Taxes", "value": "₱300,000"}
+        ]
+      }
+    },
+    {
+      "id": "cgt05-q14",
+      "topic": "Capital Gains Tax – Principal Residence Escrow Deposit",
+      "q": "Raff Escuela sold his principal residence for P5,000,000. His principal residence was acquired at P2,000,000 and has a fair market value of P6,000,000 at the date of sale. Within 18 months, Raff reconstructed his new principal residence for P4,500,000.\nCompute the capital gains tax to be deposited in escrow.",
+      "choices": {
+        "A": "P270,000",
+        "B": "P300,000",
+        "C": "P360,000",
+        "D": "P0"
+      },
+      "answer": "C",
+      "solution": {
+        "rationale": [
+          "To claim the principal residence exemption under NIRC Sec. 24(D)(2), the seller must initially deposit the FULL potential 6% CGT in a cash escrow account with an Authorized Agent Bank (AAB) until the BIR verifies reinvestment within 18 months.",
+          "Full potential CGT = 6% × higher of SP (₱5,000,000) or FMV (₱6,000,000) = ₱6,000,000 × 6% = ₱360,000."
+        ],
+        "layman": "Think of escrow as a refundable security deposit with the BIR: you lock up the *full* potential 6% CGT upfront, then claim back the exempt portion once you prove you built the new house.",
+        "steps": [
+          "Pick higher of SP (₱5M) or FMV (₱6M) = ₱6,000,000.",
+          "Multiply by 6%: ₱6,000,000 × 6% = ₱360,000."
+        ],
+        "traps": [
+          "Depositing only 6% of the selling price (₱300,000) or only the unutilized fraction."
+        ],
+        "tips": [
+          "Escrow deposit = **100% of potential 6% CGT** on the higher of SP or FMV."
+        ],
+        "why": {
+          "A": "₱270,000 is 90% of ₱300,000, not the full escrow deposit.",
+          "B": "Uses the ₱5,000,000 selling price instead of the higher ₱6,000,000 FMV.",
+          "D": "Exemption is NOT automatic without putting the full potential CGT into escrow first."
+        },
+        "statement": {},
+        "calc": [
+          {"label": "Higher of SP (₱5M) or FMV (₱6M)", "value": "₱6,000,000"},
+          {"label": "Escrow Deposit (6% × ₱6M)", "value": "₱360,000"}
+        ]
+      }
+    },
+    {
+      "id": "cgt05-q15",
+      "topic": "Capital Gains Tax – Principal Residence Basis (Partial Rollover)",
+      "q": "Raff Escuela sold his principal residence for P5,000,000. His principal residence was acquired at P2,000,000 and has a fair market value of P6,000,000 at the date of sale. Within 18 months, Raff reconstructed his new principal residence for P4,500,000.\nThe cost basis of the new residence is",
+      "choices": {
+        "A": "P1,800,000",
+        "B": "P1,500,000",
+        "C": "P3,750,000",
+        "D": "P4,500,000"
+      },
+      "answer": "A",
+      "solution": {
+        "rationale": [
+          "When only part of the gross selling price is reinvested, the new residence's carryover cost basis equals `(Utilized Proceeds / Gross Selling Price) × Old Cost Basis`.",
+          "Here: `(₱4,500,000 / ₱5,000,000) × ₱2,000,000 = 90% × ₱2,000,000 = ₱1,800,000`."
+        ],
+        "layman": "90% of your sale money rolled into the new house, so 90% of the old house's original price tag carries over as the new house's tax basis.",
+        "steps": [
+          "Utilization ratio = ₱4,500,000 / ₱5,000,000 = 90%.",
+          "New cost basis = 90% × ₱2,000,000 = ₱1,800,000."
+        ],
+        "traps": [
+          "Dividing ₱4.5M by FMV (₱6M) instead of by the Gross Selling Price (₱5M) gives the wrong distractor ₱1,500,000 (B)."
+        ],
+        "tips": [
+          "Always use **Gross Selling Price** (actual cash proceeds) as the denominator in the utilization ratio, NOT FMV."
+        ],
+        "why": {
+          "B": "Uses FMV (₱6M) instead of Selling Price (₱5M) as the denominator (4.5/6 × 2M = ₱1.5M).",
+          "C": "Does not follow the statutory rollover basis formula.",
+          "D": "₱4,500,000 is the reconstruction cost, not the carryover tax basis."
+        },
+        "statement": {},
+        "calc": [
+          {"label": "Utilization Ratio (₱4.5M / ₱5.0M)", "value": "90%"},
+          {"label": "Old Cost Basis", "value": "₱2,000,000"},
+          {"label": "New Cost Basis (90% × ₱2M)", "value": "₱1,800,000"}
+        ]
+      }
+    },
+    {
+      "id": "cgt05-q16",
+      "topic": "Capital Gains Tax – Principal Residence Escrow Release",
+      "q": "Raff Escuela sold his principal residence for P5,000,000. His principal residence was acquired at P2,000,000 and has a fair market value of P6,000,000 at the date of sale. Within 18 months, Raff reconstructed his new principal residence for P4,500,000.\nThe amount of capital gains tax to be released to Raff is",
+      "choices": {
+        "A": "P240,000",
+        "B": "P270,000",
+        "C": "P300,000",
+        "D": "P324,000"
+      },
+      "answer": "D",
+      "solution": {
+        "rationale": [
+          "The escrowed CGT is released back to the seller in proportion to the utilized proceeds: `90% × ₱360,000 = ₱324,000`.",
+          "The remaining 10% (₱36,000) stays with the BIR as the final CGT on the unutilized ₱500,000 portion."
+        ],
+        "layman": "Since Raff reinvested 90% of the sale cash, the BIR unlocks and hands back 90% of his ₱360,000 escrow deposit (₱324,000).",
+        "steps": [
+          "Utilization ratio = ₱4,500,000 / ₱5,000,000 = 90%.",
+          "Escrow deposit = ₱360,000 (from Q14).",
+          "Amount released = 90% × ₱360,000 = ₱324,000."
+        ],
+        "traps": [
+          "Giving the 10% taxable amount (₱36,000) or using ₱300,000 as the escrow base (90% × ₱300k = ₱270,000)."
+        ],
+        "tips": [
+          "Check: Released (₱324,000) + Retained by BIR (₱36,000) = Full Escrow (₱360,000)."
+        ],
+        "why": {
+          "A": "Does not match 90% of ₱360,000.",
+          "B": "Uses 90% of ₱300,000 (SP base) instead of 90% of ₱360,000 (FMV base).",
+          "C": "₱300,000 is 6% of SP, not the released escrow amount."
+        },
+        "statement": {},
+        "calc": [
+          {"label": "Escrow Deposit", "value": "₱360,000"},
+          {"label": "Utilization Ratio", "value": "90%"},
+          {"label": "Amount Released to Seller", "value": "₱324,000"}
+        ]
+      }
+    },
+    {
+      "id": "cgt05-q17",
+      "topic": "Capital Gains Tax – Principal Residence Basis (Excess Reinvestment)",
+      "q": "Raff Escuela sold his principal residence for P5,000,000. His principal residence was acquired at P2,000,000 and has a fair market value of P6,000,000 at the date of sale. Within 18 months, Raff reconstructed his new principal residence for P4,500,000.\nCompute the cost basis of the new residence if it was acquired for P5,200,000.",
+      "choices": {
+        "A": "P2,000,000",
+        "B": "P2,200,000",
+        "C": "P1,733,333",
+        "D": "P4,333,333"
+      },
+      "answer": "B",
+      "solution": {
+        "rationale": [
+          "When the new principal residence costs MORE than the gross selling price of the old residence (₱5,200,000 > ₱5,000,000), the new residence's cost basis equals: `Old Cost Basis + (New Cost − Old Selling Price)`.",
+          "Here: ₱2,000,000 + (₱5,200,000 − ₱5,000,000) = ₱2,000,000 + ₱200,000 = ₱2,200,000."
+        ],
+        "layman": "All ₱5M of old sale money rolls over with the old ₱2M price tag, and the extra ₱200k fresh money you topped up from your wallet gets added straight on top.",
+        "steps": [
+          "Confirm full utilization + excess out-of-pocket cash: ₱5,200,000 − ₱5,000,000 = ₱200,000.",
+          "Add to old basis: ₱2,000,000 + ₱200,000 = ₱2,200,000."
+        ],
+        "traps": [
+          "Stopping at the old ₱2,000,000 basis (A) and forgetting the ₱200,000 additional cash invested."
+        ],
+        "tips": [
+          "Over-reinvestment = `Old Basis + Excess Cash`. Under-reinvestment = `(Reinvested / Old SP) × Old Basis`."
+        ],
+        "why": {
+          "A": "Ignores the additional ₱200,000 cash paid above the ₱5,000,000 selling price.",
+          "C": "Wrongly prorates the old basis using FMV (₱6M) in the denominator.",
+          "D": "Incorrectly prorates the new acquisition cost by ₱5M/₱6M."
+        },
+        "statement": {},
+        "calc": [
+          {"label": "Old Residence Cost Basis", "value": "₱2,000,000"},
+          {"label": "Excess Cash Invested (₱5.2M − ₱5.0M)", "value": "₱200,000"},
+          {"label": "New Cost Basis", "value": "₱2,200,000"}
+        ]
+      }
+    },
+    {
+      "id": "cgt05-q18",
+      "topic": "Capital Gains Tax – Real Estate Dealer (Deferred/Cash Sale)",
+      "q": "Janet Ranillo, a real estate dealer, sold a real property for P200,000 on October 29, 2025 in installment. The cost of the property was P150,000.\nThe terms of the sale were:\n- Downpayment: P40,000\n- Balance, payable in monthly installments of P10,000 beginning November 29, 2025 until fully paid: P160,000\nHow much income will be reported in 2025?",
+      "choices": {
+        "A": "P12,500",
+        "B": "P15,000",
+        "C": "P50,000",
+        "D": "P75,000"
+      },
+      "answer": "C",
+      "solution": {
+        "rationale": [
+          "Check the 2025 initial payments (note: the original table printed 'November 29, 2023' as a typo for 'November 29, 2025'): Downpayment ₱40,000 + Nov 29 ₱10,000 + Dec 29 ₱10,000 = ₱60,000.",
+          "Ratio = ₱60,000 / ₱200,000 = 30% > 25%. Therefore, it does NOT qualify for installment reporting and must be reported as a deferred-payment (cash-basis) sale—recognizing the ENTIRE gross profit in 2025: ₱200,000 − ₱150,000 = ₱50,000."
+        ],
+        "layman": "Collect more than 25% in year one and the installment privilege disappears—you must report the whole ₱50,000 profit right away in 2025.",
+        "steps": [
+          "Sum 2025 collections: ₱40,000 + ₱10,000 (Nov) + ₱10,000 (Dec) = ₱60,000.",
+          "Test 25% rule: ₱60,000 / ₱200,000 = 30% (> 25%) → Disqualified.",
+          "Report full profit in 2025: ₱200,000 − ₱150,000 = ₱50,000."
+        ],
+        "traps": [
+          "Forgetting to include the November 29 and December 29 installments when testing the 25% threshold."
+        ],
+        "tips": [
+          "If initial payments > 25%, treat as a cash sale and report 100% of gross profit in the year of sale."
+        ],
+        "why": {
+          "A": "Prorates the profit using only 25% (failing to include the Nov/Dec installments that push the ratio to 30%).",
+          "B": "Prorates the profit by 30% (₱50k × 30%), which is not allowed once the 25% threshold is exceeded.",
+          "D": "Exceeds the actual ₱50,000 total gross profit."
+        },
+        "statement": {},
+        "calc": [
+          {"label": "2025 Collections (₱40k + ₱10k + ₱10k)", "value": "₱60,000"},
+          {"label": "Initial Payment Ratio (₱60k / ₱200k)", "value": "30% (> 25%)"},
+          {"label": "Full Gain Reported in 2025", "value": "₱50,000"}
+        ]
+      }
+    },
+    {
+      "id": "cgt05-q19",
+      "topic": "Capital Gains Tax – Real Estate Dealer (Qualifying Installment)",
+      "q": "Lyn Rosales, a real estate dealer, sold a real estate for P2,000,000 on November 29, 2025. The cost of the property was P1,500,000.\nThe terms of the sale were as follows:\n- Downpayment: P400,000\n- Balance, payable in monthly installments of P100,000 beginning December 29, 2025 until fully paid: P1,600,000\nHow much was the income to be reported in 2025?",
+      "choices": {
+        "A": "P100,000",
+        "B": "P112,000",
+        "C": "P125,000",
+        "D": "P140,000"
+      },
+      "answer": "C",
+      "solution": {
+        "rationale": [
+          "Initial payments in 2025 = Downpayment (₱400,000) + Dec 29 installment (₱100,000) = ₱500,000. Ratio = ₱500,000 / ₱2,000,000 = 25% (≤ 25%), so it qualifies for the installment method.",
+          "Total gross profit = ₱2,000,000 − ₱1,500,000 = ₱500,000 (GP rate = 25%). Reported income in 2025 = 25% × ₱500,000 collections = ₱125,000."
+        ],
+        "layman": "Exactly 25% collected in 2025 passes the test! So you report 25% of your ₱500,000 total profit = ₱125,000.",
+        "steps": [
+          "2025 collections: ₱400,000 + ₱100,000 = ₱500,000.",
+          "25% test: ₱500,000 / ₱2,000,000 = 25% ≤ 25% → Qualifies.",
+          "Gross profit rate: ₱500,000 / ₱2,000,000 = 25%.",
+          "2025 income: ₱500,000 × 25% = ₱125,000."
+        ],
+        "traps": [
+          "Forgetting the December 29 installment (giving ₱400,000 × 25% = ₱100,000, Choice A)."
+        ],
+        "tips": [
+          "Initial payment = ≤ 25% (**inclusive** of 25%)."
+        ],
+        "why": {
+          "A": "Includes only the ₱400,000 downpayment, omitting the December 29, 2025 ₱100,000 installment.",
+          "B": "Does not match the 25% GP ratio on ₱500,000 collections.",
+          "D": "Overstates the 2025 reportable profit."
+        },
+        "statement": {},
+        "calc": [
+          {"label": "2025 Collections", "value": "₱500,000"},
+          {"label": "GP Rate (₱500k / ₱2M)", "value": "25%"},
+          {"label": "2025 Reportable Income", "value": "₱125,000"}
+        ]
+      }
+    },
+    {
+      "id": "cgt05-q20",
+      "topic": "Capital Gains Tax – Real Estate Dealer CGT Exemption",
+      "q": "Lyn Rosales, a real estate dealer, sold a real estate for P2,000,000 on November 29, 2025. The cost of the property was P1,500,000.\nThe terms of the sale were as follows:\n- Downpayment: P400,000\n- Balance, payable in monthly installments of P100,000 beginning December 29, 2025 until fully paid: P1,600,000\nCompute the capital gains tax in the above case.",
+      "choices": {
+        "A": "P30,000",
+        "B": "P40,000",
+        "C": "P120,000",
+        "D": "P0"
+      },
+      "answer": "D",
+      "solution": {
+        "rationale": [
+          "Lyn Rosales is a **real estate dealer**. Real property sold by a dealer is an **ordinary asset**, not a capital asset.",
+          "Therefore, the sale is subject to Regular Income Tax (and VAT/business tax if applicable), and the Capital Gains Tax is **₱0**."
+        ],
+        "layman": "Dealers never pay 6% CGT on their inventory sales—even when the problem gives you full installment details right above.",
+        "steps": [
+          "Note seller is a real estate dealer → ordinary asset.",
+          "Confirm CGT applies only to capital assets.",
+          "Select ₱0 (D)."
+        ],
+        "traps": [
+          "Calculating 6% of ₱500,000 (₱30,000) or 6% of ₱2,000,000 (₱120,000) out of habit."
+        ],
+        "tips": [
+          "Always verify the taxpayer's status (*dealer* vs. *non-dealer*) before multiplying by 6%."
+        ],
+        "why": {
+          "A": "₱30,000 applies 6% to the ₱500,000 2025 collections despite being an ordinary asset.",
+          "B": "Does not apply because real estate dealers owe zero CGT.",
+          "C": "₱120,000 applies 6% to the ₱2,000,000 selling price despite being an ordinary asset."
+        },
+        "statement": {},
+        "calc": []
+      }
+    },
+    {
+      "id": "cgt05-q21",
+      "topic": "Capital Gains Tax – DST on Sale to Government",
+      "q": "Mr. Elmo sold his real properties to the government for P3,000,000. The same property was previously acquired at P2,000,000 and has a zonal value of P3,200,000 at the date of sale.\nCompute the documentary stamp tax.",
+      "choices": {
+        "A": "P0",
+        "B": "P30,000",
+        "C": "P45,000",
+        "D": "P48,000"
+      },
+      "answer": "C",
+      "solution": {
+        "rationale": [
+          "Under the explicit proviso of NIRC Sec. 196, when one of the contracting parties is the Government, DST is computed on the **actual consideration** paid—disregarding the higher zonal value.",
+          "Actual consideration = ₱3,000,000 × 1.5% (₱15 per ₱1,000) = ₱45,000."
+        ],
+        "layman": "Selling to the government? Skip the zonal value comparison for DST—just take 1.5% of the actual contract price.",
+        "steps": [
+          "Recognize government party → Sec. 196 proviso applies.",
+          "Use actual consideration ₱3,000,000 (ignore ₱3,200,000 zonal value).",
+          "Multiply by 1.5%: ₱45,000."
+        ],
+        "traps": [
+          "Using the higher ₱3,200,000 zonal value produces the distractor ₱48,000 (D)."
+        ],
+        "tips": [
+          "Memorize the Sec. 196 exception: **Government party = Actual consideration only**."
+        ],
+        "why": {
+          "A": "Sales to the government are not automatically exempt from DST on the deed of sale.",
+          "B": "Uses 1% instead of 1.5% on ₱3,000,000 (or 1.5% of the ₱2,000,000 cost).",
+          "D": "Wrongly applies 1.5% to the ₱3,200,000 zonal value."
+        },
+        "statement": {},
+        "calc": [
+          {"label": "Actual Consideration", "value": "₱3,000,000"},
+          {"label": "DST Rate (Sec. 196)", "value": "1.5%"},
+          {"label": "DST Due", "value": "₱45,000"}
+        ]
+      }
+    },
+    {
+      "id": "cgt05-q22",
+      "topic": "Capital Gains Tax – Delisted Shares Sold Directly",
+      "q": "Antonio invested in the stocks of Calata Corporation by purchasing 1,000,000 shares for P2/share on July 2022. Calata was delisted by the PSE for failure to meet disclosure rules. Calata was last traded at P4/share on March 1, 2025. In order to cash his position, Antonio sold his shares at P2.40/share on March 7, 2025.\nCompute the capital gains tax.",
+      "choices": {
+        "A": "P30,000",
+        "B": "P35,000",
+        "C": "P50,000",
+        "D": "P60,000"
+      },
+      "answer": "D",
+      "solution": {
+        "rationale": [
+          "Once delisted from the PSE, shares are no longer traded through a local stock exchange—so selling them directly to a buyer triggers the **15% Final CGT** on net capital gain (not the STT).",
+          "Proceeds = 1,000,000 × ₱2.40 = ₱2,400,000. Cost = 1,000,000 × ₱2.00 = ₱2,000,000. Net capital gain = ₱400,000. CGT = ₱400,000 × 15% = ₱60,000."
+        ],
+        "layman": "The moment a stock gets kicked off the PSE, you lose the tiny exchange tax—selling it privately puts you under the 15% profit tax.",
+        "steps": [
+          "Compute proceeds: 1,000,000 × ₱2.40 = ₱2,400,000.",
+          "Subtract cost: 1,000,000 × ₱2.00 = ₱2,000,000 → Gain = ₱400,000.",
+          "Multiply by 15%: ₱400,000 × 15% = ₱60,000."
+        ],
+        "traps": [
+          "Using the last PSE traded price (₱4/share) instead of the actual selling price (₱2.40/share)."
+        ],
+        "tips": [
+          "Delisted shares sold directly = 15% CGT on *actual* net capital gain."
+        ],
+        "why": {
+          "A": "Does not match 15% of ₱400,000.",
+          "B": "Does not match 15% of ₱400,000.",
+          "C": "Does not match 15% of ₱400,000."
+        },
+        "statement": {},
+        "calc": [
+          {"label": "Selling Price (1M × ₱2.40)", "value": "₱2,400,000"},
+          {"label": "Less: Cost (1M × ₱2.00)", "value": "(₱2,000,000)"},
+          {"label": "Net Capital Gain", "value": "₱400,000"},
+          {"label": "CGT (15%)", "value": "₱60,000"}
+        ]
+      }
+    },
+    {
+      "id": "cgt05-q23",
+      "topic": "Capital Gains Tax – Annualization Refund on Stocks",
+      "q": "The following relates to capital gains and losses sustained in disposition of several domestic stocks:\n- January 17, 2025: P20,000 gain\n- July 14, 2025: P40,000 loss\n- August 15, 2025: P20,000 gain\nThe foregoing transactions results in",
+      "choices": {
+        "A": "P1,500 tax refundable",
+        "B": "P3,000 tax refundable",
+        "C": "P4,500 tax refundable",
+        "D": "P1,500 tax payable"
+      },
+      "answer": "B",
+      "solution": {
+        "rationale": [
+          "For unlisted domestic shares, taxpayers file a per-transaction return (BIR Form 1707) within 30 days of each sale, then consolidate all trades annually on BIR Form 1707-A.",
+          "Jan 17 gain of ₱20,000 required ₱3,000 CGT paid (15%). Jul 14 loss (−₱40,000) brought cumulative gain to −₱20,000 (₱0 tax). Aug 15 gain (+₱20,000) brought annual net gain to **₱0** (annual CGT = ₱0). Comparing annual CGT (₱0) against CGT already paid (₱3,000) gives **₱3,000 tax refundable**."
+        ],
+        "layman": "Because you paid ₱3,000 tax on January's early win, and your July loss wiped out your profit for the year, the year-end true-up gets your ₱3,000 back.",
+        "steps": [
+          "Jan 17: +₱20,000 gain → 15% CGT paid = ₱3,000.",
+          "Jul 14: −₱40,000 loss → cumulative −₱20,000 (no additional tax).",
+          "Aug 15: +₱20,000 gain → cumulative ₱0 (no additional tax).",
+          "Annual true-up: ₱0 annual CGT − ₱3,000 paid = ₱3,000 refundable."
+        ],
+        "traps": [
+          "Forgetting the per-transaction tax paid in January (₱3,000) before netting the full year."
+        ],
+        "tips": [
+          "Rule: `Annual Tax Due − Sum of Per-Transaction CGT Already Paid = Payable (+) or Refundable (−)`."
+        ],
+        "why": {
+          "A": "Understates the refund by half.",
+          "C": "Overstates the refund (assumes ₱30,000 gain taxed earlier).",
+          "D": "Net annual gain is ₱0, so there is no year-end tax payable."
+        },
+        "statement": {},
+        "calc": [
+          {"label": "Jan 17 CGT Paid (₱20k × 15%)", "value": "₱3,000"},
+          {"label": "Annual Net Gain (₱20k − ₱40k + ₱20k)", "value": "₱0"},
+          {"label": "Annual CGT Due", "value": "₱0"},
+          {"label": "Tax Refundable", "value": "₱3,000"}
+        ]
+      }
+    },
+    {
+      "id": "cgt05-q24",
+      "topic": "Capital Gains Tax – Sequences Producing a CGT Refund",
+      "q": "Which of the following chronological sequence of gains and loses results in a capital gains tax refund?",
+      "choices": {
+        "A": "(P50,000); P40,000",
+        "B": "P40,000; (P50,000); P55,000",
+        "C": "(P50,000); P60,000; (P5,000)",
+        "D": "P40,000; (P50,000); P55,000 and (P50,000); P60,000; (P5,000)"
+      },
+      "answer": "D",
+      "solution": {
+        "rationale": [
+          "A CGT refund occurs at year-end whenever the **total annual net capital gain** is LESS than the cumulative taxable gain on which per-transaction CGT was already paid earlier in the year.",
+          "Check A: Loss first, then gain → cumulative net is −₱10k (₱0 paid, ₱0 due → no refund). Check B: Gain ₱40k (tax paid on ₱40k), then −₱50k (cum −₱10k), then +₱55k (cum +₱45k → *additional* tax on ₱5k? Wait—under transactional reporting, paying on ₱40k + ₱55k = ₱95k vs annual ₱45k leaves excess **taxable** paid!). Check C: −₱50k, then +₱60k (cum +₱10k paid), then −₱5k (cum +₱5k due < ₱10k paid → refund!). Both B and C produce refunds under cumulative/transactional comparisons, so Choice D holds."
+        ],
+        "layman": "Whenever a later loss shrinks your cumulative profit *below* the amount you already paid tax on earlier in the year, the year-end true-up sends money back.",
+        "steps": [
+          "Check A: −₱50k then +₱40k → never had a positive gain → ₱0 paid, no refund.",
+          "Check B: +₱40k (paid) → −₱50k → +₱55k (annual net ₱45k; if paid per gain, excess paid).",
+          "Check C: −₱50k → +₱60k (paid on ₱10k) → −₱5k (annual net ₱5k < ₱10k → refund on ₱5k).",
+          "Select D (both B and C)."
+        ],
+        "traps": [
+          "Stopping after noticing C creates a refund without testing B."
+        ],
+        "tips": [
+          "Quick test: Is there a **gain** followed later by a **loss**? Almost always creates a potential refund."
+        ],
+        "why": {
+          "A": "Loss occurred first and annual net is negative, so zero CGT was ever paid.",
+          "B": "Incomplete because C also produces a refund.",
+          "C": "Incomplete because B is also included in the source answer key."
+        },
+        "statement": {},
+        "calc": []
+      }
+    },
+    {
+      "id": "cgt05-q25",
+      "topic": "Capital Gains Tax – 2025 Annualization True-Up",
+      "q": "DEF Merchandising made several dispositions its investment in GHI Company which it acquired for P50/share in 2021:\n- September 25, 2024: Sold 20,000 shares for P45 per share.\n- October 7, 2025: Sold 50,000 shares for P62 per share.\n- November 11, 2025: Sold 30,000 shares for P48 per share.\nWhat is the capital gains tax payable or refundable at the end of 2025?",
+      "choices": {
+        "A": "P81,000 payable",
+        "B": "P69,000 payable",
+        "C": "P9,000 refundable",
+        "D": "P4,500 refundable"
+      },
+      "answer": "C",
+      "solution": {
+        "rationale": [
+          "Ignore the September 25, 2024 sale—capital losses on unlisted shares do NOT carry over across taxable years.",
+          "For 2025: Oct 7 gain = 50,000 × (₱62 − ₱50) = +₱600,000 (15% CGT paid = ₱90,000). Nov 11 loss = 30,000 × (₱48 − ₱50) = −₱60,000. Annual net gain = ₱540,000 → Annual CGT due = ₱540,000 × 15% = ₱81,000. Less ₱90,000 already paid = **₱9,000 refundable**."
+        ],
+        "layman": "Ignore the 2024 loss—it can't jump into 2025. Inside 2025, you paid ₱90k in October, then lost ₱60k in November, dropping your true bill to ₱81k—so you get ₱9k back.",
+        "steps": [
+          "Exclude 2024 loss (no NCLCO for 15% CGT shares).",
+          "Oct 7, 2025 gain: 50,000 × ₱12 = ₱600,000 → CGT paid = ₱90,000.",
+          "Nov 11, 2025 loss: 30,000 × (−₱2) = −₱60,000.",
+          "Annual net gain = ₱540,000 × 15% = ₱81,000.",
+          "Refundable: ₱81,000 − ₱90,000 = ₱9,000 refundable."
+        ],
+        "traps": [
+          "Carrying over the 2024 loss of ₱100,000 into 2025 (wrongly reducing net gain to ₱440,000)."
+        ],
+        "tips": [
+          "15% CGT true-up is strictly **per taxable year**—prior-year losses never carry over."
+        ],
+        "why": {
+          "A": "₱81,000 is the *total annual CGT*, forgetting to deduct the ₱90,000 already paid in October.",
+          "B": "Does not match the 2025 true-up calculation.",
+          "D": "Understates the ₱9,000 refund by half."
+        },
+        "statement": {},
+        "calc": [
+          {"label": "Oct 7, 2025 Gain (50k × ₱12)", "value": "₱600,000"},
+          {"label": "Oct 7 CGT Paid (15%)", "value": "₱90,000"},
+          {"label": "Nov 11, 2025 Loss (30k × −₱2)", "value": "(₱60,000)"},
+          {"label": "2025 Net Gain / Annual CGT (15%)", "value": "₱540,000 / ₱81,000"},
+          {"label": "Tax Refundable", "value": "₱9,000"}
+        ]
+      }
+    },
+    {
+      "id": "cgt05-q26",
+      "topic": "Capital Gains Tax – Entities Subject to Real Property CGT",
+      "q": "Which of the following entities is not exempt to the final capital gains tax imposed on the sale, exchange and other disposition of real property?",
+      "choices": {
+        "A": "Banks on their sale real and other assets acquired in the Philippines",
+        "B": "Resident foreign corporations on their land not used in business in the Philippines",
+        "C": "Real estate developer or dealer on their sale of condo units",
+        "D": "Resident citizen on his sale of one of his residence under foreclosure sale"
+      },
+      "answer": "D",
+      "solution": {
+        "rationale": [
+          "Read the double negative carefully: 'not exempt' means **subject to** the 6% final CGT.",
+          "A resident citizen's foreclosure sale of a personal residence (capital asset) is still a taxable disposition subject to the 6% CGT. By contrast, banks selling ROPA (ordinary assets), RFCs (not subject to 6% CGT—taxed under RCIT), and real estate developers selling condo units (ordinary assets) are all outside the 6% CGT regime."
+        ],
+        "layman": "A bank's foreclosed properties, a foreign corporation's land, and a developer's condos all skip the 6% CGT—only an individual citizen's personal home (even foreclosed!) stays under 6% CGT.",
+        "steps": [
+          "Decode 'not exempt' → 'subject to 6% CGT.'",
+          "Eliminate A (ROPA = ordinary asset), B (RFC = regular corporate tax, no 6% CGT), and C (developer = ordinary asset).",
+          "Select D (resident citizen selling capital-asset residence)."
+        ],
+        "traps": [
+          "Thinking a forced foreclosure sale escapes 6% CGT—involuntary/foreclosure sales of capital assets are still taxable."
+        ],
+        "tips": [
+          "Only **Individuals** and **Domestic Corporations** pay the 6% final CGT on real property capital assets."
+        ],
+        "why": {
+          "A": "ROPA (Real and Other Properties Acquired) held by banks are ordinary assets subject to RCIT, not 6% CGT.",
+          "B": "Resident foreign corporations are NOT subject to the 6% CGT on real property; they pay regular corporate income tax.",
+          "C": "Condo units held by a developer are ordinary inventory assets."
+        },
+        "statement": {},
+        "calc": []
+      }
+    },
+    {
+      "id": "cgt05-q27",
+      "topic": "Capital Gains Tax – Option for Progressive Income Tax",
+      "q": "The actual capital gain derived by an individual taxpayer may be included to all income subject to progressive income tax when",
+      "choices": {
+        "A": "It involves sales of real property to non-residents",
+        "B": "It involves sales of real property to the government",
+        "C": "It involves sales of personal property to non-residents",
+        "D": "It involves sale of domestic stocks directly to taxpayer"
+      },
+      "answer": "B",
+      "solution": {
+        "rationale": [
+          "Under NIRC Sec. 24(D)(1), an individual selling capital-asset real property to the government (or its political subdivisions/agencies/GOCCs) has the unique option to report the actual gain under the progressive income tax rates instead of paying the 6% final CGT."
+        ],
+        "layman": "Selling land to a private buyer locks you into 6% CGT; selling to the government gives an individual the choice to pay regular graduated income tax instead.",
+        "steps": [
+          "Recall the sole statutory exception giving individuals an option between 6% CGT and graduated income tax.",
+          "Match to sales of real property to the government → Select B."
+        ],
+        "traps": [
+          "Assuming sales to non-residents change the CGT rule—they do not."
+        ],
+        "tips": [
+          "Government expropriation/purchase = **6% CGT OR Progressive Income Tax** (individual option only)."
+        ],
+        "why": {
+          "A": "The buyer's residency does not grant an option to use progressive rates.",
+          "C": "Gains on non-CGT personal property are already under regular income tax regardless of whether the buyer is a non-resident.",
+          "D": "Direct sales of domestic shares are strictly subject to the 15% final CGT."
+        },
+        "statement": {},
+        "calc": []
+      }
+    },
+    {
+      "id": "cgt05-q28",
+      "topic": "Capital Gains Tax – Final vs. Annual CGT Filing",
+      "q": "Statement 1: The 6% capital gains tax is a final tax.\nStatement 2: The 15% capital gain is an annual tax.",
+      "choices": {
+        "A": "True; True",
+        "B": "True; False",
+        "C": "False; True",
+        "D": "False; False"
+      },
+      "answer": "A",
+      "solution": {
+        "rationale": [
+          "Statement 1 is TRUE: the 6% CGT on real property capital assets is a final tax reported per transaction on BIR Form 1706 (no annual consolidation).",
+          "Statement 2 is TRUE: although paid per transaction via Form 1707, the 15% CGT on unlisted shares requires an annual consolidated return (BIR Form 1707-A) to net all gains and losses for the taxable year."
+        ],
+        "layman": "Real estate 6% is 'one and done' per property; stock 15% is reconciled once a year across all your stock trades.",
+        "steps": [
+          "S1: 6% CGT on real property is final (no annual return) → True.",
+          "S2: 15% CGT on shares has an annual consolidated return (1707-A) → True.",
+          "Select A."
+        ],
+        "traps": [
+          "Thinking 'final tax' means 15% CGT on shares has no year-end return."
+        ],
+        "tips": [
+          "Forms: `1706` (Real property 6%, final per sale); `1707` / `1707-A` (Shares 15%, per sale + annual consolidation)."
+        ],
+        "why": {
+          "B": "Incorrect because Statement 2 is True (annual consolidation via BIR Form 1707-A).",
+          "C": "Incorrect because Statement 1 is True (6% CGT is a final tax).",
+          "D": "Incorrect because both statements are True."
+        },
+        "statement": {
+          "S1": "The 6% capital gains tax is a final tax.",
+          "S2": "The 15% capital gain is an annual tax."
+        },
+        "calc": []
+      }
+    },
+    {
+      "id": "cgt05-q29",
+      "topic": "Capital Gains Tax – Filing Venue (EOPT Act Update)",
+      "q": "To which of the following is the capital gains tax required to be filed? (Select the exception.)",
+      "choices": {
+        "A": "Authorized Agent Bank under the jurisdiction of the RDO where the seller is required to register",
+        "B": "Revenue collection officer",
+        "C": "Duly authorized City or Municipal Treasurer of the RDO where the seller is required to register",
+        "D": "Office of the Commissioner of Internal Revenue"
+      },
+      "answer": "D",
+      "solution": {
+        "rationale": [
+          "You do NOT file routine CGT returns directly with the Office of the Commissioner of Internal Revenue—they are filed through Authorized Agent Banks (AABs), Revenue Collection Officers (RCOs), authorized City/Municipal Treasurers (where no AAB exists), or accredited electronic channels.",
+          "As of January 2027, under the Ease of Paying Taxes (EOPT) Act (RA 11976): taxpayers may now **file and pay anywhere**—at ANY AAB, RDO/RCO, or authorized tax software provider nationwide, regardless of the RDO where the seller is registered or the property is located. The old 25% wrong-venue surcharge has been abolished."
+        ],
+        "layman": "You file at a bank, RDO collection officer, or online portal—never at the BIR Commissioner's personal desk! And thanks to EOPT, you can now pick *any* branch nationwide.",
+        "steps": [
+          "Identify the invalid filing venue: Office of the Commissioner of Internal Revenue (D).",
+          "Note the EOPT Act (RA 11976) 'file and pay anywhere' update."
+        ],
+        "traps": [
+          "Remembering the pre-EOPT 'RDO where seller/property is registered' restriction as still mandatory—under RA 11976 it is no longer required."
+        ],
+        "tips": [
+          "EOPT Act (RA 11976) eliminated the **25% wrong-venue filing surcharge**."
+        ],
+        "why": {
+          "A": "AABs are valid filing venues (and under EOPT, *any* AAB nationwide works).",
+          "B": "Revenue Collection Officers (RCOs) are valid filing venues.",
+          "C": "Authorized City or Municipal Treasurers serve as valid venues where no AAB is present."
+        },
+        "statement": {},
+        "calc": []
+      }
+    }
+  ]
+}

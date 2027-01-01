@@ -1,0 +1,315 @@
+{
+  "title": "AT AUDIT PLANNING 03 – Analytical Procedures & Materiality (9 of 10; Q8 Missing in Source)",
+  "source": "REO CPA Review",
+  "questions": [
+    {
+      "id": "auditplan03-q01",
+      "topic": "Audit Planning",
+      "q": "Which of the following statements is not correct with respect to analytical procedures?",
+      "choices": {
+        "A": "Auditing standards emphasize the need for auditors to develop and use expectations",
+        "B": "Analytical procedures must be performed throughout the audit",
+        "C": "Analytical procedures may be performed at any time during the audit",
+        "D": "Analytical procedures use comparisons and relationships to assess whether account balances appear reasonable"
+      },
+      "answer": "B",
+      "solution": {
+        "rationale": [
+          "Under PSA 315 (Revised 2019) and PSA 520 (Analytical Procedures), analytical procedures are **required** only during two phases: (1) **planning / risk assessment** (PSA 315) and (2) **overall review / near the end of the audit** (PSA 520.6).",
+          "Using analytical procedures as substantive procedures during fieldwork is **optional** (judgmental)—so saying they *must* be performed throughout the audit is incorrect."
+        ],
+        "layman": "Analytical procedures are *required* at the start (planning) and the end (final review), and *optional* in the middle (fieldwork)—not mandatory at every step.",
+        "steps": [
+          "Recall the 3 phases: Planning (Required), Fieldwork/Substantive (Optional), Final Review (Required).",
+          "Spot 'must be performed throughout' in B as incorrect."
+        ],
+        "traps": [
+          "Confusing 'may be performed at any time' (C, true) with 'must be performed throughout' (B, false)."
+        ],
+        "tips": [
+          "Easy memory hook: R-O-R (Required in planning, Optional in fieldwork, Required in overall review)."
+        ],
+        "why": {
+          "A": "Incorrect because PSA 520 emphasizes developing independent expectations to compare against recorded amounts.",
+          "C": "Incorrect because auditors may use analytical procedures at any stage of the audit.",
+          "D": "Incorrect because comparing plausible relationships among financial and nonfinancial data is the core definition of analytical procedures."
+        }
+      }
+    },
+    {
+      "id": "auditplan03-q02",
+      "topic": "Audit Planning",
+      "q": "Auditors often use analytical procedures in gathering audit evidence. For example, an unexplained decrease in the amount of accounts receivable may indicate:",
+      "choices": {
+        "A": "Sales were overstated",
+        "B": "Inventory purchases were curtailed",
+        "C": "Cost of Goods sold was overstated",
+        "D": "Accounts Receivables were sold"
+      },
+      "answer": "D",
+      "solution": {
+        "rationale": [
+          "When accounts receivable are sold/factored (derecognized under PFRS 9), the Accounts Receivable balance decreases immediately—explaining a sudden drop in AR.",
+          "By contrast, overstated sales increase AR, and curtailing inventory purchases or overstating COGS does not directly reduce the AR balance."
+        ],
+        "layman": "If a company's receivables suddenly shrink for no obvious reason, one classic explanation is that they sold (factored) those receivables for cash.",
+        "steps": [
+          "Test each choice for its effect on ending Accounts Receivable.",
+          "Only selling/factoring AR (D) causes a direct decrease in AR."
+        ],
+        "traps": [
+          "Overthinking indirect business effects when D is a direct journal-entry reduction of AR."
+        ],
+        "tips": [
+          "In analytical procedures, link the balance-sheet movement directly to the entry that caused it (Cr. Accounts Receivable)."
+        ],
+        "why": {
+          "A": "Incorrect because overstated credit sales would *increase* accounts receivable, not decrease it.",
+          "B": "Incorrect because curtailing inventory purchases affects inventory and accounts payable, not AR directly.",
+          "C": "Incorrect because overstating COGS affects inventory and profit, not AR directly."
+        }
+      }
+    },
+    {
+      "id": "auditplan03-q03",
+      "topic": "Audit Planning",
+      "q": "An auditor's analytical procedures most likely would be facilitated if the entity:",
+      "choices": {
+        "A": "Segregates obsolete inventory before the physical inventory count",
+        "B": "Uses a standard cost system that produces variance reports",
+        "C": "Corrects material weaknesses in internal control before the beginning of the audit",
+        "D": "Develops its data from sources solely within the entity"
+      },
+      "answer": "B",
+      "solution": {
+        "rationale": [
+          "Under PSA 520, analytical procedures rely on plausible relationships and expectations. A **standard cost system that produces variance reports** gives the auditor structured benchmarks (expected/standard costs vs. actual costs) and pre-identified variances to investigate."
+        ],
+        "layman": "A standard cost system hands the auditor a built-in 'expected vs. actual' scorecard, making analytical checks much faster and sharper.",
+        "steps": [
+          "Identify which choice provides structured expectations for comparison.",
+          "Select B (standard cost system with variance reports)."
+        ],
+        "traps": [
+          "Thinking internal-only data (D) is better—actually, independent *external* data is generally more reliable under PSA 500/520."
+        ],
+        "tips": [
+          "Budgets, forecasts, and standard cost variance reports are all prime facilitators of analytical procedures."
+        ],
+        "why": {
+          "A": "Incorrect because segregating obsolete inventory facilitates physical inventory observation, not analytical procedures.",
+          "C": "Incorrect because correcting internal control weaknesses improves control reliability but does not directly create analytical benchmarks.",
+          "D": "Incorrect because relying solely on internal data omits valuable, often more reliable external/industry benchmarks."
+        }
+      }
+    },
+    {
+      "id": "auditplan03-q04",
+      "topic": "Audit Planning",
+      "q": "The most widely used profitability ratio is the:",
+      "choices": {
+        "A": "quick ratio",
+        "B": "profit margin",
+        "C": "return on assets",
+        "D": "earnings per share"
+      },
+      "answer": "D",
+      "solution": {
+        "rationale": [
+          "Among financial ratios, **earnings per share (EPS)** is the most widely cited and closely watched profitability indicator by investors and capital markets—so much so that listed entities are required to present it on the face of the statement of profit or loss under PAS 33."
+        ],
+        "layman": "Quick ratio measures short-term bill-paying ability, while EPS is the headline 'profit per share' number investors check first.",
+        "steps": [
+          "Eliminate A (quick ratio = liquidity ratio, not profitability).",
+          "Compare profit margin (B), ROA (C), and EPS (D): EPS is the most widely reported and referenced profitability ratio in financial reporting and audit review."
+        ],
+        "traps": [
+          "Picking profit margin or ROA—both are important profitability ratios, but classic auditing/accounting review questions single out EPS as the most widely used."
+        ],
+        "tips": [
+          "Remember the ratio families: Liquidity (current, quick), Solvency (debt-to-equity, times interest earned), Profitability (EPS, profit margin, ROA, ROE)."
+        ],
+        "why": {
+          "A": "Incorrect because the quick ratio is a liquidity ratio, not a profitability ratio.",
+          "B": "Incorrect because although profit margin is a profitability ratio, EPS is more widely used and reported under PAS 33.",
+          "C": "Incorrect because although ROA is a profitability ratio, EPS is the most widely quoted headline profitability metric."
+        }
+      }
+    },
+    {
+      "id": "auditplan03-q05",
+      "topic": "Audit Planning",
+      "q": "Which of the following ratios is best used to assess a company's ability to meet its long-term debt obligations?",
+      "choices": {
+        "A": "Quick ratio",
+        "B": "Return on common equity",
+        "C": "Debt to equity",
+        "D": "Current ratio"
+      },
+      "answer": "C",
+      "solution": {
+        "rationale": [
+          "Assessing a company's ability to meet **long-term debt obligations** is a measure of **solvency / leverage**.",
+          "The **debt-to-equity ratio** (Total Liabilities ÷ Total Equity) directly compares creditor financing to owner financing, making it the solvency ratio among the choices."
+        ],
+        "layman": "Short-term ratios (current, quick) ask 'can you pay this month's bills?' Debt-to-equity asks 'are you leaning too heavily on debt for the long haul?'",
+        "steps": [
+          "Match 'long-term debt obligations' to Solvency ratios.",
+          "Classify choices: A (liquidity), B (profitability), C (solvency), D (liquidity).",
+          "Select Debt to equity (C)."
+        ],
+        "traps": [
+          "Mixing up liquidity (short-term) with solvency (long-term)."
+        ],
+        "tips": [
+          "Solvency = Long-term (Debt-to-Equity, Debt Ratio, Times Interest Earned). Liquidity = Short-term (Current Ratio, Quick/Acid-Test Ratio)."
+        ],
+        "why": {
+          "A": "Incorrect because the quick ratio measures short-term liquidity, not long-term solvency.",
+          "B": "Incorrect because return on common equity measures profitability to shareholders.",
+          "D": "Incorrect because the current ratio measures short-term liquidity, not long-term debt-paying ability."
+        }
+      }
+    },
+    {
+      "id": "auditplan03-q06",
+      "topic": "Audit Planning",
+      "q": "The major concern when using nonfinancial data in analytical procedures is the:",
+      "choices": {
+        "A": "accuracy of the nonfinancial data",
+        "B": "source of the nonfinancial data",
+        "C": "type of nonfinancial data",
+        "D": "presence of multiple sources of nonfinancial data"
+      },
+      "answer": "A",
+      "solution": {
+        "rationale": [
+          "Under PSA 520.5(b), when designing substantive analytical procedures, the auditor evaluates the reliability of the data used to develop the expectation.",
+          "For nonfinancial data (such as units shipped, floor area, or employee headcount), the major concern is the **accuracy of the nonfinancial data**, because inaccurate operating inputs produce an unreliable expectation even if the auditor's math is flawless."
+        ],
+        "layman": "Garbage in, garbage out. If the client's headcount or square-footage numbers are wrong, your analytical estimate will be wrong too.",
+        "steps": [
+          "Apply PSA 520 data-reliability principle to nonfinancial data.",
+          "Select accuracy of the nonfinancial data (A)."
+        ],
+        "traps": [
+          "Choosing 'source' (B)—the source helps you *evaluate* reliability, whereas accuracy is the core concern that makes the data usable."
+        ],
+        "tips": [
+          "Always ask: Is this nonfinancial operating stat generated outside the accounting system audited or controlled for accuracy?"
+        ],
+        "why": {
+          "B": "Incorrect because the source is a factor used to assess reliability and accuracy, not the primary concern itself.",
+          "C": "Incorrect because while the type must be relevant to the relationship tested, accuracy is the major reliability concern.",
+          "D": "Incorrect because having multiple sources generally strengthens corroboration rather than creating a major concern."
+        }
+      }
+    },
+    {
+      "id": "auditplan03-q07",
+      "topic": "Audit Planning",
+      "q": "Of the following procedures, which does not produce analytical evidence?",
+      "choices": {
+        "A": "Compare revenue, cost of sales, and gross profit with the prior year and investigate significant variations",
+        "B": "Examine monthly performance reports and investigate significant revenue and expense variances",
+        "C": "Confirm customers' accounts receivable and clear all material exceptions",
+        "D": "Compare sales trends and profit margins with industry averages and investigate significant differences"
+      },
+      "answer": "C",
+      "solution": {
+        "rationale": [
+          "Analytical procedures involve evaluating financial information through analysis of plausible relationships among financial and nonfinancial data (comparing current results to prior year, budgets/reports, or industry averages).",
+          "Confirming customers' accounts receivable is an **external confirmation** procedure (PSA 505)—a substantive test of details—not an analytical procedure. (Note: external confirmation is distinct from *inquiry*.)"
+        ],
+        "layman": "Comparing trends, variances, and industry averages is analytical work. Writing to customers to confirm their balances is external confirmation—a totally different type of evidence.",
+        "steps": [
+          "Identify A, B, and D as comparison/variance-analysis procedures (PSA 520).",
+          "Identify C as an external confirmation (PSA 505) → Select C."
+        ],
+        "traps": [
+          "Confusing external confirmation (PSA 505) with analytical procedures (PSA 520) or with inquiry."
+        ],
+        "tips": [
+          "Analytical procedures always compare a recorded figure against an expectation (prior year, budget, industry, or nonfinancial driver)."
+        ],
+        "why": {
+          "A": "Incorrect because prior-year comparison and investigation of variations is a classic analytical procedure.",
+          "B": "Incorrect because examining monthly performance reports and investigating variances is an analytical procedure.",
+          "D": "Incorrect because benchmarking against industry averages is an analytical procedure."
+        }
+      }
+    },
+    {
+      "id": "auditplan03-q09",
+      "topic": "Audit Planning",
+      "q": "When are auditors likely to encounter judgment problems in the use of analytical procedures?",
+      "choices": {
+        "A": "Whenever the auditor places reliance on management's explanations for unusual fluctuations in account balances without first developing independent expectations",
+        "B": "Whenever the auditor allows unaudited balances to unduly influence his/her expectations of current balances",
+        "C": "Whenever the auditor fails to consider the pattern reflected by several unusual fluctuations when trying to explain what caused them",
+        "D": "The auditor is likely to encounter judgment problems in each of the above instances"
+      },
+      "answer": "D",
+      "solution": {
+        "rationale": [
+          "Under PSA 520, all three situations create judgment problems and weaken analytical procedures:",
+          "1. Relying on management's explanations without first forming an independent expectation exposes the auditor to confirmation bias and anchoring.",
+          "2. Allowing unaudited current balances to influence expectations defeats the independence of the benchmark.",
+          "3. Failing to look at patterns across multiple unusual fluctuations misses systemic errors or fraud schemes spanning several accounts."
+        ],
+        "layman": "Analytical checks break down whenever you let management write your script, peek at the client's unaudited answer first, or stare at one weird number without connecting the dots.",
+        "steps": [
+          "Evaluate A: Anchoring on management's explanation → Judgment problem.",
+          "Evaluate B: Anchoring on unaudited balances → Judgment problem.",
+          "Evaluate C: Ignoring patterns across fluctuations → Judgment problem.",
+          "Select D (each of the above instances)."
+        ],
+        "traps": [
+          "Picking only A because management bias is the most famous pitfall, while overlooking B and C."
+        ],
+        "tips": [
+          "Golden rule of PSA 520: Form your **independent** expectation *before* looking at the client's unaudited balance or asking management."
+        ],
+        "why": {
+          "A": "Incorrect because while A is a genuine judgment problem, B and C are also judgment problems.",
+          "B": "Incorrect because while B is a genuine judgment problem, A and C are also judgment problems.",
+          "C": "Incorrect because while C is a genuine judgment problem, A and B are also judgment problems."
+        }
+      }
+    },
+    {
+      "id": "auditplan03-q10",
+      "topic": "Audit Planning",
+      "q": "Materiality should be considered by the auditor when:",
+      "choices": {
+        "A": "Determining the nature, timing and extent of auditor's procedures",
+        "B": "Evaluating the effect of misstatements",
+        "C": "Both a and b",
+        "D": "Neither a nor b"
+      },
+      "answer": "C",
+      "solution": {
+        "rationale": [
+          "Under PSA 320.5, the concept of materiality is applied by the auditor **both**: (1) in **planning and performing** the audit (determining the nature, timing, and extent of risk assessment and further audit procedures), and (2) in **evaluating the effect of identified misstatements** on the audit and of uncorrected misstatements, if any, on the financial statements and in forming the opinion in the auditor's report (together with PSA 450)."
+        ],
+        "layman": "Materiality does double duty: at the start it tells you how much testing to do, and at the end it tells you whether the errors you found are big enough to matter.",
+        "steps": [
+          "Check A: Planning/performing (nature, timing, extent of procedures) → True (PSA 320).",
+          "Check B: Evaluating misstatements → True (PSA 320 & PSA 450).",
+          "Select Both a and b (C)."
+        ],
+        "traps": [
+          "Thinking materiality is only a planning number and isn't revisited at the evaluation stage."
+        ],
+        "tips": [
+          "PSA 320 = Planning & performing materiality; PSA 450 = Evaluation of misstatements identified during the audit."
+        ],
+        "why": {
+          "A": "Incorrect because it omits evaluating the effect of misstatements at completion.",
+          "B": "Incorrect because it omits using materiality to determine the nature, timing, and extent of audit procedures.",
+          "D": "Incorrect because materiality is explicitly required in both stages."
+        }
+      }
+    }
+  ]
+}
