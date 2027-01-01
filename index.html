@@ -387,6 +387,31 @@ input[type=date]{font:inherit;color:var(--ink);background:var(--bg);border:1px s
 .fb-user-name{font-weight:600;font-size:.9rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .fb-user-mail{font-size:.76rem;color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .fb-details summary{cursor:pointer;font-size:.82rem;color:var(--mute);font-weight:600;padding:4px 0}
+.fb-details summary{cursor:pointer;font-size:.82rem;color:var(--mute);font-weight:600;padding:4px 0}
+.fb-prof-row{display:grid;grid-template-columns:1fr auto;gap:8px;align-items:center}
+.fb-in{width:100%;font:inherit;font-size:.88rem;color:var(--ink);background:var(--bg);border:1px solid var(--line2);border-radius:9px;padding:7px 10px;min-height:36px}
+.fb-chk-list{display:grid;gap:6px;margin-top:8px}
+.fb-chk{display:flex;align-items:center;gap:9px;font-size:.84rem;color:var(--ink);padding:7px 10px;border-radius:9px;background:var(--bg);border:1px solid var(--line);cursor:pointer}
+.fb-chk input{width:16px;height:16px;accent-color:var(--bad);flex:none}
+.fb-chk.warn{border-color:rgba(220,38,38,.28)}
+.fb-meta-bar{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;font-size:.76rem;color:var(--mute);padding-top:8px;border-top:1px solid var(--line)}
+.nav-back{min-height:32px;padding:4px 10px;border-radius:8px;background:var(--card);border:1px solid var(--line);color:var(--ink);font-size:.8rem;font-weight:600;display:inline-flex;align-items:center;gap:5px;white-space:nowrap}
+.nav-back:hover{border-color:var(--acc);color:var(--acc2)}
+.nf-bar{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.nf-tree{display:grid;gap:6px;margin-bottom:12px}
+.nf-box{border:1px solid var(--line);border-radius:11px;background:var(--card);overflow:hidden}
+.nf-box.drag-over{border-color:var(--acc);background:var(--acc-soft)}
+.nf-hd{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:8px 10px;cursor:pointer;background:var(--card2)}
+.nf-hd-l{display:flex;align-items:center;gap:7px;min-width:0;font-weight:600;font-size:.88rem}
+.nf-hd-l .nf-nm{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.nf-acts{display:flex;align-items:center;gap:4px;flex:none}
+.nf-acts button{min-height:26px;padding:2px 7px;font-size:.72rem;border-radius:6px;background:var(--card);border:1px solid var(--line2);color:var(--mute)}
+.nf-acts button:hover{color:var(--ink);border-color:var(--acc)}
+.nf-body{padding:8px 10px 10px 20px;display:grid;gap:8px;border-top:1px solid var(--line)}
+.nf-sub{display:grid;gap:6px}
+.nf-sel{font:inherit;font-size:.76rem;color:var(--ink);background:var(--bg);border:1px solid var(--line2);border-radius:7px;padding:4px 6px;max-width:160px}
+.note-card[draggable="true"]{cursor:grab}
+.note-card.dragging{opacity:.55}
 .sync-pill.idle{background:var(--acc-soft);border-color:rgba(59,130,246,.3);color:var(--acc2)}
 .an-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start}
 @media(max-width:920px){.an-grid{grid-template-columns:1fr}}
@@ -480,6 +505,7 @@ code{background:var(--code-bg);border:1px solid var(--line);border-radius:6px;pa
 <header class="topbar">
   <div class="topbar-in">
     <div class="brand-wrap">
+      <button class="nav-back" id="nav-back" aria-label="Go back" style="display:none">← Back</button>
       <button class="brand" id="brand" aria-label="Go to Dashboard">
         <span class="brand-ico"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg></span>
         <span>CYU CPALE Reviewer</span>
@@ -561,7 +587,7 @@ async function silentPrecacheAll(){
       navigator.serviceWorker.controller.postMessage({type:'PRECACHE_URLS',urls});
     }
     if('caches' in window){
-      const c=await caches.open('cpale-v20');
+      const c=await caches.open('cpale-v21');
       for(const u of urls){
         try{const hit=await c.match(u);if(!hit){const r=await fetch(u);if(r.ok)await c.put(u,r.clone());}}catch(e){}
       }
@@ -664,8 +690,23 @@ document.getElementById('theme').onclick=()=>{
 try{const t=localStorage.getItem('cpale-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}
 
 document.getElementById('brand').onclick=()=>{
+  if(typeof NAVOFF==='function'&&NAVOFF){NAVOFF();NAVOFF=null}
   put('cpale-sessions',SESSIONS);put('cpale-ink',INK);put('cpale-flags',FLAGS);put('cpale-attempts',ATTEMPTS);
-  view='dash';home();
+  backStack=[];view='dash';home();
+};
+let backStack=[];
+document.getElementById('nav-back').onclick=()=>{
+  if(typeof NAVOFF==='function'&&NAVOFF){NAVOFF();NAVOFF=null}
+  const prev=backStack.pop();
+  if(prev&&prev!==view){view=prev;home()}else{view='dash';home()}
+};
+const syncBackBtn=()=>{const b=document.getElementById('nav-back');if(b)b.style.display=view==='dash'?'none':'inline-flex'};
+const syncAvatarLabel=()=>{
+  const el=document.getElementById('avatar-btn');if(!el)return;
+  let nm='';try{nm=localStorage.getItem('cpale-profile-name')||''}catch(e){}
+  const src=(nm||(typeof FB!=='undefined'&&FB.user&&(FB.user.displayName||FB.user.email))||'CY').trim();
+  const parts=src.split(/\s+/).filter(Boolean);
+  el.textContent=(parts.length>=2?(parts[0][0]+parts[1][0]):src.slice(0,2)).toUpperCase();
 };
 
 /* ---------- Rich Markdown Parser with Callout Cards & ASCII Diagrams ---------- */
@@ -872,6 +913,7 @@ function mergeProgressPayload(d,sourceLabel=''){
   if(d.notepos&&typeof d.notepos==='object'){for(const[nk,nv]of Object.entries(d.notepos)){const o=NPOS[nk];if(!o||(nv.t||0)>(o.t||0))NPOS[nk]=nv}put('cpale-notepos',NPOS)}
   if(d.recall&&typeof d.recall==='object'){for(const[rk,rv]of Object.entries(d.recall)){const o=RC[rk];if(!o||(rv.last||0)>(o.last||0))RC[rk]=rv}put('cpale-recall',RC)}
   if(d.studyTime&&typeof d.studyTime==='object'&&typeof mergeStudyTime==='function')mergeStudyTime(d.studyTime);
+  if(d.noteFolders&&typeof d.noteFolders==='object'&&typeof mergeNoteFolders==='function')mergeNoteFolders(d.noteFolders);
   put('cpale-ink',INK);put('cpale-log',LOG);put('cpale-flags',FLAGS);
   applyRenames();
   if(RAWMAP)migrateLegacyIds();
@@ -935,9 +977,9 @@ function renderTopNav(active){
   const nav=document.getElementById('top-nav');
   if(!nav)return;
   nav.innerHTML=NAV_ITEMS.map(([k,l,ic])=>`<button class="tnav${active===k?' on':''}" id="nv-${k}">${ic}<span>${l}</span></button>`).join('');
-  NAV_ITEMS.forEach(([k])=>on('nv-'+k,()=>{view=k;home()}));
+  NAV_ITEMS.forEach(([k])=>on('nv-'+k,()=>{if(view!==k){backStack.push(view);if(backStack.length>12)backStack.shift()}view=k;home()}));
 }
-/* ---------- Firebase Cloud Sync (Firestore + Google Sign-In, zero hardcoded keys) ---------- */
+const APP_UPDATED='Jan 2, 2027 · 5:35 AM PHT';
 const FB_VER='10.14.1';
 const FB_STATE_KEYS=['progress','attempts','log','flags','recall','notepos','sessions','tools','exam','theme'];
 let FB={ready:false,loading:false,app:null,auth:null,db:null,user:null,syncing:false,lastSync:null,error:''};
@@ -965,7 +1007,7 @@ const fbInkDocId=k=>{
 };
 const fbBuildState=()=>{
   let ex='',exMs=0,th='';try{ex=localStorage.getItem('cpale-exam')||'';exMs=Number(localStorage.getItem('cpale-exam-ms')||0);th=localStorage.getItem('cpale-theme')||''}catch(e){}
-  return{app:'cpale-reviewer',version:'2.0',saved:new Date().toISOString(),savedMs:Date.now(),exam:ex,examMs:exMs,theme:th,progress:P,attempts:ATTEMPTS,log:LOG.slice(-1500),flags:FLAGS,recall:RC,notepos:NPOS,sessions:SESSIONS,studyTime:typeof TIME==='object'?TIME:{},tools:{T,tool,touchDraw,straightLock}};
+  return{app:'cpale-reviewer',version:'2.0',saved:new Date().toISOString(),savedMs:Date.now(),exam:ex,examMs:exMs,theme:th,progress:P,attempts:ATTEMPTS,log:LOG.slice(-1500),flags:FLAGS,recall:RC,notepos:NPOS,sessions:SESSIONS,studyTime:typeof TIME==='object'?TIME:{},noteFolders:typeof NF==='object'?NF:{folders:[],assign:{}},tools:{T,tool,touchDraw,straightLock}};
 };
 const fbLoadSdk=()=>new Promise((res,rej)=>{
   if(window.firebase&&window.firebase.auth&&window.firebase.firestore)return res(window.firebase);
@@ -976,8 +1018,8 @@ const fbLoadSdk=()=>new Promise((res,rej)=>{
   ];
   let idx=0;
   const next=()=>{
-    if(idx>=srcs.length)return window.firebase?res(window.firebase):rej(new Error('Firebase SDK missing'));
-    const s=document.createElement('script');s.src=srcs[idx++];s.onload=next;s.onerror=()=>rej(new Error('Could not load Firebase SDK'));
+    if(idx>=srcs.length)return window.firebase?res(window.firebase):rej(new Error('Cloud sync SDK missing'));
+    const s=document.createElement('script');s.src=srcs[idx++];s.onload=next;s.onerror=()=>rej(new Error('Could not load cloud sync service'));
     document.head.appendChild(s);
   };
   next();
@@ -1093,7 +1135,7 @@ async function fbInit(){
     FB.ready=true;FB.error='';
     return true;
   }catch(e){
-    FB.error=e&&e.message?e.message:'Firebase init failed';
+    FB.error=e&&e.message?e.message:'Cloud sync init failed';
     return false;
   }finally{
     FB.loading=false;updateSyncPill();
@@ -1101,7 +1143,7 @@ async function fbInit(){
 }
 async function fbSignIn(){
   const ok=await fbInit();
-  if(!ok||!FB.auth){nToast('Paste your Firebase config first in Cloud Sync.');return}
+  if(!ok||!FB.auth){nToast('Configure cloud sync first in Account & Sync.');return}
   const provider=new window.firebase.auth.GoogleAuthProvider();
   try{await FB.auth.signInWithPopup(provider);nToast('Signed in with Google.')}
   catch(e){
@@ -1141,34 +1183,60 @@ function openSyncModal(){
   document.body.appendChild(back);
   const draw=()=>{
     const cfg=fbCfg(),u=FB.user,last=FB.lastSync?new Date(FB.lastSync).toLocaleString():'Not synced yet';
+    let profName='';try{profName=localStorage.getItem('cpale-profile-name')||''}catch(e){}
+    const {d:exDate,n:exDays}=examInfo();
+    const exNice=new Date(exDate+'T00:00:00').toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'});
     const userHtml=u?`<div class="fb-stat">
-      <div class="fb-user"><span class="avatar" style="width:36px;height:36px">${fx((u.displayName||u.email||'C').slice(0,2).toUpperCase())}</span><div class="fb-user-meta"><div class="fb-user-name">${fx(u.displayName||'Google Account')}</div><div class="fb-user-mail">${fx(u.email||'')}</div></div></div>
+      <div class="fb-user"><span class="avatar" style="width:36px;height:36px">${fx(((profName||u.displayName||u.email||'CY').trim()).slice(0,2).toUpperCase())}</span><div class="fb-user-meta"><div class="fb-user-name">${fx(profName||u.displayName||'Google Account')}</div><div class="fb-user-mail">${fx(u.email||'')}</div></div></div>
       <span class="badge ok">Connected</span>
     </div>
-    <div class="mute" style="font-size:.82rem">Last cloud sync: <b>${fx(last)}</b> · Auto-syncs across iPhone, iPad &amp; Mac.</div>
+    <div class="mute" style="font-size:.8rem">Last synced: <b>${fx(last)}</b> · Auto-syncs silently across devices.</div>
     ${FB.error?`<div class="flag" style="margin:0;font-size:.82rem">${fx(FB.error)}</div>`:''}
     <div class="fb-acts"><button id="fb-out">Sign Out</button><button class="pri" id="fb-now">${FB.syncing?'Syncing…':'Sync Now'}</button></div>`
-    :(cfg?`<div class="fb-stat"><div><b>Firebase ready (${fx(cfg.projectId)})</b><div class="mute" style="font-size:.78rem">Sign in with Google to sync privately across devices.</div></div><span class="badge">Offline-ready</span></div>
+    :(cfg?`<div class="fb-stat"><div><b>Cloud sync ready</b><div class="mute" style="font-size:.78rem">Sign in with Google to sync privately across devices.</div></div><span class="badge">Offline-ready</span></div>
     ${FB.error?`<div class="flag" style="margin:0;font-size:.82rem">${fx(FB.error)}</div>`:''}
     <div class="fb-acts"><button id="fb-clr-cfg">Remove Config</button><button class="pri" id="fb-in">Sign in with Google</button></div>`
-    :`<div class="mute" style="font-size:.85rem">Connect your own Firebase project for private, offline-friendly auto-sync across iPhone, iPad, and Mac. Your config stays in this browser (never committed to GitHub).</div>
-    <textarea class="fb-ta" id="fb-ta" placeholder='Paste your firebaseConfig JSON or JS snippet here…'></textarea>
+    :`<div class="mute" style="font-size:.85rem">Connect your cloud sync project for private, offline-friendly auto-sync across iPhone, iPad, and Mac.</div>
+    <textarea class="fb-ta" id="fb-ta" placeholder='Paste your cloud sync config JSON here…'></textarea>
     <div class="fb-acts"><button id="fb-close">Close</button><button class="pri" id="fb-save">Save Config</button></div>`);
-    back.innerHTML=`<div class="cmd-box" role="dialog" aria-modal="true" aria-label="Cloud Sync Settings">
-      <div class="cmd-in-row" style="justify-content:space-between"><b>Cloud Sync (Firebase)</b><button class="icon-btn" id="fb-x" aria-label="Close">✕</button></div>
-      <div class="fb-body">${userHtml}
+    back.innerHTML=`<div class="cmd-box" role="dialog" aria-modal="true" aria-label="Account and Cloud Sync" style="max-height:88vh;overflow:auto">
+      <div class="cmd-in-row" style="justify-content:space-between"><b>Account &amp; Sync</b><button class="icon-btn" id="fb-x" aria-label="Close">✕</button></div>
+      <div class="fb-body">
+        ${userHtml}
+        <details class="fb-details" open><summary>Profile &amp; Details</summary>
+          <div style="display:grid;gap:8px;margin-top:8px">
+            <div class="fb-prof-row"><input class="fb-in" id="pf-name" placeholder="Display name (e.g. Chris)" value="${fx(profName)}" aria-label="Display name"><button id="pf-save" style="min-height:36px;padding:6px 12px;font-size:.82rem">Save</button></div>
+            <div class="fb-stat" style="padding:9px 12px"><span class="mute" style="font-size:.8rem">Target Exam Date</span><b style="font-size:.84rem">${exNice} · ${exDays} day${exDays===1?'':'s'} left</b></div>
+          </div>
+        </details>
+        <details class="fb-details"><summary>Hard Reset (Choose What to Clear)</summary>
+          <div class="mute" style="font-size:.78rem;margin-top:6px">Pick the items you want to erase so you can start fresh. Annotations stay unchecked by default.</div>
+          <div class="fb-chk-list">
+            <label class="fb-chk"><input type="checkbox" id="rst-quiz"> <span>Quiz progress, scores, attempts &amp; history</span></label>
+            <label class="fb-chk"><input type="checkbox" id="rst-time"> <span>Study Time (hours &amp; minutes spent)</span></label>
+            <label class="fb-chk"><input type="checkbox" id="rst-rc"> <span>Active Recall mastery &amp; schedules</span></label>
+            <label class="fb-chk"><input type="checkbox" id="rst-flg"> <span>Flagged items</span></label>
+            <label class="fb-chk"><input type="checkbox" id="rst-npos"> <span>Note reading positions</span></label>
+            <label class="fb-chk"><input type="checkbox" id="rst-nf"> <span>Custom note folders</span></label>
+            <label class="fb-chk warn"><input type="checkbox" id="rst-ink"> <span>Annotations &amp; ink drawings</span></label>
+          </div>
+          <div class="fb-acts" style="justify-content:flex-start;margin-top:10px">
+            <button id="fb-reset-sel" style="border-color:rgba(220,38,38,.45);color:var(--bad)">Reset Selected</button>
+          </div>
+        </details>
         <details class="fb-details"><summary>Manual Backup &amp; Maintenance</summary>
           <div class="fb-acts" style="justify-content:flex-start;margin-top:8px">
             <button id="fb-bk">Download progress.json</button>
             <button id="fb-rt">Restore JSON</button>
             <button id="fb-rescan">Rescan Files</button>
-            <button id="fb-reset">Reset Progress</button>
           </div>
           <input type="file" id="fb-fi" accept=".json,application/json" hidden>
         </details>
-        ${cfg?`<details class="fb-details"><summary>Update Firebase Config</summary><textarea class="fb-ta" id="fb-ta2" style="margin-top:8px" placeholder="Paste updated firebaseConfig…"></textarea><div class="fb-acts" style="margin-top:8px"><button id="fb-save2">Update</button></div></details>`:''}
+        ${cfg?`<details class="fb-details"><summary>Advanced Cloud Config</summary><textarea class="fb-ta" id="fb-ta2" style="margin-top:8px" placeholder="Paste updated cloud sync config…"></textarea><div class="fb-acts" style="margin-top:8px"><button id="fb-save2">Update</button></div></details>`:''}
+        <div class="fb-meta-bar"><span>CYU CPALE Reviewer · v2.0</span><span>Last updated: <b>${fx(APP_UPDATED)}</b></span></div>
       </div></div>`;
     on('fb-x',close);on('fb-close',close);
+    on('pf-save',()=>{const v=(document.getElementById('pf-name')?.value||'').trim();try{if(v)localStorage.setItem('cpale-profile-name',v);else localStorage.removeItem('cpale-profile-name')}catch(e){}syncAvatarLabel();nToast('Display name saved.');draw()});
     on('fb-bk',()=>backup(false));
     on('fb-rt',()=>{const fi=document.getElementById('fb-fi');if(fi)fi.click()});
     const fbFi=document.getElementById('fb-fi');if(fbFi)fbFi.onchange=e=>{const f=e.target.files[0];if(f){restore(f);close()}};
@@ -1177,12 +1245,31 @@ function openSyncModal(){
       treeP=null;IDX=null;cache={};precacheStarted=false;
       try{C=await get('catalog.json',true);await syncCatalogFolders();silentPrecacheAll();nToast('Files rescanned.');home()}catch(e){nToast('Rescan failed.')}
     });
-    on('fb-reset',function(){if(this.dataset.sure){P={};save();SESSIONS={};put('cpale-sessions',SESSIONS);ATTEMPTS={};put('cpale-attempts',ATTEMPTS);LOG=[];put('cpale-log',LOG);FLAGS={};put('cpale-flags',FLAGS);nToast('Local progress reset.');close();home()}else{this.dataset.sure=1;this.textContent='Tap again to erase'}});
-    on('fb-in',async()=>{await fbSignIn();draw()});
-    on('fb-out',async()=>{await fbSignOut();draw()});
+    on('fb-reset-sel',async function(){
+      const chk=id=>!!document.getElementById(id)?.checked;
+      const pick={quiz:chk('rst-quiz'),time:chk('rst-time'),rc:chk('rst-rc'),flg:chk('rst-flg'),npos:chk('rst-npos'),nf:chk('rst-nf'),ink:chk('rst-ink')};
+      if(!Object.values(pick).some(Boolean)){nToast('Select at least one item to reset.');return}
+      if(!this.dataset.sure){this.dataset.sure='1';this.textContent='Tap again to erase';return}
+      const cleared=[];
+      if(pick.quiz){P={};SESSIONS={};ATTEMPTS={};LOG=[];try{localStorage.setItem('cpale-progress','{}')}catch(e){}put('cpale-sessions',SESSIONS);put('cpale-attempts',ATTEMPTS);put('cpale-log',LOG);cleared.push('quiz')}
+      if(pick.time){TIME={};try{localStorage.setItem('cpale-time','{}')}catch(e){}cleared.push('study time')}
+      if(pick.rc){RC={};put('cpale-recall',RC);cleared.push('recall')}
+      if(pick.flg){FLAGS={};put('cpale-flags',FLAGS);cleared.push('flags')}
+      if(pick.npos){NPOS={};put('cpale-notepos',NPOS);cleared.push('positions')}
+      if(pick.nf){NF={folders:[],assign:{}};saveNoteFolders();cleared.push('folders')}
+      if(pick.ink){
+        if(FB.user&&FB.db){try{const col=FB.db.collection('users').doc(FB.user.uid).collection('ink_pages');const snap=await col.get();for(const doc of snap.docs)await doc.ref.delete().catch(()=>{})}catch(e){}}
+        INK={};fbLastInkJson={};put('cpale-ink',INK);cleared.push('annotations');
+      }
+      if(FB.user&&FB.db){fbDirtyState=true;await fbPush(true).catch(()=>{})}
+      nToast('Reset complete: '+cleared.join(', '));
+      close();home();
+    });
+    on('fb-in',async()=>{await fbSignIn();syncAvatarLabel();draw()});
+    on('fb-out',async()=>{await fbSignOut();syncAvatarLabel();draw()});
     on('fb-now',async()=>{const ok=await fbSyncNow();if(ok)nToast('Cloud sync complete.');draw()});
     on('fb-clr-cfg',()=>{try{localStorage.removeItem('cpale-fb-config');localStorage.removeItem('cpale-fb-meta')}catch(e){}FB.user=null;FB.ready=false;FB.lastSync=null;updateSyncPill();draw()});
-    const saveCfg=taId=>{const el=document.getElementById(taId);const parsed=fbParseConfig(el?el.value:'');if(!parsed){nToast('Could not read apiKey and projectId from that snippet.');return}try{localStorage.setItem('cpale-fb-config',JSON.stringify(parsed))}catch(e){}FB.ready=false;fbInit().then(()=>draw());nToast('Firebase config saved locally.')};
+    const saveCfg=taId=>{const el=document.getElementById(taId);const parsed=fbParseConfig(el?el.value:'');if(!parsed){nToast('Could not read apiKey and projectId from that snippet.');return}try{localStorage.setItem('cpale-fb-config',JSON.stringify(parsed))}catch(e){}FB.ready=false;fbInit().then(()=>draw());nToast('Cloud sync config saved locally.')};
     on('fb-save',()=>saveCfg('fb-ta'));
     on('fb-save2',()=>saveCfg('fb-ta2'));
   };
@@ -1243,7 +1330,7 @@ document.addEventListener('keydown',e=>{if((e.ctrlKey||e.metaKey)&&e.key.toLower
 
 const V=()=>document.getElementById('v');
 function home(){
-  renderTopNav(view);updateSyncPill();
+  renderTopNav(view);updateSyncPill();syncBackBtn();syncAvatarLabel();
   app.className='';app.innerHTML='<div id="v"></div>';
   ({dash,study,notes:notesHub,recall:recallHub,an:analytics}[view])();
 }
@@ -1294,7 +1381,7 @@ function yourDataCard(){
     <div class="sync-path"><span>data/progress.json</span><span class="sync-path-acts"><button class="icon-btn" id="bk-ico" title="Download progress.json">${ICO.dl}</button><button class="icon-btn" id="cp-path" title="Copy path">${ICO.copy}</button></span></div>
     ${note?`<div class="mute" style="color:var(--ok);font-size:.8rem;margin-bottom:8px"><b>${note}</b></div>`:''}
     <div class="sync-grid">
-      <button class="sync-act" id="fb-open">${ICO.refresh}<span>${FB.user?'Cloud Sync: Connected':'Cloud Sync (Firebase)'}</span></button>
+      <button class="sync-act" id="fb-open">${ICO.refresh}<span>${FB.user?'Cloud Sync: Connected':'Account & Cloud Sync'}</span></button>
       <button class="sync-act" id="wb" ${w?'':'disabled'}>${ICO.warn}<span>Wrong-Answer Bank (${w})</span></button>
       <button class="sync-act" id="bk">${ICO.dl}<span>Force Download JSON</span></button>
       <button class="sync-act" id="adl">${ICO.dl}<span>Auto-Download: ${autoDl?'ON':'OFF'}</span></button>
@@ -1508,6 +1595,21 @@ async function discoverAllNotes(){
   return list;
 }
 
+/* ---------- Custom Notes Folders (up to 3 layers, drag + tap move, cloud-synced) ---------- */
+let NF={folders:[],assign:{}};
+try{const raw=JSON.parse(localStorage.getItem('cpale-nfolders')||'null');if(raw&&Array.isArray(raw.folders))NF={folders:raw.folders,assign:raw.assign||{}}}catch(e){}
+const saveNoteFolders=()=>{try{localStorage.setItem('cpale-nfolders',JSON.stringify(NF))}catch(e){}if(typeof fbSchedulePush==='function')fbSchedulePush('state')};
+function mergeNoteFolders(rem){
+  if(!rem||typeof rem!=='object')return;
+  let ch=false;
+  const byId=Object.fromEntries(NF.folders.map(f=>[f.id,f]));
+  (rem.folders||[]).forEach(f=>{if(f&&f.id&&!byId[f.id]){NF.folders.push(f);byId[f.id]=f;ch=true}});
+  for(const[p,fid]of Object.entries(rem.assign||{})){if(!NF.assign[p]&&byId[fid]){NF.assign[p]=fid;ch=true}}
+  if(ch)try{localStorage.setItem('cpale-nfolders',JSON.stringify(NF))}catch(e){}
+}
+const nfDepth=id=>{let d=0,cur=NF.folders.find(x=>x.id===id);while(cur&&d<5){d++;cur=cur.parentId?NF.folders.find(x=>x.id===cur.parentId):null}return d};
+const nfLabel=f=>{let p=f.name,par=f.parentId?NF.folders.find(x=>x.id===f.parentId):null,g=0;while(par&&g<4){p=par.name+' / '+p;par=par.parentId?NF.folders.find(x=>x.id===par.parentId):null;g++}return p};
+
 async function notesHub(){
   const subList=C.subjects.length?C.subjects:[
     {id:'far',name:'FAR'},{id:'afar',name:'AFAR'},{id:'mas',name:'MAS'},
@@ -1533,6 +1635,63 @@ async function notesHub(){
     topicMap[k].files.push(n);
   });
   const topics=Object.values(topicMap).sort((a,b)=>a.subId.localeCompare(b.subId)||a.topicName.localeCompare(b.topicName));
+  const byPath=Object.fromEntries(allNotes.map(n=>[n.p,n]));
+
+  function noteCardHtml(d,idxPrefix,folderOpts){
+    const isPdf=/\.pdf$/i.test(d.name),cleanTitle=noteTitle(d.name);
+    const inkKeys=Object.keys(INK).filter(k=>k===('n:'+d.p)||k.startsWith('n:'+d.p+'#'));
+    const curF=NF.assign[d.p]||'';
+    return`<div class="note-card" draggable="true" data-np="${fx(d.p)}">
+      <div>
+        <div class="note-card-top"><span class="note-tag ${isPdf?'pdf':'md'}">${isPdf?'PDF':'Markdown'}</span></div>
+        <div class="note-card-title">${fx(cleanTitle)}</div>
+        <div class="mute">${inkKeys.length?'Has saved annotations':'Ready to study'}</div>
+      </div>
+      <div class="note-card-actions" style="justify-content:space-between;flex-wrap:wrap;gap:6px">
+        <button class="pri" id="${idxPrefix}">Open Note</button>
+        ${folderOpts.length?`<select class="nf-sel" data-mv="${fx(d.p)}" aria-label="Move to folder"><option value="">No folder</option>${folderOpts.map(f=>`<option value="${fx(f.id)}"${curF===f.id?' selected':''}>${fx(nfLabel(f))}</option>`).join('')}</select>`:''}
+      </div>
+    </div>`;
+  }
+
+  function renderFolderNode(f,scopeFolders,openBtns){
+    const depth=nfDepth(f.id);
+    const kids=scopeFolders.filter(x=>x.parentId===f.id);
+    const files=allNotes.filter(n=>NF.assign[n.p]===f.id&&(nCur==='ALL'||n.subId===nCur));
+    const isOpen=f.open!==false;
+    const bodyHtml=isOpen?`<div class="nf-body">
+      ${kids.length?`<div class="nf-sub">${kids.map(k=>renderFolderNode(k,scopeFolders,openBtns)).join('')}</div>`:''}
+      ${files.length?`<div class="note-grid">${files.map(d=>{const bid='nfo-'+openBtns.length;openBtns.push([bid,d]);return noteCardHtml(d,bid,scopeFolders)}).join('')}</div>`:(!kids.length?'<div class="mute" style="font-size:.8rem">Drag a note here or use its folder menu.</div>':'')}
+    </div>`:'';
+    return `<div class="nf-box" data-fid="${fx(f.id)}">
+      <div class="nf-hd" data-ftog="${fx(f.id)}">
+        <span class="nf-hd-l"><span>${isOpen?'▾':'▸'}</span><span>📁</span><span class="nf-nm">${fx(f.name)}</span><span class="mute" style="font-size:.74rem">(${files.length+kids.length})</span></span>
+        <span class="nf-acts">
+          ${depth<3?`<button type="button" data-fadd="${fx(f.id)}" title="Add subfolder">+ Sub</button>`:''}
+          <button type="button" data-fren="${fx(f.id)}" title="Rename folder">Rename</button>
+          <button type="button" data-fdel="${fx(f.id)}" title="Delete folder">Delete</button>
+        </span>
+      </div>${bodyHtml}
+    </div>`;
+  }
+
+  function bindFolderEvents(m,openBtns){
+    openBtns.forEach(([bid,d])=>on(bid,()=>openSingleNote(d,()=>{view='notes';home()})));
+    m.querySelectorAll('[data-ftog]').forEach(el=>el.onclick=e=>{if(e.target.closest('.nf-acts'))return;const f=NF.folders.find(x=>x.id===el.dataset.ftog);if(!f)return;f.open=f.open===false?true:false;saveNoteFolders();renderNotesMain()});
+    m.querySelectorAll('[data-fadd]').forEach(el=>el.onclick=e=>{e.stopPropagation();const par=NF.folders.find(x=>x.id===el.dataset.fadd);if(!par||nfDepth(par.id)>=3)return;const nm=(prompt('Subfolder name (inside '+par.name+'):')||'').trim();if(!nm)return;NF.folders.push({id:'f_'+Date.now().toString(36)+Math.random().toString(36).slice(2,5),name:nm,parentId:par.id,subId:par.subId||nCur,open:true});par.open=true;saveNoteFolders();renderNotesMain()});
+    m.querySelectorAll('[data-fren]').forEach(el=>el.onclick=e=>{e.stopPropagation();const f=NF.folders.find(x=>x.id===el.dataset.fren);if(!f)return;const nm=(prompt('Rename folder:',f.name)||'').trim();if(!nm)return;f.name=nm;saveNoteFolders();renderNotesMain()});
+    m.querySelectorAll('[data-fdel]').forEach(el=>el.onclick=e=>{e.stopPropagation();const f=NF.folders.find(x=>x.id===el.dataset.fdel);if(!f)return;if(!confirm('Delete folder "'+f.name+'"? Notes inside will move up (files are never deleted).'))return;NF.folders.forEach(x=>{if(x.parentId===f.id)x.parentId=f.parentId||null});for(const[p,fid]of Object.entries(NF.assign)){if(fid===f.id){if(f.parentId)NF.assign[p]=f.parentId;else delete NF.assign[p]}}NF.folders=NF.folders.filter(x=>x.id!==f.id);saveNoteFolders();renderNotesMain()});
+    m.querySelectorAll('[data-mv]').forEach(sel=>sel.onchange=()=>{const p=sel.dataset.mv,fid=sel.value;if(fid)NF.assign[p]=fid;else delete NF.assign[p];saveNoteFolders();renderNotesMain()});
+    m.querySelectorAll('.note-card[draggable="true"]').forEach(card=>{
+      card.ondragstart=e=>{card.classList.add('dragging');e.dataTransfer.setData('text/plain',card.dataset.np);e.dataTransfer.effectAllowed='move'};
+      card.ondragend=()=>card.classList.remove('dragging');
+    });
+    m.querySelectorAll('.nf-box[data-fid]').forEach(box=>{
+      box.ondragover=e=>{e.preventDefault();box.classList.add('drag-over')};
+      box.ondragleave=()=>box.classList.remove('drag-over');
+      box.ondrop=e=>{e.preventDefault();e.stopPropagation();box.classList.remove('drag-over');const p=e.dataTransfer.getData('text/plain');if(!p||!byPath[p])return;NF.assign[p]=box.dataset.fid;saveNoteFolders();renderNotesMain()};
+    });
+  }
 
   function renderNotesList(){
     const f=nFilt.toLowerCase();
@@ -1544,40 +1703,40 @@ async function notesHub(){
           const o=nSel&&nSel[0]===t.subId&&nSel[1]===t.topicId;
           return`<button class="tp${o?' on':''}" id="ntp${i}"><span class="badge">${t.subId.toUpperCase()}</span><span>${fx(t.topicName)}</span></button>`;
         }).join('')
-      : `<div class="mute" style="padding:8px">No notes found in <code>data/notes/${nCur==='ALL'?'':nCur+'/'}</code> yet. Add a folder like <code>data/notes/${nCur==='ALL'?'far':nCur}/ppe/notes.md</code> on GitHub and click <b>Rescan GitHub Files</b> on the Dashboard.</div>`;
+      : `<div class="mute" style="padding:8px">No notes found in <code>data/notes/${nCur==='ALL'?'':nCur+'/'}</code> yet.</div>`;
     shown.forEach((t,i)=>on('ntp'+i,()=>{nSel=[t.subId,t.topicId];renderNotesList();renderNotesMain()}));
   }
 
   function renderNotesMain(){
     const m=document.getElementById('nmain');if(!m)return;
+    const scopeFolders=NF.folders.filter(f=>nCur==='ALL'||!f.subId||f.subId==='ALL'||f.subId===nCur);
+    const roots=scopeFolders.filter(f=>!f.parentId||!scopeFolders.some(p=>p.id===f.parentId));
+    const openBtns=[];
+    const folderSection=`<div class="card" style="margin-bottom:12px">
+      <div class="nf-bar"><h3 style="margin:0;font-size:.98rem">My Folders <span class="mute" style="font-weight:400;font-size:.78rem">(up to 3 levels)</span></h3><button class="recent-btn" id="nf-new">+ New Folder</button></div>
+      ${roots.length?`<div class="nf-tree">${roots.map(f=>renderFolderNode(f,scopeFolders,openBtns)).join('')}</div>`:'<div class="mute" style="font-size:.82rem">Create folders like <b>Liabilities</b> or subfolders to organize your notes. Drag notes in or use the folder dropdown.</div>'}
+    </div>`;
     if(!nSel){
-      m.innerHTML=`<div class="card">
+      m.innerHTML=`${folderSection}<div class="card">
         <h2 style="margin:0 0 6px">Study Notes Library</h2>
-        <p class="mute" style="margin:0 0 10px">Found <b>${allNotes.length}</b> note file${allNotes.length===1?'':'s'} across <b>${topics.length}</b> topic${topics.length===1?'':'s'} in <code>data/notes/</code>.</p>
-        <p class="mute" style="margin:0">Pick a subject tab above and a topic on the left panel to open your visually styled Markdown reviewers or PDFs.</p>
+        <p class="mute" style="margin:0 0 10px">Found <b>${allNotes.length}</b> note file${allNotes.length===1?'':'s'} across <b>${topics.length}</b> topic${topics.length===1?'':'s'}.</p>
+        <p class="mute" style="margin:0">Pick a subject tab above and a topic on the left panel to open your reviewers or PDFs.</p>
       </div>`;
+      on('nf-new',()=>{const nm=(prompt('New folder name (e.g. Liabilities):')||'').trim();if(!nm)return;NF.folders.push({id:'f_'+Date.now().toString(36)+Math.random().toString(36).slice(2,5),name:nm,parentId:null,subId:nCur,open:true});saveNoteFolders();renderNotesMain()});
+      bindFolderEvents(m,openBtns);
       return;
     }
     const t=topics.find(x=>x.subId===nSel[0]&&x.topicId===nSel[1]);
-    if(!t){m.innerHTML='<div class="card mute">Topic not found.</div>';return;}
-    m.innerHTML=`<div class="card">
+    if(!t){m.innerHTML=folderSection+'<div class="card mute">Topic not found.</div>';on('nf-new',()=>{const nm=(prompt('New folder name:')||'').trim();if(!nm)return;NF.folders.push({id:'f_'+Date.now().toString(36)+Math.random().toString(36).slice(2,5),name:nm,parentId:null,subId:nCur,open:true});saveNoteFolders();renderNotesMain()});bindFolderEvents(m,openBtns);return;}
+    const tBtns=[];
+    m.innerHTML=`${folderSection}<div class="card">
       <span class="badge">${t.subId.toUpperCase()}</span>
       <h2 style="margin:8px 0 4px">${fx(t.topicName)}</h2>
-      <div class="mute">${t.files.length} file${t.files.length===1?'':'s'} in <code>data/${[...new Set(t.files.map(f=>f.p.split('/').slice(0,-1).join('/')))].join(', ')}/</code></div>
+      <div class="mute">${t.files.length} file${t.files.length===1?'':'s'}</div>
     </div>
-    <div class="note-grid">${t.files.map((d,idx)=>{
-      const isPdf=/\.pdf$/i.test(d.name),cleanTitle=noteTitle(d.name);
-      const inkKeys=Object.keys(INK).filter(k=>k===('n:'+d.p)||k.startsWith('n:'+d.p+'#'));
-      return`<div class="note-card">
-        <div>
-          <div class="note-card-top"><span class="note-tag ${isPdf?'pdf':'md'}">${isPdf?'PDF':'Markdown'}</span></div>
-          <div class="note-card-title">${fx(cleanTitle)}</div>
-          <div class="mute">${inkKeys.length?'Has saved annotations':'Ready to study'}</div>
-        </div>
-        <div class="note-card-actions"><button class="pri" id="nop-${idx}">Open Note</button></div>
-      </div>`;
-    }).join('')}</div>`;
-    t.files.forEach((d,idx)=>on('nop-'+idx,()=>openSingleNote(d,home)));
+    <div class="note-grid">${t.files.map((d,idx)=>{const bid='nop-'+idx;tBtns.push([bid,d]);return noteCardHtml(d,bid,scopeFolders)}).join('')}</div>`;
+    on('nf-new',()=>{const nm=(prompt('New folder name (e.g. Liabilities):')||'').trim();if(!nm)return;NF.folders.push({id:'f_'+Date.now().toString(36)+Math.random().toString(36).slice(2,5),name:nm,parentId:null,subId:t.subId,open:true});saveNoteFolders();renderNotesMain()});
+    bindFolderEvents(m,[...openBtns,...tBtns]);
   }
 
   renderNotesList();
