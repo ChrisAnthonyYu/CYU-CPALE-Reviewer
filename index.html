@@ -557,7 +557,7 @@ async function silentPrecacheAll(){
       navigator.serviceWorker.controller.postMessage({type:'PRECACHE_URLS',urls});
     }
     if('caches' in window){
-      const c=await caches.open('cpale-v17');
+      const c=await caches.open('cpale-v18');
       for(const u of urls){
         try{const hit=await c.match(u);if(!hit){const r=await fetch(u);if(r.ok)await c.put(u,r.clone());}}catch(e){}
       }
@@ -928,6 +928,7 @@ const FB_STATE_KEYS=['progress','attempts','log','flags','recall','notepos','ses
 let FB={ready:false,loading:false,app:null,auth:null,db:null,user:null,syncing:false,lastSync:null,error:''};
 let fbPushTimer=0,fbDirtyState=false,fbDirtyInk=new Set(),fbLastInkJson={},fbLastToastAt=0;
 const fbToastSynced=(msg='Synced with cloud')=>{if(Date.now()-fbLastToastAt>12000){fbLastToastAt=Date.now();nToast(msg)}};
+window.CPALE_FIREBASE_CONFIG={apiKey:"AIzaSyC3vp7X7J8h0K-9RirrdwOW_fmBDf7eIdk",authDomain:"cpale-webapp.firebaseapp.com",projectId:"cpale-webapp",storageBucket:"cpale-webapp.firebasestorage.app",messagingSenderId:"881010245976",appId:"1:881010245976:web:b84b3aedc1c3ce9cd0652d",measurementId:"G-GHCCVMG3HJ"};
 const fbCfg=()=>{
   if(window.CPALE_FIREBASE_CONFIG&&window.CPALE_FIREBASE_CONFIG.projectId)return window.CPALE_FIREBASE_CONFIG;
   try{const raw=localStorage.getItem('cpale-fb-config');if(raw){const c=JSON.parse(raw);if(c&&c.apiKey&&c.projectId)return c}}catch(e){}
