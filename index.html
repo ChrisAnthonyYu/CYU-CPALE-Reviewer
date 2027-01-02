@@ -453,6 +453,104 @@ input[type=date]{font:inherit;color:var(--ink);background:var(--bg);border:1px s
 .yn-row-btn.on .yn-cnt{color:rgba(255,255,255,.85)}
 .yn-row-btn.drag-over{outline:2px dashed var(--acc);background:var(--acc-soft)}
 .yn-row-l{display:flex;align-items:center;gap:6px;min-width:0;flex:1}
+
+/* ---------- Editorial Minimal Dashboard (Phase 9) ---------- */
+.ed-wrap{max-width:780px;margin:0 auto;display:grid;gap:14px;position:relative;min-width:0;width:100%}
+.ed-hero{position:relative;padding:6px 2px 2px;display:grid;gap:10px}
+.ed-hero::before{content:'';position:absolute;inset:-24px -18px auto;height:200px;background:radial-gradient(ellipse 68% 60% at 24% 30%,rgba(59,130,246,.14),transparent 70%);pointer-events:none;z-index:0}
+.ed-hero>*{position:relative;z-index:1}
+.ed-date{font:600 .7rem/1.2 system-ui,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--mute)}
+.ed-greet{font-family:Georgia,"Iowan Old Style","New York","Times New Roman",serif;font-size:clamp(2rem,6vw,2.85rem);font-weight:700;line-height:1.06;letter-spacing:-.025em;margin:0;color:var(--ink)}
+.ed-name{display:block;font-style:italic;font-weight:600;color:var(--acc2);margin-top:2px}
+.ed-pill{display:inline-flex;align-items:center;gap:8px;width:fit-content;max-width:100%;padding:6px 13px;border-radius:999px;background:var(--card);border:1px solid var(--line2);font:600 .66rem/1.2 system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+.ed-pill-dot{width:6px;height:6px;border-radius:50%;background:var(--acc2);box-shadow:0 0 0 3px var(--acc-soft);flex:none}
+.ed-pill span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+
+.cd-card{position:relative;overflow:hidden;border-radius:20px;padding:20px 22px 18px;background:#f8fafc;color:#0f172a;border:1px solid rgba(15,23,42,.10);box-shadow:0 14px 36px rgba(0,0,0,.22)}
+:root:not([data-theme=dark]) .cd-card{background:#ffffff;border-color:var(--line);box-shadow:0 10px 28px rgba(15,23,42,.08)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .cd-card{background:#f8fafc;color:#0f172a;border-color:rgba(255,255,255,.12);box-shadow:0 14px 36px rgba(0,0,0,.35)}}
+:root[data-theme=dark] .cd-card{background:#f8fafc;color:#0f172a;border-color:rgba(255,255,255,.12);box-shadow:0 14px 36px rgba(0,0,0,.35)}
+.cd-tally{position:absolute;right:14px;top:12px;width:96px;height:96px;opacity:.13;pointer-events:none;color:#2563eb}
+.cd-top{display:flex;justify-content:space-between;align-items:center;gap:10px;position:relative;z-index:2;flex-wrap:wrap}
+.cd-kicker{font:700 .66rem/1.2 system-ui,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#64748b}
+.cd-date-btn{position:relative;display:inline-flex;align-items:center;gap:6px;font-family:Georgia,"Iowan Old Style","New York",serif;font-style:italic;font-size:.9rem;font-weight:600;color:#334155;background:rgba(37,99,235,.07);border:1px solid rgba(37,99,235,.18);border-radius:999px;padding:4px 11px;cursor:pointer;transition:background .15s,border-color .15s}
+.cd-date-btn:hover{background:rgba(37,99,235,.12);border-color:rgba(37,99,235,.35)}
+.cd-date-in{position:absolute;inset:0;opacity:0;width:100%;height:100%;margin:0;padding:0;border:0;cursor:pointer;-webkit-appearance:none;appearance:none;z-index:3;font-size:16px}
+.cd-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin:18px 0 14px;position:relative;z-index:2}
+.cd-cell{display:flex;flex-direction:column;align-items:center;justify-content:center;padding:4px 6px;border-left:1px solid rgba(15,23,42,.12);min-width:0}
+.cd-cell:first-child{border-left:0}
+.cd-num{font-family:Georgia,"Iowan Old Style","New York",serif;font-size:clamp(1.75rem,6vw,2.65rem);font-weight:700;line-height:1;letter-spacing:-.02em;color:#0f172a;font-variant-numeric:tabular-nums}
+.cd-lbl{font:700 .62rem/1.2 system-ui,sans-serif;letter-spacing:.15em;text-transform:uppercase;color:#64748b;margin-top:8px}
+.cd-foot{display:flex;justify-content:space-between;align-items:center;gap:8px;position:relative;z-index:2}
+.cd-runway{font-family:Georgia,"Iowan Old Style","New York",serif;font-style:italic;font-size:.9rem;font-weight:600;color:#2563eb}
+.cd-tap-hint{font:600 .66rem/1 system-ui,sans-serif;color:#64748b;letter-spacing:.04em}
+
+.ed-card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 20px;min-width:0;max-width:100%;width:100%;transition:border-color .15s}
+.ed-card:hover{border-color:var(--line2)}
+.goal-top{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-bottom:11px;flex-wrap:wrap}
+.goal-title{font-family:Georgia,"Iowan Old Style","New York",serif;font-size:1.18rem;font-weight:700;color:var(--ink);margin:0}
+.goal-cnt{font:600 .88rem/1 ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--mute)}
+.goal-cnt b{color:var(--ink)}
+.goal-bar{height:8px;border-radius:99px;background:var(--line);overflow:hidden}
+.goal-bar i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,var(--acc),var(--acc2));transition:width .35s ease}
+.goal-foot{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:11px;flex-wrap:wrap}
+.goal-note{font-family:Georgia,"Iowan Old Style","New York",serif;font-style:italic;font-size:.9rem;color:var(--ink);opacity:.88}
+.goal-btn{min-height:26px;padding:2px 9px;border-radius:999px;font-size:.7rem;font-weight:600;color:var(--mute);background:var(--card2);border:1px solid var(--line)}
+.goal-btn:hover{border-color:var(--acc);color:var(--acc2)}
+
+.dstat-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;width:100%;min-width:0}
+@media(max-width:640px){.dstat-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.dstat-grid .dstat-wide{grid-column:1/-1}}
+.dstat-card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px 18px;display:flex;flex-direction:column;justify-content:space-between;gap:10px;min-width:0;transition:border-color .15s}
+.dstat-card:hover{border-color:var(--line2)}
+.dstat-lbl{font:700 .66rem/1.2 system-ui,sans-serif;letter-spacing:.15em;text-transform:uppercase;color:var(--mute)}
+.dstat-val-row{display:flex;align-items:baseline;gap:7px;margin-top:8px;flex-wrap:wrap}
+.dstat-num{font-family:Georgia,"Iowan Old Style","New York",serif;font-size:2.1rem;font-weight:700;line-height:1;color:var(--ink);font-variant-numeric:tabular-nums}
+.dstat-unit{font-family:Georgia,"Iowan Old Style","New York",serif;font-style:italic;font-size:.96rem;color:var(--mute)}
+.dstat-ico{display:inline-flex;align-items:center;color:var(--warm);opacity:.9}
+.dstat-sub{font-size:.8rem;color:var(--mute);font-weight:500;display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap}
+.dstat-sub .kpi-good{font-size:.74rem}
+
+.heat-top{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-bottom:13px;flex-wrap:wrap}
+.heat-title{font-family:Georgia,"Iowan Old Style","New York",serif;font-size:1.15rem;font-weight:700;color:var(--ink);margin:0}
+.heat-tot{font:600 .84rem/1 ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--mute)}
+.heat-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;padding-bottom:2px}
+.heat-grid{display:grid;grid-template-rows:repeat(7,12px);grid-auto-flow:column;grid-auto-columns:minmax(10px,1fr);gap:4px;min-width:0}
+@media(max-width:560px){.heat-grid{grid-template-rows:repeat(7,11px);gap:3px;min-width:290px}}
+.heat-cell{border-radius:3px;background:var(--line);border:1px solid rgba(148,163,184,.08)}
+.heat-cell.l1{background:rgba(59,130,246,.28);border-color:rgba(59,130,246,.2)}
+.heat-cell.l2{background:rgba(59,130,246,.52);border-color:rgba(59,130,246,.35)}
+.heat-cell.l3{background:rgba(59,130,246,.78);border-color:rgba(59,130,246,.5)}
+.heat-cell.l4{background:var(--acc2);border-color:var(--acc2)}
+.heat-cell.today{outline:1.5px solid var(--ink);outline-offset:1px}
+.heat-leg{display:flex;align-items:center;gap:6px;margin-top:12px;font-size:.74rem;color:var(--mute)}
+.heat-leg i{display:inline-block;width:11px;height:11px;border-radius:3px;background:var(--line)}
+.heat-leg i.l1{background:rgba(59,130,246,.28)}
+.heat-leg i.l2{background:rgba(59,130,246,.52)}
+.heat-leg i.l3{background:rgba(59,130,246,.78)}
+.heat-leg i.l4{background:var(--acc2)}
+
+.quote-card{position:relative;overflow:hidden;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px 22px;min-width:0}
+.quote-mark{position:absolute;top:-14px;right:16px;font-family:Georgia,serif;font-size:6.2rem;line-height:1;color:var(--acc2);opacity:.18;pointer-events:none;user-select:none}
+.quote-kicker{font:700 .64rem/1.2 system-ui,sans-serif;letter-spacing:.17em;text-transform:uppercase;color:var(--mute);margin-bottom:10px}
+.quote-txt{font-family:Georgia,"Iowan Old Style","New York",serif;font-style:italic;font-size:1.12rem;line-height:1.45;font-weight:700;color:var(--ink);margin:0 0 12px;position:relative;z-index:1}
+.quote-by{font-size:.82rem;font-weight:600;color:var(--mute);position:relative;z-index:1}
+
+.swb-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px;margin-top:10px}
+.swb-card{background:var(--card2);border:1px solid var(--line);border-radius:12px;padding:12px 14px;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.swb-info{min-width:0}
+.swb-title{font-size:.9rem;font-weight:700;color:var(--ink)}
+.swb-sub{font-size:.76rem;color:var(--mute);margin-top:2px}
+.swb-btn{min-height:32px;padding:5px 11px;border-radius:8px;font-size:.78rem;font-weight:600;flex:none}
+@media(max-width:560px){
+  .ed-card,.quote-card{padding:15px 16px}
+  .cd-card{padding:16px 15px 14px}
+  .cd-grid{margin:14px 0 12px}
+  .cd-num{font-size:1.75rem}
+  .dstat-num{font-size:1.75rem}
+  .dstat-card{padding:14px 14px}
+  .swb-card{flex-wrap:wrap}
+  .swb-btn{width:100%}
+}
 .yn-row-l .yn-nm{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .yn-chev{width:16px;height:16px;display:inline-grid;place-items:center;flex:none;color:var(--mute);border-radius:4px}
 .yn-row-btn.on .yn-chev{color:rgba(255,255,255,.9)}
@@ -662,7 +760,7 @@ async function silentPrecacheAll(){
       navigator.serviceWorker.controller.postMessage({type:'PRECACHE_URLS',urls});
     }
     if('caches' in window){
-      const c=await caches.open('cpale-v25');
+      const c=await caches.open('cpale-v26');
       for(const u of urls){
         try{const hit=await c.match(u);if(!hit){const r=await fetch(u);if(r.ok)await c.put(u,r.clone());}}catch(e){}
       }
@@ -1413,6 +1511,7 @@ document.addEventListener('keydown',e=>{if((e.ctrlKey||e.metaKey)&&e.key.toLower
 
 const V=()=>document.getElementById('v');
 function home(){
+  if(window._cdTimer){clearInterval(window._cdTimer);window._cdTimer=null}
   renderTopNav(view);updateSyncPill();syncBackBtn();syncAvatarLabel();
   app.className='';app.innerHTML='<div id="v"></div>';
   ({dash,study,notes:notesHub,recall:recallHub,an:analytics}[view])();
@@ -1493,99 +1592,194 @@ function bindYourData(){
   on('rs',function(){if(this.dataset.sure){P={};save();SESSIONS={};put('cpale-sessions',SESSIONS);ATTEMPTS={};put('cpale-attempts',ATTEMPTS);LOG=[];put('cpale-log',LOG);FLAGS={};put('cpale-flags',FLAGS);note='Local progress reset.';home()}else{this.dataset.sure=1;this.querySelector('span').textContent='Tap again to erase'}});
 }
 
+const QUOTES=[
+  ['Patience and perseverance have a magical effect before which difficulties disappear and obstacles vanish.','John Quincy Adams'],
+  ['Small, honest reps beat last-minute cramming every single time.','CPALE Rule of Thumb'],
+  ['Review the misses first — they are the fastest points on the board.','Exam Strategy'],
+  ['Discipline is choosing between what you want now and what you want most.','Abraham Lincoln'],
+  ['Success is the sum of small efforts, repeated day in and day out.','Robert Collier'],
+  ['You do not rise to the level of your goals. You fall to the level of your systems.','James Clear'],
+  ['Consistency compounds. Show up today and trust the curve.','Study Note']
+];
+function getDailyGoal(){let g=25;try{const v=parseInt(localStorage.getItem('cpale-daily-goal')||'25',10);if(v>=5&&v<=500)g=v}catch(e){}return g}
+function getDisplayGreetingName(){
+  let nm='';try{nm=(localStorage.getItem('cpale-profile-name')||'').trim()}catch(e){}
+  if(!nm&&typeof FB!=='undefined'&&FB.user&&FB.user.displayName)nm=FB.user.displayName.trim();
+  return nm||'Chris';
+}
+function getGreetWord(){const h=new Date().getHours();return h<12?'Good morning,':h<18?'Good afternoon,':'Good evening,'}
+function runwayLabel(days){if(days<=0)return'exam day — go get it';if(days<=7)return'final week';if(days<=30)return'final stretch';if(days<=90)return'locked in';if(days<=180)return'steady climb';return'ample runway'}
+function heatmap17WeeksHtml(daysMap){
+  const totalDays=17*7;
+  const now=new Date();now.setHours(0,0,0,0);
+  const dow=(now.getDay()+6)%7; // 0=Mon..6=Sun
+  const end=new Date(now);end.setDate(now.getDate()+(6-dow));
+  const start=new Date(end);start.setDate(end.getDate()-(totalDays-1));
+  const todayK=dayKey(now.getTime());
+  const vals=[];let tot=0;
+  for(let i=0;i<totalDays;i++){
+    const dt=new Date(start);dt.setDate(start.getDate()+i);
+    const k=dayKey(dt.getTime()),c=daysMap[k]||0;
+    tot+=c;vals.push({k,c,future:dt>now,label:dt.toLocaleDateString('en-US',{month:'short',day:'numeric'})});
+  }
+  const maxC=Math.max(1,...vals.map(v=>v.c));
+  const lvl=c=>{if(!c)return'';const r=c/maxC;return r<=0.25?'l1':r<=0.5?'l2':r<=0.75?'l3':'l4'};
+  const cells=vals.map(v=>`<div class="heat-cell${v.future?'':(' '+lvl(v.c)).trimEnd()}${v.k===todayK?' today':''}" title="${v.label}: ${v.c} answered"${v.future?' style="opacity:.28"':''}></div>`).join('');
+  return{html:`<div class="heat-scroll"><div class="heat-grid">${cells}</div></div>`,total:tot};
+}
+function updateCountdownDom(targetIso){
+  const tgt=new Date(targetIso+'T08:00:00').getTime();
+  const diff=Math.max(0,tgt-Date.now());
+  const d=Math.floor(diff/864e5);
+  const h=Math.floor((diff%864e5)/36e5);
+  const m=Math.floor((diff%36e5)/6e4);
+  const s=Math.floor((diff%6e4)/1000);
+  const p2=n=>String(n).padStart(2,'0');
+  const set=(id,val)=>{const el=document.getElementById(id);if(el)el.textContent=val};
+  set('cd-d',String(d));set('cd-h',p2(h));set('cd-m',p2(m));set('cd-s',p2(s));
+  const rw=document.getElementById('cd-rw');if(rw)rw.textContent=runwayLabel(d);
+}
+
 async function dash(){
-  const {d,n}=examInfo(),nice=new Date(d+'T00:00:00').toLocaleDateString('en-US',{year:'numeric',month:'long',day:'numeric'});
-  const lines=['Small, honest reps beat last-minute cramming.','Review the misses. They are the fastest points.','One topic a day adds up faster than you think.','Accuracy first, speed second.','Show up today. Tomorrow will be easier.'];
-  const w=wrongIds().length,topicCount=C.subjects.reduce((a,s)=>a+(s.topics||[]).length,0);
-  const trackRows=C.subjects.map(s=>`<div class="track-row">
-    <div class="track-code">${s.id.toUpperCase()}</div>
-    <div class="track-body"><div class="track-name">${fx(s.name.replace(/\s*\([^)]+\)\s*$/,''))}</div><div class="track-sub" id="trsub-${s.id}">${(s.topics||[]).length} topic${(s.topics||[]).length===1?'':'s'}</div></div>
-    <button class="track-btn" id="trgo-${s.id}">Practice</button>
-  </div>`).join('');
-  V().innerHTML=`<div class="dash-wrap">
-    <div class="dash-top">
-      <div><h1 class="dash-title">Welcome back, Chris</h1><p class="dash-sub">${lines[new Date().getDate()%lines.length]}</p></div>
-      <div class="streak-pill">
-        <div class="streak-pill-l"><span class="streak-pill-h">${ICO.flame}<span id="stk-pill">Daily Streak: –</span></span><span class="mute" style="font-size:.78rem">Target: ${n} day${n===1?'':'s'} remaining</span></div>
-        <div class="week-dots">${weekDotsHtml()}</div>
-      </div>
-    </div>
-    <div class="kpi-grid">
-      <div class="kpi-card">
-        <div class="kpi-head"><div><div class="kpi-lbl">Study Streak</div><div class="kpi-val" id="stk">–</div><div class="kpi-meta" id="stk-sub">Keep your momentum alive</div></div><div class="kpi-ico warm">${ICO.flame}</div></div>
-        <div id="stk-spark"></div>
-      </div>
-      <div class="kpi-card">
-        <div class="kpi-head"><div><div class="kpi-lbl">Target Exam Date</div><div class="kpi-val">${n} Day${n===1?'':'s'}</div><div class="kpi-meta">${nice}</div></div><div class="kpi-date-wrap"><button class="kpi-ico blue" id="ed-btn" type="button" tabindex="-1" aria-hidden="true">${ICO.cal}</button><input type="date" id="ed" class="kpi-date-in" value="${d}" aria-label="Change exam date"></div></div>
-        <div class="kpi-bar"><i style="width:${Math.max(5,Math.min(100,100-Math.round(n/365*100)))}%"></i></div>
-      </div>
-      <div class="kpi-card">
-        <div class="kpi-head"><div><div class="kpi-lbl">Completion Rate</div><div class="kpi-val" id="cmp-pct">–</div><div class="kpi-meta" id="cmp-sub">Calculating progress…</div></div></div>
-        <div><div class="kpi-bar"><i id="cmp-bar" style="width:0%"></i></div><div class="kpi-foot" style="margin-top:4px"><span class="mute" style="font-size:.74rem" id="cmp-acc"></span><span class="kpi-good" id="cmp-today"></span></div></div>
-      </div>
-      <div class="kpi-card">
-        <div class="kpi-head"><div><div class="kpi-lbl">Wrong-Answer Bank</div><div class="kpi-val">${w} Question${w===1?'':'s'}</div><div class="kpi-meta">${w?'Targeted recall active':'All caught up'}</div></div></div>
-        <div class="kpi-foot"><button class="kpi-btn" id="kpi-wb" ${w?'':'disabled'}>Review Missed</button></div>
-      </div>
-    </div>
-    <div class="dash-grid">
-      <div class="dash-col">
-        <div class="panel">
-          <div class="panel-head"><span class="panel-kicker">Subject Tracks</span><span class="mute" style="font-size:.8rem">${C.subjects.length} Subjects · ${topicCount} Topic${topicCount===1?'':'s'}</span></div>
-          <div class="track-list">${trackRows}</div>
-          ${inProgressListCard()}
+  const {d,n}=examInfo();
+  const exDt=new Date(d+'T00:00:00');
+  const niceShort=exDt.toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'});
+  const wkShort=exDt.toLocaleDateString('en-US',{weekday:'long'});
+  const todayStr=new Date().toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric'}).toUpperCase().replace(',',' ·');
+  const gName=getDisplayGreetingName();
+  const goal=getDailyGoal();
+  const qIdx=Math.floor((Date.now()/864e5))%QUOTES.length;
+  const [qText,qAuthor]=QUOTES[qIdx];
+  const tallySvg=`<svg class="cd-tally" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true">
+    <path d="M16 26v28M24 26v28M32 26v28M40 26v28M12 46l32-16"/>
+    <path d="M56 18v28M64 18v28M72 18v28M80 18v28M52 38l32-16"/>
+    <path d="M28 64v26M36 64v26M44 64v26M52 64v26M24 82l32-14"/>
+  </svg>`;
+  const sessHtml=inProgressListCard();
+  V().innerHTML=`<div class="ed-wrap">
+    <section class="ed-hero">
+      <div class="ed-date">${fx(todayStr)}</div>
+      <h1 class="ed-greet">${getGreetWord()}<span class="ed-name">${fx(gName)}.</span></h1>
+      <div class="ed-pill"><i class="ed-pill-dot"></i><span>Certified Public Accountant Licensure Examination</span></div>
+    </section>
+
+    <section class="cd-card" aria-label="Countdown to exam">
+      ${tallySvg}
+      <div class="cd-top">
+        <span class="cd-kicker">Countdown to Exam</span>
+        <div class="cd-date-btn" title="Change exam date">
+          <span>${fx(niceShort)} · ${fx(wkShort)}</span>
+          <input type="date" id="ed" class="cd-date-in" value="${d}" aria-label="Change exam date">
         </div>
       </div>
-      <div class="dash-col">
-        <div class="panel">
-          <div class="panel-head"><h2 class="panel-title">Recent Notes &amp; Active Recall</h2></div>
-          <div class="recent-list" id="rec-list"><div class="mute" style="font-size:.82rem">Loading notes…</div></div>
+      <div class="cd-grid">
+        <div class="cd-cell"><div class="cd-num" id="cd-d">${n}</div><div class="cd-lbl">Days</div></div>
+        <div class="cd-cell"><div class="cd-num" id="cd-h">00</div><div class="cd-lbl">Hrs</div></div>
+        <div class="cd-cell"><div class="cd-num" id="cd-m">00</div><div class="cd-lbl">Min</div></div>
+        <div class="cd-cell"><div class="cd-num" id="cd-s">00</div><div class="cd-lbl">Sec</div></div>
+      </div>
+      <div class="cd-foot">
+        <span class="cd-runway" id="cd-rw">${runwayLabel(n)}</span>
+        <span class="cd-tap-hint">Tap date to adjust</span>
+      </div>
+    </section>
+
+    ${sessHtml?`<div>${sessHtml}</div>`:''}
+
+    <section class="ed-card">
+      <div class="goal-top">
+        <h2 class="goal-title">Today's practice</h2>
+        <span class="goal-cnt"><b id="gd-done">0</b> / <span id="gd-tgt">${goal}</span> q</span>
+      </div>
+      <div class="goal-bar"><i id="gd-bar" style="width:0%"></i></div>
+      <div class="goal-foot">
+        <span class="goal-note" id="gd-note">"${goal} more, and the day is yours."</span>
+        <button class="goal-btn" id="gd-edit" type="button">Edit goal</button>
+      </div>
+    </section>
+
+    <section class="dstat-grid">
+      <div class="dstat-card">
+        <div class="dstat-lbl">Study Streak</div>
+        <div class="dstat-val-row"><span class="dstat-num" id="stk">–</span><span class="dstat-unit" id="stk-unit">days</span><span class="dstat-ico">${ICO.flame}</span></div>
+        <div class="dstat-sub" id="stk-sub">Keep going</div>
+      </div>
+      <div class="dstat-card">
+        <div class="dstat-lbl">Answered</div>
+        <div class="dstat-val-row"><span class="dstat-num" id="ans-num">–</span><span class="dstat-unit">questions</span></div>
+        <div class="dstat-sub" id="ans-sub">Across all subjects</div>
+      </div>
+      <div class="dstat-card dstat-wide">
+        <div class="dstat-lbl">Completion Rate</div>
+        <div class="dstat-val-row"><span class="dstat-num" id="cmp-pct">–</span><span class="dstat-unit" id="cmp-acc"></span></div>
+        <div>
+          <div class="kpi-bar" style="margin-top:0"><i id="cmp-bar" style="width:0%"></i></div>
+          <div class="dstat-sub" style="margin-top:6px"><span id="cmp-sub">Calculating progress…</span><span class="kpi-good" id="cmp-today"></span></div>
         </div>
       </div>
-    </div>
+    </section>
+
+    <section class="ed-card">
+      <div class="heat-top">
+        <h2 class="heat-title">Last 17 weeks</h2>
+        <span class="heat-tot" id="hm-tot">0 q</span>
+      </div>
+      <div id="hm-grid"><div class="mute" style="font-size:.82rem">Loading activity…</div></div>
+      <div class="heat-leg"><span>Less</span><i></i><i class="l1"></i><i class="l2"></i><i class="l3"></i><i class="l4"></i><span>More</span></div>
+    </section>
+
+    <section class="quote-card">
+      <div class="quote-mark" aria-hidden="true">“</div>
+      <div class="quote-kicker">Quote of the Day</div>
+      <p class="quote-txt">${fx(qText)}</p>
+      <div class="quote-by">— ${fx(qAuthor)}</div>
+    </section>
   </div>`;
   note='';
+  if(window._cdTimer){clearInterval(window._cdTimer);window._cdTimer=null}
+  updateCountdownDom(d);
+  window._cdTimer=setInterval(()=>updateCountdownDom(d),1000);
+
   const ed=document.getElementById('ed');
   if(ed)ed.onchange=e=>{try{if(e.target.value){localStorage.setItem('cpale-exam',e.target.value);localStorage.setItem('cpale-exam-ms',String(Date.now()));if(typeof fbSchedulePush==='function')fbSchedulePush('state')}}catch(x){}home()};
-  on('kpi-wb',async()=>{const q=await allQ();const ids=new Set(wrongIds());const list=shuffle(q.filter(x=>ids.has(x.id)));clearQuizInk(list.map(x=>x.id));quiz(list,home,'wrong:all','Wrong-Answer Bank (All)')});
-  C.subjects.forEach(s=>on('trgo-'+s.id,()=>{cur=s.id;sel=(s.topics&&s.topics.length===1)?[s.id,s.topics[0].id]:null;view='study';home()}));
+  on('gd-edit',()=>{
+    const curG=getDailyGoal();
+    const raw=prompt('Daily question goal (5–500):',String(curG));
+    if(raw===null)return;
+    const v=parseInt(raw,10);
+    if(!isFinite(v)||v<5||v>500){nToast('Enter a number between 5 and 500.');return}
+    try{localStorage.setItem('cpale-daily-goal',String(v))}catch(e){}
+    dash();
+  });
   Object.values(SESSIONS).filter(s=>s&&s.ids&&s.ids.length).forEach((s,idx)=>{
     on('drsm-'+idx,async()=>{const by=Object.fromEntries((await allQ()).map(q=>[q.id,q])),l=s.ids.map(id=>by[id]).filter(Boolean);if(!l.length){clearQuizSession(s.key);home();return}quiz(l,home,s.key,s.label,Math.min(s.i,l.length-1),s.score,s.ans||{})});
     on('ddsc-'+idx,()=>{clearQuizInk(s.ids);clearQuizSession(s.key);home()});
   });
 
-  // Populate Recent Notes & Active Recall asynchronously
-  discoverAllNotes().then(notes=>{
-    const rl=document.getElementById('rec-list');if(!rl||view!=='dash')return;
-    const topNotes=notes.slice(0,2);
-    const mdTopics=new Set(notes.filter(n=>/\.md$/i.test(n.name)).map(n=>n.subId+'::'+n.topicId)).size;
-    let html=topNotes.map((nt,i)=>`<div class="recent-row"><div class="recent-body"><div class="recent-title">${fx(nt.subId.toUpperCase())} · ${fx(noteTitle(nt.name))}</div><div class="recent-sub">${fx(nt.topicName)} · Ready to study</div></div><button class="recent-btn" id="rnote-${i}">Open Note</button></div>`).join('');
-    html+=`<div class="recent-row"><div class="recent-body"><div class="recent-title">RECALL · Active Recall Games</div><div class="recent-sub">${mdTopics} topic deck${mdTopics===1?'':'s'} ready for review</div></div><button class="recent-btn" id="rrec-go">Start Recall</button></div>`;
-    rl.innerHTML=html;
-    topNotes.forEach((nt,i)=>on('rnote-'+i,()=>openSingleNote(nt,home)));
-    on('rrec-go',()=>{view='recall';home()});
-  }).catch(()=>{});
-
-  // Populate real KPI metrics & Subject Tracks progress asynchronously
+  // Populate real KPI metrics & heatmap asynchronously
   const X=await metrics();if(view!=='dash')return;
-  document.getElementById('stk').textContent=X.streak+' Day'+(X.streak===1?'':'s');
-  document.getElementById('stk-pill').textContent='Daily Streak: '+X.streak+' Day'+(X.streak===1?'':'s');
-  if(X.maxStreak>0)document.getElementById('stk-sub').textContent='Best streak: '+X.maxStreak+' day'+(X.maxStreak===1?'':'s');
-  const spVals=[];for(let i=6;i>=0;i--){const dt=new Date();dt.setDate(dt.getDate()-i);spVals.push(X.days[dayKey(dt.getTime())]||0)}
-  const spEl=document.getElementById('stk-spark');if(spEl)spEl.innerHTML=sparkSvg(spVals);
+  const doneToday=X.today.length,gTgt=getDailyGoal(),rem=Math.max(0,gTgt-doneToday);
+  const elDone=document.getElementById('gd-done');if(elDone)elDone.textContent=doneToday;
+  const elBar=document.getElementById('gd-bar');if(elBar)elBar.style.width=Math.min(100,Math.round(doneToday/gTgt*100))+'%';
+  const elNote=document.getElementById('gd-note');if(elNote)elNote.textContent=rem?`"${rem} more, and the day is yours."`:`"Daily goal reached — keep rolling!"`;
+
+  const elStk=document.getElementById('stk');if(elStk)elStk.textContent=X.streak;
+  const elUnit=document.getElementById('stk-unit');if(elUnit)elUnit.textContent=X.streak===1?'day':'days';
+  const elStkSub=document.getElementById('stk-sub');if(elStkSub)elStkSub.textContent=X.maxStreak>0?`Best streak: ${X.maxStreak} day${X.maxStreak===1?'':'s'}`:'Keep going';
+
+  const elAns=document.getElementById('ans-num');if(elAns)elAns.textContent=X.all.a.toLocaleString();
+  const elAnsSub=document.getElementById('ans-sub');if(elAnsSub)elAnsSub.textContent=`of ${X.total.toLocaleString()} total`;
+
   const pct=X.total?Math.round(X.all.a/X.total*100):0;
-  document.getElementById('cmp-pct').textContent=pct+'% Completed';
-  document.getElementById('cmp-sub').textContent=`${X.all.a} / ${X.total} questions answered`;
-  document.getElementById('cmp-bar').style.width=pct+'%';
-  if(X.all.acc!=null)document.getElementById('cmp-acc').textContent=`${X.all.acc}% accuracy`;
-  if(X.today.length>0)document.getElementById('cmp-today').textContent=`+${X.today.length} today`;
-  C.subjects.forEach(s=>{
-    const el=document.getElementById('trsub-'+s.id);if(!el)return;
-    const sIds=X.ids.filter(id=>X.m[id].s===s);
-    if(!sIds.length){el.textContent=`${(s.topics||[]).length} topic${(s.topics||[]).length===1?'':'s'} · Add files in data/${s.id}/`;return}
-    const st=X.st(sIds),sp=st.n?Math.round(st.a/st.n*100):0;
-    el.textContent=`${sp}% complete · ${st.n} items · ${(s.topics||[]).length} topic${(s.topics||[]).length===1?'':'s'}`;
-  });
+  const elPct=document.getElementById('cmp-pct');if(elPct)elPct.textContent=pct+'%';
+  const elCmpBar=document.getElementById('cmp-bar');if(elCmpBar)elCmpBar.style.width=pct+'%';
+  const elCmpSub=document.getElementById('cmp-sub');if(elCmpSub)elCmpSub.textContent=`${X.all.a} / ${X.total} completed`;
+  const elCmpAcc=document.getElementById('cmp-acc');if(elCmpAcc)elCmpAcc.textContent=X.all.acc!=null?`${X.all.acc}% acc`:'';
+  const elCmpToday=document.getElementById('cmp-today');if(elCmpToday)elCmpToday.textContent=doneToday>0?`+${doneToday} today`:'';
+
+  const hm=heatmap17WeeksHtml(X.days);
+  const elHm=document.getElementById('hm-grid');if(elHm)elHm.innerHTML=hm.html;
+  const elHmTot=document.getElementById('hm-tot');if(elHmTot)elHmTot.textContent=`${hm.total.toLocaleString()} q`;
 }
 
 /* ---------- Quiz View (original Study view, untouched layout) ---------- */
@@ -1609,8 +1803,50 @@ async function drawMain(){
   const m=document.getElementById('main'),st=findT(),all=Object.values(P),ans=all.length,ok=all.filter(p=>p.last).length,w=wrongIds().length;
   let html,Q=[],wr=[],flat=[],wrKey='';
   if(!st){
+    const subFilter=cur==='ALL'?null:C.subjects.find(s=>s.id===cur);
+    const subName=subFilter?subFilter.name.replace(/\s*\([^)]+\)\s*$/,''):'All Subjects';
     html=`<div class="cards">${stat('Questions answered',ans)}${stat('Correct on last try',ans?Math.round(ok/ans*100)+'%':'–')}${stat('To review',w)}</div>
+      <div class="card" id="swb-wrap"><h2>${fx(subFilter?subFilter.id.toUpperCase()+' Wrong-Answer Bank':'Wrong-Answer Bank by Subject')}</h2><p class="mute" style="margin:0">Calculating missed questions…</p></div>
       <div class="card"><h2>Pick a topic</h2><p class="mute" style="margin:0">Choose a topic from the left panel to start a quiz set. Study notes are in the <b>Notes</b> tab, and active-recall games are in the <b>Recall</b> tab.</p></div>`;
+    m.innerHTML=html;
+    // Populate subject-level wrong-answer bank asynchronously
+    const {m:idxMap}=await buildIdx();
+    if(view!=='study'||findT()||(cur==='ALL'?null:cur)!==(subFilter?subFilter.id:null))return;
+    const wrap=document.getElementById('swb-wrap');if(!wrap)return;
+    const subsToShow=subFilter?[subFilter]:C.subjects;
+    const getSubWr=s=>Object.keys(idxMap).filter(id=>idxMap[id].s===s&&P[id]&&P[id].last===false);
+    if(subFilter){
+      const wrIds=getSubWr(subFilter),skey=`wrong:${subFilter.id}:all`,ws=SESSIONS[skey];
+      const wAtt=ATTEMPTS[skey]||{count:0};
+      const wSub=ws&&ws.ids&&ws.ids.length?`Resume Q${Math.min(ws.i+1,ws.ids.length)} of ${ws.ids.length}`:wrIds.length?`Retry all ${wrIds.length} missed question${wrIds.length===1?'':'s'} across ${subFilter.id.toUpperCase()} · Tries: ${wAtt.count||0}`:'All caught up — no missed questions in this subject!';
+      wrap.innerHTML=`<div class="row" style="align-items:flex-start;flex-wrap:wrap;gap:12px"><div><span class="badge">${subFilter.id.toUpperCase()}</span><h2 style="margin:8px 0 4px">${fx(subFilter.id.toUpperCase())} Wrong-Answer Bank</h2><p class="mute" style="margin:0">${wSub}</p></div>
+        <div class="row" style="gap:8px;flex-wrap:wrap">${ws&&ws.ids&&ws.ids.length?`<button class="pri" id="swb-go">Resume (${ws.ids.length})</button><button id="swb-dsc">Discard</button>`:`<button class="pri" id="swb-go" ${wrIds.length?'':'disabled'}>Review Missed (${wrIds.length})</button>`}</div></div>`;
+      on('swb-go',async()=>{
+        if(ws&&ws.ids&&ws.ids.length){const by=Object.fromEntries(Object.entries(idxMap).map(([id,e])=>[id,e.q]));const l=ws.ids.map(id=>by[id]).filter(Boolean);if(l.length){quiz(l,home,skey,ws.label||`${subFilter.id.toUpperCase()} — Wrong Answers`,Math.min(ws.i,l.length-1),ws.score,ws.ans||{});return}}
+        const list=shuffle(wrIds.map(id=>idxMap[id].q));clearQuizInk(list.map(x=>x.id));quiz(list,home,skey,`${subFilter.id.toUpperCase()} — Wrong Answers`);
+      });
+      on('swb-dsc',()=>{if(ws)clearQuizInk(ws.ids);clearQuizSession(skey);drawMain()});
+    }else{
+      const cards=subsToShow.map(s=>{
+        const wrIds=getSubWr(s),skey=`wrong:${s.id}:all`,ws=SESSIONS[skey];
+        return`<div class="swb-card"><div class="swb-info"><div class="swb-title">${s.id.toUpperCase()}</div><div class="swb-sub">${ws&&ws.ids&&ws.ids.length?`In progress (${ws.ids.length})`:wrIds.length?`${wrIds.length} missed question${wrIds.length===1?'':'s'}`:'All caught up'}</div></div>
+          <button class="swb-btn${wrIds.length||ws?' pri':''}" id="swb-${s.id}" ${wrIds.length||ws?'':'disabled'}>${ws?'Resume':'Review'}</button></div>`;
+      }).join('');
+      const allWs=SESSIONS['wrong:all'];
+      wrap.innerHTML=`<div class="row" style="align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:4px"><div><h2 style="margin:0">Wrong-Answer Bank by Subject</h2><p class="mute" style="margin:2px 0 0;font-size:.82rem">Each subject tracks its own missed questions.</p></div>
+        <button class="kpi-btn" id="swb-all" ${w||allWs?'':'disabled'}>${allWs?'Resume All':'Review All ('+w+')'}</button></div>
+        <div class="swb-grid">${cards}</div>`;
+      on('swb-all',async()=>{
+        if(allWs&&allWs.ids&&allWs.ids.length){const by=Object.fromEntries(Object.entries(idxMap).map(([id,e])=>[id,e.q]));const l=allWs.ids.map(id=>by[id]).filter(Boolean);if(l.length){quiz(l,home,'wrong:all',allWs.label||'Wrong-Answer Bank (All)',Math.min(allWs.i,l.length-1),allWs.score,allWs.ans||{});return}}
+        const q=await allQ();const ids=new Set(wrongIds());const list=shuffle(q.filter(x=>ids.has(x.id)));clearQuizInk(list.map(x=>x.id));quiz(list,home,'wrong:all','Wrong-Answer Bank (All)');
+      });
+      subsToShow.forEach(s=>on('swb-'+s.id,()=>{
+        const wrIds=getSubWr(s),skey=`wrong:${s.id}:all`,ws=SESSIONS[skey];
+        if(ws&&ws.ids&&ws.ids.length){const by=Object.fromEntries(Object.entries(idxMap).map(([id,e])=>[id,e.q]));const l=ws.ids.map(id=>by[id]).filter(Boolean);if(l.length){quiz(l,home,skey,ws.label||`${s.id.toUpperCase()} — Wrong Answers`,Math.min(ws.i,l.length-1),ws.score,ws.ans||{});return}}
+        const list=shuffle(wrIds.map(id=>idxMap[id].q));clearQuizInk(list.map(x=>x.id));quiz(list,home,skey,`${s.id.toUpperCase()} — Wrong Answers`);
+      }));
+    }
+    return;
   }else{
     m.innerHTML='<div class="card mute">Loading…</div>';
     try{Q=await loadQ(st[1],st[0].id)}catch(e){m.innerHTML='<div class="card">Could not load this topic\'s files. Check the paths in catalog.json.</div>';return}
